@@ -4,6 +4,12 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+### English
+- Corrected: the Fury Warrior leveling talent order now reaches level 60 and follows the current order.
+
+### Español
+- Corregido: el orden de talentos de subida del Guerrero Furia llega a nivel 60 y sigue el orden actual.
+
 ## [0.5.0-beta.2] - 2026-11-26
 
 ### English
