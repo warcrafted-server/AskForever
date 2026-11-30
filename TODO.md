@@ -18,7 +18,7 @@ El detalle de cada hito está en [ROADMAP.md](ROADMAP.md). Lo hecho está en el 
 
 ## Media
 - **Guía de subida de Equilibrio recortada** (2026-11-26): la guía de Wowhead pasa de 13 apartados a 1. Las fichas conservan rotación, profesiones, campamento y consejos; revisar en la próxima actualización si vuelve o si fue un fallo de extracción.
-- **Órdenes de talentos del Chamán Elemental** (2026-11-30, wowdata avisado): 3 órdenes de la guía citan «Lava Burst» y «Elemental Mastery», que no están en el árbol de Forever; el siguiente punto de talento no los encuentra.
+- **Órdenes de talentos del Chamán Elemental** (2026-11-30, pendiente de avisar a wowdata): 3 órdenes de la guía citan «Lava Burst» y «Elemental Mastery», que no están en el árbol de Forever; el siguiente punto de talento no los encuentra.
 - **Nombres que marca el comprobador en fichas de Cazador** (2026-11-26): `check_guide_names.py` señala «The Beast», «Critical Strike» y «Beast Mastery»; revisar si son falsos positivos.
 - **Guías nuevas sin ficha** (2026-11-25): guías de subida 1-60 de Mago y de Brujo y conjuntos de mazmorra de nivel 0.5 (Tier 0.5).
 - **Descripción de los objetos en las respuestas** (wowdata, 2026-11-24): el companion no lee la descripción del objeto (`ItemSparse.Description_lang_esES`, con el inglés de respaldo; 4820 de 4828 la tienen en español). Añadirla a `item_sources` ayudaría con «¿qué hago con este objeto?»; hoy esa pregunta solo se salva si hay ficha.
