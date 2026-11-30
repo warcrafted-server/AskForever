@@ -4,11 +4,21 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.3] - 2026-11-30
+
 ### English
+- Updated (November 30 guides): Holy Paladin rotation and cooldowns (Divine Favor, Lay on Hands, Seal of Wisdom in dungeons) and its Forever changes (Oath of Light, Reverence); Holy Priest raid and dungeon builds; Balance Druid (Dreamstate, area rotation with Hurricane) and Restoration enchants; Enhancement and Restoration Shaman enchants and consumables; Mage leveling consumables and elixirs.
+- Updated: backpack of 20 slots and mail; Dawn Waker secret and Alcaz Operative Disguise; Hall of Thanes (13-20), Ruins of Lordaeron (15-22) and Alcaz Prison (48-53); where mounts come from (class quests, dungeons, PvP rank 11, Legacy at 55 points); PvP honor per battleground and weekly Field of Honor quests.
 - Corrected: the Fury Warrior leveling talent order now reaches level 60 and follows the current order.
+- Updated: game data from the November 30 wowdata update (NPC positions, fishing in Darnassus).
+- Data patch 2026.11.30.1.
 
 ### Español
+- Actualizado (guías del 30 de noviembre): rotación y enfriamientos del Paladín Sagrado (Favor divino, Imposición de manos, Sello de sabiduría en mazmorras) y sus cambios de Forever (Juramento de luz, Reverencia); builds de banda y mazmorra del Sacerdote Sagrado; Druida Equilibrio (Estado onírico, rotación de área con Huracán) y encantamientos de Restauración; encantamientos y consumibles del Chamán Mejora y Restauración; consumibles y elixires del Mago para subir.
+- Actualizado: mochila de 20 casillas y correo; secreto de Dawn Waker y disfraz de agente de Alcaz; Salón de los Feudales (13-20), Ruinas de Lordaeron (15-22) y Prisión de Alcaz (48-53); de dónde salen las monturas (misiones de clase, mazmorras, rango JcJ 11, Legacy a los 55 puntos); Honor por campo de batalla y misiones semanales de Campo de honor.
 - Corregido: el orden de talentos de subida del Guerrero Furia llega a nivel 60 y sigue el orden actual.
+- Actualizado: datos del juego de la actualización de wowdata del 30 de noviembre (posiciones de PNJ, pesca en Darnassus).
+- Parche de datos 2026.11.30.1.
 
 ## [0.5.0-beta.2] - 2026-11-26
 
