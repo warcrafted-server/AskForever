@@ -1330,8 +1330,8 @@
       "status": "editorial",
       "title_es": "Huecos de bolsas e inventario",
       "title_en": "Bag Slots and Inventory",
-      "summary_es": "Empiezas con una mochila fija de 16 huecos y cuatro espacios más para bolsas.",
-      "summary_en": "You start with a fixed 16-slot backpack and four more spaces for bags.",
+      "summary_es": "Empiezas con una mochila fija de 20 huecos y cuatro espacios más para bolsas.",
+      "summary_en": "You start with a fixed 20-slot backpack and four more spaces for bags.",
       "keywords_es": [
         "huecos de bolsas",
         "espacio de inventario",
@@ -1346,22 +1346,22 @@
         "how many bags can I equip",
         "bags inside bags"
       ],
-      "text_es": "Cada personaje empieza con una mochila fija de 16 huecos y tiene otros cuatro espacios para equipar bolsas. Puedes obtenerlas como botín, recompensa de misión o mediante Costura; muchas también se pueden intercambiar. Una bolsa guardada dentro de otra debe estar vacía y no se permite anidarlas a más de dos niveles.",
-      "text_en": "Each character starts with a fixed 16-slot backpack and has four more spaces for equipped bags. You can obtain bags as loot, quest rewards, or through Tailoring; many can also be traded. A bag stored inside another must be empty, and bags cannot be nested more than two levels deep.",
+      "text_es": "Cada personaje empieza con una mochila fija de 20 huecos y tiene otros cuatro espacios para equipar bolsas. Puedes obtenerlas como botín, recompensa de misión o mediante Costura; muchas también se pueden intercambiar. Una bolsa guardada dentro de otra debe estar vacía y no se permite anidarlas a más de dos niveles.",
+      "text_en": "Each character starts with a fixed 20-slot backpack and has four more spaces for equipped bags. You can obtain bags as loot, quest rewards, or through Tailoring; many can also be traded. A bag stored inside another must be empty, and bags cannot be nested more than two levels deep.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Bags & Storage Overview Guide:  Locations, Quests and Costs - WoW: Forever › What are Bags in WoW Forever?",
           "url": "https://www.wowhead.com/forever/guide/bags-storage-bank",
-          "date": "2026-11-14"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:bags-storage-bank"
       ],
       "source_hashes": [
-        "section:eec642f0ac44bf873050f983ab8a2ac202989f1c"
+        "section:a73514cd25841a8ffbd84ada1333ad88764f1b8a"
       ]
     },
     {
@@ -1546,22 +1546,22 @@
         "mail expiration",
         "returned mail"
       ],
-      "text_es": "El buzón puede servir como almacén, pero es una opción arriesgada: solo muestra los 50 mensajes más recientes y enviar correo tarda una hora, incluso entre personajes de la misma cuenta. A los 30 días el mensaje vuelve al remitente; tras otros 30 días se elimina definitivamente.",
-      "text_en": "A mailbox can be used for storage, but it is risky: it shows only the 50 newest messages, and sending mail takes an hour, even between characters on the same account. After 30 days a message returns to its sender; after another 30 days it is permanently deleted.",
+      "text_es": "El buzón puede servir como almacén, pero es una opción arriesgada: solo muestra los 50 mensajes más recientes. A los 30 días el mensaje vuelve al remitente; tras otros 30 días se elimina definitivamente.",
+      "text_en": "A mailbox can be used for storage, but it is risky: it shows only the 50 newest messages. After 30 days a message returns to its sender; after another 30 days it is permanently deleted.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Bags & Storage Overview Guide:  Locations, Quests and Costs - WoW: Forever › Mailbox Storage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/bags-storage-bank",
-          "date": "2026-11-14"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:bags-storage-bank"
       ],
       "source_hashes": [
-        "section:b83a02d90ae9091610cb48d3aeee31c2ceccd35f"
+        "section:f1509a85c4c6f53a966db4f75de5826391f4a827"
       ]
     },
     {

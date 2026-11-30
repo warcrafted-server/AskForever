@@ -23,26 +23,26 @@
         "pvp seasons",
         "pvp changes"
       ],
-      "text_es": "El JcJ de Forever se mide con Puntos de Rango (14 rangos, sin decaimiento) y Honor, no con tu posición frente al resto del reino. Hay cuatro campos de batalla (Garganta Grito de Guerra, Cuenca de Arathi, Valle de Alterac e Islas Lanza Negra, nuevo y de 15 contra 15), pero ni arena ni campos clasificados. El Valle de Alterac no da Puntos de Rango; los otros tres los dan al terminar, más si ganas. El rango se reinicia cada pocos meses; los desafíos legacy conservan su progreso.",
-      "text_en": "Forever PvP is measured with Rank Points (14 ranks, no decay) and Honor, not by your position against the rest of the realm. There are four battlegrounds (Warsong Gulch, Arathi Basin, Alterac Valley and the new 15 against 15 Darkspear Islands), but no arena or rated battlegrounds. Alterac Valley gives no Rank Points; the other three give them on completion, more for a win. Rank resets every few months; legacy challenges keep their progress.",
+      "text_es": "El JcJ de Forever se mide con Puntos de Rango (14 rangos, sin decaimiento) y Honor, no con tu posición frente al resto del reino. Hay cuatro campos de batalla (Garganta Grito de Guerra, Cuenca de Arathi, Valle de Alterac e Islas Lanza Negra, nuevo y de 15 contra 15), pero ni arena ni campos clasificados. El Valle de Alterac no da Puntos de Rango; los otros tres los dan al terminar: 150 para el equipo ganador y 35 para el perdedor. El rango se reinicia cada pocos meses; los desafíos legacy conservan su progreso.",
+      "text_en": "Forever PvP is measured with Rank Points (14 ranks, no decay) and Honor, not by your position against the rest of the realm. There are four battlegrounds (Warsong Gulch, Arathi Basin, Alterac Valley and the new 15 against 15 Darkspear Islands), but no arena or rated battlegrounds. Alterac Valley gives no Rank Points; the other three give them at the end: 150 to the winning team and 35 to the losing team. Rank resets every few months; legacy challenges keep their progress.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › PvP Overview in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Battlegrounds in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Darkspear Islands",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
@@ -57,16 +57,16 @@
           "date": "2026-09-19"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
         "section:47c068d99713f41234af7f8f24f16d482ce53450",
         "section:4a033eb6b1c936dfff87090420779b25361a1419",
+        "section:4b859d55e89e9c0a2dbfa0f7aa07490988da5869",
         "section:984ff0277c99fd047fe00775b54dc47ddd0e217c",
-        "section:ad95b47570f7ee7580c2e294c651b2d452245f62",
-        "section:bea40be85db7c1cfd9b63731477719511c7084ea"
+        "section:ad95b47570f7ee7580c2e294c651b2d452245f62"
       ]
     },
     {
@@ -91,14 +91,14 @@
         "honor cap",
         "wow forever pvp currencies"
       ],
-      "text_es": "El JcJ otorga Honor para comprar objetos y Puntos de Rango para subir de rango. Son monedas independientes: no se convierten entre sí y comprar equipo no frena el progreso. Puedes acumular hasta 15.000 de Honor; los Puntos de Rango no decaen durante la temporada y se ganan en campos de batalla, en JcJ del mundo y con las misiones semanales de Campo de honor. Subir de rango solo da el título; el equipo se compra con Honor.",
-      "text_en": "PvP grants Honor to buy items and Rank Points to climb ranks. They are independent currencies: they cannot be converted and buying gear does not slow your progress. You can hold up to 15,000 Honor; Rank Points do not decay during the season and come from battlegrounds, world PvP and the weekly Field of Honor quests. Reaching a rank only grants the title; gear is bought with Honor.",
+      "text_es": "El JcJ otorga Honor para comprar objetos y Puntos de Rango para subir de rango. Son monedas independientes: no se convierten entre sí y comprar equipo no frena el progreso. El Honor tiene un tope de 15.000 y los Puntos de Rango no decaen durante la temporada; estos se ganan en campos de batalla, en JcJ del mundo y con las misiones semanales de Campo de honor. Subir de rango solo da el título; el equipo se compra con Honor.",
+      "text_en": "PvP grants Honor to buy items and Rank Points to climb ranks. They are independent currencies: they cannot be converted and buying gear does not slow your progress. You can hold up to 15,000 Honor, and Rank Points do not decay during the season; they come from battlegrounds, world PvP and the weekly Field of Honor quests. Reaching a rank only grants the title; gear is bought with Honor.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › PvP Overview in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
@@ -116,17 +116,17 @@
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Weekly PvP Season's Journey Quests in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
+        "section:00e3e767f887b748adaddffdce552875c4346eb1",
         "section:03085d174c3727847bd3b31eb21125356a687a11",
         "section:47c068d99713f41234af7f8f24f16d482ce53450",
-        "section:6ec270f630a2f57da69f24c8f80dcf9d7c5befee",
         "section:ad95b47570f7ee7580c2e294c651b2d452245f62"
       ]
     },
@@ -267,19 +267,19 @@
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › PvP Overview in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › PvP Ranking Rewards in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Battlegrounds in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
@@ -300,16 +300,16 @@
           "date": "2026-09-19"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
         "section:0b052b440b62b0ed69c256135a0bacefaeefaf89",
         "section:47c068d99713f41234af7f8f24f16d482ce53450",
+        "section:4b859d55e89e9c0a2dbfa0f7aa07490988da5869",
         "section:559fb7e41795f5edadf783975817f3578a5c97eb",
         "section:9a4880e86942543e0426af17231d16a9173f890b",
-        "section:bea40be85db7c1cfd9b63731477719511c7084ea",
         "section:d28a14d42695095146ef677cdecfa43292debbc3"
       ]
     },
@@ -342,25 +342,25 @@
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Alianza — Location",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Horda — Location",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Locations of Battleground Battlemasters in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Battlegrounds in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
@@ -375,14 +375,14 @@
           "date": "2026-09-19"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
+        "section:4b859d55e89e9c0a2dbfa0f7aa07490988da5869",
         "section:62d7f0438061c0b5603b855d6746b34ecbfae6b1",
         "section:ae0fe126017698f8cf64fa51f3d29b9639b9165f",
-        "section:bea40be85db7c1cfd9b63731477719511c7084ea",
         "section:cbaab0da3b5c4524ebd872353bd63b32c38bfad6",
         "section:f5322825d772818a75df2b8a362a0170105ccf2a",
         "section:f9da479258408ccfe740d838e1ce29069aebac15"
@@ -856,7 +856,7 @@
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Battlegrounds in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
@@ -865,13 +865,13 @@
           "date": "2026-09-19"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
         "section:250e3b8babb410e16eace92d1ce7998e5ca26fce",
-        "section:bea40be85db7c1cfd9b63731477719511c7084ea"
+        "section:4b859d55e89e9c0a2dbfa0f7aa07490988da5869"
       ]
     },
     {
@@ -978,22 +978,22 @@
         "wizzik dustfizz",
         "quick rank points"
       ],
-      "text_es": "Wizzik Polvoburbuja, en Gadgetzan (Tanaris, 51,8 27,2), da cada semana una misión de Campo de honor a partir del nivel 60: 300 de Honor y 500 Puntos de Rango. Semana 1: ganar 10 duelos; semana 2: completar 3 batallas en la Garganta Grito de Guerra; semana 3: matar a 25 enemigos de la otra facción allí. No hay que hacerlas en su semana: las atrasadas siguen disponibles.",
-      "text_en": "Wizzik Dustfizz in Gadgetzan (Tanaris, 51.8 27.2) gives a Field of Honor quest each week from level 60: 300 Honor and 500 Rank Points. Week 1: win 10 duels; week 2: complete 3 Warsong Gulch battles; week 3: kill 25 enemy-faction players there. You do not need to do them in their week: missed ones stay available.",
+      "text_es": "Wizzik Polvoburbuja, en Gadgetzan (Tanaris, 51,8 27,2), da cada semana una misión de Campo de honor a partir del nivel 60. Cada misión da 300 de Honor; las semanas 1 a 3 dan 500 Puntos de Rango y la semana 4, 750. Semana 1: ganar 10 duelos; semana 2: completar 3 batallas en la Garganta Grito de Guerra; semana 3: matar a 25 enemigos de la otra facción allí; semana 4: completar 3 batallas en la Cuenca de Arathi. No hay que hacerlas en su semana: las atrasadas siguen disponibles.",
+      "text_en": "Wizzik Dustfizz in Gadgetzan (Tanaris, 51.8 27.2) gives a Field of Honor quest each week from level 60. Each quest gives 300 Honor; weeks 1 to 3 give 500 Rank Points and week 4 gives 750. Week 1: win 10 duels; week 2: complete 3 Warsong Gulch battles; week 3: kill 25 enemy-faction players there; week 4: complete 3 Arathi Basin battles. You do not need to do them in their week: missed ones stay available.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: PvP Overview in Forever - Ranking, Rewards, and Battlegrounds › Weekly PvP Season's Journey Quests in Forever",
           "url": "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
-          "date": "2026-11-24"
+          "date": "2026-11-28"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "general:pvp"
       ],
       "source_hashes": [
-        "section:6ec270f630a2f57da69f24c8f80dcf9d7c5befee"
+        "section:00e3e767f887b748adaddffdce552875c4346eb1"
       ]
     },
     {

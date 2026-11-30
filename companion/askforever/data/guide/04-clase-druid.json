@@ -135,21 +135,27 @@
         "wild growth forever",
         "shapeshift consumables"
       ],
-      "text_es": "En Forever, dentro de Forma de oso o Forma felina puedes consumir objetos, abrir cofres, recoger objetos de misión y hablar con PNJ. Debes cambiar de forma para recolectar con Minería o Pesca, usar algunos pergaminos como Pergamino de Protección y ciertos objetos de Ingeniería. Los ataques de ambas formas escalan con el arma. Al volver a felino recuperas la Energía previa; Poder cambiante convierte el maná del cambio en 40 de Energía y se reutiliza cada 8 s. Enredaderas funciona en interiores.",
-      "text_en": "In Forever, you can consume items, open chests, collect quest objects, and talk to NPCs in Bear or Cat Form. You must shift out to gather with Mining or Fishing, use some scrolls such as Scroll of Protection, or use certain Engineering items. Attacks in both forms scale with your weapon. Re-entering Cat restores stored Energy; Shifting Power trades the form-change mana cost for 40 Energy on an 8-second cooldown. Entangling Roots works indoors.",
+      "text_es": "En Forever, en Forma de oso o Forma felina puedes usar objetos, abrir cofres, recoger objetos de misión y hablar con PNJ. Para Minería, Pesca, pergaminos como Pergamino de Protección u objetos de Ingeniería debes cambiar de forma. Los ataques de ambas formas escalan con el arma. Al volver a felino recuperas la Energía previa; Poder cambiante cambia el maná del cambio por 40 de Energía cada 8 s. Enredaderas funciona en interiores. En Equilibrio, Furia de luna se elimina, su bono pasa a Forma de lechúcico lunar y Estado onírico la sustituye; Cólera de luz estelar acelera también Fuego estelar.",
+      "text_en": "In Forever, you can consume items, open chests, collect quest objects, and talk to NPCs in Bear or Cat Form. You must shift out to gather with Mining or Fishing, use some scrolls such as Scroll of Protection, or use certain Engineering items. Attacks in both forms scale with your weapon. Re-entering Cat restores stored Energy; Shifting Power trades the form-change mana cost for 40 Energy on an 8-second cooldown. Entangling Roots works indoors. Moonfury is removed, its bonus moves to Moonkin Form, Dreamstate takes its place, and Starlight Wrath now also speeds up Starfire.",
       "tags": [
         "DRUID"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Changes to Balance Druid in WoW Forever > Changes to Existing Abilities and Talents in WoW Forever",
+          "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Changes to Feral Druid DPS in WoW Forever > Changes to Existing Abilities and Talents in WoW Forever",
+          "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
+          "date": "2026-11-23"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
           "date": "2026-11-23"
         },
@@ -157,13 +163,13 @@
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Guide - WoW: Forever › Changes to Feral Tank Druid in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-tank",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-tank",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
@@ -178,7 +184,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "topics": [
         "class:druid:balance:overview",
         "class:druid:feral:leveling",
@@ -186,11 +192,12 @@
         "class:druid:restoration:overview"
       ],
       "source_hashes": [
-        "guide:5affb930c197b0cdce6602bed9a77b9fdfad7902",
-        "guide:63c72854eb0c3324ce77823f2c83ca18aa12d790",
         "section:1687dd4bcafdb858c7ee9e665295d7d14f62fedc",
         "section:289307bb29bf15bb7789e466cd414923d7c1d370",
+        "section:b6131c2a3754ee321fe0b1f2b7a8f16b7a4f1b65",
         "section:bfc46f77fcb1bad803e63fe2312d391bd3c1da32",
+        "section:d055c4bfa2306b61548a85f86f73e52cfed6fab7",
+        "section:dd92549e3deed4432030445deb4101fe72e37c88",
         "section:e9f38b89d73a2b29a5f0143dd5e16186ef4d42bf"
       ]
     },
@@ -714,8 +721,8 @@
         "balance druid mana",
         "moonkin raid crit"
       ],
-      "text_es": "Equilibrio mantiene Enjambre de insectos y Fuegolunar; abre con Cólera y repite un ciclo de una Cólera acertada y dos lanzamientos de Fuego estelar: cada Cólera carga dos activaciones que aceleran los siguientes Fuegos estelares. Forma de lechúcico lunar aporta 3% de crítico con hechizos a la banda. Augurio de claridad es básico y Cólera no consume su activación. El maná limita el daño y carece de interrupciones, aunque puede sanar puntualmente y controlar varios enemigos.",
-      "text_en": "Balance keeps Insect Swarm and Moonfire active, opens with Wrath, then repeats one landed Wrath and two Starfire casts: each Wrath banks two charges that speed up the next two casts. Moonkin Form grants the raid 3% spell crit. Omen of Clarity is baseline and Wrath does not consume its proc. Mana limits damage and Balance has no interrupt, though it can spot-heal and control multiple enemies.",
+      "text_es": "Equilibrio mantiene Enjambre de insectos y Fuegolunar; abre con Cólera y alterna una Cólera acertada con dos lanzamientos de Fuego estelar: cada Cólera carga dos activaciones que aceleran los siguientes Fuegos estelares. Forma de lechúcico lunar da 3% de crítico con hechizos a la banda y un 10% de daño arcano y de naturaleza, el bono de Furia de luna. Augurio de claridad es básico y Cólera no consume su activación. Estado onírico permite Enervar a un sanador y recuperar maná propio. El maná limita el daño y no hay interrupciones, aunque puede sanar puntualmente y controlar varios enemigos.",
+      "text_en": "Balance keeps Insect Swarm and Moonfire active, opens with Wrath, then repeats one landed Wrath and two Starfire casts: each Wrath banks two charges that speed up the next two casts. Moonkin Form grants the raid 3% spell crit and now also 10% Arcane and Nature damage, the bonus Moonfury used to give. Omen of Clarity is baseline and Wrath does not consume its proc. Dreamstate also returns mana to you when you Innervate a healer. Mana limits damage and Balance has no interrupt, though it can spot-heal and control multiple enemies.",
       "tags": [
         "DRUID"
       ],
@@ -724,28 +731,34 @@
           "type": "editorial",
           "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Balance Druid Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Strengths and Weaknesses of Balance Druids in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/overview-pve-dps",
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Balance Druid DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Balance Druid DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-11-28"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Balance Druid DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Balance Druids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-11-28"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "topics": [
         "class:druid:balance:overview",
         "class:druid:balance:rotation"
@@ -753,8 +766,9 @@
       "source_hashes": [
         "section:017960b9abe9ea1adc64e8925a4a4bb2c4d5dc90",
         "section:09b17c346e7b65f92aea5009c1ccb2bee329d036",
-        "section:0da1e5787d5979adfd21639a6d99787226d363bd",
-        "section:0de996b28e4b32f86663d40dc1948fa78977512b"
+        "section:0de996b28e4b32f86663d40dc1948fa78977512b",
+        "section:d055c4bfa2306b61548a85f86f73e52cfed6fab7",
+        "section:ff8373fd660f4058e1fc237f6547cd09e229be3f"
       ]
     },
     {
@@ -1413,21 +1427,21 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Changes to Balance Druid in WoW Forever > Changes to Existing Abilities and Talents in WoW Forever",
+          "ref": "Wowhead: Balance Druid DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Feral Druid DPS Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Feral Druid DPS for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
@@ -1442,17 +1456,17 @@
           "date": "2026-11-14"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "topics": [
         "class:druid:balance:overview",
         "class:druid:feral:overview",
         "class:druid:restoration:overview"
       ],
       "source_hashes": [
-        "guide:63c72854eb0c3324ce77823f2c83ca18aa12d790",
         "section:1687dd4bcafdb858c7ee9e665295d7d14f62fedc",
         "section:3e8bb4544f72b2581ba06731d8c0ea839417b938",
         "section:61c43260fb82743ca2d5f0ec6a35fa18d3db2bb6",
+        "section:d055c4bfa2306b61548a85f86f73e52cfed6fab7",
         "section:ddf87fac7dd5ef5c82e65aabdee91c9d97fd589e"
       ]
     },
@@ -1924,8 +1938,8 @@
         "balance multidot raid",
         "druid aoe rotation"
       ],
-      "text_es": "Elige un objetivo principal para Cólera y Fuego estelar. Con dos a cuatro enemigos, aplica primero Enjambre de insectos y luego Fuegolunar a cada uno, y vuelve al ciclo del principal; renueva efectos si el objetivo seguirá vivo. Con cinco o más, distribúyelos y canaliza Huracán; detén el canal si tienes que moverte. Si falta maná, retira Fuegolunar de objetivos secundarios.",
-      "text_en": "Choose a main target for Wrath and Starfire. With two to four enemies, apply Insect Swarm then Moonfire to each, return to the main-target cycle, and refresh effects on targets that will live long enough. At five or more, spread them and channel Hurricane; stop the channel if you must move. If mana is low, drop Moonfire from secondary targets.",
+      "text_es": "Elige un objetivo principal para Cólera y Fuego estelar. Con dos a cuatro enemigos, aplica Enjambre de insectos y luego Fuegolunar a cada uno y vuelve al ciclo del principal; renueva los efectos si el objetivo seguirá vivo. Con cinco o más, canaliza Huracán sin repartir efectos: supera a cualquier lanzamiento único; cuando queden cuatro o menos, vuelve al ciclo. Contra grupos de cuatro o más enemigos débiles, Huracán rinde igual o más porque morirían antes de terminar los periódicos. Detén el canal si tienes que moverte. Si falta maná, retira Fuegolunar de objetivos secundarios.",
+      "text_en": "Choose a main target for Wrath and Starfire. With two to four enemies, apply Insect Swarm then Moonfire to each and return to the main-target cycle; refresh effects on targets that will live long enough. At five or more, channel Hurricane without spreading effects: it outdamages any single cast; when four or fewer remain, go back to the cycle. Against packs of four or more trash enemies, Hurricane is equal or better because they die before the DoTs finish. Stop the channel if you must move. If mana is low, drop Moonfire from secondary targets.",
       "tags": [
         "DRUID"
       ],
@@ -1934,15 +1948,15 @@
           "type": "editorial",
           "ref": "Wowhead: Balance Druid DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Balance Druids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-11-28"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "topics": [
         "class:druid:balance:rotation"
       ],
       "source_hashes": [
-        "section:e1f180cfc1efbce7fac33b19ac184f890785e434"
+        "section:24df2455206e20312a0e21d301aeb37238962cd3"
       ]
     },
     {
@@ -5210,7 +5224,7 @@
         "encantamientos druida recuperación",
         "qué encantar sanador druida",
         "encantar arma perspicacia",
-        "mano izquierda espíritu excelente"
+        "mano izquierda sabiduría"
       ],
       "keywords_en": [
         "what to enchant as a druid",
@@ -5218,10 +5232,10 @@
         "restoration druid enchants",
         "what to enchant healer druid",
         "insight weapon enchant",
-        "off-hand excellent spirit"
+        "off-hand wisdom"
       ],
-      "text_es": "Para el Druida Recuperación, Encantar arma: perspicacia sirve en armas a dos manos y a una mano: su gran bono, con activaciones frecuentes, suma de media un 20% más de Espíritu total y rinde más que el antiguo encantamiento de sanación a dos manos. Cabeza y piernas: Amalgama Arcana inferior. Botas: Encantar botas: velocidad. Pechera: Encantar pechera: estadísticas superiores. Mano izquierda: Encantar mano izq.: espíritu excelente. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico.",
-      "text_en": "For a Restoration Druid, Enchant Weapon - Insight works on two-hand and one-hand weapons: its large bonus, with frequent procs, averages about 20% more total Spirit and beats the old two-hand healing enchant. Head and legs: Lesser Arcane Amalgamation. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Excellent Spirit. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit.",
+      "text_es": "Para el Druida Recuperación, Encantar arma: perspicacia sirve en armas a dos manos y a una mano: su gran bono, con activaciones frecuentes, suma de media un 20% más de Espíritu total y rinde más que el antiguo encantamiento de sanación a dos manos. Cabeza y piernas: Amalgama Arcana inferior. Botas: Encantar botas: velocidad. Pechera: Encantar pechera: estadísticas superiores. Mano izquierda: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico.",
+      "text_en": "For a Restoration Druid, Enchant Weapon - Insight works on two-hand and one-hand weapons: its large bonus, with frequent procs, averages about 20% more total Spirit and beats the old two-hand healing enchant. Head and legs: Lesser Arcane Amalgamation. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit.",
       "tags": [
         "DRUID"
       ],
@@ -5230,15 +5244,15 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid - Best Enchants & Consumables › Best Restoration Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer",
-          "date": "2026-11-25"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "topics": [
         "class:druid:restoration:enchants"
       ],
       "source_hashes": [
-        "section:d90c8a5a13f57b9fa7c67328f2c4a9acac64354b"
+        "section:0894f3de36844c1a49e637a92df6177959aef957"
       ]
     }
   ]

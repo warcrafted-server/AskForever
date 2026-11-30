@@ -533,29 +533,31 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Obtaining the Befouled Water Globe in WoW: Forever",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Part 2: Obtaining the Befouled Water Globe in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Alliance: Darkshore — Step 1: Mathystra Amulet",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Alianza: Darkshore — Step 1: Mathystra Amulet",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Horde: Ashenvale — Step 1: Baron Aquanis",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Horda: Ashenvale — Step 1: Baron Aquanis",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:dawn-waker-secret-walkthrough"
       ],
       "source_hashes": [
-        "guide:2d34726ab92e0abf1905cd17e65945c2b19de03e"
+        "section:ac42884018e9cd5458d07a7d9656ebf64dc97834",
+        "section:be4222a2e18fc12f6ad9124b829efbd180519079",
+        "section:fa5dad3ea170b050f77083253ff827b5aef66154"
       ]
     },
     {
@@ -578,34 +580,50 @@
         "cleansing items",
         "Dawn Waker"
       ],
-      "text_es": "Mantén equipado Ancient Heirloom y lleva el globo en la bolsa; habla con el espíritu de los Altonato en la costa de Zoram, que te enviará a una torre de Costa Oscura. Allí derrota a Narassin, recoge el tomo y vuelve al espíritu. Después lleva la empuñadura antigua, Eluvi'ana y el tomo a Mordent Sombrapar; reúne una Estrella de Elune, una Mota abisal y Lágrimas de angustia, y usa el globo en el Santuario de la Coalescencia, en Monte Hyjal.",
-      "text_en": "Keep the Ancient Heirloom equipped and carry the globe; speak to the Highborne Spirit at Zoram Strand, who sends you to a tower in Darkshore. At the tower, defeat Narassin, take the tome, and return to the spirit. Then take the Ancient Hilt, Eluvi'ana, and the tome to Mordent Evenshade; gather a Star of Elune, an Abyssal Mote, and Tears of Anguish, then use the globe at the Shrine of Coalescence in Hyjal.",
+      "text_es": "Con Ancient Heirloom equipado y el globo en la bolsa, habla con el espíritu de los Altonato en la costa de Zoram: te envía a la torre de Costa Oscura, donde derrotas a Narassin y recoges el tomo que debes devolverle. Lleva después la empuñadura antigua, Eluvi'ana y el tomo a Mordent Sombrapar. Reúne una Estrella de Elune (la cámara de Feralas se abre con 4 jugadores en los interruptores), una Mota abisal y 20 Lágrimas de angustia (botín no garantizado en el lago Kel'theril); usa el globo en el Santuario de la Coalescencia, en Monte Hyjal.",
+      "text_en": "Equip your Ancient Heirloom and keep the globe in your bags; speak to the Highborne Spirit at Zoram Strand: it sends you to the tower in Darkshore, where you defeat Narassin and take the tome to return to the spirit. Then bring the Ancient Hilt, Eluvi'ana, and the tome to Mordent Evenshade. Gather a Star of Elune (the Feralas vault opens with 4 players on the switches), an Abyssal Mote, and 20 Tears of Anguish (not a guaranteed drop at Lake Kel'theril); use the globe at the Shrine of Coalescence in Hyjal.",
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › The Highborne Spirit at Zoram Strand in WoW: Forever",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Step 1: Find the Highborne Spirit",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Synthesis in WoW: Forever",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Step 2: Narassin and the Azsharan Key",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › The Cleansing Ritual in Hyjal in WoW: Forever",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Step 1: Visit Mordent Evenshade",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Step 2: Gather the Cleansing Items",
+          "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Step 1: The Shrine of Coalescence",
+          "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:dawn-waker-secret-walkthrough"
       ],
       "source_hashes": [
-        "guide:2d34726ab92e0abf1905cd17e65945c2b19de03e"
+        "section:2cdadf3a02a17300613c8b05090f37d2eda15761",
+        "section:321e645b61fdacac15209231776d075c8132a45b",
+        "section:35de8e6796110500cf6696135a24e14e1e599b23",
+        "section:912f48f1eef5d2def8557373856ef2c00b5dae73",
+        "section:fbfb72e9bdb76567c49f5f7d11956d118855aeea"
       ]
     },
     {
@@ -614,8 +632,8 @@
       "status": "editorial",
       "title_es": "Dawn Waker: estado de la cadena",
       "title_en": "Dawn Waker: Quest Chain Status",
-      "summary_es": "La ruta conocida está probada hasta la conversación con el príncipe, pero todavía no tiene final confirmado.",
-      "summary_en": "The known route is tested through the prince's dialogue, but has no confirmed ending yet.",
+      "summary_es": "La cadena sigue sin final confirmado; el rango Honrado en la corte se logra con una misión, no con reputación.",
+      "summary_en": "The chain still has no confirmed ending; Honored standing with the court comes from a quest, not reputation.",
       "keywords_es": [
         "final Dawn Waker",
         "cadena incompleta",
@@ -628,29 +646,43 @@
         "unsolved secret",
         "Prince Tortheldrin"
       ],
-      "text_es": "La cadena conocida llega hasta Príncipe Tortheldrin, en La Masacre, que menciona dos espadas. Aunque los pasos publicados se han reproducido, la continuación y la recompensa final aún no están confirmadas; no se conoce el desenlace del secreto.",
-      "text_en": "The known chain reaches Prince Tortheldrin in Dire Maul, who mentions two blades. Although the published steps have been reproduced, the continuation and final reward are not confirmed; the secret's ending is still unknown.",
+      "text_es": "La cadena conocida sigue sin final confirmado y la recompensa última todavía no ha aparecido. En La Masacre, el príncipe Tortheldrin menciona Eluvi'ana y Eluvi'tor y reserva ese conocimiento para los Honrados en su corte; ese rango no depende de la reputación, sino de completar una misión y crear un Arcanum de vinculación. Con ese objeto se vincula la empuñadura antigua y el príncipe entrega una nota, pero el desenlace aún no se conoce.",
+      "text_en": "The known chain still has no confirmed ending, and the final reward has not appeared. Prince Tortheldrin, in Dire Maul, mentions Eluvi'ana and Eluvi'tor and reserves that knowledge for those Honored in his court; that standing does not depend on reputation, but on completing a quest and creating an Arcanum of Binding. After binding the Ancient Hilt with it, the prince hands over a note, but the ending is still unknown.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › (intro)",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Step 1: Speak to Prince Tortheldrin",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-16"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Honored with my Court",
+          "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Step 4: Bind the Ancient Hilt",
+          "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:dawn-waker-secret-walkthrough"
       ],
       "source_hashes": [
-        "guide:2d34726ab92e0abf1905cd17e65945c2b19de03e",
-        "section:7f8216543db88ba85c89a816e897f84a072c2c04"
+        "guide:2768d1d6dde1ae3d3f429116f29f095d98e3b8c4",
+        "section:30135adddaefd9a07bd09ac7f661f66411287411",
+        "section:334edbcf62f87f75e658881668576fca7971623f",
+        "section:55ad874eab668684db91a76c2db0312dae208643"
       ]
     },
     {
@@ -718,46 +750,63 @@
         "Alcaz Prison",
         "Document Box"
       ],
-      "text_es": "En la mazmorra Prisión de Alcaz, evita matar al primer jefe y limpia el resto; al final, Mason Connery te pedirá que vuelvas por la llave. Mata a El Interrogador, llévale la llave y sigue la cadena hasta una caja en el piso superior de la posada de Arroyo de la Luna, en Páramos de Poniente. No la vendas: entrégala a Renzik «Cuchillo» en Ventormenta o a Rix Xizzix en Bahía del Botín para recibir una Insignia fracturada. Seis insignias crean el juguete de disfraz; puedes comprar o intercambiar las otras cinco.",
-      "text_en": "Run the Alcaz Prison dungeon without killing the first boss, The Questioner, and clear the rest; Mason Connery waits at the end and asks you to return for the key. Kill The Questioner, bring Mason the key, then follow the chain to a box on the inn's upper floor in Moonbrook, Westfall. Keep the box and turn it in to Renzik \"The Shiv\" in Stormwind or Rix Xizzix in Booty Bay for a Fractured Insignia. Combine six insignias for the disguise toy; buy or trade for the other five.",
+      "text_es": "En la mazmorra Prisión de Alcaz, evita matar al primer jefe y limpia el resto; al final, Mason Connery te pedirá que vuelvas por la llave. Mata a El Interrogador, llévale la llave y sigue la cadena hasta una caja en el piso superior de la posada de Arroyo de la Luna, en Páramos de Poniente. No la vendas: entrégala a Renzik «Cuchillo» en Ventormenta (Alianza), a Nazgrel en Orgrimmar (Horda) o a Rix Xizzix en Bahía del Botín (ambas facciones) para recibir una Insignia fracturada. Seis insignias crean el juguete; puedes comprar o intercambiar las otras cinco.",
+      "text_en": "Run the Alcaz Prison dungeon without killing the first boss, The Questioner, and clear the rest; Mason Connery waits at the end and asks you to return for the key. Kill The Questioner, bring Mason the key, then follow the chain to a box on the inn's upper floor in Moonbrook, Westfall. Keep the box and turn it in to Renzik \"The Shiv\" in Stormwind (Alliance), Nazgrel in Orgrimmar (Horde), or Rix Xizzix in Booty Bay (either faction) for a Fractured Insignia. Six insignias create the toy; buy or trade for the other five.",
       "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › The Alcaz Operative Disguise Toy in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
-          "date": "2026-11-11"
-        },
         {
           "type": "editorial",
           "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Step 1: Free Mason Connery in Alcaz Prison",
           "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
-          "date": "2026-11-11"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › More Valuable than Gold in Westfall",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Step 2: More Valuable than Gold in Westfall",
           "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
-          "date": "2026-11-11"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › State Secrets in WoW: Forever",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Step 3: State Secrets in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
-          "date": "2026-11-11"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Combine the Fractured Insignia",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Alianza: Stormwind — Renzik \"The Shiv\"",
           "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
-          "date": "2026-11-11"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Horda: Orgrimmar — Nazgrel",
+          "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Neutral: Booty Bay",
+          "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: How to Acquire the Alcaz Operative Disguise Toy:  Quests and Locations - WoW Forever › Step 4: Combine the Fractured Insignia",
+          "url": "https://www.wowhead.com/forever/guide/alcaz-operative-disguise-toy-secret-walkthrough",
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "topics": [
         "general:alcaz-operative-disguise-toy-secret-walkthrough"
       ],
       "source_hashes": [
-        "guide:e84e31591b6d020b6d56d867eb91363b734fd5f6",
+        "section:59fb1948b8217bddf3e9b9837eff056679851f7e",
+        "section:72e9763131653ee70579bde810c1fa250eb5340f",
+        "section:770ff6bc4d459802447c7d6097f5d963f351898a",
+        "section:a29c44718d26fab1df677eefd7a9bbce44863ec6",
+        "section:b67f96f90c0110391ccf3103d2990ee433ff358a",
+        "section:c7938f6cf887de21cbd29306ca01b8894496b3bd",
         "section:ebb9f98dbb75a843031fe59045660c503a6f4b9b"
       ]
     },

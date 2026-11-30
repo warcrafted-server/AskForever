@@ -4515,33 +4515,33 @@
         "law of nature shield enchant",
         "off-hand wisdom shaman"
       ],
-      "text_es": "Encantamientos del Chamán Mejora y Restauración: Mejora solo recomienda Encantar arma: revelación; cabeza, hombros, torso, piernas y botas no necesitan nada. Restauración: Encantar arma: poder de sanación, en la mano izquierda sabiduría o, con escudo, Encantar escudo: ley de la naturaleza; Encantar collar: poder de sanación; Arcano de Enfoque en la cabeza; brazales y guantes con poder de curación; y complementos místicos en torso, piernas y pies.",
-      "text_en": "Enhancement and Restoration Shaman enchants: Enhancement only recommends Enchant Weapon - Revelation; head, shoulders, chest, legs and boots need nothing. Restoration: Enchant Weapon - Healing Power, Wisdom in the off-hand or, with a shield, Enchant Shield - Law of Nature; Enchant Necklace - Healing Power; Arcanum of Focus on the head; bracers and gloves with Healing Power; and Mystic armor kits on chest, legs and feet.",
+      "text_es": "Encantamientos del Chamán Mejora y Restauración: Mejora: Encantar arma: cruzado; Arcano de Rapidez en cabeza y piernas; Encantar collar: fuerza; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar brazal: fuerza excelente; Encantar guantes: fuerza excelente; Encantar botas: agilidad superior. Restauración: Encantar arma: poder de sanación, en la mano izquierda sabiduría o Encantar escudo: ley de la naturaleza; Encantar collar: poder de sanación; Arcano de Enfoque en la cabeza; brazales y guantes con poder de curación y complementos místicos en torso, piernas y pies.",
+      "text_en": "Enhancement and Restoration Shaman enchants: Enhancement: Enchant Weapon - Crusader; Arcanum of Rapidity on head and legs; Enchant Necklace - Strength; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Bracer - Superior Strength; Enchant Gloves - Superior Strength; Enchant Boots - Greater Agility. Restoration: Enchant Weapon - Healing Power, Wisdom in the off-hand or Enchant Shield - Law of Nature; Enchant Necklace - Healing Power; Arcanum of Focus on the head; bracers and gloves with Healing Power and Mystic armor kits on chest, legs and feet.",
       "tags": [
         "SHAMAN"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Enchants & Consumables - WoW: Forever › Best Enhancement Shaman Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Enhancement Shaman Enchants & Consumables - WoW: Forever › Best Enhancement Shaman Enchants  in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-11-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Enchants & Consumables - WoW: Forever › Best Restoration Shaman Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/enchants-consumables-pve-healer",
-          "date": "2026-11-04"
+          "date": "2026-11-01"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-11-30",
       "topics": [
         "class:shaman:enhancement:enchants",
         "class:shaman:restoration:enchants"
       ],
       "source_hashes": [
         "section:0c574b89b972d06d9f02fecb0aa3372521ff8328",
-        "section:f78e055bf8206a0d86dbe2b96349e8a261a55935"
+        "section:a66e4573b7ecc3241a6593a35fa16fef7e0cfdd1"
       ]
     },
     {
@@ -4571,8 +4571,8 @@
         "restoration shaman consumables",
         "elixir of the grizzly"
       ],
-      "text_es": "Consumibles: Elemental: Poción de maná sublime, Frasco de poder supremo, elixires de poder con hechizos (hasta Elixir superior arcano), Elixir de intelecto superior (no se acumula con Intelecto Arcano), Aceite de zahorí, Salmón al horno o Estofado de langosta y Compuesto de córtex cerebral. Mejora: Elixir de los pardos, Poción de maná sublime, Piedra de afilar elemental y Salmón al horno. Restauración: de Elixir de clérigo inferior a Elixir de clérigo superior, Aceites de maná (hasta luminoso) y Té de paz o Té de salvia; cualquier poción de maná sirve.",
-      "text_en": "Consumables: Elemental: Major Mana Potion, Flask of Supreme Power, spell power elixirs (up to Greater Arcane Elixir), Elixir of Greater Intellect (does not stack with Arcane Intellect), Wizard Oil, Baked Salmon or Lobster Stew and Cerebral Cortex Compound. Enhancement: Elixir of the Grizzly, Major Mana Potion, Elemental Sharpening Stone and Baked Salmon. Restoration: Lesser to Greater Cleric's Elixir, Mana Oils (up to Brilliant) and Peace or Sage's Tea; any mana potion works.",
+      "text_es": "Elemental y Mejora: Poción de maná sublime, Frasco de poder supremo y elixires de poder con hechizos (Elixir superior arcano). Elemental suma Aceite zahorí, Salmón al horno o Estofado de langosta y Compuesto de córtex cerebral; Mejora suma Elixir de los pardos, Elixir de agilidad superior, Aceite de las Sombras y Calamar asado. Elixir de intelecto superior y Elixir de los sabios no se acumulan con los del Mago ni del Sacerdote. Restauración: Elixir de clérigo inferior a Elixir de clérigo superior, aceites de maná (hasta el luminoso) y Té de paz o Té de salvia; cualquier poción de maná sirve.",
+      "text_en": "Elemental and Enhancement: Major Mana Potion, Flask of Supreme Power and spell power elixirs (Greater Arcane Elixir). Elemental adds Wizard Oil, Baked Salmon or Lobster Stew and Cerebral Cortex Compound; Enhancement adds Elixir of the Grizzly, Elixir of Greater Agility, Shadow Oil and Grilled Squid. Elixir of Greater Intellect and Elixir of the Sages do not stack with the Mage or Priest buffs. Restoration: Lesser to Greater Cleric's Elixir, mana oils (up to brilliant) and Peace or Sage's Tea; any mana potion works.",
       "tags": [
         "SHAMAN"
       ],
@@ -4585,9 +4585,9 @@
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Enchants & Consumables - WoW: Forever › Best Enhancement Shaman Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Enhancement Shaman Enchants & Consumables - WoW: Forever › Best Enhancement Shaman Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-11-27"
         },
         {
           "type": "editorial",
@@ -4596,7 +4596,7 @@
           "date": "2026-11-01"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "topics": [
         "class:shaman:elemental:enchants",
         "class:shaman:enhancement:enchants",
@@ -4604,8 +4604,8 @@
       ],
       "source_hashes": [
         "section:01e4e44eab551f1e4f7327597e9070baa2604804",
-        "section:6d2378592923f1bce040e242dea3f298c73d53dc",
-        "section:73db23072c721095cc18755bbf0c0d691e02ad3e"
+        "section:73db23072c721095cc18755bbf0c0d691e02ad3e",
+        "section:dc43e5902e9059fd75092b60fe38e648e459ff61"
       ]
     }
   ]
