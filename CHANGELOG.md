@@ -4,6 +4,12 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+### English
+- Fixed: "Unrecognized XML: Binding" errors at login; the keybinding file is no longer loaded twice.
+
+### Español
+- Corregido: errores «Unrecognized XML: Binding» al entrar; el archivo de atajos de teclado ya no se carga dos veces.
+
 ## [0.5.0-beta.3] - 2026-11-30
 
 ### English
