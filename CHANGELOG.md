@@ -4,11 +4,21 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.4] - 2026-12-01
+
 ### English
+- Updated (December 1 guides): Holy Paladin leveling (19 Holy and 12 Retribution points up to level 40, then full Holy with a Holy Shock off-spec; professions, camping, Legacy, blessings and Oath of Light); Fury Warrior single-target and area rotation, including the stance dance for Overpower and Rend; Assassination Rogue uses Eviscerate from 3 combo points; Mage and Warlock enchants and consumables (no Shadow Power or Fire Power glove enchants yet); Survival Hunter stats; Feral tank PvP build and Restoration Druid enchants.
+- Updated: Dawn Waker secret; library books (rewards at 20, 25 and 35 books, and level 60 books go to the Mage Trainer if the Librarian does not take them); Stratholme bosses and rewards.
+- Updated: game data from the December 1 wowdata update. Zone level ranges are corrected (Durotar, Tirisfal Glades, Mulgore, Westfall and The Barrens no longer show inflated ranges), plus quests, NPCs and positions.
 - Fixed: "Unrecognized XML: Binding" errors at login; the keybinding file is no longer loaded twice.
+- Data patch 2026.12.01.1.
 
 ### Español
+- Actualizado (guías del 1 de diciembre): subida del Paladín Sagrado (19 puntos en Sagrado y 12 en Reprensión hasta el nivel 40, y después Sagrado completo con una segunda especialización de Choque Sagrado; profesiones, campamento, Legacy, bendiciones y Juramento de luz); rotación a un objetivo y en área del Guerrero Furia, con el cambio de actitud para Abrumar y Desgarrar; el Pícaro Asesinato usa Eviscerar desde 3 puntos de combo; encantamientos y consumibles del Mago y del Brujo (todavía no hay encantamientos de guantes de Poder de las Sombras ni de Poder de Fuego); estadísticas del Cazador Supervivencia; build JcJ del Druida feral tanque y encantamientos de Restauración.
+- Actualizado: secreto de Dawn Waker; libros de la biblioteca (recompensas a los 20, 25 y 35 libros, y los libros de nivel 60 se entregan al instructor de magos si el bibliotecario no los acepta); jefes y recompensas de Stratholme.
+- Actualizado: datos del juego de la actualización de wowdata del 1 de diciembre. Se corrigen los rangos de nivel de las zonas (Durotar, Claros de Tirisfal, Mulgore, Páramos de Poniente y Los Baldíos ya no salen con rangos inflados), además de misiones, PNJ y posiciones.
 - Corregido: errores «Unrecognized XML: Binding» al entrar; el archivo de atajos de teclado ya no se carga dos veces.
+- Parche de datos 2026.12.01.1.
 
 ## [0.5.0-beta.3] - 2026-11-30
 
