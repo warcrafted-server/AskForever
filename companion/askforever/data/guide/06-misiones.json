@@ -875,8 +875,8 @@
         "faction librarian",
         "book rewards"
       ],
-      "text_es": "Cualquier clase puede encontrar libros por el mundo y entregarlos al bibliotecario de su facción. Garion Wendell está en la Torre de los Magos de Ciudad de Ventormenta y Owen Thadd, en el Barrio de la Magia de Entrañas. Las entregas conocidas se desbloquean al alcanzar distintos recuentos y ofrecen una elección de equipo; entre las recompensas hay colgantes, anillos y otras piezas.",
-      "text_en": "All classes can find books throughout the world and turn them in to their faction librarian. Garion Wendell is in the Mage Tower in Stormwind City, and Owen Thadd is in the Magic Quarter in Undercity. Known turn-ins unlock at different book totals and offer a choice of gear; rewards include pendants, rings, and other pieces.",
+      "text_es": "Cualquier clase puede encontrar libros por el mundo y entregarlos al bibliotecario de su facción. Garion Wendell está en la Torre de los Magos de Ciudad de Ventormenta y Owen Thadd, en el Barrio de la Magia de Entrañas. Las entregas conocidas se desbloquean al alcanzar distintos recuentos y ofrecen una elección de equipo; entre las recompensas hay colgantes, anillos y otras piezas. Si a nivel 60 el bibliotecario no acepta tus libros, entrégalos al instructor de magos que está junto a él.",
+      "text_en": "All classes can find books throughout the world and turn them in to their faction librarian. Garion Wendell is in the Mage Tower in Stormwind City, and Owen Thadd is in the Magic Quarter in Undercity. Known turn-ins unlock at different book totals and offer a choice of gear; rewards include pendants, rings, and other pieces. At level 60, if the librarian does not take your books, hand them to the Mage Trainer next to them.",
       "sources": [
         {
           "type": "editorial",
@@ -902,9 +902,9 @@
         "general:library-book-locations-and-rewards"
       ],
       "source_hashes": [
-        "guide:4fb2225f7175574698c6d8b8d215a0a16a3b648d",
+        "guide:30c4a847401272c46120996f117805fd7bdab8cc",
         "section:3fca766dd6c946fd296df6b962dd5954c264989c",
-        "section:e4b4489105dfa9aaacb7cdf90fb590ba6553e338"
+        "section:78ea8111564182b02b454a6d4cbf8ba9ac807a7b"
       ]
     },
     {
@@ -944,7 +944,7 @@
         "general:library-book-locations-and-rewards"
       ],
       "source_hashes": [
-        "section:e4b4489105dfa9aaacb7cdf90fb590ba6553e338"
+        "section:78ea8111564182b02b454a6d4cbf8ba9ac807a7b"
       ]
     },
     {
