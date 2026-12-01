@@ -323,8 +323,8 @@
         "holy paladin leveling",
         "which paladin spec to level"
       ],
-      "text_es": "Entre las opciones para subir, Reprensión combina daño explosivo, resistencia y poco descanso, aunque carece de movilidad y alcance; Protección tanquea y limpia grupos con Consagración, pero flojea contra un objetivo y puede quedarse sin maná; Sagrado aguanta y se cura bien, pero mata más despacio. La curación de Sagrado facilita encontrar grupo para mazmorras.",
-      "text_en": "Among leveling options, Retribution combines burst, durability, and little downtime, though it lacks mobility and range; Protection tanks and clears packs with Consecration, but struggles against one target and can run low on mana; Holy survives and sustains itself well, but kills more slowly. Holy healing makes dungeon groups easier to find.",
+      "text_es": "Entre las opciones para subir, Reprensión combina daño explosivo, resistencia y poco descanso, aunque carece de movilidad y alcance; Protección tanquea y limpia grupos con Consagración, pero flojea contra un objetivo y puede quedarse sin maná. Sagrado se mantiene vivo curándose, puede enfrentarse a casi cualquier enemigo, incluidos los élites en solitario, y tiene mucha demanda en mazmorras, pero hace menos daño que las especializaciones de dps, encaja peor el daño que un tanque, puede sufrir problemas serios de maná y encuentra peores mejoras porque viste tela o cuero.",
+      "text_en": "Among leveling options, Retribution combines burst, durability, and little downtime, though it lacks mobility and range; Protection tanks and clears packs with Consecration, but struggles against one target and can run low on mana. Holy stays alive by healing itself, can face almost anything, including elites on its own, and is in high demand for dungeons, but deals less damage than dps specs, takes hits worse than a tank, can suffer severe mana issues, and finds fewer upgrades because it wears cloth or leather.",
       "tags": [
         "PALADIN"
       ],
@@ -333,7 +333,7 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Leveling Guide - WoW: Forever › Leveling Viability for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
@@ -351,10 +351,10 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Leveling Viability for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
@@ -362,9 +362,9 @@
       ],
       "source_hashes": [
         "section:21fb1a9bd8df40eb8f8b44ff27d615219bb9a5e8",
+        "section:4ecd826326aca01963dac6c8ace3d9bf1109b92f",
         "section:51c329549311e5a273c56d8946086f5d06b9c7e3",
-        "section:6a1ffdc9139a6c63030b4e76b7440488013de862",
-        "section:9dcdaf006d79caed1800da933db4fee5a801076d"
+        "section:6a1ffdc9139a6c63030b4e76b7440488013de862"
       ]
     },
     {
@@ -535,7 +535,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Leveling Rotation for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
@@ -548,22 +548,16 @@
           "ref": "Icy Veins: World of Warcraft: Forever Holy Paladin Leveling Guide › Holy Paladin Leveling Rotation",
           "url": "https://www.icy-veins.com/wow-forever/holy-paladin-leveling",
           "date": "2026-11-04"
-        },
-        {
-          "type": "editorial",
-          "ref": "Icy Veins: World of Warcraft: Forever Holy Paladin Leveling Guide › Holy Paladin Leveling Rotation",
-          "url": "https://www.icy-veins.com/wow-forever/holy-paladin-leveling",
-          "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling"
       ],
       "source_hashes": [
+        "section:027b31b2a9499b50ee76d7cb9fc368a4322a73c7",
         "section:0c917d08d88a04d1629c2dba6d3ba48cf8fbd7e7",
-        "section:1b8b67888c33e93268873d806c5db4c20170fafa",
         "section:6a1ffdc9139a6c63030b4e76b7440488013de862",
         "section:9302163ba05ae3d46ad2581a4659c88fc01ca831"
       ]
@@ -795,8 +789,8 @@
         "paladin consecration",
         "flash of light"
       ],
-      "text_es": "Reprensión: juzga Sello del Cruzado, cambia a Sello de orden y prioriza Sentencia, Golpe Sagrado, Martillo de cólera bajo 20% y Exorcismo contra demonios o no-muertos. Cólera desellada 1/1 permite gastar 3 cargas con un golpe de Sello de rectitud y volver a Sello de orden. Protección mantiene Sello de furia; usa Sentencia, Consagración si hay maná, Escudo Sagrado 1/1 y Golpe Sagrado. Sagrado daña con Sello de rectitud, Sentencia y Golpe Sagrado; para curar, Vigilia de la Luz antes del daño grupal, luego Choque Sagrado; Destello de Luz es eficiente y Luz Sagrada sirve para picos.",
-      "text_en": "Use Retribution priority: judge Seal of the Crusader, switch to Seal of Command; prioritize Judgement, Holy Strike, Hammer of Wrath below 20%, and Exorcism against a Demon or Undead. Unsealed Wrath 1/1 lets you spend 3 stacks on one Seal of Righteousness swing, then return to Command. When tanking, Protection keeps Seal of Fury; use Judgement, Consecration if mana allows, Holy Shield 1/1, and Holy Strike. Holy damages with Seal of Righteousness, Judgement, and Holy Strike; heal with Light's Vigil before group damage, then Holy Shock; Flash of Light is efficient and Holy Light for spikes.",
+      "text_es": "Reprensión juzga Sello del Cruzado, pasa a Sello de orden y usa Sentencia, Golpe Sagrado, Martillo de cólera bajo 20% y Exorcismo contra demonios o no-muertos; Cólera desellada 1/1 gasta 3 cargas con Sello de rectitud y regresa a Sello de orden. Protección mantiene Sello de furia; usa Sentencia, Consagración si hay maná, Escudo Sagrado y Golpe Sagrado. Sagrado juzga Sello del Cruzado si va a durar, mantiene Sello de rectitud y usa Choque Sagrado, Sentencia, Golpe Sagrado, Exorcismo y Consagración; cura con Vigilia de la Luz, Choque Sagrado, Infusión de Luz con Luz Sagrada y Destello de Luz.",
+      "text_en": "As Retribution, judge Seal of the Crusader, switch to Seal of Command and use Judgement, Holy Strike, Hammer of Wrath below 20%, and Exorcism against a Demon or Undead; Unsealed Wrath 1/1 spends 3 stacks with Seal of Righteousness, then back to Command. Tanking, Protection keeps Seal of Fury; use Judgement, Consecration if mana allows, Holy Shield and Holy Strike. Holy judges Seal of the Crusader if it will last, keeps Seal of Righteousness, uses Holy Shock, Judgement, Holy Strike, Exorcism, Consecration; heals with Light's Vigil, Holy Shock, Infusion of Light on Holy Light and Flash of Light.",
       "tags": [
         "PALADIN"
       ],
@@ -817,17 +811,17 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Leveling Rotation for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
         "class:paladin:retribution:leveling"
       ],
       "source_hashes": [
-        "section:1b8b67888c33e93268873d806c5db4c20170fafa",
+        "section:027b31b2a9499b50ee76d7cb9fc368a4322a73c7",
         "section:6a1ffdc9139a6c63030b4e76b7440488013de862",
         "section:a54433344f51d0ee224f4511ff1293be83e1084a"
       ]
@@ -1023,8 +1017,8 @@
         "paladin dungeon quests",
         "rest in inn"
       ],
-      "text_es": "Lleva agua porque el maná limita el ritmo; las pociones de salud o maná ayudan en apuros. Para fabricar equipo, Herrería con Minería es una opción; Ingeniería aporta bombas y utilidad, aunque cuesta más. Puedes combinar Botánica con Alquimia para preparar pociones, pero Alquimia rinde más al nivel máximo. Cocina y Primeros auxilios permiten obtener comida con experiencia extra, vendas y pociones. Entrena rangos nuevos de Destello de Luz, Luz Sagrada y tus sellos; cierra sesión en una posada y completa las misiones de mazmorra.",
-      "text_en": "Carry water because mana limits your pace; health or mana potions help in emergencies. For gear, Blacksmithing with Mining is an option; Engineering offers bombs and utility but costs more. You can pair Herbalism with Alchemy for potions, though Alchemy is more valuable at max level. Cooking and First Aid provide bonus-XP food, bandages, and potions. Train new ranks of Flash of Light, Holy Light, and your seals; log out at an inn and finish dungeon quests.",
+      "text_es": "Lleva agua: el maná limita el ritmo; pociones de salud o maná. Con Peletería y Cocina fabricas Tienda de campamento y Equipo de hoguera básica; renovados cada hora dan 5% de experiencia descansada. Herrería con Minería permite equipo propio; Ingeniería aporta bombas y utilidad, pero cuesta más. Para oro, Encantamiento y Desollar aprovechan botín y bestias; Botánica reúne hierbas y Alquimia rinde al máximo. Cocina da comida con experiencia extra y Primeros auxilios, pociones de curación. Entrena Destello de Luz, Luz Sagrada y tus sellos; duerme en una posada y completa las misiones de mazmorra.",
+      "text_en": "Carry water: mana limits your pace; health or mana potions help. Leatherworking and Cooking let you craft Camp Tent and Basic Campfire Kit, renewed hourly for 5% rested experience. For equipment, Blacksmithing with Mining makes your own gear; Engineering brings bombs and utility but costs more. For gold, Enchanting and Skinning profit from loot and beasts, with Herbalism gathering herbs and Alchemy paying off at max level. Cooking provides bonus-XP food and First Aid, healing potions. Train Flash of Light, Holy Light and your seals; log out at an inn and finish dungeon quests.",
       "tags": [
         "PALADIN"
       ],
@@ -1057,13 +1051,13 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Leveling Professions for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Holy Paladin",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
@@ -1078,7 +1072,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
@@ -1089,7 +1083,7 @@
         "section:2da82f32c8767f3ce332e5bbee22e081465dec65",
         "section:57dda9f53888586675fcba4ea8b413b5a5a54cf1",
         "section:5f09d54111a121c5b0d731c28b1ecf364a9c80aa",
-        "section:71d846f376cc354db6133010f997bdc93c1da8ec",
+        "section:7b3d5be1339e3444fe9aee27b9ff082addb7819e",
         "section:b762ccab74541fa9e2c228783a54c000d64e0dbe",
         "section:d9a4aaaf797b1f72de5421c3d4d63ac1bd56af56",
         "section:daf53d25b584d73af12ac456c5a171a70a224d88"
@@ -2699,8 +2693,8 @@
       "status": "editorial",
       "title_es": "Build de subida: Sagrado",
       "title_en": "Holy Leveling Build",
-      "summary_es": "Reparto completo para Sagrado, con apoyo de Protección y Reprensión.",
-      "summary_en": "Complete Holy build with support talents from Protection and Retribution.",
+      "summary_es": "Sagrado 19 hasta el 40 y luego el árbol completo, con apoyo de Reprensión.",
+      "summary_en": "19 Holy points until 40, then the full tree, with Retribution support.",
       "keywords_es": [
         "build sagrado para subir",
         "talentos sagrado paladín leveling",
@@ -2711,8 +2705,8 @@
         "holy leveling talents",
         "holy paladin talent points"
       ],
-      "text_es": "Sagrado: Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino 1/1, Iluminación 5/5, Conducto Sagrado 2/2, Precisión divina 2/2, Infusión de Luz 2/2, Juramento de luz 1/1, Suelo consagrado 2/2, Choque Sagrado 1/1, Luz sin límites 2/2, Poder Sagrado 5/5 y Vigilia de la Luz 1/1. Protección: Intelecto divino 5/5. Reprensión: Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3 y Búsqueda de justicia 2/2. Reverencia mejora el maná; Búsqueda acelera los trayectos, elige según priorices mazmorras o movimiento.",
-      "text_en": "Holy: Spiritual Focus 5/5, Healing Light 3/3, Reverence 2/2, Divine Favor 1/1, Illumination 5/5, Holy Conduit 2/2, Divine Precision 2/2, Infusion of Light 2/2, Oath of Light 1/1, Consecrated Ground 2/2, Holy Shock 1/1, Boundless Light 2/2, Holy Power 5/5, and Light’s Vigil 1/1. Protection: Divine Intellect 5/5. Retribution: Benediction 5/5, Improved Judgement 2/2, Conviction 3/3, and Pursuit of Justice 2/2. Reverence improves mana; Pursuit speeds travel, so choose based on whether you prioritize dungeons or movement.",
+      "text_es": "Del 1 al 40: 19 puntos en Sagrado con Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino 1/1, Iluminación 5/5, Infusión de Luz 2/2 y Juramento de luz 1/1; 12 en Reprensión con Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3 y Búsqueda de justicia 2/2. Desde 40, reinicia el árbol principal en Sagrado para tener Vigilia de la Luz en mazmorras y añade Conducto Sagrado 2/2, Precisión divina 2/2, Suelo consagrado 2/2, Choque Sagrado 1/1, Luz sin límites 2/2, Poder Sagrado 5/5 e Intelecto divino 5/5; deja la segunda especialización de choque para las misiones.",
+      "text_en": "From 1 to 40: 19 points in Holy with Spiritual Focus 5, Healing Light 3, Reverence 2, Divine Favor 1, Illumination 5, Infusion of Light 2 and Oath of Light 1; 12 in Retribution with Benediction 5, Improved Judgement 2, Conviction 3 and Pursuit of Justice 2. From 40, reset the main tree into Holy for Light’s Vigil in dungeons and add Holy Conduit 2, Divine Precision 2, Consecrated Ground 2, Holy Shock 1, Boundless Light 2, Holy Power 5 and Divine Intellect 5; keep the shock off-spec for questing.",
       "tags": [
         "PALADIN"
       ],
@@ -2721,15 +2715,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Paladin DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling"
       ],
       "source_hashes": [
-        "section:983a5f67163196b540c67ecd2587804cbdbb93a2"
+        "section:097455c0b6b4c07acf3f0618a353ce106adaf1f3"
       ]
     },
     {
@@ -2816,8 +2810,8 @@
       "status": "editorial",
       "title_es": "Ruta de talentos Sagrado (subida)",
       "title_en": "Holy Leveling Talent Path",
-      "summary_es": "Puedes priorizar la regeneración de maná o la velocidad de movimiento al comenzar.",
-      "summary_en": "Choose mana regeneration or movement speed as your early priority.",
+      "summary_es": "Elige el orden inicial según sanes o viajes y, al 40, combina Sagrado completo con una secundaria de Choque Sagrado.",
+      "summary_en": "Pick your early order by healing or travel, then at 40 pair full Holy with a Holy Shock off-spec.",
       "keywords_es": [
         "ruta talentos sagrado paladín subir",
         "reverencia o búsqueda de justicia",
@@ -2828,8 +2822,8 @@
         "reverence or pursuit of justice",
         "holy dungeon talents"
       ],
-      "text_es": "Los primeros puntos admiten dos órdenes que llegan al mismo reparto: Reverencia 2/2 primero mejora la regeneración de maná al curar mazmorras; Búsqueda de justicia 2/2 primero facilita recorrer el mundo. Elige según priorices sanar grupos o moverte más rápido.",
-      "text_en": "Early points allow two orders that reach the same build: taking Reverence 2/2 first improves mana regeneration while healing dungeons; taking Pursuit of Justice 2/2 first makes travel easier. Choose based on whether you prioritize group healing or faster movement.",
+      "text_es": "Los primeros puntos admiten dos órdenes que llegan al mismo reparto: Reverencia 2/2 primero mejora la regeneración de maná al curar mazmorras; Búsqueda de justicia 2/2 primero reduce el tiempo perdido viajando. Elige según sanes grupos o te desplaces más. Al nivel 40, con la montura gratuita del entrenador de clase y la doble especialización, pasa el árbol principal a Sagrado completo para Vigilia de la Luz en mazmorras y usa una secundaria de Choque Sagrado para misiones, más parecida al estilo Sagrado.",
+      "text_en": "Early points allow two orders that end at the same build: taking Reverence 2/2 first improves mana regeneration while healing dungeons; Pursuit of Justice 2/2 first cuts down time lost travelling. Choose based on whether you heal groups or move more. At level 40, with the free mount from your class trainer and dual specialization, reset the main tree to full Holy for Light's Vigil in dungeons and use a Holy Shock off-spec for questing, closer to the Holy playstyle.",
       "tags": [
         "PALADIN"
       ],
@@ -2838,15 +2832,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Paladin DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling"
       ],
       "source_hashes": [
-        "section:983a5f67163196b540c67ecd2587804cbdbb93a2"
+        "section:097455c0b6b4c07acf3f0618a353ce106adaf1f3"
       ]
     },
     {
@@ -3064,8 +3058,8 @@
       "status": "editorial",
       "title_es": "Consumibles para subir de nivel",
       "title_en": "Leveling Consumables",
-      "summary_es": "Comida con experiencia y pociones reducen descansos; usa mejoras de arma para más daño.",
-      "summary_en": "Bonus-XP food and potions reduce downtime; use weapon buffs for damage.",
+      "summary_es": "Qué llevar encima: comida con experiencia, pociones, agua y mejoras de arma.",
+      "summary_en": "What to carry: XP food, potions, water, and weapon buffs.",
       "keywords_es": [
         "consumibles paladín subir",
         "comida experiencia paladín",
@@ -3076,8 +3070,8 @@
         "bonus xp food paladin",
         "mana potions frost oil paladin"
       ],
-      "text_es": "La comida con bonificación de experiencia es prioritaria: en Protección otorga 5% extra por cada enemigo muerto. Lleva pociones de maná y curación; Primeros auxilios permite crear las de curación. Reprensión gana daño con Aceite escarchado o aceite de poder con hechizos; las pociones ofensivas ayudan, y el poder con hechizos favorece el área. Sagrado puede usar Encantar arma: revelación y Encantar botas: velocidad menor.",
-      "text_en": "Bonus-XP food is a priority: Protection gets 5% extra experience per enemy killed. Carry mana and healing potions; First Aid lets you make healing potions. Retribution gains damage from Frost Oil or spell-power weapon oil; offensive potions help, and spell power favors AoE. Holy can use Enchant Weapon: Revelation and Enchant Boots: Minor Speed.",
+      "text_es": "La comida con bonificación de experiencia es prioritaria: aporta un 5 % extra por cada enemigo muerto. Lleva pociones de maná y de curación; Primeros auxilios permite fabricar las de curación. Como el maná se agota en combate, carga varias pilas del mejor agua para tu nivel. Reprensión gana daño con Aceite escarchado o un aceite de poder con hechizos; las pociones ofensivas ayudan y el poder con hechizos favorece el área. Sagrado puede usar Encantar arma: revelación.",
+      "text_en": "Bonus-experience food is a priority: it gives 5% extra per enemy killed. Carry mana and healing potions; First Aid lets you craft the healing ones. Since mana runs out in combat, keep several stacks of the best water for your level. Retribution gains damage from Frost Oil or a spell-power weapon oil; offensive potions help, and spell power favors AoE. Holy can use Enchant Weapon: Revelation.",
       "tags": [
         "PALADIN"
       ],
@@ -3086,7 +3080,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Leveling Consumables for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
@@ -3098,19 +3092,19 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Leveling Guide - WoW: Forever › Best Leveling Consumables for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-11-23"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
         "class:paladin:retribution:leveling"
       ],
       "source_hashes": [
-        "section:01abc7575493d2ab37e12e95adee3292f8c96e60",
         "section:61bc6b094e02f6ebe9df72c6b5c990c72e700a2d",
-        "section:daf53d25b584d73af12ac456c5a171a70a224d88"
+        "section:daf53d25b584d73af12ac456c5a171a70a224d88",
+        "section:edead591a0627add35194c469b82628c4e69976c"
       ]
     },
     {
@@ -3131,8 +3125,8 @@
         "paladin camp professions",
         "lodestone sharpening wheel paladin"
       ],
-      "text_es": "Los beneficios de campamento duran 1 h y no se acumulan con el beneficio de clase equivalente: alterna la bendición. Rueda de afilar (Fuerza) y Magnetita (poder de ataque) apoyan Golpe Sagrado; la Silla de campamento da 2% de crítico y favorece Venganza. Para maná, Pozo de maná y Vela de incienso aportan regeneración o Intelecto; Intelecto también mejora Campeón de la Luz. Desde 22–25, Tienda de campamento gana valor; Cuenco con pescado da 8% a atributos como alternativa a Reyes si usas Poderío.",
-      "text_en": "Camp buffs last 1 hour and do not stack with the matching class buff, so rotate blessings. Sharpening Wheel (Strength) and Lodestone (attack power) support Holy Strike; Camp Chair grants 2% crit and benefits Vengeance. For mana, Mana Well and Incense Candle add regeneration or Intellect; Intellect also boosts Champion of the Light. From 22–25, Camp Tent becomes more valuable; Fish Bowl gives 8% to stats as an alternative to Kings when using Might.",
+      "text_es": "Los beneficios de campamento duran 1 h y no se acumulan con la bendición de clase equivalente: alterna. Mientras subes, la Tienda de campamento es lo primero; con un Equipo de hoguera básica renuevas cada hora su experiencia descansada. Rueda de afilar (Fuerza) y Magnetita (poder de ataque) apoyan Golpe Sagrado; la Silla de campamento da 2 % de crítico y favorece Venganza. El Pozo de maná da regeneración y la Vela de incienso, Intelecto; este mejora Campeón de la Luz. Desde 22–25 rinde más la Tienda; el Cuenco con pescado da 8 % a los atributos como alternativa a Reyes si usas Poderío.",
+      "text_en": "Camp buffs last 1 hour and do not stack with the matching class buff, so rotate blessings. While leveling, the Camp Tent is the most important one; with a Basic Campfire Kit you refresh its rested experience every hour. Sharpening Wheel (Strength) and Lodestone (attack power) support Holy Strike; Camp Chair grants 2% crit and benefits Vengeance. Mana Well gives regeneration and Incense Candle gives Intellect; the latter boosts Champion of the Light. From 22–25, Camp Tent is more worthwhile; Fish Bowl gives 8% to stats as an alternative to Kings when using Might.",
       "tags": [
         "PALADIN"
       ],
@@ -3141,7 +3135,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
@@ -3154,9 +3148,15 @@
           "ref": "Wowhead: Retribution Paladin Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips",
           "date": "2026-11-23"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Leveling Consumables for Holy Paladin DPS in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
@@ -3165,7 +3165,8 @@
       "source_hashes": [
         "section:84728497a31a6e0aa828d7cf4cba02723ca0b80f",
         "section:8cb50821da6a6b7a8e504fe3bb361fef3280fc9b",
-        "section:9c6ee4f1cf3d047d42a5559759b3e33ebb1ac38c"
+        "section:ce352626b762dbd3d9828f17b709c5ff0d3c3d72",
+        "section:edead591a0627add35194c469b82628c4e69976c"
       ]
     },
     {
@@ -3174,8 +3175,8 @@
       "status": "editorial",
       "title_es": "Puntos de legado: Sagrado",
       "title_en": "Legacy Points: Holy",
-      "summary_es": "Prioriza la ventaja de experiencia descansada para acelerar la subida.",
-      "summary_en": "Prioritize the rested-experience perk to speed up leveling.",
+      "summary_es": "Prioriza Bien descansado y después Talentoso para acelerar la subida.",
+      "summary_en": "Prioritize Well Rested, then Talented, to speed up leveling.",
       "keywords_es": [
         "puntos legado paladín sagrado",
         "experiencia descansada holy",
@@ -3186,8 +3187,8 @@
         "holy rested experience perk",
         "holy leveling legacy"
       ],
-      "text_es": "Si dispones de puntos de legado, elige pronto Bien descansado: aumenta la experiencia descansada acumulada y ayuda a avanzar durante una subida larga.",
-      "text_en": "If you have Legacy Points, choose Well Rested early: it increases accumulated rested experience and helps through a long leveling journey.",
+      "text_es": "Si dispones de puntos de legado, elige pronto Bien descansado: aumenta la experiencia descansada acumulada y ayuda a avanzar durante una subida larga. Con más puntos, Talentoso es la siguiente mejor elección, porque adelanta talentos clave y marca una gran diferencia al subir.",
+      "text_en": "If you have Legacy Points, choose Well Rested early: it increases accumulated rested experience and helps through a long leveling journey. With more points, Talented is the next best pick, because it brings key talents earlier and makes a big difference while leveling.",
       "tags": [
         "PALADIN"
       ],
@@ -3196,15 +3197,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best use of Legacy Points for Holy Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:leveling"
       ],
       "source_hashes": [
-        "section:dec636c49bb3c328e7fe6427b673137ddf173d45"
+        "section:116fac3d1bfc5bb1287c01f745119a570332e151"
       ]
     },
     {
@@ -3289,26 +3290,26 @@
       "id": "clase-paladin-bendiciones-detalle",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Qué hace cada bendición",
-      "title_en": "What each blessing does",
-      "summary_es": "Efecto y duración de cada bendición del Paladín.",
-      "summary_en": "Effect and duration of each Paladin blessing.",
+      "title_es": "Bendiciones y Juramento de luz",
+      "title_en": "Blessings and Oath of Light",
+      "summary_es": "Efecto de cada bendición del Paladín y del Juramento de luz.",
+      "summary_en": "Effect of each Paladin blessing and of Oath of Light.",
       "keywords_es": [
-        "qué hace bendición de salvación",
+        "qué hace juramento de luz",
         "bendición de reyes cuánto da",
         "bendición de poderío cazador",
         "bendición de libertad cuánto dura",
         "bendición de sacrificio"
       ],
       "keywords_en": [
-        "what does blessing of salvation do",
+        "what does oath of light do",
         "blessing of kings how much",
         "blessing of might hunters",
         "blessing of freedom duration",
         "blessing of sacrifice"
       ],
-      "text_es": "Solo una bendición por jugador a la vez. Bendición de los Reyes da un 10 % más a todas las estadísticas. Bendición del poderío suma poder en melé (no sirve a los cazadores a distancia). Bendición de Sabiduría da maná cada 5 segundos. Salvación reduce la amenaza generada un 30 % y es la habitual para el daño. Libertad (10 s) evita efectos de movimiento reducido; Sacrificio (30 s) te pasa parte del daño del aliado; Luz mejora Luz Sagrada y Destello de Luz sobre el objetivo.",
-      "text_en": "Only one blessing per player at a time. Blessing of Kings gives 10% more to all stats. Blessing of Might adds melee power (it does not help Hunters at range). Blessing of Wisdom gives mana every 5 seconds. Salvation reduces threat generated by 30% and is the usual pick for damage dealers. Freedom (10 s) prevents movement-impairing effects; Sacrifice (30 s) transfers part of an ally's damage to you; Light improves Holy Light and Flash of Light on the target.",
+      "text_es": "Solo una bendición por jugador a la vez. Bendición de los Reyes da un 10 % más a todas las estadísticas; Bendición del poderío suma poder de ataque (no sirve a los cazadores a distancia); Bendición de Sabiduría da maná cada 5 s. Bendición de Libertad (10 s) evita efectos de movimiento reducido; Bendición de Sacrificio (30 s) te pasa parte del daño del aliado. Juramento de luz, un beneficio de talento para un miembro del grupo, aumenta la curación de Luz Sagrada, Destello de Luz y Choque Sagrado sobre él.",
+      "text_en": "Only one blessing per player at a time. Blessing of Kings gives 10% more to all stats; Blessing of Might adds attack power (it does not help Hunters at range); Blessing of Wisdom gives mana every 5 seconds. Blessing of Freedom (10 s) prevents movement-impairing effects; Blessing of Sacrifice (30 s) transfers part of an ally's damage to you. Oath of Light, a talent buff on one group member, boosts how much Holy Light, Flash of Light and Holy Shock heal on that member.",
       "tags": [
         "PALADIN"
       ],
@@ -3317,22 +3318,29 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Abilities Guide - Forever › Blessing Abilities for Holy Paladins in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Paladin Abilities Guide - Forever › Healing Spells for Holy Paladins in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-abilities",
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Abilities - Forever › Utility Abilities for Protection Paladin in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-abilities",
-          "date": "2026-10-08"
+          "date": "2026-11-21"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:abilities",
         "class:paladin:protection:abilities"
       ],
       "source_hashes": [
-        "section:12d8180750bdfdb9bcf8de714f98a5bb45c4719b",
+        "section:5c312c8a32e887194c84c945f61ab9697e18f26c",
+        "section:784bb6b5e72d3e6a04ee4a9cd5329b632e1884b3",
         "section:dbc001e8e9c6b612daa3c60776adda26e5e0681b"
       ]
     },
@@ -3468,8 +3476,8 @@
         "sense undead",
         "voice of truth"
       ],
-      "text_es": "Las auras de resistencia a Fuego, Escarcha y Sombras afectan a toda la banda cercana, no solo al grupo. Concentración da al grupo un 35 % de ignorar la interrupción al recibir daño. Contra no-muertos: Ahuyentar a no-muerto los hace huir hasta 20 s (se rompe con daño), Captar no-muertes los muestra en el minimapa y Cólera sagrada daña y aturde 2 s a no-muertos y demonios cercanos (Exorcismo les hace daño sagrado). Voz de la verdad (talento Sagrado) te da 6 s de inmunidad a silencio e interrupción.",
-      "text_en": "The resistance auras (Fire, Frost, Shadow) affect all nearby raid members, not just the party. Concentration gives the group a 35% chance to ignore interruption when damaged. Against undead: Turn Undead makes them flee up to 20 s (breaks on damage), Sense Undead shows them on the minimap and Holy Wrath damages and stuns nearby undead and demons for 2 s (Exorcism deals holy damage to them). Voice of Truth (Holy talent) gives 6 s of immunity to silence and interrupts.",
+      "text_es": "Las auras de resistencia a Fuego, Escarcha y Sombras afectan a toda la banda cercana, no solo al grupo. Concentración da al grupo un 35 % de ignorar la interrupción al recibir daño. Contra no-muertos: Ahuyentar a no-muerto los hace huir hasta 20 s (se rompe con daño), Captar no-muertes los muestra en el minimapa y Cólera sagrada daña y aturde 2 s a no-muertos y demonios cercanos (Exorcismo les hace daño sagrado). Voz de la verdad te da 6 s de inmunidad a silencio e interrupción.",
+      "text_en": "The resistance auras (Fire, Frost, Shadow) affect all nearby raid members, not just the party. Concentration gives the group a 35% chance to ignore interruption when damaged. Against undead: Turn Undead makes them flee up to 20 s (breaks on damage), Sense Undead shows them on the minimap and Holy Wrath damages and stuns nearby undead and demons for 2 s (Exorcism deals holy damage to them). Voice of Truth gives 6 s of immunity to silence and interrupts.",
       "tags": [
         "PALADIN"
       ],
@@ -3478,34 +3486,40 @@
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Abilities - Forever › Auras for Protection Paladins in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-abilities",
-          "date": "2026-10-08"
+          "date": "2026-11-21"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Abilities Guide - Forever › Crowd Control Abilities for Retribution Paladins in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-abilities",
-          "date": "2026-11-13"
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Abilities Guide - Forever › Utility Abilities for Holy Paladins in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Retribution Paladin DPS Abilities Guide - Forever › Utility Abilities for Retribution Paladins in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-abilities",
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Abilities Guide - Forever › Aura Abilities for Retribution Paladins in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-abilities",
-          "date": "2026-11-13"
+          "date": "2026-11-23"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Abilities - Forever › Damage Spells for Protection Paladin in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/tank-abilities",
-          "date": "2026-10-08"
+          "date": "2026-11-21"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:paladin:holy:abilities",
         "class:paladin:protection:abilities",
@@ -3513,10 +3527,11 @@
       ],
       "source_hashes": [
         "section:095ae28d1fb1c9bd0d3bf64894f4a5cf2229d85f",
+        "section:0e0effb6fb2d5fd3312b7fd3dbadf40c23265051",
         "section:32bc88eac216fbfd72f673682e9fb26026c3c504",
+        "section:367e31360397e05668a73bd4585cbf2c30d3cdff",
         "section:8bd407cc2578231eec16c528f1cc5ff31aa30c36",
-        "section:94180b432c4e5c96b565dc64ef5f5aab82a7af4a",
-        "section:9f17eeb8f1d438e9923d3941cbb3c5387d27e61f"
+        "section:94180b432c4e5c96b565dc64ef5f5aab82a7af4a"
       ]
     },
     {

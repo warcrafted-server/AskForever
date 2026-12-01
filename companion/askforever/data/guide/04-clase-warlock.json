@@ -3817,8 +3817,8 @@
         "necklace spell power warlock",
         "chest intellect warlock"
       ],
-      "text_es": "Brujo al subir: Arma: Encantar arma: revelación (si un hechizo que no es DoT no es crítico, el siguiente tiene +100% de crítico) o, a dos manos, intelecto inferior (+5). Collar: poder con hechizos (+6). Brazales: poder de sanación menor o inferior (+3 y +6). Botas: velocidad menor (+4%) o velocidad (+8%). Guantes: velocidad menor (+1%), mejor que un complemento en Demonología y Destrucción. Complementos para armadura místicos (nivel 15, 30, 40 y 50; hasta +6 poder con hechizos) en torso, piernas, manos o pies: 1-19 medio, 20-39 pesado, 40-60 grueso y basto; superan al intelecto de torso.",
-      "text_en": "Warlock enchants while leveling: Weapon: Enchant Weapon - Revelation (when a non-DoT spell fails to crit, your next spell gets +100% Crit chance) or, two-hand, Lesser Intellect (+5). Neck: Spell Power (+6). Bracers: Minor or Lesser Healing Power (+3 and +6). Boots: Minor Speed (+4%) or Speed (+8%). Gloves: Minor Haste (+1%), a bit better than a kit for Demonology and Destruction. Mystic Armor Kits (levels 15, 30, 40 and 50; up to +6 Spell Power) on chest, legs, hands or feet: 1-19 medium, 20-39 heavy, 40-60 thick and rugged; they beat chest Intellect.",
+      "text_es": "Brujo al subir: Arma: revelación (+100% de crítico al siguiente si uno que no es DoT no critica) o, a dos manos, intelecto inferior (+5). Collar: poder con hechizos (+6). Brazales: poder de sanación menor o inferior (+3 y +6). Capa: resistencia superior (+5 a las resistencias) o, más barata, defensa superior (+60 armadura). Botas: velocidad menor (+4%) o velocidad (+8%). Guantes: velocidad menor (+1%), mejor que un complemento en Demonología y Destrucción. Complementos místicos (nivel 15, 30, 40 y 50; hasta +6 poder con hechizos) en torso, piernas, manos o pies; superan al intelecto de torso.",
+      "text_en": "Warlock enchants while leveling: Weapon: Revelation (+100% Crit chance on your next spell when a non-DoT spell fails to crit) or, two-hand, Lesser Intellect (+5). Neck: Spell Power (+6). Bracers: Minor or Lesser Healing Power (+3 and +6). Back: Greater Resistance (+5 to all resistances) or, cheaper, Greater Defense (+60 armor). Boots: Minor Speed (+4%) or Speed (+8%). Gloves: Minor Haste (+1%), better than a kit for Demonology and Destruction. Mystic armor kits (levels 15, 30, 40 and 50; up to +6 Spell Power) on chest, legs, hands or feet; they beat chest Intellect.",
       "tags": [
         "WARLOCK"
       ],
@@ -3827,38 +3827,31 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Best Affliction Warlock Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Demonology Warlocks in WoW: Forever › Best Demonology Warlock Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Destruction Warlocks in WoW: Forever › Best Destruction Warlock Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Quick Picks by Level",
-          "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "topics": [
         "class:warlock:affliction:enchants",
         "class:warlock:demonology:enchants",
         "class:warlock:destruction:enchants"
       ],
       "source_hashes": [
-        "section:0c087c3dee1998e8f300d39e6d2fe79b2c7c609f",
-        "section:8402fcaa73b9036974ffea218ecf9d2e685a010c",
-        "section:96ef05f176a97eb9a9ab8c3f1663213d244a7cdd",
-        "section:f2f1b2d6ce70a0cac4315fc3016d5fcf4a5862b2"
+        "section:2e432c1e1d77610beedafc0a7440f9d6d62cc8a7",
+        "section:cb0cda467839cfb65df54e35682864ea971901bb",
+        "section:e5dbd819de112085776741f4985035050302b6cf"
       ]
     },
     {
@@ -3867,8 +3860,8 @@
       "status": "editorial",
       "title_es": "Encantamientos del Brujo a nivel 60",
       "title_en": "Warlock enchants at level 60",
-      "summary_es": "Mejoras de nivel 60 del Brujo: arma, guantes por escuela y Arcano de enfoque.",
-      "summary_en": "Level 60 Warlock upgrades: weapon, school gloves and Arcanum of Focus.",
+      "summary_es": "Mejoras de nivel 60 del Brujo: arma, brazales, cabeza y manos.",
+      "summary_en": "Level 60 Warlock upgrades: weapon, bracers, head and hands.",
       "keywords_es": [
         "qué encanto siendo brujo",
         "qué encantamientos pongo de brujo",
@@ -3888,41 +3881,41 @@
         "arcanum of focus warlock",
         "what to enchant destruction warlock"
       ],
-      "text_es": "Encantamientos del Brujo a nivel 60 (Encantamiento 300): Arma: Encantar arma: poder con hechizos (+30) o, a dos manos, Encantar arma 2M: poder con hechizos poderoso (+55) o explosión de hechizos (+65). Brazales: poder con hechizos superior (+16). Guantes según tu escuela: Encantar guantes: poder de las Sombras (Aflicción, +20 de daño de las Sombras) o poder de Fuego (Destrucción y a veces Demonología, +20 de daño de Fuego). Cabeza o piernas: Arcano de enfoque (+8 poder con hechizos, objeto de nivel 60; sale del Tratado sobre Enfoque en Dire Maul).",
-      "text_en": "Warlock enchants at level 60 (Enchanting 300): Weapon: Enchant Weapon - Spell Power (+30) or, two-hand, Mighty Spell Power (+55) or Spellblasting (+65). Bracers: Greater Spellpower (+16 Spell Power). Gloves by school: Enchant Gloves - Shadow Power (Affliction, +20 Shadow damage) or Fire Power (Destruction and sometimes Demonology, +20 Fire damage). Head or legs: Arcanum of Focus (+8 Spell Power, level 60 item; from the Libram of Focus in Dire Maul).",
+      "text_es": "Encantamientos del Brujo a nivel 60: Arma: revelación en una mano y intelecto excelente (+9) en la otra; a dos manos, explosión de hechizos (+65) o poder con hechizos poderoso (+55), caros y con 300 de Encantamiento. Brazales: poder con hechizos superior (+16). Cabeza y piernas: Arcano de Enfoque (+8 poder con hechizos, del Tratado sobre Enfoque en Dire Maul); con uno solo, a la cabeza. Manos: aún no hay encantamientos de Poder de las Sombras ni de Poder de Fuego; velocidad menor (+1%) hace algo más de daño que un complemento en Demonología y Destrucción, y en Aflicción gana el complemento.",
+      "text_en": "Warlock enchants at level 60: Weapon: Revelation on a one-hander and Superior Intellect (+9) on the off-hand; two-hand, Spellblasting (+65) or Mighty Spell Power (+55), both costly and needing 300 Enchanting. Bracers: Greater Spellpower (+16). Head and legs: Arcanum of Focus (+8 Spell Power, from the Libram of Focus in Dire Maul); with only one, put it on the head. Gloves: Shadow Power and Fire Power aren't available yet; Minor Haste (+1%) does a little more damage than a kit for Demonology and Destruction, and Affliction prefers the kit.",
       "tags": [
         "WARLOCK"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Level 60 Upgrades",
+          "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Best Affliction Warlock Level 60 Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Enchants & Consumables for Demonology Warlocks in WoW: Forever › Level 60 Upgrades",
+          "ref": "Wowhead: Best Enchants & Consumables for Demonology Warlocks in WoW: Forever › Best Demonology Warlock Level 60 Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Enchants & Consumables for Destruction Warlocks in WoW: Forever › Level 60 Upgrades",
+          "ref": "Wowhead: Best Enchants & Consumables for Destruction Warlocks in WoW: Forever › Best Destruction Warlock Level 60 Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/enchants-consumables-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "topics": [
         "class:warlock:affliction:enchants",
         "class:warlock:demonology:enchants",
         "class:warlock:destruction:enchants"
       ],
       "source_hashes": [
-        "section:6c21749436e2e066a95a03af6c963c7b858b663c",
-        "section:9c38ef37465007bf573ade84053686f2b35f438c",
-        "section:e2206d8f8bd68ae05fcbcd68acf39678c0bdc265"
+        "section:4e0266805405bd89dd35ed8f3179f3b9e29337b2",
+        "section:82d09c04b508dd755c1c83893aded6d54949ba21",
+        "section:b0da486456ea6e6912b14ca699271ef5b30630c3"
       ]
     },
     {
@@ -3953,8 +3946,8 @@
         "healthstone warlock",
         "life tap mana"
       ],
-      "text_es": "Consumibles del Brujo: elixires, piedras y reglas: Consumibles del Brujo: Elixires por tramos: Elixir Arcano menor (1-19), Elixir Arcano inferior y Elixir de sangre de mago inferior (20-39), Elixir de poder de las Sombras, Elixir superior arcano y Poción de sangre de mago (40-60). Arma: aceite de zahorí y, además, Piedra de hechizos (o Pirorroca para Demonología); se acumulan. Los elixires se acumulan entre sí; una sola comida (Salmón al horno a nivel 40-60); las pociones comparten reutilización y las piedras de salud tienen la suya. Transfusión de vida cubre casi todo el maná al subir.",
-      "text_en": "Warlock consumables: elixirs, stones and rules: Elixirs by bracket: Minor Arcane Elixir (1-19), Lesser Arcane Elixir and Lesser Mageblood Elixir (20-39), Elixir of Shadow Power, Greater Arcane Elixir and Mageblood Elixir (40-60). Weapon: wizard oil plus a Spellstone (or Firestone for Demonology); they stack. Elixirs stack with each other; only one food (Baked Salmon at 40-60); potions share a cooldown and Healthstones have their own. Life Tap covers most of your mana while leveling: save mana potions for long fights and dungeons.",
+      "text_es": "Consumibles del Brujo: Elixires por tramos: Elixir Arcano menor (1-19), Elixir Arcano inferior y Elixir de sangre de mago inferior (20-39), Elixir de poder de las Sombras, Elixir superior arcano y Poción de sangre de mago (40-60). Arma: Aceite zahorí más Piedra de hechizos (o Pirorroca en Demonología); se acumulan. Los elixires se acumulan si suben estadísticas distintas; dos de poder con hechizos no, solo vale el más fuerte. Una comida (Salmón al horno en 40-60); las pociones comparten reutilización y las piedras de salud tienen la suya. Transfusión de vida cubre casi todo el maná al subir.",
+      "text_en": "Warlock consumables: Elixirs by bracket: Minor Arcane Elixir (1-19), Lesser Arcane Elixir and Lesser Mageblood Elixir (20-39), Elixir of Shadow Power, Greater Arcane Elixir and Mageblood Elixir (40-60). Weapon: wizard oil plus a Spellstone (or Firestone for Demonology); they stack. Elixirs stack when they raise different stats; two elixirs of spell power don't, and only the strongest applies. Only one food (Baked Salmon at 40-60); potions share a cooldown and Healthstones have their own. Life Tap covers most of your mana while leveling.",
       "tags": [
         "WARLOCK"
       ],
@@ -3963,31 +3956,45 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Best Affliction Warlock Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Demonology Warlocks in WoW: Forever › Best Demonology Warlock Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Destruction Warlocks in WoW: Forever › Best Destruction Warlock Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Leveling Quick Picks by Level",
+          "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Enchants & Consumables for Affliction Warlocks in WoW: Forever › Potions and Healthstones",
+          "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/enchants-consumables-pve-dps",
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:warlock:affliction:enchants",
         "class:warlock:demonology:enchants",
         "class:warlock:destruction:enchants"
       ],
       "source_hashes": [
-        "section:16bcfbb616d9b19b35ac270dc54de51fdf9809b5",
-        "section:6dedc507fbce2ab3acb88c4147e2cc1ceef0b3e6",
-        "section:d56c28d752c7a00923bdc530407729ddecde6e26"
+        "section:0254c0480740b74381f13958019aed85717d46b3",
+        "section:239aa93d0b289382bdc1746035f1790364c76a5f",
+        "section:7b2d5c4be982785d552c5687dcdc1758e42b3d8c",
+        "section:abd557d0b5f835a266eb1304d3ed7a17ea222945",
+        "section:fc8c5276496a116eb8703bcaf1eb7dbb5f08cfa9"
       ]
     }
   ]

@@ -596,13 +596,13 @@
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/overview-pve-dps",
-          "date": "2026-11-15"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Assassination Rogues in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
@@ -617,7 +617,7 @@
           "date": "2026-11-17"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "topics": [
         "class:rogue:assassination:overview",
         "class:rogue:assassination:rotation",
@@ -627,11 +627,11 @@
       ],
       "source_hashes": [
         "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
+        "section:270d80f3a3ee44b9f819e1dc12813bbb1c17c4f4",
         "section:274e4cfa6da8235973d3422fab57111f23e58e96",
         "section:4a9f5acc678a5ea8e23694e0e99d23e4c63ffa4e",
         "section:9f9842e7fd775db7ceb7ca6a639ade43221cd0e4",
-        "section:b13c881fc830d0834ed759e20e3f6b36d3b5973a",
-        "section:c9868236e59b71e4901d2007c94a4a0acf699bb0"
+        "section:b13c881fc830d0834ed759e20e3f6b36d3b5973a"
       ]
     },
     {
@@ -736,7 +736,7 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Best Assassination Rogue Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
@@ -1230,8 +1230,8 @@
         "assassination eviscerate",
         "assassination single target"
       ],
-      "text_es": "Asesinato se centra en daño a un objetivo: Mutilar genera puntos y golpea un 20% más a enemigos envenenados; cambia a Combate si necesitas cleave. Mantén Hacer picadillo y gasta puntos sobrantes en Eviscerar, preferiblemente con 4 o más puntos; usa Hacer picadillo con 1 cuando sea posible. El talento pasivo Veneno potencia el daño y la aplicación de venenos durante 6 s tras Apuñalar. Puede aplicar Exponer armadura si hace falta; no tiene área verdadera y la inmunidad a venenos reduce mucho su daño.",
-      "text_en": "Assassination focuses on single-target damage: the builder Mutilate generates Combo Points and hits poisoned enemies 20% harder; switch to Combat if you need cleave. Maintain Slice and Dice and spend excess points on Eviscerate, preferably at 4 or more points; use Slice and Dice at 1 point when possible. The passive Venom talent boosts poison damage and application for 6 seconds after Shank. It can apply Expose Armor when needed; it has no true AoE, and poison immunity greatly reduces its damage.",
+      "text_es": "Asesinato se centra en daño a un objetivo: Mutilar genera puntos y golpea un 20% más a enemigos envenenados; cambia a Combate si necesitas cleave. Mantén Hacer picadillo y gasta puntos sobrantes en Eviscerar, preferiblemente con 3 o más puntos; usa Hacer picadillo con 1 cuando sea posible. El talento pasivo Veneno potencia el daño y la aplicación de venenos durante 6 s tras Apuñalar. Puede aplicar Exponer armadura si hace falta; no tiene área verdadera y la inmunidad a venenos reduce mucho su daño.",
+      "text_en": "Assassination focuses on single-target damage: the builder Mutilate generates Combo Points and hits poisoned enemies 20% harder; switch to Combat if you need cleave. Maintain Slice and Dice and spend excess points on Eviscerate, preferably at 3 or more points; use Slice and Dice at 1 point when possible. The passive Venom talent boosts poison damage and application for 6 seconds after Shank. It can apply Expose Armor when needed; it has no true AoE, and poison immunity greatly reduces its damage.",
       "tags": [
         "ROGUE"
       ],
@@ -1264,22 +1264,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › All Assassination Rogue DPS Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Assassination Rogues in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Best Assassination Rogue Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "topics": [
         "class:rogue:assassination:overview",
         "class:rogue:assassination:rotation"
@@ -1287,11 +1287,11 @@
       "source_hashes": [
         "section:0efe35de8a6b61a43cf4a3e6c89f9c8065ffd7e3",
         "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
+        "section:270d80f3a3ee44b9f819e1dc12813bbb1c17c4f4",
         "section:2fd53293a8a7ef3554511cba908a39e31b041006",
         "section:30b3b5946f7a692694ec7f1f17855b3e7d207cb6",
         "section:46f72368175181fb8a617195f4ebec1f48ab8701",
-        "section:b34f64d9602aa96c512e23ff5fc9fa620f7f4604",
-        "section:c9868236e59b71e4901d2007c94a4a0acf699bb0"
+        "section:b34f64d9602aa96c512e23ff5fc9fa620f7f4604"
       ]
     },
     {
@@ -1326,19 +1326,19 @@
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue DPS Guide - WoW: Forever › Viability of Combat Rogues in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/overview-pve-dps",
-          "date": "2026-11-15"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue DPS Guide - WoW: Forever › Strengths and Weaknesses of Combat Rogues in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/overview-pve-dps",
-          "date": "2026-11-15"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Combat Rogue Talent Builds - WoW: Forever › Best Combat Rogue PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/talent-builds-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-11-24"
         },
         {
           "type": "editorial",
@@ -1353,7 +1353,7 @@
           "date": "2026-11-17"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "topics": [
         "class:rogue:combat:overview",
         "class:rogue:combat:rotation",
@@ -1361,7 +1361,7 @@
       ],
       "source_hashes": [
         "section:132ba5274b9c8be1f7981e6d27c1af59f6a0abd0",
-        "section:75dd3cb0581f3218022b13f1aec0023dc6cb3f2f",
+        "section:a153d01cff9dea69997e3985b6528b31a7ca4f73",
         "section:b001d36e7ab5e20464e5f7ca533b0148806c4d09",
         "section:b13c881fc830d0834ed759e20e3f6b36d3b5973a",
         "section:f65fb692110f1f996cc73439c0e31148133b5203"
@@ -1808,8 +1808,8 @@
         "assassination blade flurry",
         "assassination pve poisons"
       ],
-      "text_es": "Mantén Hacer picadillo, preferiblemente con 1 punto de combo, y genera con Mutilar; usa Eviscerar con 4 o más puntos. Mantén Apuñalar en reutilización para recuperar Energía y potenciar el daño y la aplicación de venenos; usa Té de cardo cuando permita lanzar más Eviscerar. Combina Sangre fría con Eviscerar a 5 puntos, salvo que puedas usarla una segunda vez en el combate: en ese caso, úsala antes con 4 o más.",
-      "text_en": "Keep Slice and Dice, preferably with 1 Combo Point, and build with Mutilate; use Eviscerate at 4 or more points. Keep Shank on cooldown for Energy and increased poison damage and application; use Thistle Tea when it enables extra casts of Eviscerate. Use Cold Blood with a 5-point Eviscerate unless the fight allows a second use, in which case use it earlier at 4 or more points.",
+      "text_es": "Mantén Hacer picadillo, preferiblemente con 1 punto de combo, y genera con Mutilar; usa Eviscerar con 3 o más puntos. Mantén Apuñalar en reutilización para recuperar Energía y potenciar el daño y la aplicación de venenos; usa Té de cardo cuando permita lanzar más Eviscerar. Combina Sangre fría con Eviscerar a 5 puntos, salvo que puedas usarla una segunda vez en el combate: en ese caso, úsala antes con 4 o más.",
+      "text_en": "Keep Slice and Dice, preferably with 1 Combo Point, and build with Mutilate; use Eviscerate at 3 or more points. Keep Shank on cooldown for Energy and increased poison damage and application; use Thistle Tea when it enables extra casts of Eviscerate. Use Cold Blood with a 5-point Eviscerate unless the fight allows a second use, in which case use it earlier at 4 or more points.",
       "tags": [
         "ROGUE"
       ],
@@ -1818,22 +1818,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Assassination Rogues in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue DPS Rotation and Cooldowns - WoW: Forever › Best Assassination Rogue Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "topics": [
         "class:rogue:assassination:rotation"
       ],
       "source_hashes": [
-        "section:30b3b5946f7a692694ec7f1f17855b3e7d207cb6",
-        "section:c9868236e59b71e4901d2007c94a4a0acf699bb0"
+        "section:270d80f3a3ee44b9f819e1dc12813bbb1c17c4f4",
+        "section:30b3b5946f7a692694ec7f1f17855b3e7d207cb6"
       ]
     },
     {

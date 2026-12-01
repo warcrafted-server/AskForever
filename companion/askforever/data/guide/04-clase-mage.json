@@ -2999,8 +2999,8 @@
         "minor haste gloves",
         "arcanum of focus mage"
       ],
-      "text_es": "Arma: Encantar arma 2M: explosión de hechizos (+65 poder con hechizos, Encantamiento 300) o Encantar arma: revelación. Cabeza y piernas: Arcano de enfoque (+8 poder con hechizos en un objeto de nivel 60; Tratado sobre Enfoque, La Masacre). Guantes: Arcano, Encantar guantes: velocidad menor (+1% celeridad, Encantamiento 250) supera a Encantar guantes: poder Arcano (+20) porque depende del daño de Fuego; Fuego prefiere el Complemento basto para armadura místico. Botas: Encantar botas: velocidad (+8%) o el complemento (+6 poder con hechizos).",
-      "text_en": "Weapon: Enchant 2H Weapon - Spellblasting (+65 Spell Power, 300 Enchanting) or Enchant Weapon - Revelation. Head and legs: Arcanum of Focus (+8 Spell Power on a level 60 item; Libram of Focus, Dire Maul). Gloves: Arcane, Enchant Gloves - Minor Haste (+1% haste, 250 Enchanting) beats Enchant Gloves - Arcane Power (+20) because it depends on Fire damage; Fire prefers the Mystic Rugged Armor Kit. Boots: Enchant Boots - Speed (+8%) or a Mystic kit (+6 Spell Power).",
+      "text_es": "Arma: Encantar arma 2M: explosión de hechizos (+65 poder con hechizos, Encantamiento 300) o Encantar arma: revelación. Cabeza y piernas: Arcano de enfoque (+8 poder con hechizos en un objeto de nivel 60; Tratado sobre Enfoque, La Masacre). Guantes: el Complemento basto para armadura místico (+6 poder con hechizos) vale para Arcano y Fuego; Encantar guantes: poder Arcano (+20) solo rinde sin moverte y te ata a Arcano, peor con Escarcha o Fuego. Encantar guantes: velocidad menor (+1% celeridad, Encantamiento 250) es otra opción. Botas: Encantar botas: velocidad (+8%) o el complemento (+6).",
+      "text_en": "Weapon: Enchant 2H Weapon - Spellblasting (+65 Spell Power, 300 Enchanting) or Enchant Weapon - Revelation. Head and legs: Arcanum of Focus (+8 Spell Power on a level 60 item; Libram of Focus, Dire Maul). Gloves: the Mystic Rugged Armor Kit (+6 Spell Power) works for Arcane and Fire; Enchant Gloves - Arcane Power (+20) only pays off while standing still and locks you into Arcane, worse with Frost or Fire. Enchant Gloves - Minor Haste (+1% haste, 250 Enchanting) is another option. Boots: Enchant Boots - Speed (+8%) or a Mystic kit (+6).",
       "tags": [
         "MAGE"
       ],
@@ -3009,23 +3009,23 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Enchants",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fire Mage Enchants & Consumables - WoW: Forever › Best Fire Mage Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/enchants-consumables-pve-dps",
-          "date": "2026-11-27"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "class:mage:arcane:enchants",
         "class:mage:fire:enchants"
       ],
       "source_hashes": [
         "section:7a406c19f2606ae8723bcaeeb73846a3cf8e2d55",
-        "section:8549e515456a2a57e798dd5ee53714cc20ddcf9a"
+        "section:f509ed8f0eb4dfd278fa47245efa31bb272707b7"
       ]
     },
     {
@@ -3069,17 +3069,17 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Enchants",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
-          "date": "2026-11-27"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "class:mage:arcane:enchants",
         "class:mage:arcane:leveling"
       ],
       "source_hashes": [
         "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d",
-        "section:8549e515456a2a57e798dd5ee53714cc20ddcf9a"
+        "section:f509ed8f0eb4dfd278fa47245efa31bb272707b7"
       ]
     },
     {
@@ -3109,8 +3109,8 @@
         "mageblood mage",
         "free action potion mage"
       ],
-      "text_es": "Consumibles del Mago: qué elegir y qué se acumula: Los elixires de poder con hechizos dan más daño: Elixir Arcano y, desde el nivel 47, Elixir superior arcano. Los de intelecto añaden sobre todo maná; los de sangre de mago, menos pausas para beber. La comida de poder con hechizos supera a la de intelecto en todos los niveles (Arcano); solo come intelecto si no tienes la otra. Una sola comida activa y todas las pociones comparten reutilización; las gemas de maná tienen la suya. La Poción de acción libre evita nuevos aturdimientos, pero no quita los que ya tienes.",
-      "text_en": "Mage consumables: what to pick and what stacks: Spell Power elixirs give the most damage: Arcane Elixir and, from level 47, Greater Arcane Elixir. Intellect ones mostly add mana; Mageblood elixirs mean less drinking. Spell Power food beats Intellect food at every level for Arcane; eat Intellect only if you have no Spell Power food. Only one food buff is active and all potions share a cooldown; Mana Gems have their own. Free Action Potion stops new stuns but does not remove ones already on you.",
+      "text_es": "Los elixires de poder con hechizos dan más daño para Arcano y Escarcha: Elixir Arcano y, desde el nivel 47, Elixir superior arcano. Los de intelecto, maná; los de sangre de mago, menos pausas para beber. Para defensa, el más barato entre Elixir de la falange (+500 armadura) y Elixir de entereza superior (+400 salud). Para Escarcha, la comida de poder con hechizos supera a la de intelecto; solo come intelecto si no tienes la otra. Una sola comida activa; las pociones comparten reutilización y las gemas de maná la suya. La Poción de acción libre evita aturdimientos nuevos, pero no los quita.",
+      "text_en": "Spell Power elixirs give the most damage for Arcane and Frost: Arcane Elixir and, from level 47, Greater Arcane Elixir. Intellect ones add mana; Mageblood elixirs mean less drinking. For defense, the cheapest of Elixir of the Phalanx (+500 armor) and Elixir of Greater Fortitude (+400 health). For Frost, Spell Power food always beats Intellect food; eat Intellect only if you have no Spell Power food. Only one food buff is active; potions share a cooldown and Mana Gems have their own. Free Action Potion blocks new stuns but does not remove ones already on you.",
       "tags": [
         "MAGE"
       ],
@@ -3119,30 +3119,38 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Consumables",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
+          "date": "2026-12-01"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Elixirs",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Food",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arcane Mage Leveling Guide - WoW: Forever › Best Leveling Consumables for Arcane Mage DPS in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/dps-leveling-tips",
           "date": "2026-11-27"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Frost Mage Enchants & Consumables - WoW: Forever › Best Frost Mage Consumables for Leveling in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Frost Mage Enchants & Consumables - WoW: Forever › Elixirs",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "class:mage:arcane:enchants",
-        "class:mage:frost:enchants"
+        "class:mage:arcane:leveling",
+        "class:mage:frost:leveling"
       ],
       "source_hashes": [
-        "section:167afdd2b91a9e905bbd22bf3cd0009e73ed0a2b",
-        "section:522637122ed02eec6c0fe1036b025a51eea2e378",
-        "section:daa24936db73ad6690a88531f9d4996bc932dea8"
+        "section:3bdcfbe87abd3bafe64021a6ec1ad64833e521be",
+        "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d",
+        "section:b6af16406d7cc0735790020fb7f9a19644b2fafc",
+        "section:f77e618b15e17ce516361be934b8fe0f5b4bfa45"
       ]
     },
     {
@@ -3175,9 +3183,9 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Frost Mage Enchants & Consumables - WoW: Forever › Best Frost Mage Scrolls for Leveling in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Best Frost Mage Scrolls for Leveling in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
@@ -3186,14 +3194,14 @@
           "date": "2026-11-27"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "class:mage:fire:leveling",
-        "class:mage:frost:enchants"
+        "class:mage:frost:leveling"
       ],
       "source_hashes": [
         "section:65d241bdb00f8e1e4d224f3973343c62c472a4d8",
-        "section:f8eedce170a7e5fa926553729e8145d12a257075"
+        "section:ec859a520f87e9fa9d332e27ae7c9668f3063a0e"
       ]
     }
   ]

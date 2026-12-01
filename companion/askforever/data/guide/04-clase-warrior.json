@@ -1328,34 +1328,34 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Guide - WoW: Forever › Changes to Fury Warrior in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/overview-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-11-22"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Fury Warrior DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › Best Fury Warrior Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-11-29"
         },
         {
           "type": "editorial",
           "ref": "Icy Veins: World of Warcraft: Forever Fury Warrior - Spec, Builds, and Talents › Bloodthirst Dual Wield Build",
           "url": "https://www.icy-veins.com/wow-forever/fury-warrior-melee-dps-pve-spec-builds-talents",
-          "date": "2026-11-23"
+          "date": "2026-11-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Guide - WoW: Forever › Strengths and Weaknesses of Fury Warriors in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/overview-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-11-22"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-12-01",
       "topics": [
         "class:warrior:fury:overview",
         "class:warrior:fury:rotation",
@@ -1364,9 +1364,9 @@
       "source_hashes": [
         "section:4035d1ebbd792dce099c2d2e3cf724a88e43ca53",
         "section:4df882c92a2e87e0bd554ee080418c8cf0409ea6",
-        "section:525edb75d9da8ac214dddf6ad77a7bfda9ef3b57",
         "section:6e3ca74abc16c1df80663f7ba1fd31a8167f9d4d",
-        "section:7c4a5a6fdfe1f929e9ba564eff3004e1bf543f92"
+        "section:7c4a5a6fdfe1f929e9ba564eff3004e1bf543f92",
+        "section:ece2756787f17ab9279b96670e5e0e6ef391f28a"
       ]
     },
     {
@@ -1677,8 +1677,8 @@
         "Heroic Strike 65 Rage",
         "Hamstring 85 Rage"
       ],
-      "text_es": "Mantén Grito de guerra y, si el grupo lo aplica, Hender armadura. Prioriza Ejecutar, Sed de sangre y Huracán; usa Abrumar por debajo de 30 de furia, Golpe heroico por encima de 65 y Seccionar por encima de 85.",
-      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor. Prioritize Execute, Bloodthirst, and Whirlwind; use Overpower below 30 Rage, Heroic Strike above 65, and Hamstring above 85.",
+      "text_es": "Mantén Grito de guerra y, si el grupo lo aplica, Hender armadura. El orden es Ejecutar, Huracán y Sed de sangre; usa Abrumar por debajo de 40 de furia, Golpe heroico por encima de 65 y Seccionar por encima de 85. Abrumar y Desgarrar exigen cambiar de Actitud rabiosa a Actitud de batalla; renunciar a ese baile cuesta cerca de un 5% de DPS (un 2% solo por Desgarrar) y, mal ejecutado, puede provocar una pérdida notable.",
+      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor. The order is Execute, Whirlwind, then Bloodthirst; use Overpower below 40 Rage, Heroic Strike above 65, and Hamstring above 85. Overpower and Rend require swapping from Berserker Stance to Battle Stance; skipping that stance dance costs about 5% DPS (2% from Rend alone), and doing it badly can cause a significant loss.",
       "tags": [
         "WARRIOR"
       ],
@@ -1687,15 +1687,22 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Fury Warrior in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-11-29"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Fury Warrior in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:warrior:fury:rotation"
       ],
       "source_hashes": [
-        "section:7a15b9090ffd3175f3b9dd6346b6944f21b4b687"
+        "section:7f72575e07dfc54093bd3e66c68b44f27700a8e8",
+        "section:c1df0534cb99cdd942d319927ff9a4ed3cec197e"
       ]
     },
     {
@@ -1720,8 +1727,8 @@
         "Cleave 60 Rage",
         "Execute priority target"
       ],
-      "text_es": "Mantén Grito de guerra y, si el grupo lo usa, Hender armadura en el objetivo principal. Prioriza Huracán; usa Ejecutar si hay un objetivo prioritario, después Sed de sangre y Abrumar por debajo de 30 de furia. Mellar se usa por encima de 60 de furia.",
-      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor on the primary target. Prioritize Whirlwind; use Execute if there is a priority target, then Bloodthirst and Overpower below 30 Rage. Use Cleave above 60 Rage.",
+      "text_es": "Mantén Grito de guerra y, si el grupo lo usa, Hender armadura en el objetivo principal. El orden es Huracán, Ejecutar si hay un objetivo prioritario, Sed de sangre y Abrumar por debajo de 30 de furia; Mellar se usa por encima de 60 de furia.",
+      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor on the primary target. The order is Whirlwind, Execute if a priority target is present, Bloodthirst, and Overpower below 30 Rage; use Cleave above 60 Rage.",
       "tags": [
         "WARRIOR"
       ],
@@ -1730,15 +1737,15 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Fury Warrior in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-11-29"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:warrior:fury:rotation"
       ],
       "source_hashes": [
-        "section:f6ca9739f660e472addc67a9bb4230b70ab9ee11"
+        "section:c1df0534cb99cdd942d319927ff9a4ed3cec197e"
       ]
     },
     {
@@ -4432,8 +4439,8 @@
         "shield spike warrior",
         "protection warrior consumables"
       ],
-      "text_es": "Encantamientos y consumibles del Guerrero Protección: Arma: Encantar arma: arma abrasadora (golpea a menudo con 40 de daño de fuego, Encantamiento 265). Torso: aguante, hasta excelente; Encantar botas: aguante superior y Encantar escudo: aguante superior a nivel 40-60. Collar y brazales de fuerza; botas de velocidad menor. Las puntas de escudo de herrería añaden daño por bloqueo (hierro 8-12). Los complementos fuertes en torso, piernas, manos y pies. Los consumibles siguen las mismas reglas que Armas: elixires acumulables, una comida, pociones con reutilización común.",
-      "text_en": "Protection Warrior enchants and consumables: Weapon: Enchant Weapon - Fiery Weapon (often strikes for 40 fire damage, Enchanting 265). Chest: Stamina, up to Superior; Enchant Boots - Greater Stamina and Enchant Shield - Greater Stamina at levels 40-60. Strength on neck and bracers; Minor Speed boots. Blacksmithing shield spikes add damage per block (Iron 8-12). Forceful kits on chest, legs, hands and feet. Consumables follow the Arms rules: elixirs stack, one food, potions share a cooldown.",
+      "text_es": "Encantamientos y consumibles del Guerrero Protección: Arma: Encantar arma: arma abrasadora (golpea a menudo con 40 de daño de fuego, Encantamiento 265). Torso: aguante, hasta excelente; Encantar botas: aguante superior y Encantar escudo: aguante superior a nivel 40-60. Collar y brazales de fuerza; botas de velocidad menor. Las puntas de escudo de herrería añaden daño por bloqueo (hierro 8-12). Los complementos fuertes en torso, piernas, manos y pies. Consumibles: como en Armas, elixires acumulables, una comida y pociones con reutilización común; prioriza los elixires de fuerza y agilidad.",
+      "text_en": "Protection Warrior enchants and consumables: Weapon: Enchant Weapon - Fiery Weapon (often strikes for 40 fire damage, Enchanting 265). Chest: Stamina, up to Superior; Enchant Boots - Greater Stamina and Enchant Shield - Greater Stamina at levels 40-60. Strength on neck and bracers; Minor Speed boots. Blacksmithing shield spikes add damage per block (Iron 8-12). Forceful kits on chest, legs, hands and feet. Consumables: as with Arms, elixirs stack, one food, and potions share a cooldown; prioritize Strength and Agility elixirs.",
       "tags": [
         "WARRIOR"
       ],
@@ -4442,22 +4449,29 @@
           "type": "editorial",
           "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Best Protection Warrior Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Best Options by Level",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Elixirs",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "topics": [
         "class:warrior:protection:enchants"
       ],
       "source_hashes": [
-        "section:666c517cd680ae56270ab15a2add13e20933e260",
-        "section:666c8adc9561cd131329851f88c2b220489e3086"
+        "section:51c6e35e7f0037168597abec13490816594eea42",
+        "section:666c8adc9561cd131329851f88c2b220489e3086",
+        "section:e033b0f7202b18a02c6c1c48c2366edb70e28b20"
       ]
     }
   ]

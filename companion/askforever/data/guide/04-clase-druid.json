@@ -2069,36 +2069,36 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › All Feral Druid Tank Rotations in WoW: Forever > Single Target Priority",
+          "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › Single Target Priority",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › All Feral Druid Tank Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › Feral Druid Tank Opener in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "topics": [
         "class:druid:feral:rotation",
         "class:druid:feral:stats"
       ],
       "source_hashes": [
-        "guide:e05166a64b3acb9fdbeefb12e264f07c729de620",
+        "section:1b87db221dc6bcf710147308dba2373d0a191d65",
         "section:211854d235b4e9cf635662913690dc90f0bea247",
         "section:601879579555098e2d60c5421f5bd6978e3dd9ef",
         "section:81d41d7268756c9caa01ff3d417c2a77bab8a502"
@@ -2132,30 +2132,30 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › All Feral Druid Tank Rotations in WoW: Forever > AoE Priority",
+          "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › AoE Priority",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-09"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › All Feral Druid Tank Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-09"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-03"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:druid:feral:rotation",
         "class:druid:feral:stats"
       ],
       "source_hashes": [
-        "guide:e05166a64b3acb9fdbeefb12e264f07c729de620",
+        "section:190a3a5704e0f58d40e8daade90b9865fadbb122",
         "section:211854d235b4e9cf635662913690dc90f0bea247",
         "section:81d41d7268756c9caa01ff3d417c2a77bab8a502"
       ]
@@ -2925,8 +2925,8 @@
         "balance feral pvp talents",
         "druid pvp talent points"
       ],
-      "text_es": "Rama de Equilibrio: Génesis 5/5, Luna y estrellas 2/2, Enjambre de insectos 1/1, Brillo lunar 3/3, Majestuosidad de la naturaleza 2/2, Esplendor de la naturaleza 1/1, Alcance de la naturaleza 2/2. Rama de Combate feral: Impacto brutal 2/2, Carga feral 1/1, Instinto feral 1/3, Presteza feral 2/2, Corazón de lo Salvaje 5/5. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Balance: Genesis 5/5, Moon and Stars 2/2, Insect Swarm 1/1, Moonglow 3/3, Nature's Majesty 2/2, Nature's Splendor 1/1, Nature's Reach 2/2. Feral: Brutal Impact 2/2, Feral Charge 1/1, Feral Instinct 1/3, Feral Swiftness 2/2, Heart of the Wild 5/5. Provisional recommendation until tested at level 60.",
+      "text_es": "Rama de Equilibrio: Génesis 5/5, Luna y estrellas 2/2, Enjambre de insectos 1/1, Brillo lunar 3/3, Majestuosidad de la naturaleza 2/2, Esplendor de la naturaleza 1/1, Alcance de la naturaleza 2/2. Rama de Combate feral: Impacto brutal 2/2, Carga feral 1/1, Instinto feral 1/3, Presteza feral 2/2, Furor 5/5. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Balance: Genesis 5/5, Moon and Stars 2/2, Insect Swarm 1/1, Moonglow 3/3, Nature's Majesty 2/2, Nature's Splendor 1/1, Nature's Reach 2/2. Feral: Brutal Impact 2/2, Feral Charge 1/1, Feral Instinct 1/3, Feral Swiftness 2/2, Furor 5/5. Provisional recommendation until tested at level 60.",
       "tags": [
         "DRUID"
       ],
@@ -2935,23 +2935,23 @@
           "type": "editorial",
           "ref": "Wowhead: Best Feral Druid Tank Talent Builds - WoW: Forever › Best Feral Druid PvP Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-03"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "topics": [
         "class:druid:feral:stats",
         "class:druid:feral:talents"
       ],
       "source_hashes": [
         "section:211854d235b4e9cf635662913690dc90f0bea247",
-        "section:701667dc64dccf12fe6f8c3a9cf9786f771ef1a1"
+        "section:ae4dd158aaa4926817d70f1a3096521523fa7515"
       ]
     },
     {
@@ -2960,20 +2960,22 @@
       "status": "editorial",
       "title_es": "Build JcJ feral de tres ramas · parte 2/2",
       "title_en": "Feral Tri-Spec PvP Build · Part 2/2",
-      "summary_es": "La rama de Recuperación completa la build; un punto retirado queda libre.",
-      "summary_en": "Restoration completes the build; a retired talent leaves one point free.",
+      "summary_es": "La rama de Recuperación completa la build con sus talentos de sanación.",
+      "summary_en": "Restoration talents complete the tri-spec build.",
       "keywords_es": [
         "build recuperación feral pvp",
-        "punto libre talento retirado",
-        "sanación druida jcj"
+        "sanación druida jcj",
+        "refracción feral pvp",
+        "floración druida jcj"
       ],
       "keywords_en": [
         "restoration feral pvp build",
-        "retired talent free point",
-        "druid pvp healing"
+        "druid pvp healing",
+        "reflection feral pvp",
+        "bloom druid pvp"
       ],
-      "text_es": "Rama de Recuperación: Furor 5/5, Metamorfosis natural 3/3, Naturalista 5/5, Enfoque de la naturaleza 5/5, Rapidez de la Naturaleza 1/1, Sutileza 3/3, Arreglo rápido 1/1. El talento retirado no cuenta y deja 1 punto libre. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Restoration: Furor 5/5, Natural Shapeshifter 3/3, Naturalist 5/5, Nature's Focus 5/5, Nature's Swiftness 1/1, Subtlety 3/3, Swiftmend 1/1. The retired talent is excluded, leaving 1 point free. Provisional recommendation until tested at level 60.",
+      "text_es": "Rama de Recuperación: Refracción 3/3, Corazón de lo Salvaje 5/5, Naturalista 5/5, Enfoque de la naturaleza 5/5, Metamorfosis natural 3/3, Floración 1/1, Rapidez de la Naturaleza 1/1, Arreglo rápido 1/1. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Restoration: Reflection 3/3, Heart of the Wild 5/5, Naturalist 5/5, Nature's Focus 5/5, Natural Shapeshifter 3/3, Bloom 1/1, Nature's Swiftness 1/1, Swiftmend 1/1. Provisional recommendation until tested at level 60.",
       "tags": [
         "DRUID"
       ],
@@ -2982,23 +2984,23 @@
           "type": "editorial",
           "ref": "Wowhead: Best Feral Druid Tank Talent Builds - WoW: Forever › Best Feral Druid PvP Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-03"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "topics": [
         "class:druid:feral:stats",
         "class:druid:feral:talents"
       ],
       "source_hashes": [
         "section:211854d235b4e9cf635662913690dc90f0bea247",
-        "section:701667dc64dccf12fe6f8c3a9cf9786f771ef1a1"
+        "section:ae4dd158aaa4926817d70f1a3096521523fa7515"
       ]
     },
     {
@@ -5234,8 +5236,8 @@
         "insight weapon enchant",
         "off-hand wisdom"
       ],
-      "text_es": "Para el Druida Recuperación, Encantar arma: perspicacia sirve en armas a dos manos y a una mano: su gran bono, con activaciones frecuentes, suma de media un 20% más de Espíritu total y rinde más que el antiguo encantamiento de sanación a dos manos. Cabeza y piernas: Amalgama Arcana inferior. Botas: Encantar botas: velocidad. Pechera: Encantar pechera: estadísticas superiores. Mano izquierda: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico.",
-      "text_en": "For a Restoration Druid, Enchant Weapon - Insight works on two-hand and one-hand weapons: its large bonus, with frequent procs, averages about 20% more total Spirit and beats the old two-hand healing enchant. Head and legs: Lesser Arcane Amalgamation. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit.",
+      "text_es": "Encantar arma: perspicacia (una o dos manos) sube de media un 20% el Espíritu total; con unos 250 de Espíritu tras los buffs (Bendición de los Reyes, Espíritu vivo, Inspiración macabra, Champiñón místico) supera al de sanación a dos manos. Cabeza y piernas: Amalgama Arcana inferior. Botas: Encantar botas: velocidad. Pechera: Encantar pechera: estadísticas superiores. Mano izquierda: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico; el de sanación para guantes no está disponible.",
+      "text_en": "For a Restoration Druid, Enchant Weapon - Insight works on one- and two-hand weapons: it averages about 20% more total Spirit and, with around 250 Spirit after buffs (Blessing of Kings, Living Spirit, Dark Inspiration, Mystic Mushroom), beats the two-hand healing enchant. Head and legs: Lesser Arcane Amalgamation. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit; no healing glove enchant is available.",
       "tags": [
         "DRUID"
       ],
@@ -5244,15 +5246,15 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid - Best Enchants & Consumables › Best Restoration Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "class:druid:restoration:enchants"
       ],
       "source_hashes": [
-        "section:0894f3de36844c1a49e637a92df6177959aef957"
+        "section:2b650d4f62ba159b2a5b09c5a2a36ff2e4590c34"
       ]
     }
   ]

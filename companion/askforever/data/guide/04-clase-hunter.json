@@ -1243,7 +1243,7 @@
         "hunter agility"
       ],
       "text_es": "La prioridad de estadísticas de Dominio de bestias es: golpe hasta 8%, crítico, celeridad, agilidad, intelecto, poder de ataque a distancia, espíritu y aguante. La lista valora cada estadística por 1 % o 1 punto, según aparezca en el equipo, por eso golpe, crítico y celeridad van arriba. El golpe encabeza la lista porque fallar una habilidad supone una pérdida grande; el intelecto gana valor con Afinar la puntería.",
-      "text_en": "The Beast Mastery stat priority is hit to 8%, critical strike, haste, agility, intellect, ranged attack power, spirit, and stamina. The list ranks each stat per 1% or 1 point, depending on how it shows up on gear, which is why hit, crit, and haste rank so high. Hit ranks first because a missed ability is a major loss; Intellect gains value with Careful Aim.",
+      "text_en": "For Beast Mastery, the stat priority is hit to 8%, critical strike, haste, agility, intellect, ranged attack power, spirit, and stamina. The list ranks each stat per 1% or 1 point, depending on how it shows up on gear, which is why hit, crit, and haste rank so high. Hit ranks first because a missed ability is a major loss; Intellect gains value with Careful Aim.",
       "tags": [
         "HUNTER"
       ],
@@ -1285,8 +1285,8 @@
         "marksmanship crit",
         "marksmanship agility"
       ],
-      "text_es": "La prioridad de estadísticas de Puntería es: golpe hasta 8%, crítico, celeridad, agilidad, intelecto, poder de ataque a distancia, espíritu y aguante. Cada estadística se valora por 1 % o 1 punto, según aparezca en el equipo. El golpe va primero por el coste de fallar una habilidad; el intelecto también aporta poder de ataque con Afinar la puntería.",
-      "text_en": "The Marksmanship stat priority is hit to 8%, critical strike, haste, agility, intellect, ranged attack power, spirit, and stamina. Each stat is ranked per 1% or 1 point, depending on how it shows up on gear. Hit comes first because missing an ability is costly; Intellect also adds attack power with Careful Aim.",
+      "text_es": "La prioridad de estadísticas de Puntería es: golpe hasta 8%, golpe crítico, celeridad, agilidad, intelecto, poder de ataque a distancia, espíritu y aguante. Cada estadística se valora por 1 % o 1 punto, según aparezca en el equipo. El golpe va primero por el coste de fallar una habilidad; el intelecto también aporta poder de ataque con Afinar la puntería.",
+      "text_en": "For Marksmanship, the stat priority is hit to 8%, critical strike, haste, agility, intellect, ranged attack power, spirit, and stamina. Each stat is ranked per 1% or 1 point, depending on how it shows up on gear. Hit comes first because missing an ability is costly; Intellect also adds attack power with Careful Aim.",
       "tags": [
         "HUNTER"
       ],
@@ -1312,8 +1312,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Supervivencia",
       "title_en": "Survival Stats",
-      "summary_es": "Prioridad de Supervivencia: golpe, crítico, celeridad, agilidad, fuerza y más.",
-      "summary_en": "Survival priority: hit, crit, haste, agility, strength and more.",
+      "summary_es": "Prioridad de Supervivencia: golpe, crítico, celeridad, agilidad, intelecto y más.",
+      "summary_en": "Survival priority: hit, crit, haste, agility, intellect and more.",
       "keywords_es": [
         "estadísticas supervivencia",
         "prioridad de estadísticas supervivencia",
@@ -1328,8 +1328,8 @@
         "survival agility",
         "survival hit"
       ],
-      "text_es": "La prioridad de estadísticas de Supervivencia es: golpe, crítico, celeridad, agilidad, fuerza, poder de ataque, intelecto, espíritu y aguante. Cada estadística se valora por 1 % o 1 punto, según aparezca en el equipo. El golpe encabeza la lista; la fuerza aumenta el poder de ataque cuerpo a cuerpo y Afinar la puntería puede convertir intelecto en ataque a distancia.",
-      "text_en": "The Survival stat priority is hit, critical strike, haste, agility, strength, attack power, intellect, spirit, and stamina. Each stat is ranked per 1% or 1 point, depending on how it shows up on gear. Hit comes first; Strength raises melee attack power, while Careful Aim can convert Intellect into ranged attack power.",
+      "text_es": "La prioridad de estadísticas de Supervivencia es: golpe, crítico, celeridad, agilidad, intelecto, fuerza, poder de ataque, espíritu y aguante. Cada estadística cuenta como 1 % o 1 punto, según cómo aparezca en el equipo. El golpe es la estadística más importante, el intelecto gana valor con Afinar la puntería y la fuerza aporta poder de ataque cuerpo a cuerpo.",
+      "text_en": "Survival stat priority: hit, critical strike, haste, agility, intellect, strength, attack power, spirit, and stamina. Each stat counts as 1% or 1 point, whichever way it appears on gear. Hit is the most important stat, Intellect gains value with Careful Aim, and Strength adds melee attack power.",
       "tags": [
         "HUNTER"
       ],
@@ -1338,15 +1338,22 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Stat Priority & Attributes - WoW: Forever › Survival Hunter Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/stat-priority-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-11-30"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter Stat Priority & Attributes - WoW: Forever › Strength",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/stat-priority-pve-dps",
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-01",
       "topics": [
         "class:hunter:survival:stats"
       ],
       "source_hashes": [
-        "section:97c0813e428cc9e3d4442f161c2432c9983e4c33"
+        "section:b4fbe94ac0a09bc1ceeddd2b7b7454a96be57b72",
+        "section:b8b866cb0e67191cc2f7987f16c258d66b39e2fd"
       ]
     },
     {
@@ -3034,7 +3041,7 @@
         "enchant cloak agility hunter",
         "scope hunter"
       ],
-      "text_es": "Encantamientos recomendados, casi iguales en las tres especializaciones: Encantar arma 2M: agilidad; a distancia, SECUR-mira de ultraprecisión; Encantar collar: agilidad; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar brazal: agilidad excelente; Encantar guantes: agilidad superior (Supervivencia: velocidad menor); Encantar botas: agilidad superior. Cabeza y piernas: Arcano de Rapidez (Dominio y Supervivencia) o Arcano de Voracidad inferior (Puntería). Los hombros no llevan.",
+      "text_es": "Encantamientos recomendados, casi iguales en las tres especializaciones: Encantar arma 2M: agilidad; a distancia, SECUR-mira de ultraprecisión; Encantar collar: agilidad; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar brazal: agilidad excelente; Encantar guantes: agilidad superior (Supervivencia: velocidad menor); Encantar botas: agilidad superior. Cabeza y piernas: Arcano de Rapidez (Dominio de bestias y Supervivencia) o Arcano de Voracidad inferior (Puntería). Los hombros no llevan.",
       "text_en": "Recommended enchants, nearly the same for all three specs: Enchant 2H Weapon - Agility; ranged, SAF-T Ultra Precision Scope; Enchant Necklace - Agility; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Bracer - Superior Agility; Enchant Gloves - Greater Agility (Survival: Minor Haste); Enchant Boots - Greater Agility. Head and legs: Arcanum of Rapidity (Beast Mastery and Survival) or Lesser Arcanum of Voracity (Marksmanship). Shoulders get none.",
       "tags": [
         "HUNTER"

@@ -535,28 +535,28 @@
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Part 2: Obtaining the Befouled Water Globe in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Alianza: Darkshore — Step 1: Mathystra Amulet",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret: Steps, Locations and Rewards - WoW: Forever › Horda: Ashenvale — Step 1: Baron Aquanis",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "general:dawn-waker-secret-walkthrough"
       ],
       "source_hashes": [
+        "section:393f54f791b690065b7816bc1010a17b53be6803",
         "section:ac42884018e9cd5458d07a7d9656ebf64dc97834",
-        "section:be4222a2e18fc12f6ad9124b829efbd180519079",
         "section:fa5dad3ea170b050f77083253ff827b5aef66154"
       ]
     },
@@ -653,36 +653,36 @@
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › (intro)",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Step 1: Speak to Prince Tortheldrin",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Honored with my Court",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: The Dawn Waker Secret:  Steps, Locations and Rewards - WoW: Forever › Step 4: Bind the Ancient Hilt",
           "url": "https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough",
-          "date": "2026-11-29"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "topics": [
         "general:dawn-waker-secret-walkthrough"
       ],
       "source_hashes": [
-        "guide:2768d1d6dde1ae3d3f429116f29f095d98e3b8c4",
+        "guide:d3957554465055efb457a3d76d2d87ac037eef73",
         "section:30135adddaefd9a07bd09ac7f661f66411287411",
-        "section:334edbcf62f87f75e658881668576fca7971623f",
-        "section:55ad874eab668684db91a76c2db0312dae208643"
+        "section:802368aa7c0eca51037fc2bbfefdabb85c6dc6c6",
+        "section:b2b060599b38fce21e32b57f69669f8818e3967e"
       ]
     },
     {
@@ -882,29 +882,29 @@
           "type": "editorial",
           "ref": "Wowhead: Collecting Library Books: Locations and Rewards - WoW Forever › intro",
           "url": "https://www.wowhead.com/forever/guide/library-book-locations-and-rewards",
-          "date": "2026-11-26"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Collecting Library Books: Locations and Rewards - WoW Forever › Where to Hand In Your Books in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/library-book-locations-and-rewards",
-          "date": "2026-11-26"
+          "date": "2026-12-01"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Collecting Library Books: Locations and Rewards - WoW Forever › Quests & Rewards for Collecting Books in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/library-book-locations-and-rewards",
-          "date": "2026-11-26"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "topics": [
         "general:library-book-locations-and-rewards"
       ],
       "source_hashes": [
-        "guide:38d0c17e3a15c66fa55fdb9789c90911678516f1",
+        "guide:4fb2225f7175574698c6d8b8d215a0a16a3b648d",
         "section:3fca766dd6c946fd296df6b962dd5954c264989c",
-        "section:d07eb0204f695ffd7033fc5ba3132f681c6a6bc6"
+        "section:e4b4489105dfa9aaacb7cdf90fb590ba6553e338"
       ]
     },
     {
@@ -913,36 +913,38 @@
       "status": "editorial",
       "title_es": "Hitos de recompensa por libros",
       "title_en": "Book Reward Milestones",
-      "summary_es": "Hay entregas por 10, 20 y 25 libros; el último hito conocido aún no tiene cifra publicada.",
-      "summary_en": "Turn-ins exist at 10, 20, and 25 books; the latest known milestone has no published count.",
+      "summary_es": "Las entregas por libros se desbloquean a los 10, 20, 25 y 35 ejemplares, cada una con varias recompensas de equipo.",
+      "summary_en": "Book turn-ins unlock at 10, 20, 25, and 35 books, each with several gear rewards.",
       "keywords_es": [
         "recompensa 10 libros",
         "recompensa 20 libros",
         "recompensa 25 libros",
+        "recompensa 35 libros",
         "misiones bibliotecario"
       ],
       "keywords_en": [
         "10 book reward",
         "20 book reward",
         "25 book reward",
+        "35 book reward",
         "librarian quests"
       ],
-      "text_es": "Los hitos conocidos de entrega son 10, 20 y 25 libros; cada misión permite elegir entre varias recompensas de equipo. Hay una cuarta misión que requiere nivel 50, pero todavía no se conoce el número de libros que pide. No hace falta buscar una lista completa de ubicaciones para entender el sistema: encuentra libros y llévalos a tu bibliotecario de facción.",
-      "text_en": "Known book turn-in milestones are 10, 20, and 25 books; each quest lets you choose from several gear rewards. A fourth quest requires level 50, but its required book count is not yet known. You do not need a complete location list to understand the system: find books and take them to your faction librarian.",
+      "text_es": "Los hitos conocidos de entrega son 10, 20, 25 y 35 libros; cada misión permite elegir entre varias recompensas de equipo. No hace falta buscar una lista completa de ubicaciones para entender el sistema: encuentra libros y llévalos a tu bibliotecario de facción.",
+      "text_en": "Known book turn-in milestones are 10, 20, 25, and 35 books; each quest lets you choose from several gear rewards. You do not need a complete location list to understand the system: find books and take them to your faction librarian.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Collecting Library Books: Locations and Rewards - WoW Forever › Quests & Rewards for Collecting Books in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/library-book-locations-and-rewards",
-          "date": "2026-11-13"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "topics": [
         "general:library-book-locations-and-rewards"
       ],
       "source_hashes": [
-        "section:d07eb0204f695ffd7033fc5ba3132f681c6a6bc6"
+        "section:e4b4489105dfa9aaacb7cdf90fb590ba6553e338"
       ]
     },
     {
