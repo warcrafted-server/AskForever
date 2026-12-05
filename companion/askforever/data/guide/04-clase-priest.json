@@ -57,16 +57,16 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:general:priest-class-overview",
@@ -75,12 +75,12 @@
         "class:priest:shadow:overview"
       ],
       "source_hashes": [
-        "section:24c425cd620eb7eef6e8079c365fafb2a3de3da7",
         "section:296d2cddc8c19ca6c9ac55c13a6be103faaadb6b",
         "section:3f99cbd7294c823bc796a190ba94668088e14680",
         "section:7aa463342506adf5000be319eaace749f6b794ef",
-        "section:aeeb86ce13ca5bfd0d640535f5dcc1f7097e848e",
-        "section:dafebaeca9dcb9d3537a430c8073f4d667090174"
+        "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc",
+        "section:9479693f547dc953aa556ec30908419d88141d6f",
+        "section:aeeb86ce13ca5bfd0d640535f5dcc1f7097e848e"
       ]
     },
     {
@@ -115,13 +115,13 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Discipline Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-11-26"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-19"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -145,16 +145,16 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Holy Priest Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest DPS Attribute and Stat Guide - WoW: Forever › Shadow Priest Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps",
-          "date": "2026-11-25"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:stats",
@@ -165,13 +165,13 @@
         "class:priest:shadow:stats"
       ],
       "source_hashes": [
+        "guide:64023c32f6751e9bd85fc141bb4d87ad3623cca1",
         "section:1aceaeaab70b05a6b2045fb40e1d706f25197370",
         "section:1ddd6f44d686c7563d5a6aaa7750175b3feeb7d3",
         "section:69e4ce93ba20435cee8339e5547f2307d7f9683e",
         "section:92c8f8685f78a11564eb33397f4aee69cb9db258",
-        "section:9510f22c8c31311370b28b66b236b9b6c5c30331",
-        "section:daf0fb1eae986fb4ca71cface4e22458dbb52b68",
-        "section:dafebaeca9dcb9d3537a430c8073f4d667090174"
+        "section:9479693f547dc953aa556ec30908419d88141d6f",
+        "section:daf0fb1eae986fb4ca71cface4e22458dbb52b68"
       ]
     },
     {
@@ -196,8 +196,8 @@
         "prayer of mending",
         "shadow priest"
       ],
-      "text_es": "Disciplina conserva Curar como cura de objetivo e incorpora Penitencia, que cura a un aliado o daña a un enemigo, y Égida divina. Meditación mantiene el 50% de la regeneración de Espíritu al lanzar, y Custodia de miedo pasa a todos los Sacerdotes. Sagrado añade Sanación conjunta y Rezo de alivio; Espíritu divino se aprende a 30, en vez de ser un talento de Disciplina. Sombra convierte Peste devoradora en hechizo base y Forma de las Sombras reduce a la mitad el coste de sus hechizos y aumenta un 100% su daño crítico. Unirse a vampírica aporta curación pasiva al grupo.",
-      "text_en": "Discipline keeps Heal as an efficient single-target spell and gains Penance, which heals an ally or damages an enemy, plus Divine Aegis. Meditation preserves 50% of Spirit regeneration while casting, and Fear Ward becomes available to all Priests. Holy adds Binding Heal and Prayer of Mending; Divine Spirit is trained at 30 instead of being a Discipline talent. Shadow makes Devouring Plague baseline and reworks Shadowform to halve Shadow spell costs and increase their critical damage by 100%. Vampiric Embrace adds passive group healing.",
+      "text_es": "Disciplina conserva Curar, eficaz y de objetivo, e incorpora Penitencia, que cura o daña, y Égida divina. Meditación mantiene el 50% de regeneración de Espíritu al lanzar, y Custodia de miedo pasa a todo Sacerdote. Sanación conjunta se aprende a 25; Sagrado suma Vinculación sagrada, que cura un 50% de cada Destello curativo sobre otro, y Rezo de alivio. Espíritu divino se aprende a 30, no es talento de Disciplina. Sombra convierte Peste devoradora en hechizo base y Forma de las Sombras abarata sus hechizos a la mitad y sube un 100% su daño crítico. Unirse a vampírica sana pasivamente al grupo.",
+      "text_en": "Discipline keeps Heal as its efficient single-target heal and gains Penance, which heals or damages, plus Divine Aegis. Meditation keeps 50% of Spirit regeneration while casting, and Fear Ward becomes available to all Priests. Binding Heal is trained at 25; Holy adds Holy Binding, which heals you for 50% of each Flash Heal on another, and Prayer of Mending. Divine Spirit is trained at 30 instead of being a Discipline talent. Shadow makes Devouring Plague baseline and Shadowform halves Shadow spell costs and raises their critical damage by 100%. Vampiric Embrace adds passive group healing.",
       "tags": [
         "PRIEST"
       ],
@@ -218,19 +218,19 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-19"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-19"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -251,7 +251,7 @@
           "date": "2026-10-30"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:rotation",
@@ -260,11 +260,11 @@
         "class:priest:shadow:overview"
       ],
       "source_hashes": [
-        "section:24c425cd620eb7eef6e8079c365fafb2a3de3da7",
-        "section:3c0635772a056c230f6dcacc031cce9a2a9c358d",
+        "section:12f1d4b2d710ab429d930e72077312cacfaa3b0d",
+        "section:1340e34ee9a914444d478c9e6820bd6a4514ff2a",
         "section:4ab4297076a4f7283a7bdb26ce52fbd58242c7fe",
         "section:55d75d07623298cf581bcbac94c37554b9c0a87d",
-        "section:759472e8fd55ac080c37e5b56ed7c71dcaa75e8a",
+        "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc",
         "section:a7374298402b26c70c0ce660ddcf1c09fd199803",
         "section:b61a87e320d0d9897da8a231c446f75b878cce59",
         "section:eb2b60a09f803201595f965fa7043833082763e9"
@@ -368,13 +368,13 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Leveling Viability for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Viability for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -395,7 +395,7 @@
           "date": "2026-11-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
@@ -404,8 +404,8 @@
       "source_hashes": [
         "section:271b8ebab7ef6dd1b579aa69fc6b3e87ab9681a8",
         "section:6bba6c54196b6b99aa39f72329c5e7185c185e0c",
+        "section:74e251e9c5ee55a2ad64f2ef7aec5f076658d7c9",
         "section:9c4f8a9f677581b514a13e7ed5614bdaa6d16c20",
-        "section:a8dd7c09bc2e94038de4410ae559595a1b8bbf7e",
         "section:e03e7d2d0c3f83e40d017c7743eebeca568571a4"
       ]
     },
@@ -488,8 +488,8 @@
         "penance level",
         "shadowform level"
       ],
-      "text_es": "Palabra de poder: escudo se aprende a 6; Renovar y Desvanecer, a 8; la primera facultad racial, a 10; Fuego interno, a 12; Curar enfermedad y Alarido psíquico, a 14; Curar, a 16; Disipar magia, a 18. A 20 llegan la segunda racial, Custodia de miedo y Fuego Sagrado; Sombra aprende Peste devoradora y puede desbloquear Despelleje mental. Unirse a vampírica llega a 25. Penitencia, Espíritu divino y Rezo de curación llegan a 30; Suprimir enfermedad y Palabra de las Sombras: muerte, a 32; Curación superior y Forma de las Sombras, a 40.",
-      "text_en": "Power Word: Shield is learned at 6; Renew and Fade at 8; the first racial ability at 10; Inner Fire at 12; Cure Disease and Psychic Scream at 14; Heal at 16; Dispel Magic at 18. At 20 come the second racial, Fear Ward, and Holy Fire; Shadow learns Devouring Plague and can unlock Mind Flay. Vampiric Embrace arrives at 25. Penance, Divine Spirit, and Prayer of Healing arrive at 30; Abolish Disease and Shadow Word: Death at 32; Greater Heal and Shadowform at 40.",
+      "text_es": "Palabra de poder: escudo se aprende a 6; Renovar y Desvanecer, a 8; la primera facultad racial, a 10; Fuego interno, a 12; Curar enfermedad y Alarido psíquico, a 14; Curar, a 16; Disipar magia, a 18. A 20 llegan la segunda racial, Custodia de miedo y Fuego Sagrado; Sombra aprende Peste devoradora y puede desbloquear Despelleje mental. Sanación conjunta y Unirse a vampírica llegan a 25. Penitencia, Espíritu divino y Rezo de curación llegan a 30; Suprimir enfermedad y Palabra de las Sombras: muerte, a 32; Curación superior y Forma de las Sombras, a 40.",
+      "text_en": "Power Word: Shield is learned at 6; Renew and Fade at 8; the first racial ability at 10; Inner Fire at 12; Cure Disease and Psychic Scream at 14; Heal at 16; Dispel Magic at 18. At 20 come the second racial, Fear Ward, and Holy Fire; Shadow learns Devouring Plague and can unlock Mind Flay. Binding Heal and Vampiric Embrace arrive at 25. Penance, Divine Spirit, and Prayer of Healing arrive at 30; Abolish Disease and Shadow Word: Death at 32; Greater Heal and Shadowform at 40.",
       "tags": [
         "PRIEST"
       ],
@@ -498,13 +498,13 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Holy Priest",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Optional Abilities to Train for Holy Priest",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -531,18 +531,18 @@
           "date": "2026-11-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
+        "section:1bb2a1744614907192f454f37cdbde70d60298ec",
         "section:756f100c3998dcfa1b6a3932ca8c339569f82a1f",
         "section:7707b4f79b4f590b0e2707fd103b338e54617a51",
-        "section:932c689078bc4fe0efab3c0ea70106289f620257",
+        "section:b94cf4180aaf067f16ea95821d7eb86049c87562",
         "section:c6ae0efa7408c1fac57754c03bc8c366b4ba0b11",
-        "section:d5d9988af0e4b7813a6d87469ae8384b0625a0ff",
         "section:e8df9b820616dab46a4506311a5840529db6ffed"
       ]
     },
@@ -578,13 +578,13 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Leveling Tips for Discipline Priest DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Dungeon Rotation",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
@@ -602,19 +602,19 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Priest in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
-        "section:16aca76c84c4b1f806e2e78c33fab4f585da12eb",
         "section:5940d4eaaa3b0a4181733d44fed5e3cc42dbfe59",
         "section:6bba6c54196b6b99aa39f72329c5e7185c185e0c",
+        "section:b7b5a7411dd6d2881e94924a2d366a8e3a148592",
         "section:be5149747f6cb6dbbf5e2ec48609adf8963454c5",
         "section:eec8bafa26de119ae4d9bdd21966124bd735cb4e"
       ]
@@ -641,8 +641,8 @@
         "spell pushback protection",
         "priest bubble"
       ],
-      "text_es": "Palabra de poder: escudo absorbe daño y evita el retroceso de tus hechizos mientras está activo; también impide que los golpes consuman acumulaciones de Fuego interno. Deja Alma debilitada, que bloquea otro escudo sobre el mismo objetivo hasta que desaparece. Dura hasta 30 segundos: úsalo antes del combate para proteger a quien recibirá golpes o para poder terminar una cura.",
-      "text_en": "Power Word: Shield absorbs damage and prevents spell pushback while active; it also stops hits from consuming Inner Fire stacks. It applies Weakened Soul, which blocks another shield on the same target until it fades. It lasts up to 30 seconds: cast it before combat to protect someone who will take hits or to complete your cast.",
+      "text_es": "Palabra de poder: escudo absorbe daño y evita el retroceso de tus hechizos mientras está activo; también impide que los golpes consuman acumulaciones de Fuego interno. Deja Alma debilitada, que bloquea otro escudo sobre el mismo objetivo hasta que desaparece. Dura 30 segundos: úsalo antes del combate para proteger a quien recibirá golpes o para poder terminar una cura.",
+      "text_en": "Power Word: Shield absorbs damage and prevents spell pushback while active; it also stops hits from consuming Inner Fire stacks. It applies Weakened Soul, which blocks another shield on the same target until it fades. It lasts 30 seconds: cast it before combat to protect someone who will take hits or to complete your cast.",
       "tags": [
         "PRIEST"
       ],
@@ -651,7 +651,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Tips for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -666,14 +666,14 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
         "section:60b6481c4b3d06dd385e8139caf43825e87b4aca",
-        "section:7d3c08bf4c44983c9f09a0449075cec5737dc4a0",
+        "section:83bb77194af93affa1af7f8a0fcbe7ec2f207a20",
         "section:dd571119e41238fd97b25c2fcd7090fedfdcc5ed"
       ]
     },
@@ -865,8 +865,8 @@
         "prayer of healing",
         "prayer of mending"
       ],
-      "text_es": "En mazmorras, Disciplina: escuda al tanque antes del combate, mantén Renovar y usa Penitencia 1/1 o Curar; reserva Destello curativo para peligro inmediato y bebe entre combates. Sagrado: mantén Renovar y usa Curar, acelerado por Furia divina 5/5; reserva Destello curativo para emergencias. Sanación conjunta, del talento Vinculación sagrada, cura a ti y al tanque si ambos están heridos. Usa Rezo de curación si la mayoría del grupo está bajo; Rezo de alivio rebota entre aliados. Curación superior es una cura grande y lenta disponible a 40.",
-      "text_en": "In dungeons, Discipline: shield the tank before combat, keep Renew up and use Penance 1/1 or Heal; save Flash Heal for immediate danger and drink between fights. Holy: keep Renew up and use Heal, sped up by Divine Fury 5/5; save Flash Heal for emergencies. Binding Heal, from the Holy Binding talent, heals you and the tank when both are hurt. Use Prayer of Healing if most of the group is low; Prayer of Mending bounces between allies. Greater Heal is a big, slow heal available at 40.",
+      "text_es": "En mazmorras, Disciplina: escuda al tanque antes del combate, mantén Renovar y usa Penitencia 1/1 o Curar; reserva Destello curativo para peligro inmediato y bebe entre combates. Sagrado: mantén Renovar y usa Curar, acelerado por Furia divina 5/5; reserva Destello curativo para emergencias. Sanación conjunta cura a ti y al tanque si ambos están heridos; Vinculación sagrada hace que Destello curativo sobre el tanque también te cure. Usa Rezo de curación si la mayoría del grupo está bajo; Rezo de alivio rebota entre aliados. Curación superior es una cura grande y lenta disponible a 40.",
+      "text_en": "In dungeons, Discipline: shield the tank before combat, keep Renew up and use Penance 1/1 or Heal; save Flash Heal for immediate danger and drink between fights. Holy: keep Renew up and use Heal, sped up by Divine Fury 5/5; save Flash Heal for emergencies. Binding Heal heals you and the tank when both are hurt; Holy Binding makes Flash Heal on the tank heal you too. Use Prayer of Healing if most of the group is low; Prayer of Mending bounces between allies. Greater Heal is a big, slow heal available at 40.",
       "tags": [
         "PRIEST"
       ],
@@ -875,35 +875,35 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Dungeon Rotation",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Discipline Priest in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Priest in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
-        "section:00ee99ee77ac0b309d4dc67c1fe2d57abbb22c3f",
-        "section:16aca76c84c4b1f806e2e78c33fab4f585da12eb",
+        "section:59d010edf4b0f8900ab0322076bd8f3ffc30b6ad",
+        "section:b7b5a7411dd6d2881e94924a2d366a8e3a148592",
         "section:e71c2b2ef5a8d20d39903a97cb3e1b8d19f289ab",
         "section:eec8bafa26de119ae4d9bdd21966124bd735cb4e"
       ]
@@ -964,7 +964,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -973,16 +973,16 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
-        "section:00ee99ee77ac0b309d4dc67c1fe2d57abbb22c3f",
         "section:1fa43c25236b272520b5e2e6099e56288af85bd9",
         "section:200c080989530ac5abe34dd72096dc223b80e93f",
         "section:3968bf55418d8c303b469cfc4429e847caf4aee4",
+        "section:59d010edf4b0f8900ab0322076bd8f3ffc30b6ad",
         "section:7c944cfab1b348e87f69c4d0d5c69a25d6a85646",
         "section:a7ab49caa92a5166df20b1e1f5d28eda16373444"
       ]
@@ -1084,19 +1084,19 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Leveling Tips for Discipline Priest DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Leveling Consumables for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Tips for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -1117,7 +1117,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
@@ -1126,10 +1126,10 @@
       "source_hashes": [
         "section:351fb239ae2e54544fded848e9df439ede5812b8",
         "section:6e0cc1d8193ee90f5362ddca78e311a807cb609c",
-        "section:7d3c08bf4c44983c9f09a0449075cec5737dc4a0",
+        "section:83bb77194af93affa1af7f8a0fcbe7ec2f207a20",
         "section:b0b6c75f4eebebafee9d0fd52e2d192dad0a7be4",
-        "section:b94f5c3dd7227a413bc41b95204780037e012e4b",
-        "section:be5149747f6cb6dbbf5e2ec48609adf8963454c5"
+        "section:be5149747f6cb6dbbf5e2ec48609adf8963454c5",
+        "section:c7f49e7ce7132771f3a2b02b40a3c135e117c11f"
       ]
     },
     {
@@ -1170,7 +1170,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -1188,10 +1188,10 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best Holy Priest Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:rotation",
@@ -1199,11 +1199,11 @@
         "class:priest:shadow:rotation"
       ],
       "source_hashes": [
-        "section:172ecffc65bca32e7ba55402e80c0d09b9243431",
         "section:1ddd6f44d686c7563d5a6aaa7750175b3feeb7d3",
-        "section:24c425cd620eb7eef6e8079c365fafb2a3de3da7",
         "section:736b430ab05b03d69b44f392e5ebe3a3649358ee",
-        "section:92c8f8685f78a11564eb33397f4aee69cb9db258"
+        "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc",
+        "section:92c8f8685f78a11564eb33397f4aee69cb9db258",
+        "section:de2724e03fe5ece615a64124d3a0613b747cfb9a"
       ]
     },
     {
@@ -1285,8 +1285,8 @@
         "prayer of healing",
         "binding heal"
       ],
-      "text_es": "Renovar mantiene curación gradual en el tanque y Curar es la cura eficiente; Destello curativo sirve de emergencia y Curación superior para daño fuerte. Rezo de curación atiende al grupo cuando varios están heridos; Rezo de alivio rebota, y Sanación conjunta cura al Sacerdote y a un aliado. Letanía de la Luz devuelve maná al alternar curas. Sagrado es accesible para quien empieza y ofrece curación flexible, pero sufre ante daño físico, poca movilidad y alto gasto de maná.",
-      "text_en": "Renew maintains gradual healing on the tank and Heal is the efficient spell; Flash Heal is for emergencies and Greater Heal for heavy damage. Prayer of Healing covers the group when several allies are injured; Prayer of Mending bounces, and Binding Heal restores the Priest and an ally. Litany of Light refunds mana when alternating heals. Holy is approachable for new players and offers flexible healing, but is vulnerable to physical damage, has little mobility, and uses a lot of mana.",
+      "text_es": "Renovar mantiene curación gradual en el tanque; Curar o un rango bajo de Curación superior es la cura eficiente, y Destello curativo, para emergencias. Rezo de curación atiende al grupo cuando varios están heridos; Rezo de alivio rebota, y Sanación conjunta, aprendida a nivel 25, cura al Sacerdote y al aliado. Vinculación sagrada cura al lanzador un 50 % de cada Destello curativo sin amenaza. Al alternar curas, Letanía de la Luz devuelve un 20 % del coste base de maná. Sagrado es accesible al empezar y ofrece curación flexible, pero sufre ante daño físico, poca movilidad y alto gasto de maná.",
+      "text_en": "Renew maintains gradual healing on the tank; Heal or a lower rank of Greater Heal is the efficient heal, and Flash Heal is for emergencies. Prayer of Healing covers the group when several allies are injured; Prayer of Mending bounces, and Binding Heal, learned at level 25, restores the Priest and an ally. Holy Binding heals the caster for 50% of every Flash Heal with no threat. Litany of Light returns 20% of a heal's base mana cost when alternating heals. Holy is approachable and offers flexible healing, but is vulnerable to physical damage, has little mobility, and uses a lot of mana.",
       "tags": [
         "PRIEST"
       ],
@@ -1295,37 +1295,37 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Holy Priest for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:overview",
         "class:priest:holy:rotation"
       ],
       "source_hashes": [
-        "section:24c425cd620eb7eef6e8079c365fafb2a3de3da7",
-        "section:3c0635772a056c230f6dcacc031cce9a2a9c358d",
-        "section:5e2a24f575de2ad01bd08b4bcd074a1e0d6baa1c",
-        "section:dafebaeca9dcb9d3537a430c8073f4d667090174"
+        "section:1340e34ee9a914444d478c9e6820bd6a4514ff2a",
+        "section:79fd003732af928e028fc461242441b598c46f0b",
+        "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc",
+        "section:9479693f547dc953aa556ec30908419d88141d6f"
       ]
     },
     {
@@ -1460,8 +1460,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Sagrado a nivel 60",
       "title_en": "Holy Level-60 Stats",
-      "summary_es": "Sanación y maná encabezan el orden; Golpe con hechizos no mejora las curas.",
-      "summary_en": "Healing and mana lead the order; Spell Hit does not improve heals.",
+      "summary_es": "Prioridad provisional: sanación, intelecto y maná; el intelecto aporta maná y crítico.",
+      "summary_en": "Provisional priority: healing, Intellect, and mana; Intellect provides mana and spell crit.",
       "keywords_es": [
         "prioridad estadísticas sagrado sacerdote",
         "sanación con hechizos sagrado",
@@ -1474,53 +1474,47 @@
         "holy priest mana regeneration",
         "holy priest level 60 stats"
       ],
-      "text_es": "Prioridad: Sanación con hechizos > Intelecto > Regeneración de maná cada 5 s > Espíritu > Golpe crítico (Crítico con hechizos) > Aguante. Intelecto da 15 de maná por punto y unos 59,2 puntos, 1% de crítico; 1 Aguante da 10 de salud. La regeneración cada 5 s sigue al lanzar y Golpe con hechizos no aumenta las curas. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Priority: Healing Power > Intellect > Mana per 5 seconds > Spirit > Spell Critical Strike > Stamina. Intellect gives 15 Mana per point and about 59.2 points give 1% spell crit; 1 Stamina gives 10 health. MP5 continues while casting, and Spell Hit does not improve heals. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Sanación con hechizos > Intelecto > Regeneración de maná cada 5 s > Espíritu > Golpe crítico (Crítico con hechizos) > Aguante. Intelecto da 15 de maná por punto y unos 59,2 puntos, 1% de crítico; 1 Aguante da 10 de salud. La regeneración cada 5 s sigue al lanzar. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Priority: Healing Power > Intellect > Mana per 5 seconds > Spirit > Spell Critical Strike > Stamina. Intellect gives 15 Mana per point and about 59.2 points give 1% spell crit; 1 Stamina gives 10 health. MP5 continues while casting. Provisional recommendation until tested at level 60.",
       "tags": [
         "PRIEST"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Holy Priest Stat Priority in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Holy Priest Stat Priority",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Intellect",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Intellect",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Stamina",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › MP5",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Mana per 5 seconds",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spell Hit",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
-          "date": "2026-10-31"
+          "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Stamina",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
+          "date": "2026-10-30"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
+        "class:priest:discipline:stats",
         "class:priest:holy:stats"
       ],
       "source_hashes": [
-        "section:08d427a4a2ec69fc1d4054866cc19a436eac86a3",
-        "section:9510f22c8c31311370b28b66b236b9b6c5c30331",
-        "section:bb760c46522bd425d9832920c964eb0ce25ca4ba",
-        "section:e0a1937013b1b26e8fe9841f2021017c218ab80e",
-        "section:f4e72ab3c8770f71e1458dca48fe3d0b0e7725b0"
+        "section:037cff57fcc22737ce3cbf394802d80dc6bb4359",
+        "section:652ace2761076b94097c19d5dbbfd694f33e3860",
+        "section:8dfd48b1bd2c687924cff13f1adcea02c9a290ce",
+        "section:ce77a0abb7e9ab59316d1eecb644bc95f0367fa8"
       ]
     },
     {
@@ -1673,8 +1667,8 @@
       "status": "editorial",
       "title_es": "Rotación de Sagrado: objetivo único",
       "title_en": "Holy Single-Target Rotation",
-      "summary_es": "Renovar y Curar sostienen al tanque; Destello curativo y Curación superior responden a urgencias.",
-      "summary_en": "Renew and Heal sustain the tank; Flash Heal and Greater Heal answer emergencies.",
+      "summary_es": "Renovar y Curación superior sostienen al tanque; Destello curativo responde a urgencias.",
+      "summary_en": "Renew and Greater Heal sustain the tank; Flash Heal answers emergencies.",
       "keywords_es": [
         "rotación Sagrado objetivo único",
         "Curar Sacerdote Sagrado nivel 60",
@@ -1687,8 +1681,8 @@
         "flash heal tank emergency",
         "holy renew rotation"
       ],
-      "text_es": "Mantén Renovar en el tanque y usa Curar como cura eficiente; reduce el rango ante daño previsible. Lanza Destello curativo si el tanque está en peligro inmediato: es rápido, pero caro. Usa Sanación conjunta cuando tú y el tanque estéis heridos, y Rezo de alivio para que rebote. Curación superior cubre una gran pérdida de salud, pero cuesta mucho maná; alterna curas con Letanía de la Luz para recuperar parte del coste.",
-      "text_en": "Keep Renew on the tank and use Heal as the efficient spell; downrank for predictable damage. Cast Flash Heal if the tank is in immediate danger: it is fast but expensive. Use Binding Heal when both you and the tank are injured, and Prayer of Mending to let it bounce. Greater Heal covers a large health loss but costs substantial Mana; alternate heals with Litany of Light to refund part of the cost.",
+      "text_es": "Furia divina acorta el lanzamiento de Curar y Curación superior. Mantén Renovar en el tanque; a 60 usa Curación superior como cura principal (antes, Curar) y reduce el rango ante daño previsible. Lanza Destello curativo si el tanque va a morir: es rápido pero caro, y con Vinculación sagrada también te cura a ti. Usa Sanación conjunta si ambos estáis heridos y pon Rezo de alivio en cuanto esté disponible para que rebote. Con maná de sobra, Palabra de poder: escudo no frena la ira del tanque. Alterna curas para aprovechar Letanía de la Luz.",
+      "text_en": "Divine Fury shortens how long Heal and Greater Heal take to cast. Keep Renew on the tank; at 60 use Greater Heal as your main heal (Heal before that) and downrank for predictable damage. Cast Flash Heal if the tank is about to die: it is fast but costly, and with Holy Binding it also heals you. Use Binding Heal when you both are hurt, and put Prayer of Mending out whenever it is off cooldown so it can bounce. With spare Mana, Power Word: Shield does not stop the tank's rage. Alternate heals to make the most of Litany of Light.",
       "tags": [
         "PRIEST"
       ],
@@ -1697,22 +1691,22 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Single Target Healing for Holy Priests in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:rotation"
       ],
       "source_hashes": [
-        "section:1c568a38c2d43fcb8b258948ba4b89c32034e4ef",
-        "section:24c425cd620eb7eef6e8079c365fafb2a3de3da7"
+        "section:32f1eea0936514c8b8ed4ab1f22d6764a0935d61",
+        "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc"
       ]
     },
     {
@@ -1735,8 +1729,8 @@
         "prayer of mending priest",
         "holy nova group heal"
       ],
-      "text_es": "Mantén Renovar en el tanque y lanza Rezo de alivio sobre un aliado herido para que rebote. Usa Rezo de curación cuando la mayoría del grupo esté baja: tarda 3 s, consume mucho maná y sana al grupo del objetivo en un radio de 40 m desde él. Si el grupo está junto, Nova Sagrada cura a todos en 10 m sin generar amenaza. Cuando cese el daño de grupo, vuelve a las curas individuales.",
-      "text_en": "Keep Renew on the tank and cast Prayer of Mending on an injured ally so it can bounce. Use Prayer of Healing when most of the group is low: it has a 3-second cast, costs a lot of Mana, and heals the target’s party within 40 yards of that target. If the group is stacked, Holy Nova heals everyone within 10 yards without threat. Return to single-target heals when group damage ends.",
+      "text_es": "Mantén Renovar en el tanque y lanza Rezo de alivio sobre un objetivo dañado para que rebote. Usa Rezo de curación cuando la mayoría del grupo esté baja: tarda 3 s, cuesta mucho maná y sana al grupo del objetivo en un radio de 40 m desde él. Si el grupo está agrupado sobre ti, Nova Sagrada cura en 10 m y también daña a los enemigos cercanos, sin generar amenaza con ninguno de los dos efectos. Cuando cese el daño de grupo, vuelve a las curas individuales.",
+      "text_en": "Keep Renew on the tank and cast Prayer of Mending on a damaged target so it bounces. Use Prayer of Healing when most of the group is low: it has a 3-second cast, costs a lot of Mana, and heals the target's party within 40 yards of that target. If the group is stacked on you, Holy Nova heals within 10 yards, hits nearby enemies too, and neither effect generates threat. Return to single-target heals when group damage ends.",
       "tags": [
         "PRIEST"
       ],
@@ -1745,15 +1739,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Group Healing for Holy Priests in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-10-31"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:rotation"
       ],
       "source_hashes": [
-        "section:8bf3ec20272d54aa9e5de94025c20839e6275495"
+        "section:16ee96555beacb6945237c7dd96e7eb535752a31"
       ]
     },
     {
@@ -1997,8 +1991,8 @@
         "prayer of mending holy build",
         "holy raid healer"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redencción 1/1, Guía espiritual 5/5 y Curación espiritual 3/3; por último Rezo de alivio 1/1. Enfoque interno conserva Espíritu mientras lanzas e Inspiración aporta armadura con las curas críticas.",
-      "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Meditation 3/3. Holy: Twilight Focus 2/3, then Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3; Improved Healing 3/3 plus Holy Binding 1/1 and Litany of Light 2/2, then Spirit of Redemption 1/1, Spiritual Guidance 5/5 and Spiritual Healing 3/3; finally Prayer of Mending 1/1. Inner Focus preserves Spirit while casting, and Inspiration adds armor on critical heals.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redencción 1/1, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1. Meditación mantiene la regeneración de maná al lanzar, Enfoque interno hace gratis el siguiente hechizo y le da crítico extra, e Inspiración da armadura con las curas críticas.",
+      "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Meditation 3/3. Holy: Twilight Focus 2/3, then Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3; Improved Healing 3/3 plus Holy Binding 1/1 and Litany of Light 2/2, then Spirit of Redemption 1/1, Spiritual Guidance 5/5 and Spiritual Healing 3/3; finally Prayer of Mending 1/1. Meditation keeps Mana regeneration while casting, Inner Focus makes the next spell free with extra crit, and Inspiration adds armor on critical heals.",
       "tags": [
         "PRIEST"
       ],
@@ -2007,15 +2001,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Holy Priest Talent Tree Builds - WoW: Forever › Best Holy Priest PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer",
-          "date": "2026-11-28"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:talents"
       ],
       "source_hashes": [
-        "section:001856a249caea19d35b7211f058094fe7c60cc3"
+        "section:73545cf5b5a9d3470cf3e114ea23dcdb2da94974"
       ]
     },
     {
@@ -2048,15 +2042,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Holy Priest Talent Tree Builds - WoW: Forever › Best Holy Priest PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer",
-          "date": "2026-11-28"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:talents"
       ],
       "source_hashes": [
-        "section:f8e31959b6b5851a919dd6170836c24573aac430"
+        "section:6bdff2b4c1259731e5e2a94ca6e6cea24cddbb1e"
       ]
     },
     {
@@ -2079,8 +2073,8 @@
         "discipline penance pvp",
         "priest healer pvp survival"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Fuerza mental 5/5, Martirio 2/2, Enfoque interno 1/1, Poder de la palabra mejorado: escudo 3/3, Meditación 3/3, Fuego interno mejorado 3/3, Amparo de alma 1/1, Penitencia 1/1, Esperanza renovada 3/5, Égida divina 3/3 e Infusión de poder 1/1. Sagrado: Enfoque crepuscular 3/3, Especialización Sagrada 2/5, Furia divina 5/5, Nova Sagrada 1/1, Recuperación bendita 1/3, Inspiración 3/3 y Curación mejorada 2/3. Prima aguante y utilidad sobre sanación máxima.",
-      "text_en": "Discipline: Twin Disciplines 5/5, Silent Resolve 3/3, Mental Strength 5/5, Martyrdom 2/2, Inner Focus 1/1, Improved Power Word: Shield 3/3, Meditation 3/3, Improved Inner Fire 3/3, Soul Warding 1/1, Penance 1/1, Renewed Hope 3/5, Divine Aegis 3/3, and Power Infusion 1/1. Holy: Twilight Focus 3/3, Holy Specialization 2/5, Divine Fury 5/5, Holy Nova 1/1, Blessed Recovery 1/3, Inspiration 3/3, and Improved Healing 2/3. It favors survival and utility over maximum healing throughput.",
+      "text_es": "Disciplina: Fuerza mental 5/5 y Disciplinas gemelas 5/5, más Resolución silenciosa 3/3 y Martirio 2/2. Luego Enfoque interno 1/1 con Poder de la palabra mejorado: escudo 3/3, Meditación 3/3, Fuego interno mejorado 3/3 y Amparo de alma 1/1. Completa con Penitencia 1/1, Esperanza renovada 3/5, Égida divina 3/3 e Infusión de poder 1/1. Sagrado toma Furia divina 5/5, Enfoque crepuscular 3/3, Especialización Sagrada 2/5 y Nova Sagrada 1/1, más Recuperación bendita 1/3, Curación mejorada 2/3 e Inspiración 3/3. Prima la supervivencia y el control sobre la sanación máxima.",
+      "text_en": "Discipline takes Mental Strength 5/5 and Twin Disciplines 5/5, adding Silent Resolve 3/3 and Martyrdom 2/2. Then comes Inner Focus 1/1 with Improved Power Word: Shield 3/3, followed by Meditation 3/3, Improved Inner Fire 3/3 and Soul Warding 1/1. Complete it with Penance 1/1, then Renewed Hope 3/5, Divine Aegis 3/3 and Power Infusion 1/1. Holy takes Divine Fury 5/5, Twilight Focus 3/3, Holy Specialization 2/5 and Holy Nova 1/1, plus Blessed Recovery 1/3, Improved Healing 2/3 and Inspiration 3/3. It trades raw healing for survival and control.",
       "tags": [
         "PRIEST"
       ],
@@ -2089,15 +2083,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Holy Priest Talent Tree Builds - WoW: Forever › Best Holy Priest PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:talents"
       ],
       "source_hashes": [
-        "section:b8fc9cd65c0d31d7b9d24096e16bc3adae38c5c0"
+        "section:e2283332e83fe3a570ae92c921e8be2941d69e27"
       ]
     },
     {
@@ -2268,13 +2262,13 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling as a Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Leveling Viability for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
@@ -2289,7 +2283,7 @@
           "date": "2026-11-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
@@ -2298,8 +2292,8 @@
       "source_hashes": [
         "section:271b8ebab7ef6dd1b579aa69fc6b3e87ab9681a8",
         "section:703e651fcf0881d07e4fa202c924f037bb76638f",
-        "section:e03e7d2d0c3f83e40d017c7743eebeca568571a4",
-        "section:e4e93c108ebf5c1b6d88b7b2fca5e41c1212a9cc"
+        "section:baa605ff06c8288ea9c4292fee4efc4e9a7a844b",
+        "section:e03e7d2d0c3f83e40d017c7743eebeca568571a4"
       ]
     },
     {
@@ -2370,8 +2364,8 @@
         "improved renew",
         "prayer of mending talent"
       ],
-      "text_es": "Si subes en solitario, toma primero Especialización en varitas 2/2; si curas mazmorras casi siempre, puedes omitirla. Sagrado puro: Enfoque crepuscular 1/3, Especialización Sagrada 5/5, Furia divina 5/5, Nova Sagrada 1/1, Inspiración 3/3, Alcance Sagrado 2/2, Curación mejorada 3/3, Letanía de la Luz 2/2, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1, el último del árbol (a comienzos de los cuarenta). En Disciplina: Disciplinas gemelas 5/5, Fuerza mental 5/5, Enfoque interno 1/1, Poder de la palabra mejorado: escudo 3/3 y Meditación 3/3. Llega a 60 sin cambiar talentos.",
-      "text_en": "If you level solo, take Wand Specialization 2/2 first; if you mostly heal dungeons, you can skip it. Pure Holy: Twilight Focus 1/3, Holy Specialization 5/5, Divine Fury 5/5, Holy Nova 1/1, Inspiration 3/3, Holy Reach 2/2, Improved Healing 3/3, Litany of Light 2/2, Spiritual Guidance 5/5, Spiritual Healing 3/3 and Prayer of Mending 1/1, the last in the tree (early forties). In Discipline: Twin Disciplines 5/5, Mental Strength 5/5, Inner Focus 1/1, Improved Power Word: Shield 3/3 and Meditation 3/3. It reaches 60 without respeccing.",
+      "text_es": "Si subes en solitario, empieza con Especialización en varitas 2/2; si curas mazmorras casi siempre, omítela. Sagrado puro toma Enfoque crepuscular 1/3, luego Especialización Sagrada 5/5 y Furia divina 5/5, Nova Sagrada 1/1 e Inspiración 3/3, además de Alcance Sagrado 2/2, Curación mejorada 3/3 y Letanía de la Luz 2/2. Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1 cierran el árbol hacia el nivel 40. En Disciplina añade Disciplinas gemelas 5/5, Fuerza mental 5/5, Enfoque interno 1/1, Poder de la palabra mejorado: escudo 3/3 y Meditación 3/3. Llega a 60 sin cambiar talentos.",
+      "text_en": "Solo leveling starts with Wand Specialization 2/2; if you mostly heal dungeons, skip it. Pure Holy takes Twilight Focus 1/3, then Holy Specialization 5/5 and Divine Fury 5/5, Holy Nova 1/1 and Inspiration 3/3, plus Holy Reach 2/2, Improved Healing 3/3 and Litany of Light 2/2. Spiritual Guidance 5/5, Spiritual Healing 3/3 and Prayer of Mending 1/1 close the tree around level 40. In Discipline, add Twin Disciplines 5/5 and Mental Strength 5/5, then Inner Focus 1/1 with Improved Power Word: Shield 3/3, and Meditation 3/3. The route reaches 60 without a respec.",
       "tags": [
         "PRIEST"
       ],
@@ -2380,15 +2374,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Priest in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-23",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
-        "section:16aca76c84c4b1f806e2e78c33fab4f585da12eb"
+        "section:b7b5a7411dd6d2881e94924a2d366a8e3a148592"
       ]
     },
     {
@@ -2551,15 +2545,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
-        "section:00ee99ee77ac0b309d4dc67c1fe2d57abbb22c3f"
+        "section:59d010edf4b0f8900ab0322076bd8f3ffc30b6ad"
       ]
     },
     {
@@ -2592,19 +2586,19 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best Abilities to Train for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Discipline Priest",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Abilities to Train for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -2613,17 +2607,17 @@
           "date": "2026-11-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
-        "section:628b2e1e68dbaa8e9b35135f3b30906598527a79",
         "section:6a0ae65cee81c24ec47cc141bc290e8a6f8a07ee",
         "section:9e9442a5fbb345fbe5ff6e817a113d7444aaa85c",
-        "section:d05a5ef314c97953d17cd27ca13f6d3643053f55"
+        "section:d05a5ef314c97953d17cd27ca13f6d3643053f55",
+        "section:dd7bf7a3f0b827004e6d7eaac1795d4871b3b45f"
       ]
     },
     {
@@ -2656,13 +2650,13 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best Leveling Professions for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Leveling Professions for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -2671,7 +2665,7 @@
           "date": "2026-11-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
@@ -2680,7 +2674,7 @@
       "source_hashes": [
         "section:3ab8a56f1171836925a70eb6deb08ef30499f061",
         "section:542995445c19a7dd1394b04b666d48aaa4c5ca79",
-        "section:e29968562b631fcb0956f81f0b5906c052936625"
+        "section:8c0efa15e44e4ceb270c1cbc96b525fec1487f0a"
       ]
     },
     {
@@ -2713,23 +2707,23 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best Leveling Consumables for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Leveling Consumables for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
         "section:4126a142676700d6c0ed24a5a9656f569deca0ed",
-        "section:b94f5c3dd7227a413bc41b95204780037e012e4b"
+        "section:c7f49e7ce7132771f3a2b02b40a3c135e117c11f"
       ]
     },
     {
@@ -2762,23 +2756,23 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
-        "section:366fc480e602eb185119f424a2f8d3a4de18478e",
-        "section:c4beb1d72eb3d91765e7b0895e9846e047f8d06d"
+        "section:c4beb1d72eb3d91765e7b0895e9846e047f8d06d",
+        "section:de1fa1908d356b53181de2049eb2fbcc15d08a1e"
       ]
     },
     {
@@ -2801,8 +2795,8 @@
         "thrill of adventure",
         "legacy leveling priest"
       ],
-      "text_es": "El primer punto de Legado llega a 25. Para acelerar el leveo, prioriza Bien descansado y Talentoso en la rama Aventura: la experiencia descansada y los puntos de talento adicionales ayudan a avanzar y alcanzar nodos clave antes. Emoción de la aventura también reduce las pausas porque cura y devuelve maná tras cada muerte. Si morir en mazmorras te hace perder tiempo, Este muerto está muy vivo facilita volver; en un reino JcJ, Alerta máxima ayuda contra enemigos en sigilo al aire libre, pero no sirve en campos de batalla.",
-      "text_en": "The first Legacy Point arrives at 25. To speed leveling, prioritize Well Rested and Talented in the Adventure tree: rested experience and extra talent points help you progress and reach key nodes sooner. Thrill of Adventure also reduces downtime by healing and restoring mana after each kill. If dungeon deaths cost time, The Quick and the Dead eases the run back; on a PvP realm, High Alert helps against stealth enemies in the open world but does not work in battlegrounds.",
+      "text_es": "El primer punto de Legado llega a 25. Para acelerar el leveo, prioriza Bien descansado y Talentoso en la rama Aventura: la experiencia descansada y los puntos de talento adicionales ayudan a avanzar y alcanzar nodos clave antes. Emoción de la aventura también reduce las pausas porque cura y devuelve maná tras cada muerte. Si una muerte en mazmorra te obliga a volver desde el cementerio, Este muerto está muy vivo deja tus hechizos sin coste durante 2 minutos tras resucitar. En un reino JcJ, Alerta máxima ayuda contra enemigos en sigilo al aire libre, pero no sirve en campos de batalla.",
+      "text_en": "The first Legacy Point arrives at 25. To speed leveling, prioritize Well Rested and Talented in the Adventure tree: rested experience and extra talent points help you progress and reach key nodes sooner. Thrill of Adventure also reduces downtime by healing and restoring mana after each kill. If a dungeon death sends you back from the graveyard, The Quick and the Dead makes your spells free for 2 minutes after you are resurrected. On a PvP realm, High Alert helps against stealth enemies in the open world but does not work in battlegrounds.",
       "tags": [
         "PRIEST"
       ],
@@ -2811,23 +2805,23 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Leveling Guide - WoW: Forever › Best use of Legacy Points for Discipline Priest DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-11-18"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best use of Legacy Points for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-11-09"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
         "section:213cb4d5d89ec5702a87be3c227e5c5bf144351e",
-        "section:5ae3e95c5648e48c77683cdd3d90446ef7dfceb5"
+        "section:518a7994f9a605e4e04469b7cfd7b3e941091c39"
       ]
     },
     {
@@ -2895,8 +2889,8 @@
         "touch of weakness undead",
         "hex of weakness troll"
       ],
-      "text_es": "Humano: Gracia divina (cura a un aliado con menos del 50 % de salud, no a ti; 10 min) y Rebote (15 s; 3 min). Enano: Castigar (daño sagrado e inmoviliza 2 s a humanoides; 2 min) y Rezo desesperado (10 min). Elfo de la noche: Gracia de Elune (-50 % de golpes recibidos, 15 s; 5 min) y Fragmentos estelares (canalizado 6 s; 30 s). Gnomo: Destello desconcertante (confunde a 5 enemigos 3 s; 2 min) y Plan de contingencia (10 min). Trol: Maleficio de debilidad (2 min) y Guardia de las Sombras (3 cargas). No-muerto: Toque de debilidad y Sacrificio oscuro (vida a maná en 15 s; 10 min).",
-      "text_en": "Human: Divine Grace (heals an ally below 50% Health, not yourself; 10 min) and Feedback (15 s; 3 min). Dwarf: Chastise (Holy damage and a 2-second immobilize on Humanoids; 2 min) and Desperate Prayer (10 min). Night Elf: Elune's Grace (-50% chance to be hit, 15 s; 5 min) and Starshards (6-second channel; 30 s). Gnome: Confounding Flash (confuses 5 enemies for 3 s; 2 min) and Contingency Plan (10 min). Troll: Hex of Weakness (2 min) and Shadowguard (3 charges). Undead: Touch of Weakness and Dark Sacrifice (health to mana over 15 s; 10 min).",
+      "text_es": "Humano: Gracia divina (cura a un aliado con menos del 50 % de salud, no a ti; 10 min) y Rebote (15 s; 3 min). Enano: Castigar (daño sagrado e inmoviliza hasta 2 s a humanoides; 2 min) y Rezo desesperado (10 min). Elfo de la noche: Gracia de Elune (-50 % de golpes recibidos, 15 s; 5 min) y Fragmentos estelares (canalizado 6 s; 30 s). Gnomo: Destello desconcertante (confunde a 5 enemigos 3 s; 2 min) y Plan de contingencia (10 min). Trol: Maleficio de debilidad (2 min) y Guardia de las Sombras (3 cargas). No-muerto: Toque de debilidad y Sacrificio oscuro (vida a maná en 15 s; 10 min).",
+      "text_en": "Human: Divine Grace (heals an ally below 50% Health, not yourself; 10 min) and Feedback (15 s; 3 min). Dwarf: Chastise (Holy damage and an immobilize of up to 2 seconds on Humanoids; 2 min) and Desperate Prayer (10 min). Night Elf: Elune's Grace (-50% chance to be hit, 15 s; 5 min) and Starshards (6-second channel; 30 s). Gnome: Confounding Flash (confuses 5 enemies for 3 s; 2 min) and Contingency Plan (10 min). Troll: Hex of Weakness (2 min) and Shadowguard (3 charges). Undead: Touch of Weakness and Dark Sacrifice (health to mana over 15 s; 10 min).",
       "tags": [
         "PRIEST"
       ],
@@ -2911,17 +2905,17 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Priest Racial Spells for Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:abilities",
         "class:priest:holy:abilities"
       ],
       "source_hashes": [
         "section:249bb217677664c5ae2b493178fd2de1b98770ec",
-        "section:dad67f1383ccb93851d79cf349d2a4a94fa71b22"
+        "section:5b6b9a8814603cb3bbf7f685d5a3bc5267b908ce"
       ]
     },
     {
@@ -2946,8 +2940,8 @@
         "holy fire duration",
         "mind blast cooldown"
       ],
-      "text_es": "Palabra de las Sombras: muerte es nueva en Forever: la entrenan todos los sacerdotes desde el nivel 32, es instantánea (15 s de enfriamiento) y, si el objetivo sobrevive, recibes un retroceso del 10 % de tu salud máxima. Peste devoradora ya no es solo de no-muertos: te cura con el daño que hace (1 min). Explosión mental tarda 1,5 s y se recarga en 8 s. Fuego Sagrado hace daño instantáneo y luego 10 s de daño periódico. Quemar maná drena maná del objetivo y le daña según lo quemado.",
-      "text_en": "Shadow Word: Death is new in Forever: every Priest trains it from level 32, it is instant (15-second cooldown) and, if the target survives, you take backlash equal to 10% of your max health. Devouring Plague is no longer Undead-only: it heals you for the damage dealt (1-minute cooldown). Mind Blast has a 1.5-second cast and an 8-second cooldown. Holy Fire deals instant damage then 10 seconds of damage over time. Mana Burn burns the target's mana and hurts it in proportion to what was burned (Shadow).",
+      "text_es": "Palabra de las Sombras: muerte es nueva en Forever: la entrenan todos los sacerdotes desde el nivel 32, es instantánea (18 s de enfriamiento) y, si el objetivo sobrevive, recibes un retroceso del 30 % de tu salud máxima; no lo recibes si el hechizo falla. Peste devoradora ya no es solo de no-muertos: te cura con el daño que hace durante 24 s y se recarga en 24 s. Explosión mental tarda 1,5 s y se recarga en 8 s. Fuego Sagrado hace daño instantáneo y luego 10 s de daño periódico. Quemar maná consume el maná del objetivo y le inflige daño de Sombras proporcional a lo drenado.",
+      "text_en": "Shadow Word: Death is new in Forever: every Priest trains it from level 32, it is instant (18-second cooldown) and, if the target survives, you take backlash equal to 30% of your max health; you avoid it if the spell misses. Devouring Plague is no longer Undead-only: it heals you for the damage dealt over 24 seconds and has a 24-second cooldown. Mind Blast has a 1.5-second cast and an 8-second cooldown. Holy Fire deals instant damage then 10 seconds of damage over time. Mana Burn consumes the target's mana and inflicts Shadow damage proportional to the amount drained.",
       "tags": [
         "PRIEST"
       ],
@@ -2956,7 +2950,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Damage Spells for Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -2965,14 +2959,14 @@
           "date": "2026-11-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:abilities",
         "class:priest:holy:abilities"
       ],
       "source_hashes": [
         "section:419decbdcc4d300945ee617d4fc4e581edabaeaf",
-        "section:af09198a1ef2f886685c6b456412c9c61d7ca969"
+        "section:b5ebab8472b116ba8dd6691f1988b25c96a1989a"
       ]
     },
     {
@@ -2997,8 +2991,8 @@
         "fade cooldown",
         "power infusion"
       ],
-      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad limpia durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redencción dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
-      "text_en": "Fear Ward is no longer Dwarf-only: every Priest trains it at level 20 (3-minute duration and cooldown; blocks the next Fear). Divine Spirit is trained at level 30 and is no longer a talent; the group versions arrive at level 60 (Spirit) and 56 (Shadow Protection). Rank 2 Dispel Magic removes two effects. Abolish Disease keeps cleansing for 20 s. Fade lowers threat for 10 s (30-second cooldown). Spirit of Redemption lasts 15 s and casts healing for free. Power Infusion gives +20% spell damage and healing for 15 s to another player.",
+      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad quita una enfermedad al instante y luego reintenta cada 5 s durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redencción dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
+      "text_en": "Fear Ward is no longer Dwarf-only: every Priest trains it at level 20 (3-minute duration and cooldown; blocks the next Fear). Divine Spirit is trained at level 30 and is no longer a talent; the group versions arrive at level 60 (Spirit) and 56 (Shadow Protection). Rank 2 Dispel Magic removes two effects. Abolish Disease removes one Disease at once, then retries every 5 s for 20 s. Fade lowers threat for 10 s (30-second cooldown). Spirit of Redemption lasts 15 s and casts healing for free. Power Infusion gives +20% spell damage and healing for 15 s to another player.",
       "tags": [
         "PRIEST"
       ],
@@ -3007,7 +3001,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Utility Abilities for Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -3016,14 +3010,14 @@
           "date": "2026-11-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:priest:discipline:abilities",
         "class:priest:holy:abilities"
       ],
       "source_hashes": [
         "section:988af43449b6925b1792b892aee30b6b7957c598",
-        "section:f65f813698141282638417bacc02687b553ff093"
+        "section:e6da55172b23a810f666587579d67aaddf5e39b5"
       ]
     }
   ]

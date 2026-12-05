@@ -3612,8 +3612,8 @@
         "stamina chest paladin",
         "shield spike paladin"
       ],
-      "text_es": "Encantamientos del Paladín Protección: El arma usa Encantar arma: recuperación (cura el 5% de tu salud al esquivarte o pararte un golpe, con reutilización de 10 s) o revelación. Torso: aguante, de menor (2) a sublime (+10 con Encantamiento 275). Brazales: fuerza, hasta excelente (+9). Collar: poder con hechizos (+6). Botas: velocidad menor. Los Complementos para armadura místicos suben con el nivel (15, 30, 40, 50). Las puntas de escudo de herrería suman daño por bloqueo: hierro 8-12, mitril 16-20 y torio 20-30.",
-      "text_en": "Protection Paladin enchants: Weapon: Enchant Weapon - Recovery (heals 5% of your health when parried or dodged, 10 sec internal cooldown) or Revelation. Chest: Stamina, from Inferior (2) to Major (+10 at Enchanting 275). Bracers: Strength, up to Superior (+9). Neck: Spell Power (+6). Boots: Minor Speed. Mystic Armor Kits scale with level (15, 30, 40, 50). Blacksmithing shield spikes add damage per block: Iron 8-12, Mithril 16-20, Thorium 20-30.",
+      "text_es": "Encantamientos del Paladín Protección: El arma usa Encantar arma: recuperación (cura el 5% de tu salud al esquivarte o pararte un golpe, con reutilización de 10 s) o revelación. Torso: aguante, de menor (2) a sublime (+10 con Encantamiento 275). Brazales: fuerza, hasta excelente (+9). Collar: poder con hechizos (+6). Botas: velocidad menor. Los complementos para armadura místicos suben con el nivel (15, 30, 40, 50). Las puntas de escudo de herrería suman daño por bloqueo: hierro 8-12, mitril 16-20 y torio 20-30. Ninguno es necesario para llegar a 60; gasta según tu presupuesto.",
+      "text_en": "Protection Paladin enchants: Weapon: Enchant Weapon - Recovery (heals 5% of your health when parried or dodged, 10 sec internal cooldown) or Revelation. Chest: Stamina, from Inferior (2) to Major (+10 at Enchanting 275). Bracers: Strength, up to Superior (+9). Neck: Spell Power (+6). Boots: Minor Speed. Armor kits from Mystic Medium to Mystic Rugged scale with level (15, 30, 40, 50). Blacksmithing shield spikes add damage per block: Iron 8-12, Mithril 16-20, Thorium 20-30. None are needed to reach level 60; spend within your budget.",
       "tags": [
         "PALADIN"
       ],
@@ -3622,22 +3622,22 @@
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Best Protection Paladin Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Best Options by Level",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:paladin:protection:enchants"
       ],
       "source_hashes": [
         "section:18ec06055fe1144a354c4cf826aaa4dc5595d8cc",
-        "section:1dbbbfe3079c01e1d444787726c5a213aed6194a"
+        "section:ae390253e093427bc7aebb033955af8cb19c9473"
       ]
     },
     {
@@ -3666,8 +3666,8 @@
         "protection paladin food",
         "wizard oil sharpening stone together"
       ],
-      "text_es": "Consumibles del Paladín Protección: Los elixires se acumulan entre sí; prioriza los de poder con hechizos en mazmorra y añade fuerza o agilidad (Elixir de gigantes, Elixir de entereza superior). El aceite de zahorí y las piedras de afilar no se combinan, y los aceites no valen la pena antes del nivel 20 (usa Piedra de afilar férrea). Todas las pociones comparten reutilización; las piedras de salud tienen la suya. Una sola comida activa, que además da +5% de experiencia: Salmón al horno a nivel 40-60.",
-      "text_en": "Protection Paladin consumables: Elixirs stack with each other; prioritize Spell Power in dungeons and add Strength or Agility (a Strength elixir, Elixir of Greater Fortitude). Wizard oil and sharpening stones cannot be combined, and oils are not worth it before level 20 (use Rough Sharpening Stone). All potions share a cooldown; Healthstones have their own. Only one food buff is active, and it also gives +5% experience: Baked Salmon at levels 40-60.",
+      "text_es": "Consumibles del Paladín Protección: Los elixires se acumulan; en mazmorra prioriza poder con hechizos y añade fuerza o agilidad (Elixir de gigantes) o salud (Elixir de entereza superior). A 40-60, Elixir de poder Sagrado. Aceite zahorí y piedras de afilar no se combinan; los aceites no valen hasta el nivel 20, usa Piedra de afilar basta, y a 40-60, Aceite escarchado o Aceite de las Sombras. Pociones y piedras de salud no comparten reutilización. Una sola comida da +5% de experiencia: Salmón al horno a 40-60 o Serviola moteada antes. No es obligatorio para llegar a 60; gasta según presupuesto.",
+      "text_en": "Protection Paladin consumables: Elixirs stack; in dungeons prioritize Spell Power and add Strength or Agility (a Strength elixir) or Health (Elixir of Greater Fortitude). At 40-60, a Holy Power elixir. Wizard Oil and sharpening stones cannot be combined; oils are not worth it before level 20, use Rough Sharpening Stone, and at 40-60, Frost Oil or Shadow Oil. Potions and Healthstones do not share a cooldown. Only one food buff gives +5% experience: Baked Salmon at 40-60 or Spotted Yellowtail before. It is not needed to reach level 60; spend within your budget.",
       "tags": [
         "PALADIN"
       ],
@@ -3676,22 +3676,43 @@
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Best Protection Paladin Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Elixirs",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
+          "date": "2026-12-04"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Weapon Buffs",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
+          "date": "2026-12-04"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Food",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Paladin Best Enchants & Consumables - WoW: Forever › Best Options by Level",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:paladin:protection:enchants"
       ],
       "source_hashes": [
-        "section:1dbbbfe3079c01e1d444787726c5a213aed6194a",
-        "section:67e6e3013a2a4c9f08cde96997ea4a57b8cb362f"
+        "section:041515e04d4c447b97781e8efcc7937cf5f00037",
+        "section:67e6e3013a2a4c9f08cde96997ea4a57b8cb362f",
+        "section:9db842eeed780421f5b20f2212e5785b1c25f5e4",
+        "section:ae390253e093427bc7aebb033955af8cb19c9473",
+        "section:e6aa4619e3b395ed93a04bf56c4264d5d5bf00e4"
       ]
     },
     {

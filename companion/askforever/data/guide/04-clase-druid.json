@@ -151,25 +151,25 @@
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Guide - WoW: Forever › Changes to Feral Tank Druid in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-tank",
-          "date": "2026-11-26"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
@@ -184,7 +184,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:balance:overview",
         "class:druid:feral:leveling",
@@ -194,7 +194,7 @@
       "source_hashes": [
         "section:1687dd4bcafdb858c7ee9e665295d7d14f62fedc",
         "section:289307bb29bf15bb7789e466cd414923d7c1d370",
-        "section:b6131c2a3754ee321fe0b1f2b7a8f16b7a4f1b65",
+        "section:327c9b37835eaaaa74bdef18095dbb30b543211b",
         "section:bfc46f77fcb1bad803e63fe2312d391bd3c1da32",
         "section:d055c4bfa2306b61548a85f86f73e52cfed6fab7",
         "section:dd92549e3deed4432030445deb4101fe72e37c88",
@@ -807,46 +807,46 @@
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Feral Druid DPS Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Guide - WoW: Forever › Strengths and Weaknesses of Feral Druid DPS in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Rotation and Cooldowns - WoW: Forever › All Feral Druid DPS Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-dps",
-          "date": "2026-11-11"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/overview-pve-tank",
-          "date": "2026-11-14"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › All Feral Druid Tank Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-09"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › Single Target Priority",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-09"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Rotation and Cooldowns - WoW: Forever › AoE Priority",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/rotation-cooldowns-pve-tank",
-          "date": "2026-11-09"
+          "date": "2026-12-02"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:feral:overview",
         "class:druid:feral:rotation"
@@ -858,7 +858,7 @@
         "section:7765d7d5f10fc1e66bf4fee651166b57c4d3c6bf",
         "section:81d41d7268756c9caa01ff3d417c2a77bab8a502",
         "section:86b0aca6fe1b57f09cddd4d2c66ddfe1f574d9ff",
-        "section:9633cbc4a52b40e71aa7069bdc8be5c5d90a33e8",
+        "section:e044ee10b537a72a9a47fe80d8613daec75cd7b6",
         "section:e9f38b89d73a2b29a5f0143dd5e16186ef4d42bf"
       ]
     },
@@ -1725,8 +1725,8 @@
         "feral dodge parry cap",
         "feral weapon dps"
       ],
-      "text_es": "Prioridad especulativa: Golpe crítico 1% > golpe 1% hasta 8% > reducción de esquiva/parada 1% hasta 6.5% > celeridad 1% > DPS del arma > agilidad = fuerza > poder de ataque > intelecto > espíritu > aguante. Asegura que los ataques conecten antes de apilar daño; intelecto, espíritu y aguante aportan recursos o supervivencia. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Speculative priority: Critical Strike 1% > hit 1% to 8% > dodge/parry reduction 1% to 6.5% > haste 1% > weapon DPS > agility = strength > attack power > intellect > spirit > stamina. Make attacks land before stacking damage; intellect, spirit, and stamina mainly add resources or survivability. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Golpe crítico 1% > golpe 1% hasta 8% > reducción de esquiva/parada 1% hasta 6.5% > celeridad 1% > DPS del arma > agilidad = fuerza > poder de ataque > intelecto > espíritu > aguante. Asegura que los ataques conecten antes de apilar daño; intelecto, espíritu y aguante aportan recursos o supervivencia.",
+      "text_en": "Priority: Critical Strike 1% > hit 1% to 8% > dodge/parry reduction 1% to 6.5% > haste 1% > weapon DPS > agility = strength > attack power > intellect > spirit > stamina. Make attacks land before stacking damage; intellect, spirit, and stamina mainly add resources or survivability.",
       "tags": [
         "DRUID"
       ],
@@ -1735,28 +1735,28 @@
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Stat Priority & Attributes - WoW: Forever › Feral Druid Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Stat Priority & Attributes - WoW: Forever › Crit Chance",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid DPS Stat Priority & Attributes - WoW: Forever › Hit Chance",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:feral:stats"
       ],
       "source_hashes": [
         "section:1255ad04a2bb618346edfd8fc591782d69a29780",
-        "section:4f3ca9b46912b902ee2c2376b0eb2f295510ef50",
+        "section:3b640917d8ca780cb74cd30dfe2a3dc89929b855",
         "section:bd7ad975ff797897106a50f86181a6b0a8bfb6be"
       ]
     },
@@ -4908,9 +4908,9 @@
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Feral Tank Druid Abilities Guide - Forever › Defensive and Resource Abilities",
+          "ref": "Wowhead: Feral Tank Druid Abilities Guide - Forever › Bear Form Abilities for Feral Tank Druids in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/tank-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
@@ -4919,13 +4919,13 @@
           "date": "2026-11-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:feral:abilities",
         "class:druid:restoration:abilities"
       ],
       "source_hashes": [
-        "guide:2596ee2bb18d49fd9a45fba2a118b551f5e4f480",
+        "section:188c6e3c6e70c2bf75f3a312b20d7e0323495170",
         "section:b85b1a6770083614760f43794a4956324872ef7b",
         "section:bc8cd426850dcd14e70706250ab9d0e4802b44bc"
       ]
@@ -4996,8 +4996,8 @@
         "balance druid glove enchant",
         "arcanum of focus druid"
       ],
-      "text_es": "Encantamientos de Equilibrio a nivel 60: Arma a dos manos: Encantar arma 2M: explosión de hechizos (+65 poder con hechizos); a una mano, Encantar arma: poder con hechizos (+30). Cabeza y piernas: Arcano de enfoque (+8, con objeto de nivel 60; sale del Tratado sobre Enfoque de Dire Maul). Torso y pies: Complemento basto para armadura místico. Guantes: poder Arcano para banda (Fuego estelar y Fuegolunar dan casi todo el daño) o poder de la Naturaleza si esa escuela supera el 30% del daño. Brazales: poder con hechizos superior (+16).",
-      "text_en": "Balance enchants at level 60: Two-hand weapon: Enchant 2H Weapon - Spellblasting (+65 Spell Power); one-hand, Enchant Weapon - Spell Power (+30). Head and legs: Arcanum of Focus (+8, needs a level 60 item; comes from the Libram of Focus in Dire Maul). Chest and feet: Mystic Rugged Armor Kit. Gloves: Arcane Power for raids (Starfire and Moonfire make most of the damage) or Natural Power if that school passes 30% of your damage. Bracers: Greater Spellpower (+16).",
+      "text_es": "Encantamientos de Equilibrio a 60: Arma a dos manos: Encantar arma 2M: explosión de hechizos (+65), para jefes. A una mano: Encantar arma: revelación es el mejor y, con mano secundaria, la opción para esbirros y áreas porque los tics de Huracán lo activan. Cabeza y piernas: Arcano de enfoque (+8, nivel 60, del Tratado sobre Enfoque de Dire Maul). Torso y pies: Complemento basto para armadura místico. Guantes: poder Arcano para banda (Fuego estelar y Fuegolunar hacen casi todo el daño) o poder de la Naturaleza si esa escuela supera el 30% del daño. Brazales: poder con hechizos superior (+16).",
+      "text_en": "Balance enchants at level 60: Two-hand: Enchant 2H Weapon - Spellblasting (+65), for bosses. One-hand: Enchant Weapon - Revelation is the best main hand and, with an off-hand, the pick for trash and AoE because Hurricane ticks trigger it. Head and legs: Arcanum of Focus (+8, level 60 item, from the Libram of Focus in Dire Maul). Chest and feet: Mystic Rugged Armor Kit. Gloves: Arcane Power for raids (Starfire and Moonfire do most of the damage) or Natural Power if that school passes 30% of the damage. Bracers: Greater Spellpower (+16).",
       "tags": [
         "DRUID"
       ],
@@ -5006,15 +5006,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-03"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:62d687dd854eadbfa9a2e157608232404620dfb7"
+        "section:ff82f5540e1ee7087e7f0a59ca4559f7dc5bf6dc"
       ]
     },
     {
@@ -5052,15 +5052,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-03"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:62d687dd854eadbfa9a2e157608232404620dfb7"
+        "section:ff82f5540e1ee7087e7f0a59ca4559f7dc5bf6dc"
       ]
     },
     {
@@ -5090,8 +5090,8 @@
         "balance druid food",
         "elixir of the owl"
       ],
-      "text_es": "Consumibles de Equilibrio: Poción de explosión de hechizos sublime (+40 poder con hechizos, nivel 55) y Poción de maná sublime como emergencia; Runa oscura o Runa demoníaca, con su propia reutilización. Elixires: Elixir superior arcano (+35), Elixir de poder de la Naturaleza (nivel 55, solo hechizos de Naturaleza), Elixir del búho (+25 intelecto, +2% crítico) y Elixir de sangre de mago superior (+20 maná cada 5 s). Aceite de zahorí luminoso (+36) en el arma y Salmón al horno (+28 poder con hechizos) de comida.",
-      "text_en": "Balance consumables: Major Spellblasting Potion (+40 Spell Power, level 55) and Major Mana Potion for emergencies; Dark or Demonic Rune, on their own cooldown. Elixirs: Greater Arcane Elixir (+35), Elixir of Nature Power (level 55, Nature spells only), Elixir of the Owl (+25 Intellect, +2% crit) and Greater Mageblood Elixir (+20 mana per 5 sec). Brilliant Wizard Oil (+36) on the weapon and Baked Salmon (+28 Spell Power) as food.",
+      "text_es": "Consumibles de Equilibrio: Poción de explosión de hechizos sublime (+40 poder con hechizos, nivel 55) y Poción de maná sublime de emergencia; Runa oscura o Runa demoníaca, con reutilización. Elixires: Elixir superior arcano (+35; Elixir Arcano), Elixir de poder de la Naturaleza (55, solo Naturaleza), Elixir del búho (+25 intelecto, +2% crítico) y Elixir de sangre de mago superior (+20 maná cada 5 s; Poción de sangre de mago). Aceite de zahorí luminoso (+36; Aceite zahorí) y Salmón al horno (+28). Frascos: Frasco de poder supremo (+150) para banda y Frasco de sabiduría destilada (+2000 maná).",
+      "text_en": "Balance consumables: Major Spellblasting Potion (+40 Spell Power, level 55) and Major Mana Potion for emergencies; Dark Rune or Demonic Rune, on their own cooldown. Elixirs: Greater Arcane Elixir (+35; Arcane Elixir), Elixir of Nature Power (55, Nature only), Elixir of the Owl (+25 Intellect, +2% crit) and Greater Mageblood Elixir (+20 mana per 5 sec; Mageblood Elixir). Brilliant Wizard Oil (+36; Wizard Oil) and Baked Salmon (+28). Flasks: Flask of Supreme Power (+150) for raids and Flask of Distilled Wisdom (+2000 mana).",
       "tags": [
         "DRUID"
       ],
@@ -5100,15 +5100,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-03"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:07dbfe898d919c0de4fe2e78464174eddf9f7598"
+        "section:bfef7353879d0e36d93ffeb7a59e2491c9163396"
       ]
     },
     {
@@ -5137,8 +5137,8 @@
         "well fed stacking",
         "balance druid potion cooldown"
       ],
-      "text_es": "Consumibles de Equilibrio: qué se acumula: Casi todos los elixires se acumulan, pero solo cuenta un beneficio de comida. Las pociones comparten reutilización y las runas tienen otra, así que puedes usar una poción y una runa seguidas; ambas runas gastan salud. Elixir del búho es el mejor elixir de crítico para Equilibrio (más Gracia de la naturaleza); Sabios y Ballena cambian intelecto por espíritu. El Druida no tiene mejora de arma propia: usa aceite de zahorí. Sirve cualquier comida con la misma mejora; con comida de intelecto, bebes menos.",
-      "text_en": "Balance consumables: what stacks: Most elixirs stack, but only one food buff counts. Potions share one cooldown and runes have another, so you can use a potion and a rune back to back; both runes cost health. Elixir of the Owl is the best crit elixir for Balance (more Nature's Grace procs); Sages and Whale trade Intellect for Spirit. Druids have no weapon imbue of their own: use wizard oil. Any food with the same buff works; Intellect food means less drinking.",
+      "text_es": "Consumibles de Equilibrio: qué se acumula: Casi todos los elixires se acumulan y encima puedes llevar un frasco; solo cuenta un beneficio de comida. Un frasco dura 2 horas. Las pociones comparten una reutilización y las runas otra, así que puedes encadenar una poción y una runa; ambas runas gastan salud. Elixir del búho es el mejor elixir de crítico para Equilibrio (más Gracia de la naturaleza); Sabios y Ballena cambian intelecto por espíritu. El Druida no tiene mejora de arma propia: usa Aceite zahorí. Sirve cualquier comida con la misma mejora.",
+      "text_en": "Balance consumables: what stacks: Most elixirs stack, and you can also have one flask on top; only one food buff counts. A flask lasts 2 hours. Potions have one shared cooldown; runes use a separate one, so a potion and a rune can follow each other; both runes cost health. Elixir of the Owl is the best crit elixir for Balance (more Nature's Grace procs); Sages and Whale trade Intellect for Spirit. Druids have no weapon imbue of their own: use Wizard Oil. Any food with the same buff works.",
       "tags": [
         "DRUID"
       ],
@@ -5147,15 +5147,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-03"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:07dbfe898d919c0de4fe2e78464174eddf9f7598"
+        "section:bfef7353879d0e36d93ffeb7a59e2491c9163396"
       ]
     },
     {
@@ -5236,8 +5236,8 @@
         "insight weapon enchant",
         "off-hand wisdom"
       ],
-      "text_es": "Encantar arma: perspicacia (una o dos manos) sube de media un 20% el Espíritu total; con unos 250 de Espíritu tras los buffs (Bendición de los Reyes, Espíritu vivo, Inspiración macabra, Champiñón místico) supera al de sanación a dos manos. Cabeza y piernas: Amalgama Arcana inferior. Botas: Encantar botas: velocidad. Pechera: Encantar pechera: estadísticas superiores. Mano izquierda: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico; el de sanación para guantes no está disponible.",
-      "text_en": "For a Restoration Druid, Enchant Weapon - Insight works on one- and two-hand weapons: it averages about 20% more total Spirit and, with around 250 Spirit after buffs (Blessing of Kings, Living Spirit, Dark Inspiration, Mystic Mushroom), beats the two-hand healing enchant. Head and legs: Lesser Arcane Amalgamation. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit; no healing glove enchant is available.",
+      "text_es": "Encantar arma: perspicacia (1 o 2 manos) sube de media un 20% el Espíritu; con unos 250 con buffs (Bendición de los Reyes, Espíritu vivo, Inspiración macabra, Champiñón místico) gana al de sanación a 2 manos. Cabeza y piernas: Amalgama Arcana inferior. Encantar brazal: poder de curación; el inferior ahorra oro. Botas: Encantar botas: velocidad. Torso: Encantar pechera: estadísticas superiores. Mano izq.: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico; no hay uno de sanación.",
+      "text_en": "Restoration Druid: Enchant Weapon - Insight (1- or 2-hand) averages 20% more Spirit; with about 250 buffed Spirit (Blessing of Kings, Living Spirit, Dark Inspiration, Mystic Mushroom) beats the two-hand healing enchant. Head, legs: Lesser Arcane Amalgamation. Bracers: Enchant Bracer - Healing Power; the cheaper Lesser Healing Power saves gold. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit; no healing glove enchant exists.",
       "tags": [
         "DRUID"
       ],
@@ -5246,15 +5246,15 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid - Best Enchants & Consumables › Best Restoration Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "topics": [
         "class:druid:restoration:enchants"
       ],
       "source_hashes": [
-        "section:2b650d4f62ba159b2a5b09c5a2a36ff2e4590c34"
+        "section:3eb0c573842268d71aee11a0eab581605d9efad6"
       ]
     }
   ]

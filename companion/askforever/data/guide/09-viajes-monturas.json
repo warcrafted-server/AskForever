@@ -339,8 +339,8 @@
       "status": "editorial",
       "title_es": "Barcos a Zephras Isle",
       "title_en": "Boats to Zephras Isle",
-      "summary_es": "Dos barcos aéreos enlazan Valanaar con Dalaran y con las cercanías de Cima del Trueno.",
-      "summary_en": "Two skyboats connect Valanaar with Dalaran and the area near Thunder Bluff.",
+      "summary_es": "Dos barcos aéreos enlazan Valanaar con Dalaran y Cima del Trueno; desde Dalaran se llega a Ventormenta.",
+      "summary_en": "Two skyboats connect Valanaar with Dalaran and Thunder Bluff; from Dalaran you can reach Stormwind.",
       "keywords_es": [
         "barco a Zephras Isle",
         "llegar desde Dalaran",
@@ -353,22 +353,22 @@
         "travel from Thunder Bluff",
         "Skyborne skyboat"
       ],
-      "text_es": "Dos barcos aéreos pasan aproximadamente cada 5 minutos entre Valanaar y el exterior: uno va a Dalaran y el otro a un punto al norte de Cima del Trueno. Ambas facciones pueden usar cualquiera de las rutas, aunque suelen estar pensadas para la Alianza y la Horda, respectivamente.",
-      "text_en": "Two skyboats arrive about every 5 minutes between Valanaar and the outside world: one goes to Dalaran and the other to a point north of Thunder Bluff. Both factions can use either route, though they are generally intended for the Alliance and Horde, respectively.",
+      "text_es": "Dos barcos aéreos unen Valanaar, en la isla de Zephras, con el continente: una ruta llega a Dalaran y otra se detiene justo al norte de Cima del Trueno, con salidas cada 5 minutos aproximadamente. Los miembros de cualquier facción pueden usar ambas rutas, aunque la de Dalaran sirve sobre todo a la Alianza y la de Cima del Trueno a la Horda. Los personajes Cielonatos de la Alianza pueden cruzar de Dalaran a Ventormenta mediante un portal, pero no hay forma de volver de Ventormenta a Dalaran, así que fijar la Piedra de hogar en Dalaran antes de cruzar es lo prudente.",
+      "text_en": "Skyboats link Valanaar, on the island of Zephras, with the mainland: one line reaches Dalaran and another stops just north of Thunder Bluff, with departures roughly every 5 minutes. Members of either faction may use both lines, although the Dalaran one mainly serves the Alliance and the Thunder Bluff one the Horde. Alliance Skyborne characters can cross from Dalaran to Stormwind through a portal, but nothing brings them back from Stormwind to Dalaran, so setting your Hearthstone in Dalaran before crossing is the safe choice.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Zephras Isle Zone Overview - Maps, Locations, and Trainers › How to get to and From Zephras Isle",
           "url": "https://www.wowhead.com/forever/guide/zephras-isle-zone-overview",
-          "date": "2026-10-22"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-05",
       "topics": [
         "general:zephras-isle-zone-overview"
       ],
       "source_hashes": [
-        "section:57c9dce99023ca0af358563496bbbfd15a8871a5"
+        "section:3f371dc148631b41554156881bba610d9259ed0c"
       ]
     },
     {

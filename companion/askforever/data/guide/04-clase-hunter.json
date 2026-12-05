@@ -74,8 +74,8 @@
         "survival",
         "which hunter spec"
       ],
-      "text_es": "Dominio de bestias se apoya en la mascota y busca ráfagas con Ira de bestias. Puntería es el arquero solitario: puede renunciar a la mascota con Lobo solitario y castiga con Disparo de francotirador. Supervivencia es melé y combina Golpe de raptor, Mordedura de mangosta, Patada de zancudo y trampas. Las tres hacen daño; Dominio y Puntería atacan a distancia y Supervivencia busca el cuerpo a cuerpo.",
-      "text_en": "Beast Mastery relies on the pet and looks for burst with Bestial Wrath. Marksmanship is the lone archer: it can give up the pet with Lone Wolf and punishes with Sniper Shot. Survival is melee and combines Raptor Strike, Mongoose Bite, Strider Kick, and traps. All three deal damage; Beast Mastery and Marksmanship attack at range, while Survival closes in.",
+      "text_es": "Dominio de bestias se apoya en la mascota y busca ráfagas con Ira de bestias. Puntería es el arquero solitario: puede renunciar a la mascota con Lobo solitario y castiga con Disparo de francotirador, aunque hoy la mascota rinde más. Supervivencia es melé y combina Golpe de raptor, Mordedura de mangosta, Patada de zancudo y trampas. Las tres hacen daño; Dominio y Puntería atacan a distancia y Supervivencia busca el cuerpo a cuerpo.",
+      "text_en": "Beast Mastery relies on the pet and looks for burst with Bestial Wrath. Marksmanship is the lone archer: it can give up the pet with Lone Wolf and punishes with Sniper Shot, although a pet currently performs better. Survival is melee and combines Raptor Strike, Mongoose Bite, Strider Kick, and traps. All three deal damage; Beast Mastery and Marksmanship attack at range, while Survival closes in.",
       "tags": [
         "HUNTER"
       ],
@@ -84,40 +84,40 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Beast Mastery Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Marksmanship Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Changes to Survival Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Best Marksmanship Hunter PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Survival Hunter Talent Tree Builds - WoW: Forever › Best Survival Hunter Melee PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Full Melee Single Target DPS Rotation for Survival Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:overview",
         "class:hunter:marksmanship:overview",
@@ -128,11 +128,11 @@
       ],
       "source_hashes": [
         "section:00971847c50d8e9335ee96fbe03093dcabe24ae7",
-        "section:10791531ddc295c18a4c1577ed91e8b12fb7485d",
         "section:32c04eecda9e0252775bbf8bca6167ff719d4161",
+        "section:4a1ebca25580afd780d1c69e50247ab73c6277f6",
         "section:5494d2ff365d919ead7e233f658064b219ee61f0",
-        "section:cbb1cb3f670b84fb68bb10ea657eeb04fcef8982",
-        "section:e31077950816895f93670f8107ddcf405a1c5946"
+        "section:6f0eb031f96b102175d7d7c8a878e47d4570ebc3",
+        "section:cbb1cb3f670b84fb68bb10ea657eeb04fcef8982"
       ]
     },
     {
@@ -157,8 +157,8 @@
         "pets scale",
         "forever traps"
       ],
-      "text_es": "En Forever, Supervivencia pasa a ser una rama de melé que mezcla ataques y trampas, y Puntería gana Lobo solitario y Disparo de francotirador. Dominio de bestias recibe Invocar halcón y sus mascotas escalan con estadísticas del personaje. Las trampas tienen 30 segundos de reutilización base y Atrapamiento las enraíza; además, cada familia de mascota tiene una habilidad propia. El Tiro automático sigue durante otros lanzamientos. Las trampas se colocan en combate sin Fingir muerte, y Multidisparo comparte reutilización con Tiro de puntería.",
-      "text_en": "In Forever, Survival becomes a melee tree mixing attacks and traps, while Marksmanship gains Lone Wolf and Sniper Shot. Beast Mastery gets Summon Hawk, and its pets scale with the Hunter stats. Traps have a 30-second base cooldown and Entrapment roots targets; every pet family also has a unique ability. Auto Shot continues during other casts. Traps can be placed in combat without Feign Death, and Multi-Shot shares its cooldown with Aimed Shot.",
+      "text_es": "En Forever, Supervivencia pasa a ser una rama de melé que mezcla ataques y trampas, y Puntería gana Lobo solitario y Disparo de francotirador. Hoy la mascota rinde más que Lobo solitario. Dominio de bestias recibe Invocar halcón y sus mascotas escalan con estadísticas del personaje. Las trampas tienen 30 segundos de reutilización base y Atrapamiento las enraíza; además, cada familia de mascota tiene una habilidad propia. El Tiro automático sigue durante otros lanzamientos. Las trampas se colocan en combate sin Fingir muerte, y Multidisparo comparte reutilización con Tiro de puntería.",
+      "text_en": "In Forever, Survival becomes a melee tree mixing attacks and traps, while Marksmanship gains Lone Wolf and Sniper Shot. Right now, though, using a pet performs better than Lone Wolf. Beast Mastery gets Summon Hawk, and its pets scale with the Hunter stats. Traps have a 30-second base cooldown and Entrapment roots targets; every pet family also has a unique ability. Auto Shot continues during other casts. Traps can be placed in combat without Feign Death, and Multi-Shot shares its cooldown with Aimed Shot.",
       "tags": [
         "HUNTER"
       ],
@@ -167,55 +167,55 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Changes to Beast Mastery Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Changes to Marksmanship Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Changes to Survival Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Beast Mastery Hunter Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
@@ -230,7 +230,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:leveling",
         "class:hunter:beast-mastery:overview",
@@ -241,9 +241,9 @@
       "source_hashes": [
         "section:180be50b22ce58200948bacf3dd1bada8f0f5b40",
         "section:4939a183f78b0a1c03d678670f7ee1a6229ad897",
+        "section:5952b507110dfbbf818e9b5b4b6fc6ced2b0a066",
         "section:5ff59e474cbf9510a7b457d68069b166a662901e",
         "section:65ee6c79512d806cee42e5c340f8fa6242350e23",
-        "section:67a3af4f36e5bc1112f7f05b9b315adbf5ed20f8",
         "section:7934f62052a2fcc15ecbd2ebba4cee1f7b65b02d",
         "section:90b7020bc0f765f1573a07a3a40acc9413f95a2a",
         "section:b8006c8b3204db6f7355bb436c0925f319a4ab08",
@@ -275,38 +275,38 @@
         "hunter armor"
       ],
       "text_es": "El Cazador combate con arcos, ballestas y armas de fuego, y sus habilidades dependen del arma equipada. Peletería puede fabricar piezas de equipo útiles para él, así que es una profesión natural mientras sube. Supervivencia usa un arma a dos manos en su variante de weaving para aumentar el daño de Mordedura de mangosta. La armadura no cambia el estilo de la rama: el daño sale de las habilidades y del arma.",
-      "text_en": "Hunter fights with bows, crossbows, and guns, and its abilities depend on the equipped weapon. Leatherworking can craft useful gear for the class, making it a natural profession while leveling. Survival uses a two-handed weapon in its weaving variant to increase Mongoose Bite damage.",
+      "text_en": "Hunter fights with bows, crossbows, and guns, and its abilities depend on the equipped weapon. Leatherworking can craft useful gear for the class, making it a natural profession while leveling. Survival uses a two-handed weapon in its weaving variant to increase Mongoose Bite damage. Armor does not change the tree's style: damage comes from abilities and the weapon.",
       "tags": [
         "HUNTER"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Hunter Leveling Guide:  Specializations, Talent Builds, Professions and More - WoW Forever › Hunter Weapon Skills and Trainers in WoW: Forever",
+          "ref": "Wowhead: Hunter Leveling Guide (1-60) - Best Leveling Talent Builds for WoW Forever › Hunter Weapon Skills and Trainers in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/leveling-guide",
-          "date": "2026-11-12"
+          "date": "2026-11-24"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Survival Hunter Talent Tree Builds - WoW: Forever › Best Survival Hunter Weaving PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
-          "date": "2026-11-07"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Hunter Leveling Guide:  Specializations, Talent Builds, Professions and More - WoW Forever › Best Professions For a Hunter in WoW: Forever",
+          "ref": "Wowhead: Hunter Leveling Guide (1-60) - Best Leveling Talent Builds for WoW Forever › Best Professions For a Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/leveling-guide",
-          "date": "2026-11-12"
+          "date": "2026-11-24"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:general:leveling-guide",
         "class:hunter:survival:talents"
       ],
       "source_hashes": [
         "section:0ef2e774df033a39a56e3cc1137ba58774a6b8d8",
-        "section:1311902a7faabab74cfa2a83d22d8e23f3c0bbaa",
+        "section:120725aa912d0cd7e063522dc46944f2f3602952",
         "section:e84e9c7ab1efb3df69df0047185e8629632bc8cf"
       ]
     },
@@ -959,8 +959,8 @@
         "viper sting",
         "tranquilizing shot"
       ],
-      "text_es": "En grupo, las tres ramas hacen daño; Puntería aporta su aura a toda la banda, pero no mejora el daño cuerpo a cuerpo. En combates con enemigos adicionales, Trampa congelante o Trampa de Escarcha pueden controlarlos; Picadura de víbora drena maná y Disparo tranquilizante elimina enfurecimientos. Dominio de bestias y Puntería atacan a distancia; Supervivencia pelea en melé.",
-      "text_en": "In a group, all three trees deal damage; Marksmanship brings its aura to the whole raid, but does not improve melee damage. In fights with extra enemies, Freezing Trap or Frost Trap can control them; Viper Sting drains mana and Tranquilizing Shot removes enrages. Beast Mastery and Marksmanship attack at range; Survival fights in melee.",
+      "text_es": "En grupo, las tres ramas hacen daño; Puntería aporta su aura a toda la banda, pero no mejora el daño cuerpo a cuerpo. En combates con enemigos adicionales, Trampa congelante o Trampa de Escarcha pueden controlarlos; Picadura de víbora drena maná y Disparo tranquilizante elimina enfurecimientos cuando está disponible. Dominio de bestias y Puntería atacan a distancia; Supervivencia pelea en melé.",
+      "text_en": "In a group, all three trees deal damage; Marksmanship brings its aura to the whole raid, but does not improve melee damage. In fights with extra enemies, Freezing Trap or Frost Trap can control them; Viper Sting drains mana and Tranquilizing Shot removes enrages once available. Beast Mastery and Marksmanship attack at range; Survival fights in melee.",
       "tags": [
         "HUNTER"
       ],
@@ -969,28 +969,28 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Beast Mastery Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Marksmanship Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Survival Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Beast Mastery Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:overview",
         "class:hunter:beast-mastery:rotation",
@@ -1000,8 +1000,8 @@
       "source_hashes": [
         "section:32c04eecda9e0252775bbf8bca6167ff719d4161",
         "section:5494d2ff365d919ead7e233f658064b219ee61f0",
-        "section:624f89870b5b6f37b58a63ee43f60872c6b65834",
-        "section:88560907f787cadc42eb06c965b31b60556e1bbb"
+        "section:88560907f787cadc42eb06c965b31b60556e1bbb",
+        "section:bc6cf0411feff7e7b0f8fc8944755d3b5701d97c"
       ]
     },
     {
@@ -1083,8 +1083,8 @@
         "sniper shot",
         "archer"
       ],
-      "text_es": "Puntería refuerza los disparos propios y el daño de ráfaga; Lobo solitario permite renunciar a la mascota y Disparo de francotirador define su estilo. Es la rama más difícil de jugar de las tres, sobre todo en solitario, y sufre el callejón de 8 yardas. Su Aura de disparo certero llega a toda la banda, pero ya no da poder de ataque cuerpo a cuerpo. Mientras subes necesitas que la mascota tanquee, así que Lobo solitario aún no es una opción. Hace mucho daño, pero aporta poco a la banda, y pasa apuros de maná si no hay una Sentencia de Sabiduría de un Paladín.",
-      "text_en": "Marksmanship boosts your own shots and burst damage; Lone Wolf lets you give up the pet, and Sniper Shot defines its style. It is the hardest of the three to play, especially solo, and suffers the 8-yard dead zone. Trueshot Aura benefits the whole raid, but no longer grants melee attack power. While leveling you still need the pet to tank, so Lone Wolf is not an option yet. It deals serious damage but adds little to a raid, and it runs short of mana when no Paladin Judgement of Wisdom is available.",
+      "text_es": "Puntería refuerza los disparos propios y el daño de ráfaga; Lobo solitario permite renunciar a la mascota, aunque hoy la mascota rinde más, y Disparo de francotirador define su estilo. Es la rama más difícil de jugar de las tres, sobre todo en solitario, y sufre el callejón de 8 yardas. Su Aura de disparo certero llega a toda la banda, pero ya no da poder de ataque cuerpo a cuerpo. Mientras subes necesitas que la mascota tanquee, así que Lobo solitario aún no es una opción. Hace mucho daño, pero aporta poco a la banda, y pasa apuros de maná si no hay una Sentencia de Sabiduría de un Paladín.",
+      "text_en": "Marksmanship boosts your own shots and burst damage; Lone Wolf lets you give up the pet, although a pet currently performs better, and Sniper Shot defines its style. It is the hardest of the three to play, especially solo, and suffers the 8-yard dead zone. Trueshot Aura benefits the whole raid, but no longer grants melee attack power. While leveling you still need the pet to tank, so Lone Wolf is not an option yet. It deals serious damage but adds little to a raid, and it runs short of mana when no Paladin Judgement of Wisdom is available.",
       "tags": [
         "HUNTER"
       ],
@@ -1093,46 +1093,46 @@
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Changes to Marksmanship Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Marksmanship Hunter for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Marksmanship Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Marksmanship Hunter DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/dps-leveling-tips",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Guide - WoW: Forever › Viability of Marksmanship Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:marksmanship:leveling",
         "class:hunter:marksmanship:overview"
@@ -1140,8 +1140,8 @@
       "source_hashes": [
         "section:10586cb975d6a102a6e4a2531f234da868225af7",
         "section:5494d2ff365d919ead7e233f658064b219ee61f0",
+        "section:5952b507110dfbbf818e9b5b4b6fc6ced2b0a066",
         "section:59e51e5c05d0c9f0ed59e27f899c921b659a4716",
-        "section:67a3af4f36e5bc1112f7f05b9b315adbf5ed20f8",
         "section:b407236e766d49fd9c2b411d1c74e166293d4c92",
         "section:bca8e4ca5538984ce94f8a5e4a64cde49395459d",
         "section:d5522ac06733bbf35e8a614677c946d0eef39afa"
@@ -1169,8 +1169,8 @@
         "mongoose bite",
         "strider kick"
       ],
-      "text_es": "Supervivencia es la rama de melé: mezcla Golpe de raptor, Mordedura de mangosta, Patada de zancudo y trampas. Su daño sostenido es alto cuando puede encadenar habilidades, y su variante de weaving alterna disparos (Aguijón de serpiente, Tiro Arcano, Multidisparo) con golpes en melé. Empieza a brillar hacia el nivel 32, depende de talentos y compite por armas con Guerrero y Pícaro. No aporta buffs de grupo; su valor es el daño y el control.",
-      "text_en": "Survival is the melee tree: it mixes Raptor Strike, Mongoose Bite, Strider Kick, and traps. Its sustained damage is high when it can chain abilities, and its weaving variant alternates shots (Serpent Sting, Arcane Shot, Multi-Shot) with melee strikes. It starts to shine around level 32, depends on talents, and competes for weapons with Warrior and Rogue. It gives no group buffs; its value is damage and control.",
+      "text_es": "Supervivencia es la rama de melé: mezcla Golpe de raptor, Mordedura de mangosta, Patada de zancudo y trampas. Su daño sostenido es alto cuando puede encadenar habilidades, y su variante de weaving alterna disparos (Aguijón de serpiente, Tiro Arcano, Multidisparo) con golpes en melé; la variante chill, recomendada para la mayoría, aguanta más a distancia y rinde casi como la máxima. Empieza a brillar hacia el nivel 32, depende de talentos y compite por armas con Guerrero y Pícaro. No aporta buffs de grupo; su valor es el daño y el control.",
+      "text_en": "Survival is the melee tree: it mixes Raptor Strike, Mongoose Bite, Strider Kick, and traps. Its sustained damage is high when it can chain abilities, and its weaving variant alternates shots (Serpent Sting, Arcane Shot, Multi-Shot) with melee strikes; the chill variant, recommended for most, stays at range longer and deals almost as much as max weaving. It starts to shine around level 32, depends on talents, and competes for weapons with Warrior and Rogue. It gives no group buffs; its value is damage and control.",
       "tags": [
         "HUNTER"
       ],
@@ -1179,41 +1179,55 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Changes to Survival Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Survival Hunter for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Guide - WoW: Forever › Strengths and Weaknesses of Survival Hunter in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Leveling as a Survival Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Full Melee Single Target DPS Rotation for Survival Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Chill Weaving Single Target DPS Rotation for Survival Hunter in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › MAX Weaving Single Target DPS Rotation for Survival Hunter in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:survival:leveling",
         "class:hunter:survival:overview",
         "class:hunter:survival:rotation"
       ],
       "source_hashes": [
-        "section:10791531ddc295c18a4c1577ed91e8b12fb7485d",
+        "section:0a8e8baa66d829c24c69f9cf8097325c22f28c24",
+        "section:6bf80e3872834bba60622b5f55b5e6b6a13a2101",
+        "section:6f0eb031f96b102175d7d7c8a878e47d4570ebc3",
         "section:88560907f787cadc42eb06c965b31b60556e1bbb",
         "section:90fefe58e78a03d60fcd5c50b4054918572d8dbc",
         "section:c0d0c99db1c69db7b25c9a659a766a412d4acb8e",
@@ -1388,29 +1402,29 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Beast Mastery Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Beast Mastery Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Rotation and Cooldowns - WoW: Forever › Best Beast Mastery Hunter Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:rotation"
       ],
       "source_hashes": [
+        "section:215b822afe3053f67eb5e3d8fe01e6db18f39889",
         "section:cdfaa7106d66913948c21767e0596be5f48c1bc1",
-        "section:e33613fb4ec1fd1261af9ff5690ca34ce92521bf",
-        "section:f9e3312ad781c53dc4fbdd9ebd9b9b35a9510316"
+        "section:e33613fb4ec1fd1261af9ff5690ca34ce92521bf"
       ]
     },
     {
@@ -1445,35 +1459,35 @@
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Marksmanship Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Marksmanship Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Best Marksmanship Hunter Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Marksmanship Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:marksmanship:rotation"
       ],
       "source_hashes": [
+        "section:1eeb68d35561e70225d5ee8c1113f774e1016c3c",
         "section:3edd5dabc49a6d317dce484d01b79c97ccbf7ea3",
         "section:676d3cba2e3813ab6024208de02ec826069a5242",
-        "section:7b4ed86599cecb01c7ea30e0b10f678a03de9feb",
         "section:7e23bbd3f11c1d9a3ca93aaec22599032ff11afd"
       ]
     },
@@ -1499,8 +1513,8 @@
         "mongoose bite",
         "immolation trap"
       ],
-      "text_es": "En melé completo, mantén Marca del cazador y Golpe de raptor en cola; usa Mordedura de mangosta, Trampa de inmolación, Patada de zancudo e Invocar halcón si lo tienes. Con el beneficio de Patada de zancudo y sin Aguijón de serpiente, sal, lánzalo con Tiro automático y vuelve. En weaving, alterna: a distancia, Aguijón (si falta), Tiro Arcano y Multidisparo; en melé, lo anterior. En área: Multidisparo con 4 objetivos o menos, Trampa explosiva si hay maná y Lluvia completa. Fuego rápido es su único tiempo de reutilización de daño.",
-      "text_en": "In full melee, keep Hunter's Mark up and Raptor Strike queued; use Mongoose Bite, Immolation Trap, Strider Kick, and Summon Hawk if talented. With the Strider Kick buff and no Serpent Sting, step out, cast it with Auto Shot, and return. When weaving, alternate: at range, Serpent Sting (if missing), Arcane Shot, and Multi-Shot; in melee, the abilities above. For area damage: Multi-Shot against 4 or fewer targets, Explosive Trap if mana allows, and a full Volley. Rapid Fire is the spec's only DPS cooldown.",
+      "text_es": "Melé: Marca del cazador y Golpe de raptor en cola; Mordedura de mangosta, Trampa de inmolación, Patada de zancudo e Invocar halcón si lo tienes. Sin Aguijón de serpiente y con Patada de zancudo activa, sal, lánzalo con Tiro automático y vuelve. Weaving suave, recomendado por su daño casi máximo: a distancia, Tiro de puntería, Aguijón de serpiente si falta y Tiro Arcano; en melé, Golpe de raptor, Mordedura, Trampa de inmolación y Cortar alas. El máximo usa Multidisparo. Área: Multidisparo hasta 4 objetivos, Trampa explosiva con maná y Lluvia completa. Fuego rápido es su único cooldown de daño.",
+      "text_en": "Full melee: Hunter's Mark and Raptor Strike queued; Mongoose Bite, Immolation Trap, Strider Kick, and Summon Hawk if talented. Cast Serpent Sting only if missing and Strider Kick is active: step out, cast it with Auto Shot, and return. Chill weaving, recommended for its near-max damage: at range, Aimed Shot, Serpent Sting if missing, and Arcane Shot; in melee, Raptor Strike, Mongoose Bite, Immolation Trap, and Wing Clip. Max weaving uses Multi-Shot. Area: Multi-Shot up to 4 targets, Explosive Trap if mana allows, and a full Volley. Rapid Fire is the only damage cooldown.",
       "tags": [
         "HUNTER"
       ],
@@ -1509,29 +1523,43 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Full Melee Single Target DPS Rotation for Survival Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Chill Weaving Single Target DPS Rotation for Survival Hunter in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › MAX Weaving Single Target DPS Rotation for Survival Hunter in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Survival Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter DPS Rotation and Cooldowns - WoW: Forever › Best Survival Hunter Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
-          "date": "2026-11-17"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:survival:rotation"
       ],
       "source_hashes": [
         "section:099dbbe98c9c184d1506faaf95f53cda69f85ce9",
-        "section:10791531ddc295c18a4c1577ed91e8b12fb7485d",
-        "section:3c8e743df1e83e3e6af83ab081ebd36faab27a85"
+        "section:0a8e8baa66d829c24c69f9cf8097325c22f28c24",
+        "section:3c8e743df1e83e3e6af83ab081ebd36faab27a85",
+        "section:6bf80e3872834bba60622b5f55b5e6b6a13a2101",
+        "section:6f0eb031f96b102175d7d7c8a878e47d4570ebc3"
       ]
     },
     {
@@ -1581,8 +1609,8 @@
       "status": "editorial",
       "title_es": "Build PvE de Puntería (bandas y mazmorras)",
       "title_en": "Marksmanship PvE Build (raids and dungeons)",
-      "summary_es": "Build PvE con Lobo solitario, Eficacia y Disparo de francotirador.",
-      "summary_en": "PvE build with Lone Wolf, Efficiency, and Sniper Shot.",
+      "summary_es": "Build PvE con Eficacia y Disparo de francotirador; Lobo solitario rinde menos que la mascota.",
+      "summary_en": "PvE build with Efficiency and Sniper Shot; Lone Wolf performs worse than a pet.",
       "keywords_es": [
         "build puntería",
         "talentos puntería cazador",
@@ -1595,8 +1623,8 @@
         "marksmanship pve build",
         "hunter lone wolf build"
       ],
-      "text_es": "Dominio de bestias: Aspectos letales 5/5. Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Eficacia 5/5, Afinar la puntería 5/5, Matanza rápida 2/2, Disparo Arcano mejorado 5/5, Lobo solitario 1/1, Aura de disparo certero 1/1, Disparos mortales 5/5, Recuperación rápida 2/2, Aluvión 1/3, Especialización en armas a distancia 5/5 y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 5/5. Lobo solitario permite prescindir de la mascota; Eficacia ayuda a pagar Disparo de francotirador, que consume mucho maná.",
-      "text_en": "Beast Mastery: Deadly Aspects 5/5. Marksmanship: Lethal Attacks 5/5, Improved Stings 3/3, Efficiency 5/5, Careful Aim 5/5, Rapid Killing 2/2, Improved Arcane Shot 5/5, Lone Wolf 1/1, Trueshot Aura 1/1, Mortal Shots 5/5, Rapid Recuperation 2/2, Barrage 1/3, Ranged Weapon Specialization 5/5, and Sniper Shot 1/1. Survival: Improved Tracking 5/5. Lone Wolf lets you forgo a pet; Efficiency helps fund Sniper Shot, which has a high mana cost.",
+      "text_es": "Dominio de bestias: Aspectos letales 5/5 y Fuego enfocado 2/2. Puntería: Ataques letales 5/5 y Picaduras mejoradas 3/3, Eficacia 5/5 y Afinar la puntería 5/5, Matanza rápida 2/2 y Disparo Arcano mejorado 5/5, Aura de disparo certero 1/1 y Disparos mortales 5/5, Recuperación rápida 2/2 y Especialización en armas a distancia 5/5, y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 5/5. Lobo solitario rinde menos que llevar mascota, así que no se usa; Eficacia ayuda a pagar Disparo de francotirador, que consume mucho maná.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Focused Fire 2/2. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3, Efficiency 5/5 and Careful Aim 5/5, Rapid Killing 2/2 and Improved Arcane Shot 5/5, Trueshot Aura 1/1 and Mortal Shots 5/5, Rapid Recuperation 2/2 and Ranged Weapon Specialization 5/5, and Sniper Shot 1/1. Survival: Improved Tracking 5/5. Lone Wolf performs worse than having a pet, so it is not used; Efficiency helps fund Sniper Shot, which has a high mana cost.",
       "tags": [
         "HUNTER"
       ],
@@ -1605,15 +1633,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Best Marksmanship Hunter PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:marksmanship:talents"
       ],
       "source_hashes": [
-        "section:e31077950816895f93670f8107ddcf405a1c5946"
+        "section:4a1ebca25580afd780d1c69e50247ab73c6277f6"
       ]
     },
     {
@@ -2190,35 +2218,35 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Leveling Rotation for Survival Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Leveling as a Survival Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Best Abilities to Train for Survival Hunter DPS in WoW: Forever > Mandatory Abilities to Train for Survival Hunter",
+          "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Survival Hunter",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Survival Hunter DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-11-18"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:survival:leveling"
       ],
       "source_hashes": [
-        "guide:7cfc5f4d41a9a5d8d22db810f7dc7bfb09d36f14",
         "section:266c4597069711a8b677f5c650a0e8a722121840",
         "section:73805518585eb729c1d37cd2aae336da36362524",
+        "section:8fe0cca8ed654d25f6c971ee93cb9a79e532f5e4",
         "section:90fefe58e78a03d60fcd5c50b4054918572d8dbc"
       ]
     },
@@ -2571,8 +2599,8 @@
         "beast mastery pvp",
         "hunter crowd control"
       ],
-      "text_es": "Dominio de bestias: Aspectos letales 5/5, Fuego enfocado 2/2, Aspecto del Mono mejorado 3/3, Rapidez de bestias 1/1, Furia desatada 5/5, Ferocidad 5/5, Invocar halcón 1/1, Intimidación 1/1, Disciplina de bestias 2/2, Frenesí 5/5 e Ira de bestias 1/1. Puntería: Disparo de concusión mejorado 5/5, Ataques letales 5/5, Afinar la puntería 5/5 y Aura de disparo certero 1/1. Supervivencia: Rastreo mejorado 4/5. Añade control: Disparo de concusión mejorado puede aturdir, Aspecto del mono ayuda contra melé e Invocar halcón no tiene alcance mínimo.",
-      "text_en": "Beast Mastery: Deadly Aspects 5/5, Focused Fire 2/2, Improved Aspect of the Monkey 3/3, Bestial Swiftness 1/1, Unleashed Fury 5/5, Ferocity 5/5, Summon Hawk 1/1, Intimidation 1/1, Bestial Discipline 2/2, Frenzy 5/5, and Bestial Wrath 1/1. Marksmanship: Improved Concussive Shot 5/5, Lethal Attacks 5/5, Careful Aim 5/5, and Trueshot Aura 1/1. Survival: Improved Tracking 4/5. It adds disruption: Improved Concussive Shot can stun, Improved Aspect of the Monkey helps against melee opponents, and Summon Hawk has no minimum range.",
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Fuego enfocado 2/2, Aspecto del Mono mejorado 3/3 y Rapidez de bestias 1/1, Furia desatada 5/5 y Ferocidad 5/5, Invocar halcón 1/1 y Vínculo de espíritu 2/2, Intimidación 1/1 y Disciplina de bestias 2/2, Frenesí 3/5 e Ira de bestias 1/1. Puntería: Disparo de concusión mejorado 5/5 y Ataques letales 5/5, Afinar la puntería 5/5 y Aura de disparo certero 1/1. Supervivencia: Rastreo mejorado 4/5. Añade control: Disparo de concusión mejorado puede aturdir, Aspecto del mono ayuda contra melé e Invocar halcón no tiene alcance mínimo.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Focused Fire 2/2 and Improved Aspect of the Monkey 3/3 and Bestial Swiftness 1/1, Unleashed Fury 5/5 and Ferocity 5/5, Summon Hawk 1/1 and Spirit Bond 2/2, Intimidation 1/1 and Bestial Discipline 2/2, Frenzy 3/5 and Bestial Wrath 1/1. Marksmanship: Improved Concussive Shot 5/5 and Lethal Attacks 5/5, Careful Aim 5/5 and Trueshot Aura 1/1. Survival: Improved Tracking 4/5. It adds disruption: Improved Concussive Shot can stun, Improved Aspect of the Monkey helps against melee opponents, and Summon Hawk has no minimum range.",
       "tags": [
         "HUNTER"
       ],
@@ -2581,15 +2609,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Beast Mastery Hunter Talent Tree Builds - WoW: Forever › Best Beast Mastery Hunter PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:talents"
       ],
       "source_hashes": [
-        "section:28ef84fb0d27cd86fccf91221c66bf233cc12385"
+        "section:ea31a4b4f34e229e23575caf8afa43bfd0e34f81"
       ]
     },
     {
@@ -2653,8 +2681,8 @@
         "two-handed hunter",
         "lacerating strikes"
       ],
-      "text_es": "Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Disparo Arcano mejorado 1/5, Lobo solitario 1/1, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado 5/5, Golpes salvajes 2/2, Sobrevividor 3/5, Trampas inteligentes 2/2, Pies de plomo 3/3, Filo de depredador 5/5, Ingenio 2/2, Exponer presa 2/2, Patada de zancudo 1/1, Reflejos de relámpago 5/5 y Golpes lacerantes 1/1. Rinde con arma a dos manos: Golpes lacerantes aumenta Mordedura de mangosta y Puntería refuerza los disparos.",
-      "text_en": "Marksmanship: Lethal Attacks 5/5, Improved Stings 3/3, Careful Aim 5/5, Improved Arcane Shot 1/5, Lone Wolf 1/1, Trueshot Aura 1/1, and Mortal Shots 4/5. Survival: Improved Tracking 5/5, Savage Strikes 2/2, Survivalist 3/5, Clever Traps 2/2, Surefooted 3/3, Predator’s Edge 5/5, Resourcefulness 2/2, Expose Prey 2/2, Strider Kick 1/1, Lightning Reflexes 5/5, and Lacerating Strikes 1/1. It suits a two-handed weapon: Lacerating Strikes improves Mongoose Bite and Marksmanship boosts ranged attacks.",
+      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Disparo Arcano mejorado 2/5, Picaduras mejoradas 3/3, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado, Filo de depredador y Reflejos de relámpago 5/5, Pies de plomo 3/3, Sobrevividor 3/5, Golpes salvajes, Trampas inteligentes, Ingenio y Exponer presa 2/2, Disciplina de superviviente 1/2, Golpes lacerantes 1/1. Con arma a dos manos Golpes lacerantes potencia Mordedura de mangosta y Puntería refuerza los disparos.",
+      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Arcane Shot 2/5, Improved Stings 3/3, Trueshot Aura 1/1 and Mortal Shots 4/5. Survival: Improved Tracking, Predator’s Edge and Lightning Reflexes 5/5, Surefooted 3/3, Survivalist 3/5, Savage Strikes, Clever Traps, Resourcefulness and Expose Prey 2/2, Survivalist’s Discipline 1/2, Lacerating Strikes 1/1. With a two-handed weapon, Lacerating Strikes boosts Mongoose Bite while Marksmanship strengthens the shots.",
       "tags": [
         "HUNTER"
       ],
@@ -2663,15 +2691,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Survival Hunter Talent Tree Builds - WoW: Forever › Best Survival Hunter Weaving PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
-          "date": "2026-11-07"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:survival:talents"
       ],
       "source_hashes": [
-        "section:1311902a7faabab74cfa2a83d22d8e23f3c0bbaa"
+        "section:120725aa912d0cd7e063522dc46944f2f3602952"
       ]
     },
     {
@@ -2912,8 +2940,8 @@
         "multi-shot targets",
         "volley hunter"
       ],
-      "text_es": "Tiro de puntería tarda 2 s, tiene 6 s de reutilización y el tiro automático sigue durante el lanzamiento; la comparte con Multidisparo, que ahora golpea a 3 objetivos con el daño del tiro normal y no tiene rangos. Disparo de francotirador (talento) tarda 4 s, tiene 15 s de reutilización y es difícil de usar en JcJ. Lluvia no tiene reutilización. Tiro Arcano escala algo con el poder de ataque a distancia.",
-      "text_en": "Aimed Shot takes 2 s to cast, has a 6 s cooldown and auto shots continue during the cast; it shares that cooldown with Multi-Shot, which now hits 3 targets for normal auto-shot damage and has no ranks. Sniper Shot (talent) takes 4 s, has a 15 s cooldown and is hard to use in PvP. Volley has no cooldown. Arcane Shot scales slightly with Ranged Attack Power.",
+      "text_es": "Tiro de puntería tarda 2 s, tiene 6 s de reutilización y el tiro automático sigue durante el lanzamiento; la comparte con Multidisparo, que ahora golpea a 3 objetivos con el daño del tiro normal y no tiene rangos. Disparo de francotirador (talento) tarda 4 s, tiene 15 s de reutilización y es difícil de usar en JcJ. Lluvia tiene 30 s de reutilización. Tiro Arcano escala algo con el poder de ataque a distancia.",
+      "text_en": "Aimed Shot takes 2 s to cast, has a 6 s cooldown and auto shots continue during the cast; it shares that cooldown with Multi-Shot, which now hits 3 targets for normal auto-shot damage and has no ranks. Sniper Shot (talent) takes 4 s, has a 15 s cooldown and is hard to use in PvP. Volley has a 30 s cooldown. Arcane Shot scales slightly with Ranged Attack Power.",
       "tags": [
         "HUNTER"
       ],
@@ -2922,15 +2950,15 @@
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter Abilities Guide - Forever › Ranged Damage Spells for Marksmanship Hunters in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/dps-abilities",
-          "date": "2026-10-08"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:marksmanship:abilities"
       ],
       "source_hashes": [
-        "section:4b308466c508b12bd478d707965155752c173577"
+        "section:30373c45487a6e72285acd5cf2f4bed56bee9e28"
       ]
     },
     {
@@ -2953,8 +2981,8 @@
         "mongoose bite",
         "survival melee"
       ],
-      "text_es": "Golpe de raptor es el ataque principal. Patada de zancudo (talento) hace el 100 % del daño del arma, acelera un momento y tiene 8 s de reutilización; no interrumpe. Mordedura de mangosta se usa tras esquivar y los talentos de Supervivencia la hacen más fuerte y la liberan de esa condición. Contraataque exige parar un golpe e inmoviliza al objetivo. Las trampas de inmolación y explosiva mejoran con talentos.",
-      "text_en": "Raptor Strike is the main attack. Strider Kick (talent) deals 100% weapon damage, grants a brief speed boost and has an 8 s cooldown; it is not an interrupt. Mongoose Bite is used after a dodge, and Survival talents make it stronger and remove that condition. Counterattack requires a parry and immobilizes the target. The Immolation and Explosive Traps improve with talents.",
+      "text_es": "Golpe de raptor es el ataque principal. Patada de zancudo (talento) hace el 100 % del daño del arma, acelera un momento y tiene 8 s de reutilización; no interrumpe y comparte reutilización con Tiro de puntería y Multidisparo. Mordedura de mangosta se usa tras esquivar y los talentos de Supervivencia la hacen más fuerte y la liberan de esa condición. Contraataque exige parar un golpe e inmoviliza al objetivo. Trampa de inmolación y Trampa explosiva mejoran con talentos.",
+      "text_en": "Raptor Strike is the main attack. Strider Kick (talent) deals 100% weapon damage, grants a brief speed boost and has an 8 s cooldown; it is not an interrupt and shares its cooldown with Aimed Shot and Multi-Shot. Mongoose Bite is used after a dodge, and Survival talents make it stronger and remove that condition. Counterattack requires a parry and immobilizes the target. Immolation Trap and Explosive Trap improve with talents.",
       "tags": [
         "HUNTER"
       ],
@@ -2963,15 +2991,15 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Abilities Guide - Forever › Melee Damage Spells for Survival Hunters in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-abilities",
-          "date": "2026-10-08"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:survival:abilities"
       ],
       "source_hashes": [
-        "section:9578505e3437c0c26cc984e52a61582d96a8aa85"
+        "section:24ea6b584f5499494bf92fecbcbeebc0d1bfa4e7"
       ]
     },
     {
@@ -3032,7 +3060,7 @@
         "encantamientos cazador",
         "qué encantar cazador",
         "encantar capa agilidad",
-        "mira de ultraprecisión cazador"
+        "mira de francotirador cazador"
       ],
       "keywords_en": [
         "hunter enchants",
@@ -3041,8 +3069,8 @@
         "enchant cloak agility hunter",
         "scope hunter"
       ],
-      "text_es": "Encantamientos recomendados, casi iguales en las tres especializaciones: Encantar arma 2M: agilidad; a distancia, SECUR-mira de ultraprecisión; Encantar collar: agilidad; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar brazal: agilidad excelente; Encantar guantes: agilidad superior (Supervivencia: velocidad menor); Encantar botas: agilidad superior. Cabeza y piernas: Arcano de Rapidez (Dominio de bestias y Supervivencia) o Arcano de Voracidad inferior (Puntería). Los hombros no llevan.",
-      "text_en": "Recommended enchants, nearly the same for all three specs: Enchant 2H Weapon - Agility; ranged, SAF-T Ultra Precision Scope; Enchant Necklace - Agility; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Bracer - Superior Agility; Enchant Gloves - Greater Agility (Survival: Minor Haste); Enchant Boots - Greater Agility. Head and legs: Arcanum of Rapidity (Beast Mastery and Survival) or Lesser Arcanum of Voracity (Marksmanship). Shoulders get none.",
+      "text_es": "Encantamientos recomendados, casi iguales en las tres especializaciones: Encantar arma 2M: agilidad; a distancia, Mira de francotirador; Encantar collar: agilidad; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar brazal: agilidad excelente; Encantar guantes: agilidad superior (Supervivencia: velocidad menor); Encantar botas: agilidad superior. Cabeza y piernas: Arcano de Rapidez (Dominio de bestias y Supervivencia) o Arcano de Voracidad inferior (Puntería). Los hombros no llevan.",
+      "text_en": "Recommended enchants, nearly the same for all three specs: Enchant 2H Weapon - Agility; ranged, Sniper Scope; Enchant Necklace - Agility; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Bracer - Superior Agility; Enchant Gloves - Greater Agility (Survival: Minor Haste); Enchant Boots - Greater Agility. Head and legs: Arcanum of Rapidity (Beast Mastery and Survival) or Lesser Arcanum of Voracity (Marksmanship). Shoulders get none.",
       "tags": [
         "HUNTER"
       ],
@@ -3051,31 +3079,31 @@
           "type": "editorial",
           "ref": "Wowhead: Best Beast Mastery Hunter Enchants & Consumables in WoW: Forever › Best Beast Mastery Hunter Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Marksmanship Hunter Enchants & Consumables in WoW: Forever › Best Marksmanship Hunter Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Survival Hunter Enchants & Consumables in WoW: Forever › Best Survival Hunter Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Best Survival Hunter Enchants & Consumables in WoW: Forever › Best Survival Hunter Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:enchants",
         "class:hunter:marksmanship:enchants",
         "class:hunter:survival:enchants"
       ],
       "source_hashes": [
-        "section:2435771fc6ba9aa83a3690ab0282831ac510bd91",
-        "section:6d6d110e1810de1da1b40a1533f3ca92b3467e5d",
-        "section:8d1e2da69779f2c7a48b5597cd5427adfbe54782"
+        "section:200382937180ac98e1df2ceffc30edfedb2c4b99",
+        "section:3fe188ebfd3ea43a1ede03dbf8971cdbdcb3c7a0",
+        "section:d793f427c29376d90d9fd3d39255289ef8ff91b5"
       ]
     },
     {
@@ -3100,8 +3128,8 @@
         "hunter food",
         "swiftfeather arrow"
       ],
-      "text_es": "Munición: Flecha Plumaveloz o Bala golpeveloz. Frasco de agresividad natural (Supervivencia en melé: Frasco de precisión natural). Elixires: Elixir de la mangosta, Elixir de ferocidad, Polvo de scorpok, Poderío juju y otros; la crítica de los elixires no se acumula. Poción de frenesí sublime, Poción de maná sublime y Runa demoníaca. Arma: Aceite de maná luminoso (Supervivencia: Piedra de afilar elemental y densa). Comida: Filete Golpeveloz o Ají aliento de dragón. Explosivos: Dinamita EZ-Thro 2.",
-      "text_en": "Ammo: Swiftfeather Arrow or Swiftstrike Shot. Flask of Natural Aggression (melee Survival: Flask of Natural Precision). Elixirs: Elixir of the Mongoose, Elixir of Ferocity, Ground Scorpok Assay, Juju Might and others; crit from elixirs does not stack. Major Frenzy Potion, Major Mana Potion and Demonic Rune. Weapon: Brilliant Mana Oil (Survival: Elemental and Dense Sharpening Stones). Food: Swiftstrike Steak or Dragonbreath Chili. Explosives: Ez-Thro Dynamite II.",
+      "text_es": "Munición: Flecha Plumaveloz o Bala golpeveloz. Frasco de agresividad natural (melé de Supervivencia: Frasco de precisión natural). Elixires: Elixir de la mangosta, Polvo de scorpok y Poderío juju; su crítica no se acumula. Supervivencia añade elixir de fuerza. Elixir de intelecto superior (Mago) y Elixir de los sabios (Sacerdote) si faltan. Poción de frenesí sublime, Poción de maná sublime y Runa demoníaca. Arma: Aceite de maná luminoso (Supervivencia: Piedra de afilar elemental y Piedra de afilar densa). Comida: Filete Golpeveloz o Ají aliento de dragón. Explosivos: Dinamita EZ-Thro 2.",
+      "text_en": "Ammo: Swiftfeather Arrow or Swiftstrike Shot. Flask of Natural Aggression (melee Survival: Flask of Natural Precision). Elixirs: Elixir of the Mongoose, Ground Scorpok Assay and Juju Might; their crit does not stack. Survival adds a Strength elixir. Elixir of Greater Intellect (Mage) and Elixir of Sages (Priest) if those buffs are missing. Major Frenzy Potion, Major Mana Potion and Demonic Rune. Weapon: Brilliant Mana Oil (Survival: Elemental Sharpening Stone and Dense Sharpening Stone). Food: Swiftstrike Steak or Dragonbreath Chili. Explosives: Ez-Thro Dynamite II.",
       "tags": [
         "HUNTER"
       ],
@@ -3110,31 +3138,31 @@
           "type": "editorial",
           "ref": "Wowhead: Best Beast Mastery Hunter Enchants & Consumables in WoW: Forever › Best Beast Mastery Hunter Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Marksmanship Hunter Enchants & Consumables in WoW: Forever › Best Marksmanship Hunter Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Survival Hunter Enchants & Consumables in WoW: Forever › Best Survival Hunter Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Best Survival Hunter Enchants & Consumables in WoW: Forever › Best Survival Hunter Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps",
-          "date": "2026-11-21"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-05",
       "topics": [
         "class:hunter:beast-mastery:enchants",
         "class:hunter:marksmanship:enchants",
         "class:hunter:survival:enchants"
       ],
       "source_hashes": [
-        "section:22bb74d1e4c522bf4bdbfef6ef47b26868ee64b1",
-        "section:3025b35bb43523be78edd5a85ec6df69e4ef3b55",
-        "section:67eb8f2b98a6848094f9e690a1da282f3ee71163"
+        "section:819786aa6785f607922a79625c1adcdf6f7e1bc1",
+        "section:b53774696ca27fbbf38627dd98918f10a023b929",
+        "section:c417fa5222c6699b3d936f381eb95266a1ed2944"
       ]
     },
     {

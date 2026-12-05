@@ -36,7 +36,7 @@
           "type": "editorial",
           "ref": "Wowhead: World of Warcraft: Forever Overview - New Features, Zones, Raids › New Dungeons in World of Warcraft: Forever",
           "url": "https://www.wowhead.com/forever/guide/overview-features-zones-raids",
-          "date": "2026-11-26"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
@@ -45,15 +45,15 @@
           "date": "2026-11-11"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "topics": [
         "general:dungeons-overview",
         "raid:overview-features-zones-raids"
       ],
       "source_hashes": [
+        "section:0a6d1dc4430c5648d33bfb80636bcd9f946a447e",
         "section:1af863846ee4e5073a1a5c8fcfdb1da5df54711e",
-        "section:4366b7f910fda775bcf122cda32af569186c9905",
-        "section:49f164ed0de25683be8851cdac6c551356e39fdf"
+        "section:4366b7f910fda775bcf122cda32af569186c9905"
       ]
     },
     {
@@ -137,8 +137,8 @@
         "dungeon before level 20",
         "dungeon level brackets"
       ],
-      "text_es": "Las nueve mazmorras nuevas de Forever están disponibles desde el lanzamiento y suavizan la subida al cubrir huecos entre los rangos clásicos. Por ejemplo, el Salón de los Feudales cubre los niveles 13-18 y las Ruinas de Lordaeron, 15-20; ambas permiten empezar a explorar mazmorras antes del nivel 20.",
-      "text_en": "Forever’s nine new dungeons are available at launch and smooth leveling by filling gaps between Classic level ranges. For example, Hall of Thanes covers levels 13-18 and Ruins of Lordaeron 15-20; both let players begin exploring dungeons before level 20.",
+      "text_es": "Las nueve mazmorras nuevas de Forever están disponibles desde el lanzamiento y suavizan la subida al cubrir huecos entre los rangos clásicos. Por ejemplo, el Salón de los Feudales cubre los niveles 13-20 y las Ruinas de Lordaeron, 15-22; ambas permiten empezar a explorar mazmorras antes del nivel 20.",
+      "text_en": "Forever’s nine new dungeons are available at launch and smooth leveling by filling gaps between Classic level ranges. For example, Hall of Thanes covers levels 13-20 and Ruins of Lordaeron 15-22; both let players begin exploring dungeons before level 20.",
       "sources": [
         {
           "type": "editorial",
@@ -150,17 +150,17 @@
           "type": "editorial",
           "ref": "Wowhead: World of Warcraft: Forever Overview - New Features, Zones, Raids › New Dungeons in World of Warcraft: Forever",
           "url": "https://www.wowhead.com/forever/guide/overview-features-zones-raids",
-          "date": "2026-11-26"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "topics": [
         "general:dungeons-overview",
         "raid:overview-features-zones-raids"
       ],
       "source_hashes": [
-        "section:4366b7f910fda775bcf122cda32af569186c9905",
-        "section:49f164ed0de25683be8851cdac6c551356e39fdf"
+        "section:0a6d1dc4430c5648d33bfb80636bcd9f946a447e",
+        "section:4366b7f910fda775bcf122cda32af569186c9905"
       ]
     },
     {
@@ -5152,15 +5152,15 @@
           "type": "editorial",
           "ref": "Wowhead: Alcaz Prison Overview Guide: Quests, Location, Strategy & Rewards - WoW Forever › Tidemistress Ca'zass",
           "url": "https://www.wowhead.com/forever/guide/alcaz-prison-dungeon-overview-location-rewards",
-          "date": "2026-11-15"
+          "date": "2026-12-02"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-05",
       "topics": [
         "dungeon:alcaz-prison"
       ],
       "source_hashes": [
-        "section:e188213695a5dc82d9eaba60662f8101175bdf7b"
+        "section:c743a98ff7afa5cfe4ac85df33b4c2e7dd776ebd"
       ]
     },
     {
@@ -14370,8 +14370,8 @@
       "status": "editorial",
       "title_es": "Clasificación de DPS JcE",
       "title_en": "PvE DPS Rankings",
-      "summary_es": "Supervivencia, Demonología, Destrucción, Reprensión y Furia figuran en S por daño y utilidad.",
-      "summary_en": "Survival, Demonology, Destruction, Retribution, and Fury rank S for damage and utility.",
+      "summary_es": "El Cazador Supervivencia, el Cazador Puntería y el Cazador Dominio de bestias ocupan el nivel S de daño JcE.",
+      "summary_en": "Survival Hunter, Marksmanship Hunter, and Beast Mastery Hunter make up the S tier for PvE damage.",
       "keywords_es": [
         "mejores DPS JcE",
         "clasificación DPS",
@@ -14384,29 +14384,43 @@
         "S-tier DPS specs",
         "damage rankings"
       ],
-      "text_es": "En daño JcE, el nivel S reúne Cazador Supervivencia, Brujo Demonología, Brujo Destrucción, Paladín Reprensión y Guerrero Furia. Supervivencia destaca por el daño a un objetivo y alternar ataques cuerpo a cuerpo y a distancia sin agotar el maná; Demonología combina daño a un objetivo y en área, mientras Destrucción suma daño competitivo, cleave y área. Reprensión une daño y utilidad de banda; Furia combina daño a un objetivo, cleave y utilidad. Es una predicción temprana que puede cambiar, y todas las especializaciones pueden completar el contenido.",
-      "text_en": "For PvE damage, S tier includes Survival Hunter, Demonology Warlock, Destruction Warlock, Retribution Paladin, and Fury Warrior. Survival stands out for single-target damage and alternating melee and ranged attacks without running out of mana; Demonology combines single-target and area damage, while Destruction adds competitive damage, cleave, and area damage. Retribution pairs damage with raid utility; Fury combines single-target damage, cleave, and utility. This is an early prediction that can change, and every specialization can clear the content.",
+      "text_es": "El nivel S de daño JcE lo forman el Cazador Supervivencia, el Cazador Puntería y el Cazador Dominio de bestias. Supervivencia lidera el daño a un objetivo y es la única que alterna melé y distancia sin agotar el maná; Puntería destaca en un objetivo y en cleave, y rinde mejor como torreta, sin weaving, lo que la hace una opción segura. Dominio de bestias hace mucho daño a un objetivo y en cleave, aporta la mascota y es muy móvil, aunque sufre de maná. Supervivencia y Puntería aportan poca utilidad. Todas pueden completar el contenido. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "For PvE damage, the S tier is Survival Hunter, Marksmanship Hunter, and Beast Mastery Hunter. Survival leads single-target damage and is the only spec that alternates melee and ranged attacks without running out of mana; Marksmanship excels at single-target and cleave damage and performs best as a turret, without melee weaving, making it safe. Beast Mastery deals high single-target and cleave damage, brings a pet, and is very mobile, though it struggles with mana. Survival and Marksmanship bring little utility. All can clear the content. Provisional recommendation until tested at level 60.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best DPS Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-03"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WoW: Forever DPS Ranking and Explanations > S-Tier DPS Specs in Forever",
+          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › S-Tier DPS Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-03"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › How We Ranked This Tier List",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+          "date": "2026-12-03"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Changelog",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+          "date": "2026-12-03"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-05",
       "topics": [
         "tierlist:dps-pve-rankings"
       ],
       "source_hashes": [
-        "guide:ac4883d63da75fcfb89324743bdc1672125193a8",
-        "section:2bc82c4e09a5df367d615ff559f4589f47b83360"
+        "section:53fee1eb88f5c9249279abcc2c671c58cc09ccf9",
+        "section:707bcb78188853a2eaff72c92035cf17c3e978d4",
+        "section:9bfa278de37ad0873bb61926bd9b10b86fbdfabf",
+        "section:e0f6c0d59589703bccd30b7d1d96882b82720785"
       ]
     },
     {
@@ -14415,8 +14429,8 @@
       "status": "editorial",
       "title_es": "Clasificación de sanadores JcE",
       "title_en": "PvE Healer Rankings",
-      "summary_es": "Restauración del chamán lidera; Restauración del druida y Sagrado del sacerdote están en A.",
-      "summary_en": "Restoration Shaman leads; Restoration Druid and Holy Priest rank A.",
+      "summary_es": "Druida Restauración y Chamán Restauración están en S; Sacerdote Sagrado, en A.",
+      "summary_en": "Restoration Druid and Restoration Shaman rank S; Holy Priest ranks A.",
       "keywords_es": [
         "mejores sanadores JcE",
         "clasificación de sanadores",
@@ -14429,35 +14443,36 @@
         "healing rankings",
         "top healer specs"
       ],
-      "text_es": "En sanación JcE, Chamán Restauración está en S; Druida Restauración y Sacerdote Sagrado, en A. El chamán sobresale por sus tótems y por sanar al tanque y a varios objetivos; el druida ofrece gran sanación de banda, y el sacerdote combina eficiencia de maná y buen rendimiento en varios objetivos. Todas las especializaciones pueden completar el contenido; las diferencias dependen del encuentro y la clasificación puede cambiar.",
-      "text_en": "For PvE healing, Restoration Shaman ranks S; Restoration Druid and Holy Priest rank A. The Shaman stands out for totems and healing the tank and multiple targets; the Druid offers strong raid healing, while the Priest combines mana efficiency with strong multi-target healing. Every specialization can clear the content; strengths vary by encounter and the ranking can change.",
+      "text_es": "En sanación JcE, Druida Restauración y Chamán Restauración están en S; Sacerdote Sagrado, en A. El chamán sobresale por sus tótems y por sanar al tanque y a varios objetivos; el druida ofrece la mayor sanación de banda, sobre todo contra daño continuo, y el sacerdote combina eficiencia de maná y buen rendimiento en varios objetivos. Todas las especializaciones pueden completar el contenido; las diferencias dependen del encuentro y la clasificación puede cambiar.",
+      "text_en": "For PvE healing, Restoration Druid and Restoration Shaman rank S; Holy Priest ranks A. The Shaman stands out for totems and healing the tank and multiple targets, while the Druid offers the highest raid healing output, especially against sustained damage; the Priest combines mana efficiency with strong multi-target healing. Every specialization can clear the content; strengths vary by encounter and the ranking can change.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best Healer Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WoW: Forever Healer Ranking and Explanations > S-Tier Healing Specs in Forever",
+          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › S-Tier Healing Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WoW: Forever Healer Ranking and Explanations > A-Tier Healing Specs in Forever",
+          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › A-Tier Healing Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-02"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-05",
       "topics": [
         "tierlist:healer-pve-rankings"
       ],
       "source_hashes": [
-        "guide:f17095c9d91a0179feabd9aba7b051d9116848e0",
-        "section:4f361e36361bfadbd793f7544056105f6e686da4"
+        "section:30ad81d85e1503f618d4572a2dd0a12848652f53",
+        "section:398c5939f470d042f477505e2fdf141695d6805b",
+        "section:7e5da020f22c38c5fdf3c0367e7f53af02090441"
       ]
     },
     {
@@ -14480,41 +14495,29 @@
         "tank rankings",
         "top tank specs"
       ],
-      "text_es": "En tanque JcE, Druida Feral está en S; Guerrero Protección y Paladín Protección, en A. El druida destaca por aguante, amenaza a un objetivo y función de tanque secundario; el guerrero aporta fuertes defensivos y perjuicios de banda; el paladín suma utilidad y responde bien al daño mágico, aunque es más vulnerable a picos de daño. Cualquier especialización puede completar el contenido; la clasificación es temprana y puede cambiar.",
-      "text_en": "For PvE tanking, Feral Druid ranks S; Protection Warrior and Protection Paladin rank A. Feral stands out for durability, single-target threat, and off-tanking; Protection Warrior brings strong defensive abilities and raid debuffs; Protection Paladin adds utility and handles magical damage well, though it is more vulnerable to damage spikes. Any specialization can clear the content; the ranking is an early prediction and can change.",
+      "text_es": "En tanque JcE, Druida Feral está en S; Guerrero Protección y Paladín Protección, en A. El druida destaca por aguante, amenaza a un objetivo y función de tanque secundario; el guerrero aporta fuertes defensivos y perjuicios de banda, pero gestiona mal el daño mágico y no puede activar Revancha si el objetivo inflige daño no físico; el paladín suma utilidad y responde bien al daño mágico, aunque es más vulnerable a picos de daño. Cualquier especialización puede completar el contenido; la clasificación es temprana y puede cambiar.",
+      "text_en": "For PvE tanking, Feral Druid ranks S; Protection Warrior and Protection Paladin rank A. Feral stands out for durability, single-target threat, and off-tanking; Protection Warrior brings strong defensive abilities and raid debuffs, but manages magical damage poorly and cannot proc Revenge against non-physical damage; Protection Paladin adds utility and handles magical damage well, though it is more vulnerable to damage spikes. Any specialization can clear the content; the ranking is an early prediction and can change.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best Tank Spec Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-02"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WOW: Forever Tank Tier List Breakdown and Explanations > S-Tier: Feral Druid",
+          "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WOW: Forever Tank Tier List Breakdown and Explanations",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-11-13"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WOW: Forever Tank Tier List Breakdown and Explanations > A-Tier: Protection Warrior",
-          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-11-13"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WOW: Forever Tank Tier List Breakdown and Explanations > A-Tier: Protection Paladin",
-          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-11-13"
+          "date": "2026-12-02"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-05",
       "topics": [
         "tierlist:tank-pve-rankings"
       ],
       "source_hashes": [
-        "guide:b5c3d5ebd212d7953fbf81e9722e72fcd426e581",
-        "section:d2a636410e94f1553dc42977d752a35557d6e618"
+        "section:d2a636410e94f1553dc42977d752a35557d6e618",
+        "section:e55a355ae2b45ef25fca858dfd1a81555ddff77c"
       ]
     }
   ]

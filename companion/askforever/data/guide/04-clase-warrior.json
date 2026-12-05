@@ -2718,8 +2718,8 @@
         "Fury Warrior PvE build",
         "Fury Death Wish"
       ],
-      "text_es": "Armas: Golpe heroico mejorado 3/3, Desgarrar mejorado 3/3, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2, Control de furia 1/1, Heridas profundas 3/3, Clavar 2/2. Furia: Crueldad 5/5, Cólera desbocada 5/5, Precisión furiosa 3/3, Enfurecer 4/5, Especialización en doble empuñadura 5/5, Golpes temerarios 1/1, Ejecutar mejorado 2/2, Ira rabiosa mejorada 2/2, Deseo de la Muerte 1/1, Torbellino mejorado 2/2, Aluvión 3/3, Sed de sangre 1/1. Maestría táctica mejorada y Abrumar mejorado aprovechan mejor la furia limitada; Clavar potencia los críticos.",
-      "text_en": "Arms: Improved Heroic Strike 3/3, Improved Rend 3/3, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management 1/1, Deep Wounds 3/3, Impale 2/2. Fury: Cruelty 5/5, Unbridled Wrath 5/5, Furious Precision 3/3, Enrage 4/5, Dual Wield Specialization 5/5, Reckless Swings 1/1, Improved Execute 2/2, Improved Berserker Rage 2/2, Death Wish 1/1, Improved Whirlwind 2/2, Flurry 3/3, Bloodthirst 1/1. Improved Tactical Mastery and Improved Overpower make limited Rage go further; Impale boosts critical strikes.",
+      "text_es": "Armas: Desgarrar mejorado 3/3, Heridas profundas 3/3, Golpe heroico mejorado 3/3, Control de furia 1/1, Maestría táctica mejorada 3/3, Clavar 2/2, Abrumar mejorado 2/2. Furia: Deseo de la Muerte 1/1, Aluvión 3/3, Sed de sangre 1/1, Torbellino mejorado 2/2, Especialización en doble empuñadura 5/5, Enfurecer 4/5, Precisión furiosa 3/3, Crueldad 5/5, Ejecutar mejorado 2/2, Golpes temerarios 1/1, Ira rabiosa mejorada 2/2, Cólera desbocada 5/5. Variante a dos manos (Armas 20 / Furia 31): viable con Destino; rinde menos que la doble empuñadura, pero es jugable. Clavar potencia los críticos.",
+      "text_en": "Arms: Improved Rend 3/3, Deep Wounds 3/3, Improved Heroic Strike 3/3, Anger Management 1/1, Improved Tactical Mastery 3/3, Impale 2/2, Improved Overpower 2/2. Fury: Death Wish 1/1, Flurry 3/3, Bloodthirst 1/1, Improved Whirlwind 2/2, Dual Wield Specialization 5/5, Enrage 4/5, Furious Precision 3/3, Cruelty 5/5, Improved Execute 2/2, Reckless Swings 1/1, Improved Berserker Rage 2/2, Unbridled Wrath 5/5. Two-handed variant (Arms 20 / Fury 31): viable with Destiny; it performs below dual wield, but it is playable. Impale boosts critical strikes.",
       "tags": [
         "WARRIOR"
       ],
@@ -2728,15 +2728,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-01"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-05",
       "topics": [
         "class:warrior:fury:talents"
       ],
       "source_hashes": [
-        "section:872670e889b0ace4bf5c137802642c2af98af415"
+        "section:7cefc44e9ec118a922d9e909a3081f097ab098ad"
       ]
     },
     {
@@ -4439,8 +4439,8 @@
         "shield spike warrior",
         "protection warrior consumables"
       ],
-      "text_es": "Encantamientos y consumibles del Guerrero Protección: Arma: Encantar arma: arma abrasadora (golpea a menudo con 40 de daño de fuego, Encantamiento 265). Torso: aguante, hasta excelente; Encantar botas: aguante superior y Encantar escudo: aguante superior a nivel 40-60. Collar y brazales de fuerza; botas de velocidad menor. Las puntas de escudo de herrería añaden daño por bloqueo (hierro 8-12). Los complementos fuertes en torso, piernas, manos y pies. Consumibles: como en Armas, elixires acumulables, una comida y pociones con reutilización común; prioriza los elixires de fuerza y agilidad.",
-      "text_en": "Protection Warrior enchants and consumables: Weapon: Enchant Weapon - Fiery Weapon (often strikes for 40 fire damage, Enchanting 265). Chest: Stamina, up to Superior; Enchant Boots - Greater Stamina and Enchant Shield - Greater Stamina at levels 40-60. Strength on neck and bracers; Minor Speed boots. Blacksmithing shield spikes add damage per block (Iron 8-12). Forceful kits on chest, legs, hands and feet. Consumables: as with Arms, elixirs stack, one food, and potions share a cooldown; prioritize Strength and Agility elixirs.",
+      "text_es": "Guerrero Protección: Encantar arma: arma abrasadora (40 de daño de fuego frecuente, Encantamiento 265). Torso: aguante hasta excelente; Encantar botas: aguante superior y Encantar escudo: aguante superior a nivel 40-60. Collar y brazales de fuerza; botas de velocidad menor. Las puntas de escudo de herrería añaden daño al bloquear (hierro 8-12). Complementos fuertes en torso, piernas, manos y pies. Consumibles: como en Armas, elixires acumulables, una comida y pociones con reutilización común; prioriza elixires de fuerza y agilidad. Ninguno hace falta para llegar a 60; elige según presupuesto.",
+      "text_en": "Protection Warrior: Enchant Weapon - Fiery Weapon (often 40 fire damage, Enchanting 265). Chest: Stamina, up to Superior; Enchant Boots - Greater Stamina and Enchant Shield - Greater Stamina at levels 40-60. Strength on neck and bracers; Minor Speed boots. Blacksmithing shield spikes add damage per block (Iron 8-12). Forceful kits on chest, legs, hands and feet. Consumables: as with Arms, elixirs stack, one food, and potions share a cooldown; prioritize Strength and Agility elixirs. None are needed to reach level 60; pick what fits your budget.",
       "tags": [
         "WARRIOR"
       ],
@@ -4449,28 +4449,28 @@
           "type": "editorial",
           "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Best Protection Warrior Enchants for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Best Options by Level",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Protection Warrior Best Enchants & Consumables - WoW: Forever › Elixirs",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/protection/enchants-consumables-pve-tank",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "topics": [
         "class:warrior:protection:enchants"
       ],
       "source_hashes": [
         "section:51c6e35e7f0037168597abec13490816594eea42",
-        "section:666c8adc9561cd131329851f88c2b220489e3086",
+        "section:66a6596044998cf34286cf424172bc478303a0c4",
         "section:e033b0f7202b18a02c6c1c48c2366edb70e28b20"
       ]
     }
