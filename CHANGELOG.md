@@ -4,6 +4,20 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.5] - 2026-12-05
+
+### English
+- Updated (December 5 guides): Hunter (Survival chill weaving, Marksmanship and Beast Mastery builds, pet versus Lone Wolf, enchants and consumables), Rogue, Holy Priest (Binding Heal, Holy Binding, rotations and builds), Elemental and Restoration Shaman consumables, Feral and Balance Druid, Fury Warrior raid build and Protection enchants, Protection Paladin consumables, and the DPS, healer and tank tier lists.
+- Updated: Dawn Waker ritual, Darkmoon Faire blessings and trinkets, Alcaz Prison, fishing and first aid ranks, and the Zephras Isle skyboats (Dalaran to Stormwind portal for Skyborne characters).
+- Updated: game data from the December 5 wowdata update (client build 1.60.1.71309): new quests, quest givers and turn-ins, NPC levels and positions, dungeon boss locations, spells and fishing zones.
+- Data patch 2026.12.05.1.
+
+### Español
+- Actualizado (guías del 5 de diciembre): Cazador (Supervivencia con weaving suave, builds de Puntería y Dominio de bestias, mascota frente a Lobo solitario, encantamientos y consumibles), Pícaro, Sacerdote Sagrado (Sanación conjunta, Vinculación sagrada, rotaciones y builds), consumibles de Chamán Elemental y Restauración, Druida feral y Equilibrio, build de banda del Guerrero Furia y encantamientos de Protección, consumibles del Paladín Protección y las listas de nivel de DPS, sanadores y tanques.
+- Actualizado: ritual de Dawn Waker, bendiciones y abalorios de la Feria de la Luna Negra, Prisión de Alcaz, rangos de pesca y primeros auxilios, y los barcos aéreos de la isla de Zephras (portal de Dalaran a Ventormenta para los personajes Cielonatos).
+- Actualizado: datos del juego de la actualización de wowdata del 5 de diciembre (cliente 1.60.1.71309): misiones nuevas, dadores y entregas, niveles y posiciones de PNJ, ubicación de jefes de mazmorra, hechizos y zonas de pesca.
+- Parche de datos 2026.12.05.1.
+
 ## [0.5.0-beta.4] - 2026-12-01
 
 ### English
