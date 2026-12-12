@@ -3140,6 +3140,174 @@
       ]
     },
     {
+      "id": "clase-priest-equipo-subir-armas",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Varitas y bastones para subir de Sagrado",
+      "title_en": "Wands and staves while leveling Holy",
+      "summary_es": "Primera varita en cada capital, varitas de Encantamiento y bastones de misiones y mazmorras.",
+      "summary_en": "First wand in every capital, Enchanting wands and staves from quests and dungeons.",
+      "keywords_es": [
+        "qué armas busco subiendo sacerdote",
+        "mejor varita para subir",
+        "dónde comprar la primera varita",
+        "bastones para sacerdote leveando"
+      ],
+      "keywords_en": [
+        "best wand for leveling",
+        "where to buy first wand",
+        "staves for leveling priest",
+        "priest leveling weapons"
+      ],
+      "text_es": "Primero, una varita: Varita de prácticas de novicio (1) y Varita mágica inferior (5) son de Encantamiento o se compran en Ventormenta (Ardwyn Cailen), Orgrimmar (Katis), Entrañas (Zane Bradford) o Forjaz (Harick Tamborroca). Luego: Vara para remover galletas (El Chef, las Minas de la Muerte), Palo de fritura (Erradicación de descarriados, Cuevas de los Lamentos) y Varita necrótica (Azshir el Insomne, Monasterio Escarlata: Cementerio). Bastones: Bastón de Páramos de Poniente (Alianza, La hermandad de los Defias) y Bastón creciente (Horda, Líderes del Colmillo).",
+      "text_en": "First, a wand: Novice's Practice Wand (1) and Lesser Magic Wand (5) come from Enchanting or are sold in Stormwind (Ardwyn Cailen), Orgrimmar (Katis), Undercity (Zane Bradford) or Ironforge (Harick Boulderdrum). Later: Cookie's Stirring Rod (Cookie, Deadmines), Sizzle Stick (Deviate Eradication, Wailing Caverns) and Necrotic Wand (Azshir the Sleepless, Scarlet Monastery - Graveyard). Staves: Staff of Westfall (Alliance, The Defias Brotherhood) and Crescent Staff (Horde, Leaders of the Fang).",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Gear",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:1da48a85356b6f7839f2ca5dd617d4fc4273ccb6"
+      ]
+    },
+    {
+      "id": "clase-priest-equipo-subir-cabeza-joyas",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Equipo para subir: cabeza, cuello, anillos y capa",
+      "title_en": "Leveling gear: head, neck, rings and cloak",
+      "summary_es": "Diademas de Costura, cuello y anillos de misiones, y capas de mazmorra para subir.",
+      "summary_en": "Tailoring circlets, quest neck and rings, and dungeon cloaks while leveling.",
+      "keywords_es": [
+        "qué casco usar subiendo sacerdote",
+        "cuello y anillos para levear",
+        "capa para sacerdote leveando",
+        "equipo de cabeza sacerdote",
+        "qué suelta para sacerdote en mazmorras"
+      ],
+      "keywords_en": [
+        "priest leveling helmet",
+        "neck and rings for leveling priest",
+        "cloak for leveling priest",
+        "head slot priest gear",
+        "priest dungeon drops"
+      ],
+      "text_es": "Cabeza: Diadema prístina (Costura, 20) y Diadema prístina de filigrana (Costura, 25); también Sudario embalsamado (Campeón caído, Monasterio Escarlata: Cementerio). Cuello: Gargantilla efímera (Alianza, Faldrim Yunquemar, Salón de los Feudales) y Colgante académico (Un amigo de la biblioteca, 10 libros). Anillos: Anillo de filántropo (Un gran amigo de la biblioteca, 20 libros) y Perno de Electrocutor (Electrocutor 6000, Gnomeregan). Capa: Manteo de trillador resplandeciente (Viejo Serra'kis, Cavernas de Brazanegra) o Capa de seda larga (Costura).",
+      "text_en": "Head: Pristine Circlet (Tailoring, 20) and Filigreed Pristine Circlet (Tailoring, 25); also Embalmed Shroud (Fallen Champion, Scarlet Monastery - Graveyard). Neck: Ephemeral Choker (Alliance, Faldrim Anvilmar, Hall of Thanes) and Scholarly Pendant (Friend of the Library, 10 books). Rings: Philanthropist's Ring (Greater Friend of the Library, 20 books) and Electrocutioner Lagnut (Electrocutioner 6000, Gnomeregan). Cloak: Glowing Thresher Cape (Old Serra'kis, Blackfathom Deeps) or Long Silken Cloak (Tailoring).",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Gear",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:1da48a85356b6f7839f2ca5dd617d4fc4273ccb6"
+      ]
+    },
+    {
+      "id": "clase-priest-equipo-subir-torso",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Equipo para subir: hombros, torso, muñecas y manos",
+      "title_en": "Leveling gear: shoulders, chest, wrists and hands",
+      "summary_es": "Hombros, torso, muñecas y manos de Costura y de mazmorras concretas.",
+      "summary_en": "Shoulders, chest, wrists and hands from Tailoring and specific dungeons.",
+      "keywords_es": [
+        "hombros y toga para subir sacerdote",
+        "brazales para sacerdote leveando",
+        "guantes de costura sacerdote",
+        "equipo de torso sacerdote"
+      ],
+      "keywords_en": [
+        "priest leveling shoulders and chest",
+        "bracers for leveling priest",
+        "tailoring gloves priest",
+        "chest slot priest gear"
+      ],
+      "text_es": "Hombros: Hombreras de lana con doble pespunte (Costura, 17) y Manto de Doan (Arcanista Doan, Monasterio Escarlata: Biblioteca). Torso: Togas de médium (Médium Jargba, Horado Rajacieno) y Togas de Arugal (Archimago Arugal, Castillo de Colmillo Oscuro); Gonela prístina (Costura, 22). Muñecas: Brazales de punzada mental (Castillo de Colmillo Oscuro), Brazales de fuego fatuo del éter (Alianza, Faldrim Yunquemar, Salón de los Feudales) y Puños cristalinos (Horda, Taragaman el Hambriento, Sima Ígnea). Manos: Guantes prístinos (Costura, 15) y Guantes de fe verdadera (Costura, 25).",
+      "text_en": "Shoulders: Double-Stitched Woolen Shoulders (Tailoring, 17) and Mantle of Doan (Arcanist Doan, Scarlet Monastery - Library). Chest: Death Speaker Robes (Death Speaker Jargba, Razorfen Kraul) and Robes of Arugal (Archmage Arugal, Shadowfang Keep); Pristine Gown (Tailoring, 22). Wrists: Mindthrust Bracers (Shadowfang Keep), Aetherwisp Bracers (Alliance, Faldrim Anvilmar, Hall of Thanes) and Crystalline Cuffs (Horde, Taragaman the Hungerer, Ragefire Chasm). Hands: Pristine Gloves (Tailoring, 15) and Truefaith Gloves (Tailoring, 25).",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Gear",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:1da48a85356b6f7839f2ca5dd617d4fc4273ccb6"
+      ]
+    },
+    {
+      "id": "clase-priest-equipo-subir-piernas",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Equipo para subir: cintura, piernas, pies y abalorio",
+      "title_en": "Leveling gear: waist, legs, feet and trinket",
+      "summary_es": "No farmees mazmorras: cintura, piernas, botas y un abalorio de jefes y misiones.",
+      "summary_en": "Don't farm dungeons: waist, legs, boots and a trinket from bosses and quests.",
+      "keywords_es": [
+        "qué equipo busco subiendo sacerdote",
+        "mejor cintura y piernas sacerdote",
+        "botas para sacerdote leveando",
+        "abalorio para subir sacerdote",
+        "¿farmear mazmorras por equipo?"
+      ],
+      "keywords_en": [
+        "what gear should a leveling priest get",
+        "best waist and legs priest",
+        "boots for leveling priest",
+        "trinket while leveling priest",
+        "should I farm dungeons for gear"
+      ],
+      "text_es": "Evita recorrer y farmear mazmorras por el equipo de tu nivel, sobre todo a pie: haz cada una una sola vez por sus misiones y su experiencia. Cintura: Fajín de ferviente novicio (Costura, 10) y Cinturón de Arugal (Archimago Arugal, Castillo de Colmillo Oscuro). Piernas: Taparrabos de ogro (Rhahk'Zor, las Minas de la Muerte) y Leotardos prístinos (Costura, 25). Pies: Botas Nimbus (Alianza, Cascada del Crepúsculo, Cavernas de Brazanegra) y Botas de gnomobot (Golpeamasa 9-60, Gnomeregan). Abalorio: el que suelta el Elemental primigenio en La Ciudad Sumergida.",
+      "text_en": "Don't travel to farm dungeons for level-appropriate gear, especially on foot: run each one once for its quests and kill experience. Waist: Novice Ardent's Sash (Tailoring, 10) and Belt of Arugal (Archmage Arugal, Shadowfang Keep). Legs: Ogre Loincloth (Rhahk'Zor, Deadmines) and Pristine Leggings (Tailoring, 25). Feet: Nimbus Boots (Alliance, Twilight Falls, Blackfathom Deeps) and Gnomebot Operating Boots (Crowd Pummeler 9-60, Gnomeregan). Trinket: the one from the Primeval Elemental in The Drowned City.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Gear",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:1da48a85356b6f7839f2ca5dd617d4fc4273ccb6"
+      ]
+    },
+    {
       "id": "clase-priest-campamento-leveo",
       "chapter": 4,
       "status": "editorial",
