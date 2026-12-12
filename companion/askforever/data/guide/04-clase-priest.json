@@ -625,8 +625,8 @@
       "status": "editorial",
       "title_es": "Regla de 5 segundos: cuánto maná recuperas",
       "title_en": "The 5-second rule: how much mana you regenerate",
-      "summary_es": "Cuánto maná por tick aportan Espíritu y MP5 con la regla de 5 segundos activa o inactiva.",
-      "summary_en": "How much mana per tick Spirit and MP5 give with the 5-second rule on or off.",
+      "summary_es": "Cuánto maná dan Espíritu y MP5 por tick, con Meditación, y cuándo compensa el Espíritu.",
+      "summary_en": "Mana per tick from Spirit and MP5, with Meditation, and when Spirit is worth it.",
       "keywords_es": [
         "cuánto maná regenero",
         "fórmula espíritu maná",
@@ -641,17 +641,23 @@
         "meditation regeneration",
         "priest mp5"
       ],
-      "text_es": "El maná se regenera cada 2 segundos. En cada tick parte de 12,5 y suma un cuarto de tu Espíritu y tu MP5 dividido entre 2,5. Ese valor completo solo cuenta con la regla de 5 segundos inactiva; con la regla activa y sin Meditación solo recibes MP5/2,5, y con Meditación conservas la mitad de la parte de Espíritu. El Espíritu solo supera al intelecto en combates largos, donde esa regeneración extra importa.",
-      "text_en": "Mana regenerates every 2 seconds. In each tick take 12.5, add a quarter of your Spirit and your MP5 divided by 2.5. That full value only applies while the 5-second rule is inactive; with the rule active and no Meditation you get just MP5/2.5, and with Meditation you keep half of the Spirit part. Spirit only outranks Intellect in long fights, where that extra regeneration matters.",
+      "text_es": "El maná se regenera en ticks de 2 segundos. Sin lanzar, cada tick son 13 más un cuarto de tu Espíritu, y el MP5 añade tu MP5 dividido entre 2,5. Al lanzar, la regla de 5 segundos corta la parte de Espíritu, pero Meditación conserva la mitad (3/3; en Classic solo el 15%): (13 + Espíritu/4) × 0,50 + MP5/2,5. El MP5 sigue siendo más fiable en cadenas de pulls, aunque la diferencia es pequeña, así que no descartes una gran mejora de Espíritu solo por no traer MP5.",
+      "text_en": "Mana regenerates in 2-second ticks. Outside casting, each tick is 13 plus a quarter of your Spirit, and MP5 adds your MP5 divided by 2.5. While casting, the 5-second rule cuts the Spirit part, but Meditation keeps half of it (3/3; only 15% in Classic): (13 + Spirit/4) × 0.50 + MP5/2.5. MP5 remains the safer bet during chain pulls, yet the difference is now small, so a big Spirit upgrade without MP5 is still worth taking.",
       "tags": [
         "PRIEST"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Spirit",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spirit",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Mana per 5 seconds",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         }
       ],
       "updated": "2026-12-12",
@@ -659,7 +665,8 @@
         "class:priest:holy:stats"
       ],
       "source_hashes": [
-        "section:a1b21af4360063a9980e37980896d6df38dd6671"
+        "section:c525ecc04bf26c0b2b5ed84545968a107376d474",
+        "section:f1daa854489be592cd5a6d35c07275efd81dcb2a"
       ]
     },
     {
@@ -1862,8 +1869,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Sagrado a nivel 60",
       "title_en": "Holy Level-60 Stats",
-      "summary_es": "Prioridad provisional: sanación, intelecto y maná; el intelecto aporta maná y crítico.",
-      "summary_en": "Provisional priority: healing, Intellect, and mana; Intellect provides mana and spell crit.",
+      "summary_es": "Orden a nivel 60 con el motivo de cada estadística y las conversiones de intelecto y aguante.",
+      "summary_en": "Level-60 order with the reason for each stat, plus Intellect and Stamina conversions.",
       "keywords_es": [
         "prioridad estadísticas sagrado sacerdote",
         "sanación con hechizos sagrado",
@@ -1876,47 +1883,131 @@
         "holy priest mana regeneration",
         "holy priest level 60 stats"
       ],
-      "text_es": "Prioridad: Sanación con hechizos > Intelecto > Regeneración de maná cada 5 s > Espíritu > Golpe crítico (Crítico con hechizos) > Aguante. Intelecto da 15 de maná por punto y unos 59,2 puntos, 1% de crítico; 1 Aguante da 10 de salud. La regeneración cada 5 s sigue al lanzar. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Priority: Healing Power > Intellect > Mana per 5 seconds > Spirit > Spell Critical Strike > Stamina. Intellect gives 15 Mana per point and about 59.2 points give 1% spell crit; 1 Stamina gives 10 health. MP5 continues while casting. Provisional recommendation until tested at level 60.",
+      "text_es": "Orden a nivel 60: Sanación con hechizos > Intelecto > Espíritu > Maná cada 5 s > Golpe crítico con hechizos > Aguante. La Sanación con hechizos es la mejor para curar porque cada punto se suma a las curas. El Intelecto es el atributo principal del equipo: da 15 de maná por punto y 59,2 puntos dan 1% de crítico. El Espíritu mueve la regeneración y, con Guía espiritual, también cura. El maná cada 5 s sigue activo al lanzar, el crítico sirve sobre todo por la armadura de Inspiración y el Aguante da 15 de salud por punto por encima de 20.",
+      "text_en": "Level 60 order: Healing Power > Intellect > Spirit > Mana per 5 seconds > Spell Critical Strike > Stamina. Healing Power is the best healing stat because every point is added to your heals. Intellect is the main attribute on gear: it gives 15 Mana per point, and 59.2 points give 1% spell crit. Spirit drives regeneration and, with Spiritual Guidance, adds healing too. Mana per 5 seconds keeps ticking during casts, crit mostly helps the armor buff from Inspiration, and Stamina gives 15 Health per point above 20.",
       "tags": [
         "PRIEST"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Holy Priest Stat Priority",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Holy Priest Stat Priority in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Intellect",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Intellect",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › MP5",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spirit",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Stamina",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Stamina",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
-        "class:priest:discipline:stats",
         "class:priest:holy:stats"
       ],
       "source_hashes": [
-        "section:037cff57fcc22737ce3cbf394802d80dc6bb4359",
-        "section:652ace2761076b94097c19d5dbbfd694f33e3860",
-        "section:8dfd48b1bd2c687924cff13f1adcea02c9a290ce",
-        "section:ce77a0abb7e9ab59316d1eecb644bc95f0367fa8"
+        "section:38294abfee8772b796dd5e2d48cbba04055ea21e",
+        "section:5b1176a64f16cd3e0ef59752763395cde81c82a7",
+        "section:5bf681477996a39c8a2ad88aabfbd920ee62ee6b",
+        "section:f1daa854489be592cd5a6d35c07275efd81dcb2a"
+      ]
+    },
+    {
+      "id": "clase-priest-atributos-sagrado",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Qué hace cada estadística para Sagrado",
+      "title_en": "What each stat does for Holy",
+      "summary_es": "Efecto de sanación, espíritu, crítico, golpe, celeridad, agilidad y fuerza en Sagrado.",
+      "summary_en": "How healing, Spirit, crit, hit, haste, Agility and Strength work for Holy.",
+      "keywords_es": [
+        "estadísticas del sacerdote sagrado",
+        "qué estadísticas sirven al sagrado",
+        "sanación con hechizos cómo funciona",
+        "crítico sacerdote inspiración",
+        "celeridad sacerdote"
+      ],
+      "keywords_en": [
+        "holy priest stats explained",
+        "which stats matter for holy",
+        "how healing power works",
+        "priest crit inspiration",
+        "priest haste"
+      ],
+      "text_es": "La Sanación con hechizos sube las curas; en Forever un tercio también va a daño. Curar y Curación superior, más lentos, aprovechan mejor el bono que Destello curativo. Guía espiritual a 5 puntos convierte hasta el 25% del Espíritu en curación (8% en daño), y Espíritu divino se aprende a nivel 30. El crítico vale el 150% y activa Inspiración solo con curas no periódicas: Renovar no vale; Especialización Sagrada da el inicial. El golpe con hechizos no cura; la Celeridad, escasa, acorta lanzamientos y el enfriamiento global hasta 1 s, no los ticks de Renovar; Agilidad y Fuerza casi no sirven.",
+      "text_en": "Healing Power raises heals; in Forever a third of its value also counts as damage. Longer casts like Heal and Greater Heal get more of that bonus than Flash Heal. Spiritual Guidance at 5 points turns up to 25% of Spirit into healing (8% into damage), and Divine Spirit is trained at 30. A crit heal is worth 150% and triggers Inspiration only with non-periodic heals: Renew does not; Holy Specialization supplies the early crit. Spell Hit does nothing for healing, and Haste is rare: it shortens casts and the global cooldown to 1 second but not Renew ticks; Agility and Strength are nearly useless.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Healing Power",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spirit",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spell Critical Strike Chance",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spell Hit",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Haste",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Strength",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Agility",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:stats"
+      ],
+      "source_hashes": [
+        "section:0c4ceab29535635b8d9779f5f018de88dbdc7a13",
+        "section:4e208c9b5cac1d4d5688665409c2c519c5f04a9a",
+        "section:5f5b986d87c12215ac5fe78b522e68eedaf6103d",
+        "section:84aec43906aab9db16eb5a13dece706e3c4dd0d4",
+        "section:931849c0e3cf63f797aafbaaddf291e813e3e910",
+        "section:9537810b079b7c8f887ea1e50c22ae4302c3e4a7",
+        "section:f1daa854489be592cd5a6d35c07275efd81dcb2a"
       ]
     },
     {
