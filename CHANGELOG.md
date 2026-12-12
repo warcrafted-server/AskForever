@@ -10,12 +10,14 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Added: Holy Priest coverage for leveling as a dungeon healer: healing spells and when to use each, downranking in Forever, mana regeneration and the 5-second rule, how to survive healing dungeons, crowd control with durations, what each stat does, enchants and consumables at 60 and while leveling, leveling stat order, best race per faction, professions, leveling gear per slot (dungeon drops, quest rewards and crafted items) and step-by-step Priest class quests for each race.
 - Updated (December 12 guides): every Priest card (Binding Heal is no longer trainable; Power Word: Shield cooldown; new Holy enchants and consumables; Holy level 60 stat order from the corrected stat guide, Stamina 15 Health per point; Shadow builds, rotation and the Discipline-to-Shadow route).
 - Changed: new data base data-2026.12.12 (client build 1.60.1.71346) from the December 12 wowdata update, so the data patch is small again; AskForever App downloads the new base from GitHub once.
+- Fixed: publishing a data base from the publicar-base branch now starts the GitHub workflow (the branch commit did not carry the workflow file).
 - Data patch 2026.12.12.1.
 
 ### Español
 - Añadido: cobertura del Sacerdote Sagrado para subir curando mazmorras: hechizos de curación y cuándo usar cada uno, bajar de rango en Forever, regeneración de maná y regla de los 5 segundos, cómo sobrevivir curando mazmorras, control de masas con duraciones, qué hace cada estadística, encantamientos y consumibles a 60 y al subir, orden de estadísticas al subir, mejor raza por facción, profesiones, equipo para subir por ranura (botín de mazmorra, recompensas de misión y objetos fabricados) y misiones de clase del Sacerdote paso a paso para cada raza.
 - Actualizado (guías del 12 de diciembre): todas las fichas del Sacerdote (Sanación conjunta ya no se entrena; reutilización de Palabra de poder: escudo; encantamientos y consumibles nuevos de Sagrado; orden de estadísticas de Sagrado a 60 según la guía corregida, Aguante a 15 de salud por punto; builds y rotación de Sombra y la ruta de Disciplina a Sombra).
 - Cambiado: base de datos nueva data-2026.12.12 (cliente 1.60.1.71346) de la actualización de wowdata del 12 de diciembre, para que el parche vuelva a ser pequeño; AskForever App descarga la base nueva desde GitHub una vez.
+- Corregido: publicar una base de datos desde la rama publicar-base vuelve a lanzar el workflow de GitHub (el commit de la rama no llevaba el archivo del workflow).
 - Parche de datos 2026.12.12.1.
 
 ## [0.5.0-beta.5] - 2026-12-05

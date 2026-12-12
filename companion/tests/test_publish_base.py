@@ -26,7 +26,10 @@ def _repository(path):
     _git(path, 'config', 'user.name', 'Test User')
     _git(path, 'config', 'user.email', 'test@example.invalid')
     (path / 'tracked.txt').write_text('working tree\n', encoding='utf-8')
-    _git(path, 'add', 'tracked.txt')
+    workflow = path / '.github' / 'workflows' / 'data-release.yml'
+    workflow.parent.mkdir(parents=True)
+    workflow.write_text('name: Publish data release\n', encoding='utf-8')
+    _git(path, 'add', 'tracked.txt', '.github/workflows/data-release.yml')
     _git(path, 'commit', '-qm', 'initial')
     return path
 
@@ -74,7 +77,7 @@ def test_publishes_zip_checksum_and_an_isolated_orphan_commit(tmp_path):
     commit = _git(repo, 'rev-parse', f'refs/heads/{branch}')
     assert _git(repo, 'rev-list', '--parents', '-n', '1', commit) == commit
     assert _git(repo, 'ls-tree', '-r', '--name-only', commit).splitlines() == [
-        'base/wow.sqlite.zip', 'base/wow.sqlite.zip.sha256',
+        '.github/workflows/data-release.yml', 'base/wow.sqlite.zip', 'base/wow.sqlite.zip.sha256',
     ]
     assert _git_bytes(repo, 'show', f'{commit}:base/wow.sqlite.zip') == archive.read_bytes()
     assert _git_bytes(repo, 'show', f'{commit}:base/wow.sqlite.zip.sha256') == checksum_file.read_bytes()

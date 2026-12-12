@@ -45,6 +45,10 @@ def _create_orphan_branch(repo: Path, branch: str, tag: str, archive: Path, chec
         for source, name in ((archive, 'wow.sqlite.zip'), (checksum, 'wow.sqlite.zip.sha256')):
             blob = _git(repo, 'hash-object', '-w', str(source.resolve()))
             _git(repo, 'update-index', '--add', '--cacheinfo', f'100644,{blob},base/{name}', env=env)
+        # A push only triggers the workflow files present in the pushed commit, so the orphan commit carries it.
+        workflow = '.github/workflows/data-release.yml'
+        blob = _git(repo, 'rev-parse', f'HEAD:{workflow}')
+        _git(repo, 'update-index', '--add', '--cacheinfo', f'100644,{blob},{workflow}', env=env)
         tree = _git(repo, 'write-tree', env=env)
         commit = _git(repo, 'commit-tree', tree, '-m', f'data: base {tag}')
         _git(repo, 'branch', branch, commit)
