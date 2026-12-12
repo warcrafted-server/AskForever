@@ -1104,6 +1104,270 @@
       ]
     },
     {
+      "id": "clase-priest-misiones-clase-humano",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote humano",
+      "title_en": "Human Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Gracia divina y Rebote, con atajo al instructor.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Divine Grace and Feedback, with a trainer shortcut.",
+      "keywords_es": [
+        "misiones de clase del sacerdote humano",
+        "misión de nivel 4 sacerdote",
+        "togas de la luz de friar",
+        "gracia divina sacerdote",
+        "reacción arcana sacerdote"
+      ],
+      "keywords_en": [
+        "human priest class quests",
+        "level 4 priest quest",
+        "friar's robes of the light",
+        "priest divine grace",
+        "priest arcane feedback"
+      ],
+      "text_es": "Nivel 4: Al servicio de la Luz empieza con la Sacerdotisa Anetta en Villanorte; entrégalo a la Sacerdotisa Josetta en Villadorada y seguirá Las prendas de la Luz. Cura y fortalece al Guardia Roberts con Curación inferior y Palabra de poder: entereza; ganas las Togas de la luz de Friar. A 10, Gracia divina, que empieza en los instructores, se entrega a la Suma Sacerdotisa Laurena en el Distrito de la Catedral de Ventormenta y da Gracia divina. A 20, La reacción Arcana, también desde instructores, termina en Laurena y concede Rebote. En ambos puedes acudir directamente a ella.",
+      "text_en": "Level 4: In Favor of the Light starts with Priestess Anetta in Northshire; turn it in to Priestess Josetta in Goldshire and Garments of the Light follows. Heal and fortify Guard Roberts with Lesser Heal and Power Word: Fortitude; you get Friar's Robes of the Light. At 10, Divine Grace, which starts with the trainers, is turned in to High Priestess Laurena in Cathedral Square, Stormwind, and grants Divine Grace. At 20, Arcane Feedback, also from trainers, ends with Laurena and gives Feedback. In both cases you can go straight to her.",
+      "tags": [
+        "PRIEST",
+        "HUMAN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Human Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:68fd1999e550345adf3f7202992e6bd1eacaa8ac"
+      ]
+    },
+    {
+      "id": "clase-priest-misiones-clase-enano",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote enano",
+      "title_en": "Dwarf Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Rezo desesperado y Castigar, con atajo al instructor.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Desperate Prayer and Chastise, with a trainer shortcut.",
+      "keywords_es": [
+        "misiones de clase del sacerdote enano",
+        "misión de nivel 4 sacerdote enano",
+        "rezo desesperado sacerdote",
+        "castigar sacerdote",
+        "togas de la luz de friar"
+      ],
+      "keywords_en": [
+        "dwarf priest class quests",
+        "level 4 dwarf priest quest",
+        "priest desperate prayer",
+        "priest chastise",
+        "friar's robes of the light"
+      ],
+      "text_es": "Nivel 4: Al servicio de la Luz empieza con Silo Khalder en el Valle de Crestanevada, en Dun Morogh; entrégalo a Maxan Anvol en Kharanos y seguirá Las prendas de la Luz. Cura y fortalece al Montaraz Dolf con Curación inferior y Palabra de poder: entereza; ganas las Togas de la luz de Friar. A 10, Oración desesperada, que empieza en los instructores, se entrega al Sumo Sacerdote Rohan en Forjaz y concede Rezo desesperado. A 20, Castigar, también desde instructores, termina en Rohan y da Castigar. Puedes ir directamente a él para aprender ambas.",
+      "text_en": "Level 4: In Favor of the Light starts with Branstock Khalder in Coldridge Valley, Dun Morogh; turn it in to Maxan Anvol in Kharanos and Garments of the Light follows. Heal and fortify Mountaineer Dolf with Lesser Heal and Power Word: Fortitude; you get Friar's Robes of the Light. At 10, Desperate Prayer, which starts with the trainers, is turned in to High Priest Rohan in Ironforge and grants Desperate Prayer. At 20, Chastise, also from trainers, ends with Rohan and gives Chastise. You can go straight to him to learn both.",
+      "tags": [
+        "PRIEST",
+        "DWARF"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Dwarf Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:9bc0185ab6aeef419c0e7fbadd4b25281b5bb440"
+      ]
+    },
+    {
+      "id": "clase-priest-misiones-clase-elfo-noche",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote elfo de la noche",
+      "title_en": "Night Elf Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Fragmentos estelares y Gracia de Elune, con atajo.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Starshards and Elune's Grace, with a shortcut.",
+      "keywords_es": [
+        "misiones de clase del sacerdote elfo de la noche",
+        "misión de nivel 4 elfo de la noche",
+        "fragmentos estelares sacerdote",
+        "gracia de elune sacerdote",
+        "togas lunares de elune"
+      ],
+      "keywords_en": [
+        "night elf priest class quests",
+        "level 4 night elf priest quest",
+        "priest starshards",
+        "priest elune's grace",
+        "moon robes of elune"
+      ],
+      "text_es": "Nivel 4: Los caminos de Elune empieza con Shanda en Aldrassil, en Cañada Umbría; entrégalo a Laurna Luzdelalba en Dolanaar y seguirá Prendas de la luna. Cura y fortalece a la Centinela Shaya con Curación inferior y después Palabra de poder: entereza; ganas Togas lunares de Elune. A 10, la cadena de los instructores y la variante Estrellas de Elune acaban en la Sacerdotisa Alathea, en el Templo de la Luna de Darnassus, y dan Fragmentos estelares. A 20, Gracia de Elune, que empieza con varios sacerdotes, también termina en Alathea. En ambas puedes ir directo a ella.",
+      "text_en": "Level 4: In Favor of Elune starts with Shanda in Aldrassil, Shadowglen; turn it in to Laurna Morninglight in Dolanaar and Garments of the Moon follows. Heal and fortify Sentinel Shaya with Lesser Heal, then Power Word: Fortitude; the reward is Moon Robes of Elune. At 10, the trainer chain and the Stars of Elune variant end at Priestess Alathea in the Temple of the Moon, Darnassus, and grant Starshards. At 20, Elune's Grace, which starts with several priests, also ends with Alathea. For both, you can go straight to her.",
+      "tags": [
+        "PRIEST",
+        "NIGHTELF"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Night Elf Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:ab278e3dc61c255c9cbf8f2392471be4d78a3c51"
+      ]
+    },
+    {
+      "id": "clase-priest-misiones-clase-gnomo",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote gnomo",
+      "title_en": "Gnome Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Destello desconcertante y Plan de contingencia.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Confounding Flash and Contingency Plan.",
+      "keywords_es": [
+        "misiones de clase del sacerdote gnomo",
+        "misión de nivel 4 sacerdote gnomo",
+        "destello desconcertante sacerdote",
+        "plan de contingencia sacerdote",
+        "togas de la luz de friar"
+      ],
+      "keywords_en": [
+        "gnome priest class quests",
+        "level 4 gnome priest quest",
+        "priest confounding flash",
+        "priest contingency plan",
+        "friar's robes of the light"
+      ],
+      "text_es": "Nivel 4: Al servicio de la Luz empieza con Silo Khalder en el Valle de Crestanevada; entrégalo a Maxan Anvol en Kharanos y seguirá Las prendas de la Luz. Cura y fortalece al Montaraz Dolf con Curación inferior y Palabra de poder: entereza; ganas las Togas de la luz de Friar. A 10, Destello desconcertante, que empieza en los instructores, se entrega a la Suma sacerdotisa Mims en Forjaz y concede Destello desconcertante. A 20, Plan de contingencia, también desde instructores, termina en Mims y da Plan de contingencia. Puedes ir directamente a ella.",
+      "text_en": "Level 4: In Favor of the Light starts with Branstock Khalder in Coldridge Valley; turn it in to Maxan Anvol in Kharanos and Garments of the Light follows. Heal and fortify Mountaineer Dolf with Lesser Heal and Power Word: Fortitude; you get Friar's Robes of the Light. At 10, Confounding Flash, which starts with the trainers, is turned in to High Priestess Mims in Ironforge and grants Confounding Flash. At 20, Contingency Plan, also from trainers, ends with Mims and gives Contingency Plan. You can go straight to her.",
+      "tags": [
+        "PRIEST",
+        "GNOME"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Gnome Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:5b064acb9bb4615d4b76ca39dbcad0b15dd7b5a8"
+      ]
+    },
+    {
+      "id": "clase-priest-misiones-clase-trol",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote trol",
+      "title_en": "Troll Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Maleficio de debilidad y Guardia de las Sombras.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Hex of Weakness and Shadowguard.",
+      "keywords_es": [
+        "misiones de clase del sacerdote trol",
+        "misión de nivel 4 sacerdote trol",
+        "maleficio de debilidad sacerdote",
+        "guardia de las sombras sacerdote",
+        "togas de maleficio juju"
+      ],
+      "keywords_en": [
+        "troll priest class quests",
+        "level 4 troll priest quest",
+        "priest hex of weakness",
+        "priest shadowguard",
+        "juju hex robes"
+      ],
+      "text_es": "Nivel 4: Al servicio de la espiritualidad empieza con Ken'jai en el Valle de los Retos, en Durotar; entrégalo a Tai'jin en Cerrotajo y seguirá Prendas de espiritualidad. Cura y fortalece al Bruto Kor'ja con Curación inferior y Palabra de poder: entereza; ganas Togas de maleficio juju. A 10, Maleficio de Debilidad, que empieza en los instructores, se entrega a Ur'kyo en el Valle de los Espíritus de Orgrimmar y concede Maleficio de debilidad. A 20, Guardia de las Sombras, también desde instructores, termina en Ur'kyo y da Guardia de las Sombras. Puedes ir directamente a él.",
+      "text_en": "Level 4: In Favor of Spirituality starts with Ken'jai in the Valley of Trials, Durotar; turn it in to Tai'jin in Razor Hill and Garments of Spirituality follows. Heal and fortify Grunt Kor'ja with Lesser Heal and Power Word: Fortitude; you get Juju Hex Robes. At 10, Hex of Weakness, which starts with the trainers, is turned in to Ur'kyo in the Valley of Spirits, Orgrimmar, and grants Hex of Weakness. At 20, Shadowguard, also from trainers, ends with Ur'kyo and gives Shadowguard. You can go straight to him.",
+      "tags": [
+        "PRIEST",
+        "TROLL"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Troll Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:d5cc3f3c904bf53a0c3f1c4084dd7e715f84f650"
+      ]
+    },
+    {
+      "id": "clase-priest-misiones-clase-no-muerto",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Misiones de clase del Sacerdote no-muerto",
+      "title_en": "Undead Priest Class Quests",
+      "summary_es": "Cadena de nivel 4 por una túnica y misiones de 10 y 20 que dan Toque de debilidad y Sacrificio oscuro.",
+      "summary_en": "Level 4 chain for a robe plus level 10 and 20 quests that grant Touch of Weakness and Dark Sacrifice.",
+      "keywords_es": [
+        "misiones de clase del sacerdote no-muerto",
+        "misión de nivel 4 sacerdote no-muerto",
+        "toque de debilidad sacerdote",
+        "sacrificio oscuro sacerdote",
+        "togas de sacrificio de acólito"
+      ],
+      "keywords_en": [
+        "undead priest class quests",
+        "level 4 undead priest quest",
+        "priest touch of weakness",
+        "priest dark sacrifice",
+        "acolyte's sacrificial robes"
+      ],
+      "text_es": "Nivel 4: Al servicio de la Oscuridad empieza con el Clérico oscuro Duesten en Camposanto, Claros de Tirisfal; entrégalo al Clérico oscuro Beryl en Rémol y seguirá Las prendas de la Oscuridad. Cura y fortalece al Guardia de la Muerte Kel con Curación inferior y Palabra de poder: entereza; ganas Togas de sacrificio de acólito. A 10, Toque de debilidad, de instructores, se entrega a Aelthalyste en el Barrio de la Guerra de Entrañas y concede Toque de debilidad. A 20, Sacrificio oscuro, también de instructores, termina en Aelthalyste y da Sacrificio oscuro. Puedes ir directo a ella.",
+      "text_en": "Level 4: In Favor of Darkness starts with Dark Cleric Duesten in Deathknell, Tirisfal Glades; turn it in to Dark Cleric Beryl in Brill and Garments of Darkness follows. Heal and fortify Deathguard Kel with Lesser Heal and Power Word: Fortitude; you get Acolyte's Sacrificial Robes. At 10, Touch of Weakness, which starts with the trainers, is turned in to Aelthalyste in the War Quarter, Undercity, and grants Touch of Weakness. At 20, Dark Sacrifice, also from trainers, ends with Aelthalyste and gives Dark Sacrifice. You can go straight to her.",
+      "tags": [
+        "PRIEST",
+        "SCOURGE"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Priest Class Quests Guide › Undead Class Quests",
+          "url": "https://www.icy-veins.com/wow-forever/priest-class-quests",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:general:priest-class-quests"
+      ],
+      "source_hashes": [
+        "section:6c4c226cbd8d2be59e3d71c22a672d2f1b6fdc0e"
+      ]
+    },
+    {
       "id": "clase-priest-tips-subir",
       "chapter": 4,
       "status": "editorial",
