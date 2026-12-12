@@ -620,6 +620,49 @@
       ]
     },
     {
+      "id": "clase-priest-regeneracion-mana",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Regla de 5 segundos: cuánto maná recuperas",
+      "title_en": "The 5-second rule: how much mana you regenerate",
+      "summary_es": "Cuánto maná por tick aportan Espíritu y MP5 con la regla de 5 segundos activa o inactiva.",
+      "summary_en": "How much mana per tick Spirit and MP5 give with the 5-second rule on or off.",
+      "keywords_es": [
+        "cuánto maná regenero",
+        "fórmula espíritu maná",
+        "regla de los 5 segundos",
+        "meditación regeneración",
+        "mp5 sacerdote"
+      ],
+      "keywords_en": [
+        "how much mana do i regenerate",
+        "spirit mana formula",
+        "five second rule",
+        "meditation regeneration",
+        "priest mp5"
+      ],
+      "text_es": "El maná se regenera cada 2 segundos. En cada tick parte de 12,5 y suma un cuarto de tu Espíritu y tu MP5 dividido entre 2,5. Ese valor completo solo cuenta con la regla de 5 segundos inactiva; con la regla activa y sin Meditación solo recibes MP5/2,5, y con Meditación conservas la mitad de la parte de Espíritu. El Espíritu solo supera al intelecto en combates largos, donde esa regeneración extra importa.",
+      "text_en": "Mana regenerates every 2 seconds. In each tick take 12.5, add a quarter of your Spirit and your MP5 divided by 2.5. That full value only applies while the 5-second rule is inactive; with the rule active and no Meditation you get just MP5/2.5, and with Meditation you keep half of the Spirit part. Spirit only outranks Intellect in long fights, where that extra regeneration matters.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Spirit",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:stats"
+      ],
+      "source_hashes": [
+        "section:a1b21af4360063a9980e37980896d6df38dd6671"
+      ]
+    },
+    {
       "id": "clase-priest-escudo",
       "chapter": 4,
       "status": "editorial",
@@ -699,8 +742,8 @@
         "shackle undead",
         "dispel magic"
       ],
-      "text_es": "Alarido psíquico hace huir a los enemigos cercanos y puede atraer otros, así que resérvalo para emergencias en zonas pobladas. Control mental canaliza el control de un humanoide; Encadenar no-muerto inmoviliza a un no-muerto y Calma mental reduce el radio de agresión de un humanoide. Curar enfermedad y Suprimir enfermedad limpian enfermedades; Disipar magia elimina efectos mágicos perjudiciales de aliados o beneficios de enemigos. Desvanecer reduce tu amenaza y Levitar evita daño de caída y permite flotar sobre el agua.",
-      "text_en": "Psychic Scream makes nearby enemies flee and can pull others, so save it for emergencies in populated areas. Mind Control channels control of a humanoid; Shackle Undead immobilizes an undead, and Mind Soothe reduces a humanoid’s aggro radius. Cure Disease and Abolish Disease cleanse diseases; Dispel Magic removes harmful magic effects from allies or buffs from enemies. Fade reduces your threat, and Levitate prevents fall damage and lets you float above water.",
+      "text_es": "Alarido psíquico hace huir 8 segundos a los enemigos cercanos (30 de recarga); el daño lo rompe y pueden atraer más; resérvalo para emergencias. Encadenar no-muerto inmoviliza a un no-muerto; el daño lo rompe. Control mental canaliza a un humanoide y ralentiza sus ataques. Calma mental reduce el radio de agresión de humanoides, y Visión mental te deja ver por los ojos de otro. Curar enfermedad y Suprimir enfermedad limpian enfermedades; Disipar magia quita magia dañina de aliados o beneficios de enemigos. Desvanecer baja tu amenaza y Levitar evita daño de caída y deja flotar sobre el agua.",
+      "text_en": "Psychic Scream makes nearby enemies flee for 8 seconds (30-second cooldown); damage breaks it and they may pull more enemies, so keep it for emergencies. Shackle Undead locks down one undead, and any damage breaks it. Mind Control channels a humanoid and slows its attacks meanwhile. Mind Soothe shrinks a humanoid attack range, and Mind Vision lets you see through another target's eyes. Cure Disease and Abolish Disease cleanse diseases; Dispel Magic strips harmful magic from allies or buffs from enemies. Fade lowers your threat, and Levitate prevents fall damage and lets you float on water.",
       "tags": [
         "PRIEST"
       ],
@@ -728,17 +771,25 @@
           "ref": "Icy Veins: World of Warcraft: Forever Discipline Priest Leveling Guide › Optional Abilities to Train for Discipline Priest",
           "url": "https://www.icy-veins.com/wow-forever/discipline-priest-leveling",
           "date": "2026-11-10"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Crowd Control Abilities for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:discipline:leveling",
+        "class:priest:holy:abilities",
         "class:priest:holy:leveling",
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
         "guide:e7d507477ac574da471748b756f0331abbb6ddbd",
         "section:200c080989530ac5abe34dd72096dc223b80e93f",
+        "section:38a5c9761b5b6eb0cc72e7eacf98ec346bb56a0c",
         "section:a7936a5e2d7a0e69c6ad4b464a417fcadeefe7e3",
         "section:dd571119e41238fd97b25c2fcd7090fedfdcc5ed"
       ]
@@ -1204,6 +1255,85 @@
         "section:7d4af3c016ee48cafbacdabb9717ea214914c8bc",
         "section:92c8f8685f78a11564eb33397f4aee69cb9db258",
         "section:de2724e03fe5ece615a64124d3a0613b747cfb9a"
+      ]
+    },
+    {
+      "id": "clase-priest-sobrevivir-mazmorras",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Cómo no morir curando mazmorras",
+      "title_en": "How not to die healing dungeons",
+      "summary_es": "Maná, escudo, Desvanecer y limpieza para que el sanador no caiga en una mazmorra.",
+      "summary_en": "Mana, shield, Fade, and cleansing so the healer does not fall in a dungeon.",
+      "keywords_es": [
+        "cómo no morir de sanador",
+        "me pegan los bichos curando",
+        "el tanque pierde aggro",
+        "me quedo sin maná en mazmorra",
+        "desvanecer cuando me pegan"
+      ],
+      "keywords_en": [
+        "how not to die as healer",
+        "mobs hit me while healing",
+        "tank loses aggro",
+        "out of mana in dungeon",
+        "fade when attacked"
+      ],
+      "text_es": "Quedarte sin maná suele matar al grupo: si una tanda te deja seco, haz daño solo con la varita. Escuda al tanque antes de tirar: Palabra de poder: escudo frena el retroceso de tus lanzamientos y te da tiempo para acabar una cura; Enfoque crepuscular evita retrasos cuando te golpean. Desvanecer solo sirve si otro tiene la amenaza: dura 10 segundos y se recarga en 30, así que el tanque debe coger al enemigo antes. Limpia enfermedades y magia, porque ignorarlas cuesta más maná. Sanación conjunta y Vinculación sagrada te curan al curar, y Alarido psíquico es la salida de emergencia.",
+      "text_en": "Running out of mana usually kills the party: if a pull drains you, deal damage only with the wand. Shield the tank before the pull: Power Word: Shield stops spell pushback and buys time to finish a heal, and Twilight Focus prevents delays when you are hit. Fade only helps when someone else holds threat: it lasts 10 seconds on a 30-second cooldown, so the tank must grab the mob first. Cleanse diseases and magic, because ignoring them costs more mana. Binding Heal and Holy Binding heal you while you heal others, and Psychic Scream is the emergency exit.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Single-Target Rotation",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Important Abilities",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Leveling Talent Build",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Healing Spells for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Utility Abilities for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Crowd Control Abilities for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:abilities",
+        "class:priest:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:0d0e9e230a5b050b7517b9c5039c51a7691197eb",
+        "section:2c0fe9422e37fb6592f8441aaae88e5bc4d07a4d",
+        "section:38a5c9761b5b6eb0cc72e7eacf98ec346bb56a0c",
+        "section:66eb3889f66e73484ede9cce7d9bc36ecb300d28",
+        "section:dfc4bfc512156e203194907c8cb9b719c204fd1b",
+        "section:e6da55172b23a810f666587579d67aaddf5e39b5"
       ]
     },
     {
@@ -1991,7 +2121,7 @@
         "prayer of mending holy build",
         "holy raid healer"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redencción 1/1, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1. Meditación mantiene la regeneración de maná al lanzar, Enfoque interno hace gratis el siguiente hechizo y le da crítico extra, e Inspiración da armadura con las curas críticas.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redención 1/1, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1. Meditación mantiene la regeneración de maná al lanzar, Enfoque interno hace gratis el siguiente hechizo y le da crítico extra, e Inspiración da armadura con las curas críticas.",
       "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Meditation 3/3. Holy: Twilight Focus 2/3, then Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3; Improved Healing 3/3 plus Holy Binding 1/1 and Litany of Light 2/2, then Spirit of Redemption 1/1, Spiritual Guidance 5/5 and Spiritual Healing 3/3; finally Prayer of Mending 1/1. Meditation keeps Mana regeneration while casting, Inner Focus makes the next spell free with extra crit, and Inspiration adds armor on critical heals.",
       "tags": [
         "PRIEST"
@@ -2032,7 +2162,7 @@
         "penance holy healing build",
         "priest small group dungeon build"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Poder de la palabra mejorado: escudo 3/3, Meditación 3/3 y Penitencia 1/1. Sagrado: Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3, luego Curación mejorada 3/3; Vinculación sagrada 1/1, Letanía de la Luz 2/2 y Espíritu de redencción 1/1, luego Guía espiritual 4/5 y Curación espiritual 3/3. La mezcla ofrece opciones extra en grupos pequeños, donde puede hacer falta daño o cubrir más situaciones.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Poder de la palabra mejorado: escudo 3/3, Meditación 3/3 y Penitencia 1/1. Sagrado: Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3, luego Curación mejorada 3/3; Vinculación sagrada 1/1, Letanía de la Luz 2/2 y Espíritu de redención 1/1, luego Guía espiritual 4/5 y Curación espiritual 3/3. La mezcla ofrece opciones extra en grupos pequeños, donde puede hacer falta daño o cubrir más situaciones.",
       "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Improved Power Word: Shield 3/3, Meditation 3/3 plus Penance 1/1. Holy: Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3, then Improved Healing 3/3; Holy Binding 1/1 plus Litany of Light 2/2 and Spirit of Redemption 1/1, then Spiritual Guidance 4/5 and Spiritual Healing 3/3. The mix offers extra options in small groups, where damage or wider coverage can be useful.",
       "tags": [
         "PRIEST"
@@ -2970,6 +3100,137 @@
       ]
     },
     {
+      "id": "clase-priest-hechizos-curacion-detalle",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Hechizos de curación del Sacerdote",
+      "title_en": "Priest healing spells",
+      "summary_es": "Cuándo usar Curación inferior, Curar, Curación superior, Destello, Renovar y Rezo de curación.",
+      "summary_en": "When to use Lesser Heal, Heal, Greater Heal, Flash Heal, Renew, and Prayer of Healing.",
+      "keywords_es": [
+        "qué cura usa el sacerdote",
+        "curación inferior o curar",
+        "cuándo usar destello curativo",
+        "curación superior a qué nivel",
+        "renovar sacerdote",
+        "rezo de curación a quién cura"
+      ],
+      "keywords_en": [
+        "priest healing spells",
+        "lesser heal or heal",
+        "when to use flash heal",
+        "greater heal level",
+        "priest renew",
+        "who prayer of healing heals"
+      ],
+      "text_es": "Curación inferior es la cura barata del nivel 1 y Curar la sustituye a 16. Curar tarda 3 segundos y es tu cura eficiente de un objetivo hasta 40; Furia divina acorta el lanzamiento. Curación superior, a 40, es la mayor cura individual: lenta, pero la que mejor escala con el poder de sanación. Destello curativo tarda 1,5 segundos y cuesta mucho para lo que cura: resérvalo para emergencias. Renovar es instantánea, cura en el tiempo y puede golpear crítico. Rezo de curación es una cura de grupo de 3 segundos que alcanza aliados a 40 yardas del objetivo; su talento de mejora ya no existe.",
+      "text_en": "Lesser Heal is the cheap heal at level 1 and Heal replaces it at 16. Heal takes 3 seconds and is your efficient single-target heal until 40; Divine Fury shortens the cast. Greater Heal, at 40, is your biggest single-target heal: slow, but the best with your Healing Power. Flash Heal casts in 1.5 seconds and costs a lot for the health it restores, so reserve it for emergencies. Renew is instant, heals over time, and can now critically strike. Prayer of Healing is a 3-second party heal that reaches allies within 40 yards of the target; its improvement talent is gone.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Healing Spells for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:abilities"
+      ],
+      "source_hashes": [
+        "section:66eb3889f66e73484ede9cce7d9bc36ecb300d28"
+      ]
+    },
+    {
+      "id": "clase-priest-hechizos-curacion-nuevos",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Curas nuevas o cambiadas en Forever",
+      "title_en": "New or changed heals in Forever",
+      "summary_es": "Sanación conjunta, Vinculación sagrada, Rezo de alivio, Pozo de Luz y el escudo, con sus cifras.",
+      "summary_en": "Binding Heal, Holy Binding, Prayer of Mending, Lightwell, and the shield, with their numbers.",
+      "keywords_es": [
+        "sanación conjunta",
+        "rezo de alivio cómo funciona",
+        "pozo de luz cargas",
+        "escudo sacerdote enfriamiento",
+        "palabra de poder escudo alma debilitada"
+      ],
+      "keywords_en": [
+        "binding heal",
+        "how prayer of mending works",
+        "lightwell charges",
+        "priest shield cooldown",
+        "weakened soul duration"
+      ],
+      "text_es": "Sanación conjunta, a 25, te permite curar a un aliado y a ti en 1,5 segundos con poca amenaza. Vinculación sagrada ocupa el hueco: cada Destello curativo sobre otro te cura un 50 %, sin amenaza. Rezo de alivio, el último talento sagrado, rebota hasta 5 veces a 20 yardas; solo uno activo, 10 s de recarga. Pozo de Luz ya no es talento: a 40, dura 3 minutos o 5 cargas, sana durante 10 segundos y se recarga en 10 minutos. Palabra de poder: escudo se recarga en 4 segundos y Alma debilitada dura 15. Nova Sagrada es instantánea, alcanza 10 yardas y no da amenaza; Luz abrasadora puede hacerla gratis.",
+      "text_en": "Binding Heal, trained at 25, heals an ally and you in a 1.5-second cast with low threat. Holy Binding fills that slot: each Flash Heal on someone else heals you for 50%, with no threat. Prayer of Mending, the last Holy talent, bounces up to 5 times within 20 yards; one active, 10-second cooldown. Lightwell is no longer a talent: at 40, it lasts 3 minutes or 5 charges, heals over 10 seconds and has a 10-minute cooldown. Power Word: Shield has a 4-second cooldown and Weakened Soul lasts 15 seconds. Holy Nova is instant, reaches 10 yards and causes no threat; Searing Light can make it free.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Healing Spells for Holy Priests in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:abilities"
+      ],
+      "source_hashes": [
+        "section:66eb3889f66e73484ede9cce7d9bc36ecb300d28"
+      ]
+    },
+    {
+      "id": "clase-priest-bajar-rango",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Bajar de rango las curas",
+      "title_en": "Downranking heals",
+      "summary_es": "Cuánto poder de sanación conserva cada rango y cuáles usar con Curación superior a 60.",
+      "summary_en": "How much Healing Power each rank keeps and which ones to use with Greater Heal at 60.",
+      "keywords_es": [
+        "bajar de rango las curas",
+        "qué rango de curación superior usar",
+        "penalización de rango forever",
+        "curar rango 1 sirve",
+        "curas baratas sacerdote"
+      ],
+      "keywords_en": [
+        "downranking heals",
+        "which greater heal rank",
+        "rank penalty forever",
+        "is heal rank 1 good",
+        "cheap priest heals"
+      ],
+      "text_es": "Un rango alto cura más y cuesta más maná. Cada rango aporta parte del poder de sanación según el lanzamiento: 3,5 segundos da el 100 % y los más rápidos, menos. Forever penaliza por nivel: la bonificación completa dura 17 niveles, luego pierde un 5 % por nivel extra y baja hasta el 10 % a los 35 niveles. A 60, los rangos desde 43 lo conservan todo; Curación superior rango 1 (40) mantiene el 85 %, Curar rango 4 (34) el 55 % y Curar rango 1 (16) el 10 %. Baja de rango con Curación superior ante daño constante y guarda el máximo para el peligro; bajar Destello curativo ahorra poco.",
+      "text_en": "A higher rank heals more and costs more Mana. Each rank adds a share of your Healing Power set by cast time: a 3.5-second cast gets 100%, faster casts less. Forever adds a level penalty: a rank keeps its full bonus for 17 levels, then loses 5% per extra level, down to a 10% floor at 35 levels. At 60, ranks learned from 43 keep it all; Greater Heal rank 1 (40) keeps 85%, Heal rank 4 (34) 55%, Heal rank 1 (16) 10%. Use high Greater Heal ranks against steady damage and keep the top rank for danger; downranking Flash Heal saves little.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › A Note on Downranking in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:rotation"
+      ],
+      "source_hashes": [
+        "section:925675077cee9af71c80b9de35a6864087bfa046"
+      ]
+    },
+    {
       "id": "clase-priest-utilidades-detalle",
       "chapter": 4,
       "status": "editorial",
@@ -2979,7 +3240,7 @@
       "summary_en": "Fear Ward, Spirit of Redemption, dispels and more.",
       "keywords_es": [
         "custodia de miedo todas las razas",
-        "espíritu de redencción cuánto dura",
+        "espíritu de redención cuánto dura",
         "disipar magia cuántos efectos",
         "desvanecer enfriamiento",
         "infusión de poder"
@@ -2991,7 +3252,7 @@
         "fade cooldown",
         "power infusion"
       ],
-      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad quita una enfermedad al instante y luego reintenta cada 5 s durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redencción dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
+      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad quita una enfermedad al instante y luego reintenta cada 5 s durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redención dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
       "text_en": "Fear Ward is no longer Dwarf-only: every Priest trains it at level 20 (3-minute duration and cooldown; blocks the next Fear). Divine Spirit is trained at level 30 and is no longer a talent; the group versions arrive at level 60 (Spirit) and 56 (Shadow Protection). Rank 2 Dispel Magic removes two effects. Abolish Disease removes one Disease at once, then retries every 5 s for 20 s. Fade lowers threat for 10 s (30-second cooldown). Spirit of Redemption lasts 15 s and casts healing for free. Power Infusion gives +20% spell damage and healing for 15 s to another player.",
       "tags": [
         "PRIEST"
