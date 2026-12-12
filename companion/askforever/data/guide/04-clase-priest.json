@@ -2316,8 +2316,8 @@
       "status": "editorial",
       "title_es": "Rotación de Sagrado: curación de grupo",
       "title_en": "Holy Group-Healing Rotation",
-      "summary_es": "Rezo de alivio rebota; usa Rezo de curación con el grupo bajo y Nova Sagrada si está agrupado.",
-      "summary_en": "Prayer of Mending bounces; use Prayer of Healing when the group is low and Holy Nova when stacked.",
+      "summary_es": "Rezo de alivio rebota; usa Rezo de curación con el grupo bajo y Nova Sagrada si la tienes y están agrupados.",
+      "summary_en": "Prayer of Mending bounces; use Prayer of Healing when the group is low and talented Holy Nova when stacked.",
       "keywords_es": [
         "rotación de grupo Sagrado nivel 60",
         "Rezo de curación grupo sacerdote",
@@ -2330,8 +2330,8 @@
         "prayer of mending priest",
         "holy nova group heal"
       ],
-      "text_es": "Mantén Renovar en el tanque y lanza Rezo de alivio sobre un objetivo dañado para que rebote. Usa Rezo de curación cuando la mayoría del grupo esté baja: tarda 3 s, cuesta mucho maná y sana al grupo del objetivo en un radio de 40 m desde él. Si el grupo está agrupado sobre ti, Nova Sagrada cura en 10 m y también daña a los enemigos cercanos, sin generar amenaza con ninguno de los dos efectos. Cuando cese el daño de grupo, vuelve a las curas individuales.",
-      "text_en": "Keep Renew on the tank and cast Prayer of Mending on a damaged target so it bounces. Use Prayer of Healing when most of the group is low: it has a 3-second cast, costs a lot of Mana, and heals the target's party within 40 yards of that target. If the group is stacked on you, Holy Nova heals within 10 yards, hits nearby enemies too, and neither effect generates threat. Return to single-target heals when group damage ends.",
+      "text_es": "Mantén Renovar en el tanque y lanza Rezo de alivio sobre un objetivo dañado para que rebote. Usa Rezo de curación cuando la mayoría del grupo esté baja: tarda 3 s, cuesta mucho maná y sana al grupo del objetivo en un radio de 40 m desde él. Si has invertido en Nova Sagrada, úsala cuando el grupo esté agrupado sobre ti: cura en 10 m y también daña a los enemigos cercanos sin generar amenaza; la build de banda prescinde de ella. Cuando cese el daño de grupo, vuelve a las curas individuales.",
+      "text_en": "Keep Renew on the tank and cast Prayer of Mending on a damaged target so it bounces. Use Prayer of Healing when most of the group is low: it has a 3-second cast, costs a lot of Mana, and heals the target's party within 40 yards of that target. If you have talented Holy Nova, use it when the group stacks on you: it heals within 10 yards and hits nearby enemies too, and neither effect generates threat; the raid build skips it. Return to single-target heals when group damage ends.",
       "tags": [
         "PRIEST"
       ],
@@ -2340,15 +2340,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Healer Rotation and Cooldowns - WoW: Forever › Group Healing for Holy Priests in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/rotation-cooldowns-pve-healer",
-          "date": "2026-12-05"
+          "date": "2026-12-11"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:holy:rotation"
       ],
       "source_hashes": [
-        "section:16ee96555beacb6945237c7dd96e7eb535752a31"
+        "section:765403a19a835dee4aa1eace8eae25deaddd5cfb"
       ]
     },
     {
@@ -2371,8 +2371,8 @@
         "devouring plague rotation",
         "mind flay shadow priest"
       ],
-      "text_es": "Prelanza Explosión mental, aplica Palabra de las Sombras: Dolor y Peste devoradora, luego Palabra de las Sombras: muerte y Unirse a vampírica; vuelve a Explosión mental y canaliza Despelleje mental completo. Después, renueva Dolor y Peste al expirar, usa Explosión mental y Palabra de las Sombras: muerte en reutilización, mantén Unirse a vampírica si necesitas sanar al grupo y completa los huecos con Despelleje mental sin interrumpirlo.",
-      "text_en": "Pre-cast Mind Blast, apply Shadow Word: Pain and Devouring Plague, then Shadow Word: Death and Vampiric Embrace; cast Mind Blast again and fully channel Mind Flay. After the opener, refresh Pain and Plague as they expire, use Mind Blast and Shadow Word: Death on cooldown, keep Vampiric Embrace up when group healing is needed, and fill with full Mind Flay channels.",
+      "text_es": "Prelanza Explosión mental, aplica Palabra de las Sombras: Dolor y Peste devoradora, luego Palabra de las Sombras: muerte y Unirse a vampírica; vuelve a Explosión mental y canaliza Despelleje mental completo. Después, renueva Dolor y Peste al expirar, usa Explosión mental y Palabra de las Sombras: muerte en reutilización, mantén Unirse a vampírica si necesitas sanar al grupo y completa los huecos con Despelleje mental sin interrumpirlo. Palabra de las Sombras: muerte te devuelve un 30 % de tu salud como daño; Unirse a vampírica suele compensarlo y la resistencia a las Sombras lo reduce.",
+      "text_en": "Pre-cast Mind Blast, apply Shadow Word: Pain and Devouring Plague, then Shadow Word: Death and Vampiric Embrace; cast Mind Blast again and fully channel Mind Flay. After the opener, refresh Pain and Plague as they expire, use Mind Blast and Shadow Word: Death on cooldown, keep Vampiric Embrace up when group healing is needed, and fill with full Mind Flay channels. Shadow Word: Death deals backlash equal to 30% of your Health; Vampiric Embrace usually outheals it, and Shadow Resistance reduces it.",
       "tags": [
         "PRIEST"
       ],
@@ -2381,23 +2381,23 @@
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Shadow Priests in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Best Shadow Priest PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:shadow:rotation",
         "class:priest:shadow:talents"
       ],
       "source_hashes": [
-        "section:1713f5ee3b30920b77efdf86ed70e1c2ddca2f03",
-        "section:3d5c5d8e34af44a03bbf4d44543e22b8aaa51ca3"
+        "section:3b4f8dabee0d5a931d183f174aa30c45fb9036a4",
+        "section:8797b569f24af1eb46d6eee1a1ef241d8566dbf6"
       ]
     },
     {
@@ -2430,23 +2430,23 @@
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Shadow Priests in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/rotation-cooldowns-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Best Shadow Priest PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:shadow:rotation",
         "class:priest:shadow:talents"
       ],
       "source_hashes": [
-        "section:2d3d01911376e581d3144b5e55fdcbffb0010634",
-        "section:73201fbe3ff2704b198b8641f71d067ca01d55cf"
+        "section:2c5f273aeaf3cb7398b9c371b5c6044db0bb9492",
+        "section:2d3d01911376e581d3144b5e55fdcbffb0010634"
       ]
     },
     {
@@ -2715,8 +2715,8 @@
         "improved mind blast 4/5",
         "dark inspiration raid"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Fuerza mental 4/5 y Meditación 3/3. Sagrado: Enfoque crepuscular 3/3. Sombra: Enfoque de las Sombras 5/5, Explosión mental mejorada 4/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Inspiración macabra 5/5, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Discipline: Twin Disciplines 5/5, Silent Resolve 3/3, Mental Strength 4/5, and Meditation 3/3. Holy: Twilight Focus 3/3. Shadow: Shadow Focus 5/5, Improved Mind Blast 4/5, Improved Shadow Word: Pain 2/2, Shadow Reach 2/2, Mind Flay 1/1, Improved Mind Flay 2/2, Dark Inspiration 5/5, Vampiric Embrace 1/1, Shadow Weaving 3/3, Devouring Contagion 2/2, Darkness 5/5, and Shadowform 1/1. Provisional recommendation until tested at level 60.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Fuerza mental 2/5, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 3/3. Sombra: Enfoque de las Sombras 5/5, Explosión mental mejorada 4/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Inspiración macabra 5/5, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Silencio 1/1, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. Explosión mental mejorada se queda en 4/5 a nivel 60: con 6 s no cabe otro lanzamiento.",
+      "text_en": "Discipline: take 5/5 Twin Disciplines, 3/3 Silent Resolve, 2/5 Mental Strength, 1/1 Inner Focus and 3/3 Meditation. Holy: 3/3 Twilight Focus. Shadow: take 5/5 Shadow Focus, 4/5 Improved Mind Blast and 2/2 Improved Shadow Word: Pain; then 2/2 Shadow Reach, 1/1 Mind Flay and 2/2 Improved Mind Flay; then 5/5 Dark Inspiration, 1/1 Vampiric Embrace and 3/3 Shadow Weaving; finally 1/1 Silence, 2/2 Devouring Contagion, 5/5 Darkness and 1/1 Shadowform. Improved Mind Blast stays at 4/5 at level 60 because the 6-second cooldown leaves no room for an extra cast.",
       "tags": [
         "PRIEST"
       ],
@@ -2725,30 +2725,31 @@
           "type": "editorial",
           "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Best Shadow Priest PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Single Target DPS Rotation for Shadow Priests in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Shadow Priest DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Shadow Priests in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/rotation-cooldowns-pve-dps",
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest DPS Attribute and Stat Guide - WoW: Forever › Shadow Priest Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/stat-priority-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
+        "class:priest:shadow:rotation",
         "class:priest:shadow:stats",
         "class:priest:shadow:talents"
       ],
       "source_hashes": [
-        "guide:6a3fcceb775ebe6aba7f6806edfb546f4aee6b8a",
-        "section:1713f5ee3b30920b77efdf86ed70e1c2ddca2f03",
-        "section:69e4ce93ba20435cee8339e5547f2307d7f9683e"
+        "section:3b4f8dabee0d5a931d183f174aa30c45fb9036a4",
+        "section:8797b569f24af1eb46d6eee1a1ef241d8566dbf6",
+        "section:d380dfa41ecf4fec94c77f78a430960df75e499d"
       ]
     },
     {
@@ -2771,8 +2772,8 @@
         "shadow dungeon talents",
         "shadow priest multidot"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Fuerza mental 2/5 y Meditación 3/3. Sombra: Enfoque de las Sombras 5/5, Transfusión de espíritu 5/5, Explosión mental mejorada 4/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Inspiración macabra 5/5, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. Transfusión de espíritu apoya el maná al repartir Dolor.",
-      "text_en": "Discipline: Twin Disciplines 5/5, Silent Resolve 3/3, Mental Strength 2/5, and Meditation 3/3. Shadow: Shadow Focus 5/5, Spirit Tap 5/5, Improved Mind Blast 4/5, Improved Shadow Word: Pain 2/2, Shadow Reach 2/2, Mind Flay 1/1, Improved Mind Flay 2/2, Dark Inspiration 5/5, Vampiric Embrace 1/1, Shadow Weaving 3/3, Devouring Contagion 2/2, Darkness 5/5, and Shadowform 1/1. Spirit Tap supports mana while multi-dotting.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Fuerza mental 2/5 y Meditación 3/3. Sombra: Enfoque de las Sombras 4/5, Transfusión de espíritu 5/5, Explosión mental mejorada 4/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Inspiración macabra 5/5, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Silencio 1/1, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. Contra nivel 60 basta un 4 % de golpe; si el equipo da más, pasa esos puntos a Enfoque crepuscular o Enfoque interno.",
+      "text_en": "Discipline: 5/5 Twin Disciplines, 3/3 Silent Resolve, 2/5 Mental Strength and 3/3 Meditation. Shadow: 4/5 Shadow Focus, 5/5 Spirit Tap, 4/5 Improved Mind Blast, 2/2 Improved Shadow Word: Pain and 2/2 Shadow Reach; 1/1 Mind Flay, 2/2 Improved Mind Flay and 5/5 Dark Inspiration; 1/1 Vampiric Embrace, 3/3 Shadow Weaving, 1/1 Silence, 2/2 Devouring Contagion, 5/5 Darkness and 1/1 Shadowform. Against level 60 enemies you only need 4% Hit Chance, so Shadow Focus takes 4 points; extra Hit from gear can move to Twilight Focus or Inner Focus.",
       "tags": [
         "PRIEST"
       ],
@@ -2781,15 +2782,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Best Shadow Priest PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:shadow:talents"
       ],
       "source_hashes": [
-        "section:73201fbe3ff2704b198b8641f71d067ca01d55cf"
+        "section:2c5f273aeaf3cb7398b9c371b5c6044db0bb9492"
       ]
     },
     {
@@ -2812,8 +2813,8 @@
         "improved psychic scream pvp",
         "shadow silence build"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Martirio 2/2, Poder de la palabra mejorado: escudo 3/3 y Meditación 3/3. Sagrado: Enfoque crepuscular 3/3. Sombra: Enfoque de las Sombras 5/5, Desmayo 5/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Alarido psíquico mejorado 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Silencio 1/1, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. Desmayo y Alarido psíquico mejorado aportan control.",
-      "text_en": "Discipline: Twin Disciplines 5/5, Silent Resolve 3/3, Martyrdom 2/2, Improved Power Word: Shield 3/3, and Meditation 3/3. Holy: Twilight Focus 3/3. Shadow: Shadow Focus 5/5, Blackout 5/5, Improved Shadow Word: Pain 2/2, Shadow Reach 2/2, Improved Psychic Scream 2/2, Mind Flay 1/1, Improved Mind Flay 2/2, Vampiric Embrace 1/1, Shadow Weaving 3/3, Silence 1/1, Devouring Contagion 2/2, Darkness 5/5, and Shadowform 1/1. Blackout and Improved Psychic Scream add control.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5, Resolución silenciosa 3/3, Martirio 2/2, Poder de la palabra mejorado: escudo 3/3 y Meditación 3/3. Sagrado: Enfoque crepuscular 3/3. Sombra: Enfoque de las Sombras 4/5, Desmayo 5/5, Palabra de las Sombras: dolor mejorada 2/2, Alcance de las Sombras 2/2, Alarido psíquico mejorado 2/2, Despelleje mental 1/1, Tortura mental mejorada 2/2, Inspiración macabra 1/5, Unirse a vampírica 1/1, Tejido de las Sombras 3/3, Silencio 1/1, Contagio devorador 2/2, Oscuridad 5/5 y Forma de las Sombras 1/1. El punto en Inspiración macabra protege tus buffs al ser disipados.",
+      "text_en": "Discipline: 5/5 Twin Disciplines, 3/3 Silent Resolve, 2/2 Martyrdom, 3/3 Improved Power Word: Shield and 3/3 Meditation. Holy: 3/3 Twilight Focus. Shadow: 4/5 Shadow Focus, 5/5 Blackout, 2/2 Improved Shadow Word: Pain and 2/2 Shadow Reach; 2/2 Improved Psychic Scream, 1/1 Mind Flay and 2/2 Improved Mind Flay; 1/5 Dark Inspiration, 1/1 Vampiric Embrace and 3/3 Shadow Weaving; 1/1 Silence, 2/2 Devouring Contagion, 5/5 Darkness and 1/1 Shadowform. The point in Dark Inspiration protects your buffs from dispels.",
       "tags": [
         "PRIEST"
       ],
@@ -2822,15 +2823,15 @@
           "type": "editorial",
           "ref": "Wowhead: Best Shadow Priest Talent Tree Builds - WoW: Forever › Best Shadow Priest PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:shadow:talents"
       ],
       "source_hashes": [
-        "section:696ff58fee8764353fb2701308a6487d0606ba63"
+        "section:fa20ce15fc7717872ef8bb7542a0f72f566f9fd8"
       ]
     },
     {
@@ -2863,7 +2864,7 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling as a Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
@@ -2875,16 +2876,16 @@
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest Leveling Guide - WoW: Forever › Pros",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/dps-leveling-tips",
-          "date": "2026-11-08"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest Leveling Guide - WoW: Forever › Cons",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/dps-leveling-tips",
-          "date": "2026-11-08"
+          "date": "2026-12-07"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:discipline:leveling",
         "class:priest:holy:leveling",
@@ -2892,8 +2893,8 @@
       ],
       "source_hashes": [
         "section:271b8ebab7ef6dd1b579aa69fc6b3e87ab9681a8",
-        "section:703e651fcf0881d07e4fa202c924f037bb76638f",
         "section:baa605ff06c8288ea9c4292fee4efc4e9a7a844b",
+        "section:d997aa54aaf1fc0dae0a19873de417da6a6f4871",
         "section:e03e7d2d0c3f83e40d017c7743eebeca568571a4"
       ]
     },
@@ -2992,8 +2993,8 @@
       "status": "editorial",
       "title_es": "Ruta de Disciplina a Sombra a nivel 40",
       "title_en": "Discipline-to-Shadow Route at 40",
-      "summary_es": "Empezar en Disciplina con Meditación suaviza el maná inicial; cambiar a Sombra a 40 adelanta Forma de las Sombras.",
-      "summary_en": "Starting Discipline with Meditation eases early mana; switching to Shadow at 40 gets Shadowform sooner.",
+      "summary_es": "Empezar en Disciplina con Meditación suaviza el maná inicial; cambiar a Sombra con Forma de las Sombras la adelanta.",
+      "summary_en": "Starting Discipline with Meditation eases early mana; switching to Shadow at Shadowform gets it sooner.",
       "keywords_es": [
         "disciplina a sombra nivel 40",
         "cambiar talentos sacerdote",
@@ -3006,8 +3007,8 @@
         "meditation before shadow",
         "shadowform leveling"
       ],
-      "text_es": "Si el maná y las pausas te frenan antes del 40, puedes empezar en Disciplina y tomar Meditación 3/3; después cambia a Sombra al 40 para acceder a Forma de las Sombras. La ruta de Sombra sin cambio de talentos llega a 60, pero Especialización en varitas 2/2 retrasa Forma de las Sombras dos niveles. Elige el cambio si priorizas daño y supervivencia cuanto antes; conserva la ruta sin cambio si prefieres evitar el coste de reasignar talentos.",
-      "text_en": "If mana and drinking breaks slow you before 40, you can start in Discipline and take Meditation 3/3, then switch to Shadow at 40 to access Shadowform. With no reset, a Shadow build reaches 60, but Wand Specialization 2/2 delays Shadowform by two levels. Choose the reset to gain damage and survivability sooner; keep the no-reset route if you prefer to avoid the respec cost.",
+      "text_es": "Si el maná te frena antes del 40, empieza en Disciplina con Meditación 3/3; cambia a Sombra en cuanto tengas Forma de las Sombras: al 40, o al 35 con 5 puntos en el talento de Legado Talentoso. La ruta de Sombra sin reasignar llega a 60, pero Especialización en varitas 2/2 retrasa Forma de las Sombras dos niveles. También puedes omitir Especialización en varitas; frena el inicio sin equipo con poder con hechizos, y al volver a Disciplina tras Forma de las Sombras toma 5 puntos en Disciplinas gemelas. Si tienes oro, cambia cuanto antes; evita reasignar solo para ahorrar el coste.",
+      "text_en": "If mana slows you before 40, start in Discipline with Meditation 3/3; switch to Shadow as soon as you get Shadowform: at 40, or at 35 with 5 points in the Talented Legacy talent. The no-reset Shadow route reaches 60, but Wand Specialization 2/2 delays Shadowform by two levels. You can also skip Wand Specialization; it slows the start without Spell Power gear, and when you return to Discipline after Shadowform take 5 points in Twin Disciplines. If you have the gold, switch as soon as you can; avoid respeccing just to save the cost.",
       "tags": [
         "PRIEST"
       ],
@@ -3016,22 +3017,22 @@
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest Leveling Guide - WoW: Forever › Leveling Viability for Shadow Priest DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/dps-leveling-tips",
-          "date": "2026-11-08"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Shadow Priest Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Shadow Priest DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/shadow/dps-leveling-tips",
-          "date": "2026-11-08"
+          "date": "2026-12-07"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:shadow:leveling"
       ],
       "source_hashes": [
-        "section:9c4f8a9f677581b514a13e7ed5614bdaa6d16c20",
-        "section:ed7aa29702c0710dfc3dc1aaf986a94b870fd45f"
+        "section:5d13125274581fe1f1e3c6c612d92e089cf2f793",
+        "section:ebe215af82f07a0e7fd58d171f1939edca1037e3"
       ]
     },
     {
@@ -3146,15 +3147,15 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Rotation for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
-        "section:59d010edf4b0f8900ab0322076bd8f3ffc30b6ad"
+        "section:d810065b3e98a9b9e696afe62a2d1843d0cd9485"
       ]
     },
     {
@@ -3772,17 +3773,17 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Priest Abilities Guide - Forever › Priest Racial Spells for Holy Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-abilities",
-          "date": "2026-12-05"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:discipline:abilities",
         "class:priest:holy:abilities"
       ],
       "source_hashes": [
         "section:249bb217677664c5ae2b493178fd2de1b98770ec",
-        "section:5b6b9a8814603cb3bbf7f685d5a3bc5267b908ce"
+        "section:26ae6781177f4492ef46a2c1bc8fc8433df00b1c"
       ]
     },
     {
