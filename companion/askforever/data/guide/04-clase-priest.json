@@ -1648,6 +1648,191 @@
       ]
     },
     {
+      "id": "clase-priest-stats-sagrado-subir",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Estadísticas de Sagrado al subir",
+      "title_en": "Holy Priest stats while leveling",
+      "summary_es": "Orden al subir: sanación, maná cada 5 s, Espíritu, Intelecto y crítico.",
+      "summary_en": "Leveling order: healing, mana every 5 seconds, Spirit, Intellect and crit.",
+      "keywords_es": [
+        "prioridad estadísticas sagrado subir",
+        "sanación con hechizos subir",
+        "espíritu o intelecto sacerdote",
+        "qué estadísticas busco sacerdote"
+      ],
+      "keywords_en": [
+        "holy priest leveling stats",
+        "healing power while leveling",
+        "spirit or intellect priest",
+        "priest stat priority leveling"
+      ],
+      "text_es": "Orden al subir; el de nivel 60 está en la ficha de estadísticas a 60. Primero poder de sanación: curas más fuertes piden menos lanzamientos y maná, y dejan más tiempo para regenerar. Después maná cada 5 segundos, activo también al lanzar. Tercero Espíritu: repone maná fuera de la regla de 5 segundos y, con Guía espiritual, también cura. Cuarto Intelecto: más maná máximo y crítico. Último crítico con hechizos: los críticos de cura suelen sobrar, pero activan Inspiración.",
+      "text_en": "Leveling order; the level 60 order is on the level 60 stats card. Healing Power first: stronger heals mean fewer casts and less Mana, leaving more time to regenerate. Mana per 5 seconds second: it works while you cast too. Spirit third: it returns Mana outside the 5-second rule and, with Spiritual Guidance, also heals. Intellect fourth: more maximum Mana and crit. Spell Crit last: healing crits often overheal but still trigger Inspiration.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Stats",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Holy Priest Stat Priority",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Spell Crit",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling",
+        "class:priest:holy:stats"
+      ],
+      "source_hashes": [
+        "section:037cff57fcc22737ce3cbf394802d80dc6bb4359",
+        "section:3313075da90b389b63953922783a77baf3b3f974",
+        "section:e65cff7e82f079b4308eec922359f7ccc6e00d5a"
+      ]
+    },
+    {
+      "id": "clase-priest-encantamientos-sagrado-60",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Encantamientos de Sagrado a nivel 60",
+      "title_en": "Holy Priest enchants at level 60",
+      "summary_es": "Qué encantar en cada hueco a nivel 60 para ganar sanación y maná como Sagrado.",
+      "summary_en": "What to enchant in each slot at level 60 to gain healing and mana as Holy.",
+      "keywords_es": [
+        "encantamientos sacerdote sagrado",
+        "qué encantar de sacerdote",
+        "encantamientos nivel 60 sacerdote",
+        "encantar arma sacerdote",
+        "arcano de enfoque sacerdote"
+      ],
+      "keywords_en": [
+        "holy priest enchants",
+        "what to enchant as priest",
+        "priest level 60 enchants",
+        "priest weapon enchant",
+        "arcanum of focus priest"
+      ],
+      "text_es": "A nivel 60 un Sacerdote Sagrado pone poder de sanación en cada hueco y solo recurre al Intelecto o al Espíritu donde no hay opción de curación. Encantar arma: perspicacia en el arma, Encantar mano izq.: sabiduría en la mano izquierda, Encantar guantes: poder de curación (+35) y Encantar brazal: poder de curación (+24); pechera, Encantar pechera: estadísticas superiores; capa, Encantar capa: defensa excelente; cuello, Encantar collar: poder de sanación; cabeza y piernas, Arcano de Enfoque; botas, Complemento basto para armadura místico.",
+      "text_en": "At level 60 a Holy Priest puts Healing Power in every slot and only falls back on Intellect or Spirit where no healing option exists. Enchant Weapon - Insight for the weapon, Enchant Off-Hand - Wisdom for the off-hand, Enchant Gloves - Healing Power (+35) and Enchant Bracer - Healing Power (+24); chest, Enchant Chest - Greater Stats; cloak, Enchant Cloak - Superior Defense; neck, Enchant Necklace - Healing Power; head and legs, Arcanum of Focus; boots, Mystic Rugged Armor Kit.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Enchants & Consumables - Forever › Best Holy Priest Enchants in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/enchants-consumables-pve-healer",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:enchants"
+      ],
+      "source_hashes": [
+        "section:a2e7503ce9511d883b96a874b557ada9f9c7e0f6"
+      ]
+    },
+    {
+      "id": "clase-priest-encantamientos-sagrado-60-alternativas",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Encantamientos de Sagrado: alternativas y motivos",
+      "title_en": "Holy enchants: alternatives and reasons",
+      "summary_es": "Alternativas más baratas por hueco y por qué perspicacia conviene en el arma.",
+      "summary_en": "Cheaper options for each slot and why Insight is worth it on the weapon.",
+      "keywords_es": [
+        "alternativas encantamientos sacerdote",
+        "perspicacia o poder de sanación",
+        "arcano de voracidad sacerdote",
+        "encantamiento collar sacerdote",
+        "complemento basto sacerdote"
+      ],
+      "keywords_en": [
+        "cheaper priest enchants",
+        "insight or healing power weapon",
+        "lesser arcanum of voracity",
+        "priest necklace enchant",
+        "rugged armor kit priest"
+      ],
+      "text_es": "Alternativas: capa, Encantar capa: defensa superior; pecho, Encantar torso: intelecto sublime; brazales, Encantar brazal: intelecto superior; botas, Encantar botas: espíritu; cabeza y piernas, Arcano de Voracidad inferior (8 Espíritu por 8 de sanación de Arcano de Enfoque); guantes, Complemento basto para armadura místico (borra el encantamiento; mejor en botas). Perspicacia duplica el Espíritu 10 s; con Guía espiritual y Meditación suma cura y maná. Más barata que Encantar arma: poder de sanación (55). Collar y mano izquierda, huecos nuevos. Guantes +35 y brazales +24, mayores curas sin arma.",
+      "text_en": "Alternatives by slot: cloak, Enchant Cloak - Greater Defense; chest, Enchant Chest - Major Intellect; bracers, Enchant Bracer - Greater Intellect; boots, Enchant Boots - Spirit; head and legs, Lesser Arcanum of Voracity (8 Spirit instead of 8 healing from Arcanum of Focus); gloves, Mystic Rugged Armor Kit (erases the enchant; best on boots). Insight doubles Spirit for 10 s and, with Spiritual Guidance and Meditation, adds healing and regen; cheaper than Enchant Weapon - Healing Power (55). Neck and off-hand open new slots. Gloves +35 and bracers +24, the biggest heals outside the weapon.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Enchants & Consumables - Forever › Best Holy Priest Enchants in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/enchants-consumables-pve-healer",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:enchants"
+      ],
+      "source_hashes": [
+        "section:a2e7503ce9511d883b96a874b557ada9f9c7e0f6"
+      ]
+    },
+    {
+      "id": "clase-priest-consumibles-sagrado-60",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Consumibles de Sagrado a nivel 60",
+      "title_en": "Holy Priest consumables at level 60",
+      "summary_es": "Frasco, elixir, aceite, pociones, runas, comida y bebida para bandas como Sagrado.",
+      "summary_en": "Flask, elixir, oil, potions, runes, food and drink for raids as Holy.",
+      "keywords_es": [
+        "consumibles sacerdote banda",
+        "frasco sagrado nivel 60",
+        "poción de maná sacerdote",
+        "runa oscura sacerdote",
+        "bebida y comida sacerdote"
+      ],
+      "keywords_en": [
+        "priest raid consumables",
+        "holy priest flask",
+        "priest mana potion",
+        "dark rune priest",
+        "priest food and drink"
+      ],
+      "text_es": "Frasco de sabiduría destilada: 2000 de maná máximo 2 h y tras morir; para progresión. Poción de sangre de mago (Elixir de sangre de mago, 12 de maná cada 5 s) y Aceite de maná luminoso (15 cada 5 s y 30 de sanación) en cada banda. Poción de maná sublime: hasta 2250 de maná. Runa oscura y Runa demoníaca: 900 a 1500 de maná por salud, con enfriamiento aparte; la demoníaca se liga al recoger. Sorpresa de tubérculo runtún: 15 de Intelecto 15 min. Agua: Rocío de gloria matinal; Agua cristalina mágica (Mago) y Zumo de fruta del sol bendito (10 de Espíritu, Reverenciado con Alba Argenta) dan más.",
+      "text_en": "Flask of Distilled Wisdom: 2000 extra max Mana for 2 hours, even after dying; for progression. Mageblood Elixir (12 MP5) and Brilliant Mana Oil (15 MP5 plus 30 healing) for every raid. Major Mana Potion: at most 2250 Mana. Dark Rune and Demonic Rune trade Health for 900 to 1500 Mana on a separate cooldown; Demonic Rune binds on pickup. Runn Tum Tuber Surprise: 15 Intellect for 15 min. Water: Morning Glory Dew; Conjured Crystal Water (Mage) and Blessed Sunfruit Juice (10 Spirit, Revered with the Argent Dawn) restore more.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Enchants & Consumables - Forever › Best Holy Priest Consumables in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/enchants-consumables-pve-healer",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:enchants"
+      ],
+      "source_hashes": [
+        "section:31a2d8c4134962ad13ed48b0872156449c999abe"
+      ]
+    },
+    {
       "id": "clase-priest-stats-sombra-60",
       "chapter": 4,
       "status": "editorial",
@@ -2121,7 +2306,7 @@
         "prayer of mending holy build",
         "holy raid healer"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redención 1/1, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1. Meditación mantiene la regeneración de maná al lanzar, Enfoque interno hace gratis el siguiente hechizo y le da crítico extra, e Inspiración da armadura con las curas críticas.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Meditación 3/3. Sagrado: Enfoque crepuscular 2/3, luego Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3; Curación mejorada 3/3, Vinculación sagrada 1/1 y Letanía de la Luz 2/2, luego Espíritu de redencción 1/1, Guía espiritual 5/5, Curación espiritual 3/3 y Rezo de alivio 1/1. Meditación mantiene la regeneración de maná al lanzar, Enfoque interno hace gratis el siguiente hechizo y le da crítico extra, e Inspiración da armadura con las curas críticas.",
       "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Meditation 3/3. Holy: Twilight Focus 2/3, then Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3; Improved Healing 3/3 plus Holy Binding 1/1 and Litany of Light 2/2, then Spirit of Redemption 1/1, Spiritual Guidance 5/5 and Spiritual Healing 3/3; finally Prayer of Mending 1/1. Meditation keeps Mana regeneration while casting, Inner Focus makes the next spell free with extra crit, and Inspiration adds armor on critical heals.",
       "tags": [
         "PRIEST"
@@ -2162,7 +2347,7 @@
         "penance holy healing build",
         "priest small group dungeon build"
       ],
-      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Poder de la palabra mejorado: escudo 3/3, Meditación 3/3 y Penitencia 1/1. Sagrado: Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3, luego Curación mejorada 3/3; Vinculación sagrada 1/1, Letanía de la Luz 2/2 y Espíritu de redención 1/1, luego Guía espiritual 4/5 y Curación espiritual 3/3. La mezcla ofrece opciones extra en grupos pequeños, donde puede hacer falta daño o cubrir más situaciones.",
+      "text_es": "Disciplina: Disciplinas gemelas 5/5 y Fuerza mental 5/5, luego Agilidad mental 3/3, Enfoque interno 1/1 y Poder de la palabra mejorado: escudo 3/3, Meditación 3/3 y Penitencia 1/1. Sagrado: Renovar mejorado 3/3 y Especialización Sagrada 5/5, Furia divina 5/5 e Inspiración 3/3, luego Curación mejorada 3/3; Vinculación sagrada 1/1, Letanía de la Luz 2/2 y Espíritu de redencción 1/1, luego Guía espiritual 4/5 y Curación espiritual 3/3. La mezcla ofrece opciones extra en grupos pequeños, donde puede hacer falta daño o cubrir más situaciones.",
       "text_en": "Discipline: Twin Disciplines 5/5 and Mental Strength 5/5, then Mental Agility 3/3, Inner Focus 1/1 and Improved Power Word: Shield 3/3, Meditation 3/3 plus Penance 1/1. Holy: Improved Renew 3/3 and Holy Specialization 5/5, Divine Fury 5/5 and Inspiration 3/3, then Improved Healing 3/3; Holy Binding 1/1 plus Litany of Light 2/2 and Spirit of Redemption 1/1, then Spiritual Guidance 4/5 and Spiritual Healing 3/3. The mix offers extra options in small groups, where damage or wider coverage can be useful.",
       "tags": [
         "PRIEST"
@@ -2808,13 +2993,62 @@
       ]
     },
     {
+      "id": "clase-priest-profesiones-sagrado",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Profesiones para Sagrado: qué aporta cada una",
+      "title_en": "Holy Priest professions: what each one gives",
+      "summary_es": "Varitas de Encantamiento, raros de Costura y alternativas de Alquimia e Ingeniería.",
+      "summary_en": "Enchanting wands, Tailoring rares and Alchemy or Engineering alternatives.",
+      "keywords_es": [
+        "profesiones sacerdote sagrado",
+        "varitas de encantamiento sacerdote",
+        "fajín de arcanista novicio",
+        "alquimia o ingeniería sacerdote"
+      ],
+      "keywords_en": [
+        "holy priest professions",
+        "enchanting wands priest",
+        "novice arcanist sash",
+        "alchemy or engineering priest"
+      ],
+      "text_es": "Encantamiento rinde por varitas: Varita de prácticas de novicio supera casi cualquier arma inicial; Varita mágica inferior (nivel 5) y Varita mágica superior (nivel 13) son saltos de daño con Especialización en varitas. Costura añade tela y raros que se ligan al recoger como el Fajín de arcanista novicio; Estandarte de facción y Laúd encantado dan bonos de campamento. Otras: Alquimia con Herboristería cubre elixires, pociones de maná y protección, y vende tintes; Ingeniería con Minería trae Recombobulador sublime, Refractor de hielo Girohielo y Pollotizador gnómico, con más peso para Gnomos.",
+      "text_en": "Enchanting pays off through wands: Novice's Practice Wand beats almost any starting weapon; Lesser Magic Wand (level 5) and Greater Magic Wand (level 13) are damage jumps with Wand Specialization. Tailoring adds cloth and bind-on-pickup rares such as Novice Arcanist's Sash; Faction Banner and Enchanted Lute give camping bonuses. Alternatives: Alchemy with Herbalism covers elixirs, mana and protection potions, and sells dyes; Engineering with Mining brings Major Recombobulator, Gyrofreeze Ice Reflector and Gnomish Poultryizer, weighted higher for Gnomes.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Best Professions for Holy Priest in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Professions",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:leveling",
+        "class:priest:holy:overview"
+      ],
+      "source_hashes": [
+        "section:1b7c43b97153a2ca94d5187a3a237c0d4cd7d523",
+        "section:cbc4dfab0da47c52f520eb50c4c9819d34c4f4cd"
+      ]
+    },
+    {
       "id": "clase-priest-consumibles-leveo",
       "chapter": 4,
       "status": "editorial",
       "title_es": "Consumibles para subir",
       "title_en": "Leveling Consumables",
-      "summary_es": "Agua y pociones de salud y maná reducen las pausas; comida con experiencia aporta una bonificación útil.",
-      "summary_en": "Water and health and mana potions reduce downtime; experience food adds a useful bonus.",
+      "summary_es": "Agua y pociones, la lista de nivel 30 y la comida con experiencia reducen las pausas.",
+      "summary_en": "Water and potions, the level-30 list and experience food cut down on downtime.",
       "keywords_es": [
         "agua sacerdote leveo",
         "pociones salud maná",
@@ -2827,8 +3061,8 @@
         "priest experience food",
         "leveling consumables cost"
       ],
-      "text_es": "Prioriza agua y pociones de salud y maná; aparecen bebidas mejores aproximadamente cada 5 niveles y conviene llevar 3 montones de 20, bebiendo cada 1-2 enemigos. La comida de salud importa menos porque el Sacerdote puede curarse, pero el Huevo cocido con hierbas aporta 5% de experiencia. Reserva las pociones para emergencias: Alquimia fabrica las de maná y Primeros auxilios las de salud. Elixires, frascos y potenciadores de combate suelen ser demasiado caros para mantenerlos durante el leveo.",
-      "text_en": "Prioritize water and health and mana potions; stronger drinks become available about every 5 levels, and carrying 3 stacks of 20 lets you drink every 1-2 enemies. Health food matters less because your healing spells restore health, but Herb Baked Egg grants 5% experience. Save potions for emergencies: Alchemy crafts mana potions and First Aid crafts health potions. Elixirs, flasks, and combat boosts are usually too expensive to keep stocked while leveling.",
+      "text_es": "Agua y pociones de salud y maná: las bebidas mejoran cada 5 niveles; lleva 3 montones de 20 y bebe cada 1-2 enemigos. La comida importa menos porque te curas; el Huevo cocido con hierbas da 5% de experiencia. Al 30: Poción de curación superior, Poción de maná, Estofado de marisco salobre, Néctar dulce, Aceite de zahorí inferior, Poción de explosión de hechizos y Elixir Arcano inferior. Cada objeto tiene nivel mínimo; cada 10 niveles abren versiones mejores. Alquimia fabrica pociones de maná y Primeros auxilios de salud; potenciadores de arma, pociones de combate y elixires son caros al subir.",
+      "text_en": "Prioritize water and health and mana potions: drinks improve every 5 levels, carry 3 stacks of 20 and drink every 1-2 enemies. Food matters less because you can heal yourself, but Herb Baked Egg grants 5% experience. Around level 30: Greater Healing Potion, Mana Potion, Briny Seafood Stew, Sweet Nectar, Lesser Wizard Oil, Spellblasting Potion and Lesser Arcane Elixir. Each item has its own minimum level and better versions open every 10 levels. Alchemy crafts mana potions and First Aid the health ones; weapon buffs, combat potions and elixirs are expensive for what they give while leveling.",
       "tags": [
         "PRIEST"
       ],
@@ -2844,16 +3078,65 @@
           "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Best Leveling Consumables for Holy Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
           "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Enchants & Consumables - Forever › Enchants and Consumables for Leveling",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/enchants-consumables-pve-healer",
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-12",
       "topics": [
         "class:priest:discipline:leveling",
+        "class:priest:holy:enchants",
         "class:priest:holy:leveling"
       ],
       "source_hashes": [
         "section:4126a142676700d6c0ed24a5a9656f569deca0ed",
+        "section:4e06c7eae82318e5f123bb1e6e62153e13f54ad5",
         "section:c7f49e7ce7132771f3a2b02b40a3c135e117c11f"
+      ]
+    },
+    {
+      "id": "clase-priest-encantamientos-sagrado-subir",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Encantamientos de Sagrado al subir",
+      "title_en": "Holy Priest enchants while leveling",
+      "summary_es": "Encantamientos baratos de Espíritu e Intelecto y la tabla de alrededor del nivel 30.",
+      "summary_en": "Cheap Spirit and Intellect enchants and the table for around level 30.",
+      "keywords_es": [
+        "encantamientos mientras subo sacerdote",
+        "encantar arma sacerdote barato",
+        "encantamientos nivel 30 sacerdote",
+        "espíritu e intelecto sacerdote"
+      ],
+      "keywords_en": [
+        "priest leveling enchants",
+        "cheap priest weapon enchant",
+        "level 30 priest enchants",
+        "spirit intellect enchant priest"
+      ],
+      "text_es": "Al subir, valora cada encantamiento frente al oro, porque casi todo el equipo se cambia pronto. Los baratos de Espíritu e Intelecto dan el mejor valor, y los de sanación solo llegan mucho después. Alrededor del nivel 30 toca Encantar arma: perspicacia, Encantar brazal: espíritu, Encantar torso: intelecto superior, Encantar capa: defensa superior y Encantar botas: espíritu inferior. Perspicacia destaca: un lanzamiento puede duplicar tu Espíritu 10 segundos, lo que recorta la espera entre grupos.",
+      "text_en": "While leveling, weigh every enchant against the gold, because most gear is replaced quickly. Cheap Spirit and Intellect enchants give the best value, and healing ones only appear much later. Around level 30 the picks are Enchant Weapon - Insight, Enchant Bracer - Spirit, Enchant Chest - Greater Intellect, Enchant Cloak - Greater Defense and Enchant Boots - Lesser Spirit. Insight is the standout: a cast can double your Spirit for 10 seconds, which cuts the waiting between pulls.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Enchants & Consumables - Forever › Enchants and Consumables for Leveling",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/enchants-consumables-pve-healer",
+          "date": "2026-12-05"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:enchants"
+      ],
+      "source_hashes": [
+        "section:4e06c7eae82318e5f123bb1e6e62153e13f54ad5"
       ]
     },
     {
@@ -3049,6 +3332,102 @@
       ]
     },
     {
+      "id": "clase-priest-raza-sagrado-alianza",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Mejor raza para Sagrado: Alianza",
+      "title_en": "Best Holy Priest race: Alliance",
+      "summary_es": "Gnomo por sus raciales; Humano por El espíritu humano y Gracia divina.",
+      "summary_en": "Gnome for its racials; Human for The Human Spirit and Divine Grace.",
+      "keywords_es": [
+        "mejor raza sacerdote alianza",
+        "sacerdote gnomo o humano",
+        "raciales sacerdote alianza",
+        "gracia divina sacerdote"
+      ],
+      "keywords_en": [
+        "best alliance priest race",
+        "gnome or human priest",
+        "alliance priest racials",
+        "divine grace priest"
+      ],
+      "text_es": "El Gnomo vale para PvE y JcJ: ¡Eureka!, Mente expansiva, Artista del escape, Destello desconcertante y Plan de contingencia dan maná, escapes y una salvación de la muerte. El Humano queda cerca por Gracia divina, cura instantánea externa que quita Alma debilitada. Hay quien prefiere al Humano: El espíritu humano suma 10% de Espíritu, que Guía espiritual vuelve curación, y el Gnomo tiene 5% más de maná máximo por Mente expansiva pero sin ese 10%. El Enano mantiene Rezo desesperado y gana Castigar; el Elfo de la noche tiene Fusión de las Sombras, Gracia de Elune y Fragmentos estelares.",
+      "text_en": "Gnome works for PvE and PvP: Eureka!, Expansive Mind, Escape Artist, Confounding Flash and Contingency Plan bring Mana, escapes and a save from death. Human is close thanks to Divine Grace, an instant external heal that clears Weakened Soul. Some put Human ahead: The Human Spirit adds 10% Spirit, which Spiritual Guidance turns into healing, and Gnome has 5% more maximum Mana from Expansive Mind but not that 10% Spirit. Dwarf keeps Desperate Prayer and gains Chastise; Night Elf has Shadowmeld, Elune's Grace and Starshards.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Best Race for Holy Priest in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Guide › Best Racial Options for Holy Priest",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-guide",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:overview"
+      ],
+      "source_hashes": [
+        "section:2b8a927275a0aba346938089e02a2d207e61af22",
+        "section:a1fc86a5bd62f30e07e09f5db31c9c60c125faaa"
+      ]
+    },
+    {
+      "id": "clase-priest-raza-sagrado-horda",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Mejor raza para Sagrado: Horda",
+      "title_en": "Best Holy Priest race: Horde",
+      "summary_es": "No-muerto para PvE y JcJ; Trol para rendimiento de sanación en banda.",
+      "summary_en": "Undead for PvE and PvP; Troll for healing throughput in raids.",
+      "keywords_es": [
+        "mejor raza sacerdote horda",
+        "sacerdote trol o no-muerto",
+        "raciales sacerdote horda",
+        "iracundia sacerdote"
+      ],
+      "keywords_en": [
+        "best horde priest race",
+        "troll or undead priest",
+        "horde priest racials",
+        "berserking priest"
+      ],
+      "text_es": "El No-muerto: Canibalizar sostiene salud y maná, Toque de la tumba suma daño pasivo y aguante, Sacrificio oscuro devuelve maná y Voluntad de los Renegados es clave en JcJ. El Trol cura más: Iracundia da 10% de velocidad de lanzamiento 15 segundos cada 3 minutos, Regeneración sostiene la salud en combate, Maleficio de debilidad recorta daño y curación del objetivo, y Guardia de las Sombras daña a quien te ataca. Para banda, Trol; si también haces JcJ, No-muerto. Otra lectura prefiere No-muerto para PvE y Trol para aguantar en JcJ con Regeneración y Regeneración rápida.",
+      "text_en": "Undead: Cannibalize keeps Health and Mana up, Touch of the Grave adds passive damage and survivability, Dark Sacrifice returns Mana, and Will of the Forsaken is key in PvP. Troll heals more: Berserking gives 10% casting speed for 15 seconds every 3 minutes, Regeneration keeps Health up in combat, Hex of Weakness cuts the target's damage and healing, and Shadowguard hurts attackers. For raid throughput pick Troll and, if you also PvP, Undead. Another view prefers Undead for PvE and Troll to survive in PvP with Regeneration and Rapid Regeneration.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Healer Guide - WoW: Forever › Best Race for Holy Priest in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/overview-pve-healer",
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Guide › Best Racial Options for Holy Priest",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-guide",
+          "date": "2026-11-10"
+        }
+      ],
+      "updated": "2026-12-12",
+      "topics": [
+        "class:priest:holy:overview"
+      ],
+      "source_hashes": [
+        "section:2b8a927275a0aba346938089e02a2d207e61af22",
+        "section:a1fc86a5bd62f30e07e09f5db31c9c60c125faaa"
+      ]
+    },
+    {
       "id": "clase-priest-hechizos-dano-detalle",
       "chapter": 4,
       "status": "editorial",
@@ -3236,11 +3615,11 @@
       "status": "editorial",
       "title_es": "Utilidades del Sacerdote: niveles y duraciones",
       "title_en": "Priest utilities: levels and durations",
-      "summary_es": "Custodia de miedo, Espíritu de redención, disipaciones y más.",
+      "summary_es": "Custodia de miedo, Espíritu de redencción, disipaciones y más.",
       "summary_en": "Fear Ward, Spirit of Redemption, dispels and more.",
       "keywords_es": [
         "custodia de miedo todas las razas",
-        "espíritu de redención cuánto dura",
+        "espíritu de redencción cuánto dura",
         "disipar magia cuántos efectos",
         "desvanecer enfriamiento",
         "infusión de poder"
@@ -3252,7 +3631,7 @@
         "fade cooldown",
         "power infusion"
       ],
-      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad quita una enfermedad al instante y luego reintenta cada 5 s durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redención dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
+      "text_es": "Custodia de miedo ya no es solo de enanos: todos la entrenan a nivel 20 (3 min de duración y enfriamiento; bloquea el siguiente miedo). Espíritu divino se entrena a nivel 30 y ya no es talento; sus versiones de grupo llegan a los niveles 60 (espíritu) y 56 (protección de las Sombras). Disipar magia rango 2 quita dos efectos. Suprimir enfermedad quita una enfermedad al instante y luego reintenta cada 5 s durante 20 s. Desvanecer baja la amenaza 10 s (30 s de enfriamiento). Espíritu de redencción dura 15 s y cura sin maná. Infusión de poder da +20 % de daño y curación 15 s a otro jugador.",
       "text_en": "Fear Ward is no longer Dwarf-only: every Priest trains it at level 20 (3-minute duration and cooldown; blocks the next Fear). Divine Spirit is trained at level 30 and is no longer a talent; the group versions arrive at level 60 (Spirit) and 56 (Shadow Protection). Rank 2 Dispel Magic removes two effects. Abolish Disease removes one Disease at once, then retries every 5 s for 20 s. Fade lowers threat for 10 s (30-second cooldown). Spirit of Redemption lasts 15 s and casts healing for free. Power Infusion gives +20% spell damage and healing for 15 s to another player.",
       "tags": [
         "PRIEST"
