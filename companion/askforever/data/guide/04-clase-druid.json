@@ -2630,8 +2630,8 @@
       "status": "editorial",
       "title_es": "Build híbrida de Feral tanque (bandas y mazmorras)",
       "title_en": "Feral Hybrid Tank Dungeon/Raid Build",
-      "summary_es": "Combina oso y felino; contra jefes ligeros se pueden pasar puntos de Pellejo grueso a Frenesí sangriento.",
-      "summary_en": "Combines Bear and Cat; against lighter bosses, points can shift from Thick Hide to Blood Frenzy.",
+      "summary_es": "Recomendada para todo; en felino usa Zarpa y Triturar solo con Augurio de claridad.",
+      "summary_en": "Recommended for all purposes; cat form uses Claw and shreds only with Omen of Clarity.",
       "keywords_es": [
         "build druida feral tanque hibrido",
         "talentos druida feral tanque hibrido",
@@ -2642,8 +2642,8 @@
         "druid talents feral tanque hibrido",
         "druid talent points feral tanque hibrido"
       ],
-      "text_es": "Rama de Equilibrio: Génesis 5/5, Majestuosidad de la naturaleza 2/2, Alcance de la naturaleza 2/2. Rama de Combate feral: Carga feral 1/1, Instinto feral 3/3, Presteza feral 2/2, Ferocidad 5/5, Lacerar 1/1, Líder de la manada 1/1, Instinto natural 2/2, Disciplina depredadora 1/1, Golpes depredadores 3/3, Mordisco primigenio 1/1, Desgarrar y rasgar 4/5, Furia salvaje 2/2, Garras afiladas 2/2, Poder cambiante 1/1, Pellejo grueso 3/3. Rama de Recuperación: Corazón de lo Salvaje 5/5, Naturalista 5/5. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Balance: Genesis 5/5, Nature's Majesty 2/2, Nature's Reach 2/2. Feral: Feral Charge 1/1, Feral Instinct 3/3, Feral Swiftness 2/2, Ferocity 5/5, Lacerate 1/1, Leader of the Pack 1/1, Natural Instinct 2/2, Predatory Discipline 1/1, Predatory Strikes 3/3, Primal Bite 1/1, Rend and Tear 4/5, Savage Fury 2/2, Sharpened Claws 2/2, Shifting Power 1/1, Thick Hide 3/3. Restoration: Heart of the Wild 5/5, Naturalist 5/5. Provisional recommendation until tested at level 60.",
+      "text_es": "Equilibrio: Alcance de la naturaleza 2/2, Génesis 5/5, Majestuosidad de la naturaleza 2/2. Combate feral: Furia salvaje 2/2, Lacerar 1/1, Ferocidad 5/5, Garras afiladas 2/2, Presteza feral 2/2, Instinto feral 3/3, Golpes depredadores 3/3, Mordisco primigenio 1/1, Poder cambiante 1/1, Pellejo grueso 3/3, Carga feral 1/1, Instinto natural 2/2, Líder de la manada 1/1, Desgarrar y rasgar 4/5, Disciplina depredadora 1/1. Recuperación: Corazón de lo Salvaje 5/5, Naturalista 5/5. Recomendada para todo: pierde hasta 2,5% frente a las centradas. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Balance: Nature's Reach 2/2, Genesis 5/5, Nature's Majesty 2/2. Feral: Savage Fury 2/2, Lacerate 1/1, Ferocity 5/5, Sharpened Claws 2/2, Feral Swiftness 2/2, Feral Instinct 3/3, Predatory Strikes 3/3, Primal Bite 1/1, Shifting Power 1/1, Thick Hide 3/3, Feral Charge 1/1, Natural Instinct 2/2, Leader of the Pack 1/1, Rend and Tear 4/5, Predatory Discipline 1/1. Restoration: Heart of the Wild 5/5, Naturalist 5/5. Recommended for all purposes: it loses at most 2.5% against focused builds. Provisional recommendation until tested at level 60.",
       "tags": [
         "DRUID"
       ],
@@ -2652,16 +2652,16 @@
           "type": "editorial",
           "ref": "Wowhead: Best Feral Druid Tank Talent Builds - WoW: Forever › Best Feral Druid Tank Dungeon and Raiding Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-03"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:feral:stats",
         "class:druid:feral:talents"
@@ -2675,10 +2675,10 @@
       "id": "clase-druid-build-feral-tanque-oso",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build de oso puro (bandas y mazmorras)",
-      "title_en": "Mono-Bear Tank Build (raids and dungeons)",
-      "summary_es": "Refuerza daño y eficiencia de Rabia con Desgarrar y rasgar y Frenesí sangriento.",
-      "summary_en": "Improves damage and Rage efficiency with Rend and Tear and Blood Frenzy.",
+      "title_es": "Build centrada en oso (bandas y mazmorras)",
+      "title_en": "Bear-Brained Tank Build (raids and dungeons)",
+      "summary_es": "Cambia Equilibrio por Reacción natural (10% esquiva); no recomendada por su pérdida de daño y amenaza.",
+      "summary_en": "Drops Balance for Natural Reaction (10% dodge); not recommended because it loses damage and threat.",
       "keywords_es": [
         "build druida feral tanque oso",
         "talentos druida feral tanque oso",
@@ -2689,8 +2689,8 @@
         "druid talents feral tanque oso",
         "druid talent points feral tanque oso"
       ],
-      "text_es": "Rama de Equilibrio: Génesis 5/5, Majestuosidad de la naturaleza 2/2, Alcance de la naturaleza 2/2. Rama de Combate feral: Frenesí sangriento 1/2, Carga feral 1/1, Instinto feral 3/3, Presteza feral 2/2, Ferocidad 5/5, Lacerar 1/1, Líder de la manada 1/1, Instinto natural 2/2, Golpes depredadores 3/3, Mordisco primigenio 1/1, Desgarrar y rasgar 5/5, Furia salvaje 2/2, Garras afiladas 2/2, Pellejo grueso 3/3. Rama de Recuperación: Corazón de lo Salvaje 5/5, Naturalista 5/5. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Balance: Genesis 5/5, Nature's Majesty 2/2, Nature's Reach 2/2. Feral: Blood Frenzy 1/2, Feral Charge 1/1, Feral Instinct 3/3, Feral Swiftness 2/2, Ferocity 5/5, Lacerate 1/1, Leader of the Pack 1/1, Natural Instinct 2/2, Predatory Strikes 3/3, Primal Bite 1/1, Rend and Tear 5/5, Savage Fury 2/2, Sharpened Claws 2/2, Thick Hide 3/3. Restoration: Heart of the Wild 5/5, Naturalist 5/5. Provisional recommendation until tested at level 60.",
+      "text_es": "Combate feral: Líder de la manada 1/1, Disciplina depredadora 1/1, Furia salvaje 2/2, Reacción natural 5/5, Golpes depredadores 3/3, Ferocidad 5/5, Lacerar 1/1, Ataques trituradores 3/3, Presteza feral 2/2, Mordisco primigenio 1/1, Poder cambiante 1/1, Carga feral 1/1, Garras afiladas 2/2, Pellejo grueso 3/3, Desgarrar y rasgar 5/5, Instinto natural 2/2, Instinto feral 3/3. Recuperación: Corazón de lo Salvaje 5/5, Naturalista 5/5. Sin puntos en Equilibrio; Reacción natural da 10% de esquiva, pero las provocaciones pueden fallar un 6%. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Feral: Leader of the Pack 1/1, Predatory Discipline 1/1, Savage Fury 2/2, Natural Reaction 5/5, Predatory Strikes 3/3, Ferocity 5/5, Lacerate 1/1, Shredding Attacks 3/3, Feral Swiftness 2/2, Primal Bite 1/1, Shifting Power 1/1, Feral Charge 1/1, Sharpened Claws 2/2, Thick Hide 3/3, Rend and Tear 5/5, Natural Instinct 2/2, Feral Instinct 3/3. Restoration: Heart of the Wild 5/5, Naturalist 5/5. Zero points in Balance; Natural Reaction gives 10% dodge, but taunts may miss 6%. Provisional recommendation until tested at level 60.",
       "tags": [
         "DRUID"
       ],
@@ -2699,16 +2699,16 @@
           "type": "editorial",
           "ref": "Wowhead: Best Feral Druid Tank Talent Builds - WoW: Forever › Best Feral Druid Tank Dungeon and Raiding Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/talent-builds-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Attribute and Stat Guide - WoW: Forever › Feral Druid Tank Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/stat-priority-pve-tank",
-          "date": "2026-11-03"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:feral:stats",
         "class:druid:feral:talents"
@@ -2746,10 +2746,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Druid Talent Tree Builds - Forever › Best Restoration Druid PvE Raid Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer",
-          "date": "2026-11-25"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:talents"
       ],
@@ -2775,8 +2775,8 @@
         "druid talents restauracion profunda",
         "druid talent points restauracion profunda"
       ],
-      "text_es": "Rama de Equilibrio: Génesis 5/5, Cólera de luz estelar 5/5, Enjambre de insectos 1/1, Brillo lunar 2/3, Alcance de la naturaleza 2/2, Majestuosidad de la naturaleza 2/2, Esplendor de la naturaleza 1/1. Rama de Recuperación: Floración 1/1, Regalo de la Naturaleza 5/5, Corazón de lo Salvaje 5/5, Recrecimiento mejorado 5/5, Rejuvenecimiento mejorado 3/3, Espíritu vivo 3/3, Naturalista 5/5, Rapidez de la Naturaleza 1/1, Refracción 3/3, Arreglo rápido 1/1, Crecimiento salvaje 1/1. Sus mejoras recientes la convierten en la opción recomendada para bandas.",
-      "text_en": "Balance: Genesis 5/5, Starlight Wrath 5/5, Insect Swarm 1/1, Moonglow 2/3, Nature's Reach 2/2, Nature's Majesty 2/2, Nature's Splendor 1/1. Restoration: Bloom 1/1, Gift of Nature 5/5, Heart of the Wild 5/5, Improved Regrowth 5/5, Improved Rejuvenation 3/3, Living Spirit 3/3, Naturalist 5/5, Nature's Swiftness 1/1, Reflection 3/3, Swiftmend 1/1, Wild Growth 1/1. Its recent buffs make it the recommended raid choice.",
+      "text_es": "Equilibrio: Génesis 5/5, Cólera de luz estelar 5/5, Esplendor de la naturaleza 1/1, Majestuosidad de la naturaleza 2/2. Recuperación: Rejuvenecimiento mejorado 3/3, Crecimiento salvaje 1/1, Arreglo rápido 1/1, Naturalista 5/5, Regalo de la Naturaleza 5/5, Floración 1/1, Rapidez de la Naturaleza 1/1, Corazón de lo Salvaje 5/5, Enfoque de la naturaleza 5/5, Refracción 3/3, Recrecimiento mejorado 5/5, Espíritu vivo 3/3. Sus mejoras recientes la convierten en la opción recomendada para bandas.",
+      "text_en": "Balance: Genesis 5/5, Starlight Wrath 5/5, Nature's Splendor 1/1, Nature's Majesty 2/2. Restoration: Improved Rejuvenation 3/3, Wild Growth 1/1, Swiftmend 1/1, Naturalist 5/5, Gift of Nature 5/5, Bloom 1/1, Nature's Swiftness 1/1, Heart of the Wild 5/5, Nature's Focus 5/5, Reflection 3/3, Improved Regrowth 5/5, Living Spirit 3/3. Its recent buffs make it the recommended raid choice.",
       "tags": [
         "DRUID"
       ],
@@ -2785,10 +2785,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Druid Talent Tree Builds - Forever › Best Restoration Druid PvE Raid Builds",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer",
-          "date": "2026-11-25"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:talents"
       ],
@@ -2824,10 +2824,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Druid Talent Tree Builds - Forever › Best Restoration Druid PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer",
-          "date": "2026-11-25"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:talents"
       ],
@@ -2863,10 +2863,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Druid Talent Tree Builds - Forever › Best Restoration Druid PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/talent-builds-pve-healer",
-          "date": "2026-11-25"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:talents"
       ],
@@ -4187,8 +4187,8 @@
         "healer damage spells",
         "save gold druid spells"
       ],
-      "text_es": "Puedes retrasar Pielcorteza (44, rango 1), Azote (46, 3), Diligencia (50, 3), Fuego feérico (54, 4), Hibernar (58, 3), Huracán (60, 3), Fuegolunar (58, 10), Gracia de la naturaleza (58, 6), Tranquilidad (60, 4) y Cólera (54, 8), según el contenido que hagas.",
-      "text_en": "You can delay Barkskin (44, rank 1), Bash (46, 3), Dash (50, 3), Faerie Fire (54, 4), Hibernate (58, 3), Hurricane (60, 3), Moonfire (58, 10), Nature’s Grasp (58, 6), Tranquility (60, 4), and Wrath (54, 8), depending on your content.",
+      "text_es": "Puedes retrasar Pielcorteza (44, rango 1), Azote (46, 3), Diligencia (46, 2), Fuego feérico (54, 4), Hibernar (58, 3), Huracán (60, 3), Fuegolunar (58, 10), Gracia de la naturaleza (58, 6), Tranquilidad (60, 4) y Cólera (54, 8), según el contenido que hagas.",
+      "text_en": "You can delay Barkskin (44, rank 1), Bash (46, 3), Dash (46, 2), Faerie Fire (54, 4), Hibernate (58, 3), Hurricane (60, 3), Moonfire (58, 10), Nature’s Grasp (58, 6), Tranquility (60, 4), and Wrath (54, 8), depending on your content.",
       "tags": [
         "DRUID"
       ],
@@ -4197,10 +4197,10 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Leveling Guide - WoW: Forever › Optional Abilities to Train for Restoration Druid",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-leveling-tips",
-          "date": "2026-11-25"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:leveling"
       ],
@@ -4609,16 +4609,16 @@
           "type": "editorial",
           "ref": "Wowhead: Feral Druid Tank Leveling Guide - WoW: Forever › Best Leveling Professions for Feral Druid Tanks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/tank-leveling-tips",
-          "date": "2026-11-13"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Leveling Guide - WoW: Forever › Best Leveling Professions for Restoration Druid Healer in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-leveling-tips",
-          "date": "2026-11-13"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:feral:leveling",
         "class:druid:restoration:leveling"
