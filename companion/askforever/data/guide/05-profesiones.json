@@ -393,7 +393,7 @@
           "type": "editorial",
           "ref": "Wowhead: Professions Overview in WoW: Forever › (intro)",
           "url": "https://www.wowhead.com/forever/guide/professions/overview",
-          "date": "2026-11-26"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
@@ -402,7 +402,7 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "general:wow-forever-profession-pairings-by-class-35082",
         "profession:_all:overview"
@@ -1169,26 +1169,26 @@
         "demonsage",
         "death lotus"
       ],
-      "text_es": "Herboristería permite recolectar hierbas por Azeroth y enseña Buscar hierbas para localizar nodos en el minimapa; no requiere herramienta. Un instructor la enseña, y también puedes elegir Cosecha salvaje como premio de una misión inicial. Alquimia y Primeros auxilios aprovechan hierbas, así que Alquimia es una buena pareja.",
+      "text_es": "La Botánica (Herboristería) permite recolectar hierbas por Azeroth y enseña Buscar hierbas para localizar nodos en el minimapa; no requiere herramienta. Un instructor la enseña, y también puedes elegir Cosecha salvaje como premio de una misión inicial. Alquimia y Primeros auxilios aprovechan hierbas, así que Alquimia es una buena pareja.",
       "text_en": "Herbalism lets you gather herbs across Azeroth and teaches Find Herbs to locate nodes on the minimap; no tool is needed. A trainer can teach it, or you can choose Wild Harvest as an early quest reward. Alchemy and First Aid use herbs, so Alchemy is a useful pairing.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › (intro)",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › Where to Learn Herbalism in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › How to Gather Herbs",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
@@ -1197,7 +1197,7 @@
           "date": "2026-11-03"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:herbalism:overview"
       ],
@@ -2360,31 +2360,31 @@
       "status": "editorial",
       "title_es": "Escrituras del artesano",
       "title_en": "Craftsman’s Writs",
-      "summary_es": "Son objetos comerciables que inician misiones diarias y aparecen como botín del mundo.",
-      "summary_en": "Tradable items that start daily quests and drop out in the world.",
+      "summary_es": "Son objetos comerciables que inician misiones de un solo uso y aparecen como botín del mundo.",
+      "summary_en": "Tradable items that start one-time quests and drop out in the world.",
       "keywords_es": [
         "escrituras del artesano",
         "conseguir escrituras",
         "botín de escrituras",
-        "misiones diarias de profesión"
+        "misiones de un solo uso"
       ],
       "keywords_en": [
         "Craftsman’s Writs",
         "get writs",
         "writ drops",
-        "daily profession quests"
+        "one-time profession quests"
       ],
-      "text_es": "Las Escrituras del artesano son objetos comerciables de calidad rara que inician una misión. Se encuentran como botín por el mundo; la zona y el nivel influyen en cuáles aparecen mientras subes. Cada misión puede completarse una vez al día.",
-      "text_en": "Craftsman’s Writs are tradable, rare-quality items that start a quest. They drop throughout the world; zone and level influence which ones appear while leveling. Each quest can be completed once per day.",
+      "text_es": "Las Escrituras del artesano son objetos comerciables de calidad rara que inician una misión única, no diaria. Aparecen como botín por el mundo y la zona y el nivel influyen en cuáles salen mientras subes. Ahora caen algo más a menudo y el lugar de entrega se marca en el mapa aunque aún no tengas el objeto pedido. El objeto pedido debe seguir siendo de los que se ligan al equiparlo; si ya lo has equipado, no cuenta. Todavía no hay una forma sencilla de ver cuáles has completado.",
+      "text_en": "Craftsman’s Writs are tradable, rare-quality items that start a one-time quest, not a daily one. They drop around the world, and zone and level affect which ones appear while you level. They now drop slightly more often, and the turn-in spot is marked on your map even before you have the requested item. The requested item must still be Bind on Equip to count, so one you already equipped will not work; there is no easy way yet to see which writs you have completed.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Craftsman's Writs:  Recipes, Rewards & Routes - WoW: Forever › What Are Craftsman's Writs in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/craftsmans-writs-overview-recipes-rewards",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:_all:craftsmans-writs-overview-recipes-rewards"
       ],
@@ -2404,25 +2404,25 @@
         "recompensas de escrituras",
         "faltriquera de monedas",
         "reputación por escrituras",
-        "recompensa misión diaria"
+        "recompensa de escritura"
       ],
       "keywords_en": [
         "writ rewards",
         "Coin Pouch",
         "writ reputation",
-        "daily quest reward"
+        "writ quest reward"
       ],
-      "text_es": "Al completar una Escritura del artesano recibes reputación para la organización comercial de tu facción y una Faltriquera de monedas.",
-      "text_en": "Completing a Craftsman’s Writ grants reputation with the trade organization for your faction and a Coin Pouch.",
+      "text_es": "Completar una Escritura del artesano da reputación para la organización comercial de tu facción y una Faltriquera de monedas. Tras los ajustes del 8 de diciembre de 2026, las de Oficial dan 175 de reputación y hasta 1 oro; las de Experto, nivel 20, dan 225 y hasta 2 oro y 50 plata; y las de Artesano, nivel 35, dan 300 y hasta 6 oro.",
+      "text_en": "Completing a Craftsman’s Writ grants reputation with the trade organization for your faction and a Coin Pouch. Rewards were raised in the December 8, 2026 hotfixes: Journeyman writs give 175 reputation and up to 1 gold; Expert writs require level 20 and give 225 and up to 2 gold 50 silver; Artisan writs require level 35 and give 300 and up to 6 gold.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Craftsman's Writs:  Recipes, Rewards & Routes - WoW: Forever › Rewards from Craftsman's Writs in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/craftsmans-writs-overview-recipes-rewards",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:_all:craftsmans-writs-overview-recipes-rewards"
       ],
@@ -2553,16 +2553,16 @@
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › Leveling Herbalism in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › Where to Find Herb Nodes in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:herbalism:overview"
       ],
@@ -2593,23 +2593,23 @@
         "Death Lotus",
         "scarce Herbalism materials"
       ],
-      "text_es": "Forever incorpora Hojapesadilla, Salvia demoníaca y Loto mortal para recetas de nivel máximo; todavía no se conocen sus ubicaciones ni requisitos de recolección. También pueden aparecer semillas y materiales escasos adicionales al recoger hierbas, como Liquen con volantes, Sombrerrosa y Estranguladora; no se sabe qué hierbas dan cada material.",
-      "text_en": "Forever adds Marefoil, Demonsage, and Death Lotus for endgame recipes; their gathering locations and skill requirements are not yet known. Gathering can also yield seeds and scarce materials such as Frilled Lichen, Rosecap, and Stranglevine; which herbs produce each material is unknown.",
+      "text_es": "Forever incorpora Hojapesadilla, Salvia demoníaca y Loto mortal para recetas de nivel máximo; las tres se recogen en el Monte Hyjal. Al recoger hierbas también pueden aparecer semillas y materiales escasos adicionales, como Liquen con volantes, Sombrerrosa y Estranguladora.",
+      "text_en": "Forever adds Marefoil, Demonsage, and Death Lotus for endgame recipes; all three are gathered in Mount Hyjal. Gathering herbs can also yield seeds and extra scarce materials such as Frilled Lichen, Rosecap, and Stranglevine.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Herbalism Profession Overview in Forever - Leveling, New Herbs, and Trainers › New Herbs in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling",
-          "date": "2026-11-09"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: World of Warcraft: Forever Herbalism Guide › New Herbs in WoW Forever > New Scarce Herbalism Materials",
+          "ref": "Icy Veins: World of Warcraft: Forever Herbalism Guide › New Scarce Herbalism Materials",
           "url": "https://www.icy-veins.com/wow-forever/herbalism",
           "date": "2026-11-03"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:herbalism:overview"
       ],
@@ -2774,17 +2774,17 @@
         "Pristine Leather",
         "Pristine Scale"
       ],
-      "text_es": "Cuero vil y Pellejo vil se usan en recetas de nivel máximo, aunque todavía no se conocen sus ubicaciones ni requisitos. Al desollar también hay una probabilidad de obtener Cuero prístino, Pellejo prístino o Escama prístina además del botín habitual; aún faltan datos de probabilidad y nivel requerido.",
-      "text_en": "Fel Leather and Fel Hide are used in endgame recipes, but their locations and skill requirements are not known yet. Extra loot may include any of these: Pristine Leather, Pristine Hide, or Pristine Scale. Their drop chances and skill thresholds are still undocumented.",
+      "text_es": "Cuero vil y Pellejo vil se usan en recetas de nivel máximo y se obtienen al desollar bestias del Monte Hyjal. Al desollar también hay una probabilidad de obtener Cuero prístino, Pellejo prístino o Escama prístina además de los materiales habituales.",
+      "text_en": "Fel Leather and Fel Hide are used in endgame recipes and are skinned from beasts in Mount Hyjal. Skinning can also yield Pristine Scale, Pristine Leather, or Pristine Hide on top of the usual materials.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Skinning Profession Overview in Forever - Leveling, Tips, and Trainers › New Skinning Materials in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/skinning/overview-leveling",
-          "date": "2026-11-16"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "profession:skinning:overview"
       ],
@@ -2947,29 +2947,29 @@
         "First Aid 225",
         "Triage quest"
       ],
-      "text_es": "Los instructores enseñan Aprendiz (1-75) y Oficial (75-150). El libro Primeros auxilios para expertos: Entre vendas abre el rango Experto (150-225). Con personaje de nivel 35 y habilidad 225, completa Atenciones médicas para la Alianza u Orden de gravedad para la Horda y aprende Artesano (225-300).",
-      "text_en": "Trainers teach Apprentice (1-75) and Journeyman (75-150). The book Expert First Aid - Under Wraps unlocks Expert (150-225). At character level 35 and skill 225, complete Triage to learn Artisan (225-300); the required quest differs by faction.",
+      "text_es": "Los instructores enseñan Aprendiz (1-75) y Oficial (75-150). El libro Primeros auxilios para expertos: Entre vendas abre el rango Experto (150-225). Con nivel 35 y habilidad 225, recoge El Dispensario de la Alianza o Dispensario de la Horda; esa misión te envía a completar Atenciones médicas (Alianza) u Orden de gravedad (Horda), que desbloquea Artesano (225-300). Si otro jugador está haciendo la misión, espera a que la termine para empezar.",
+      "text_en": "Trainers teach Apprentice (1-75) and Journeyman (75-150). The book Expert First Aid - Under Wraps unlocks Expert (150-225). At level 35 and skill 225, pick up Alliance Trauma or Horde Trauma; that quest sends you to complete Triage (Alliance) or its Horde version, which grants Artisan (225-300). If another player is doing the quest, you must wait until they finish before starting.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: First Aid Profession Overview in Forever - Leveling, Recipes, and Trainers › Where to Learn First Aid in Forever",
           "url": "https://www.wowhead.com/forever/guide/professions/first-aid/overview",
-          "date": "2026-12-02"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: First Aid Profession Overview in Forever - Leveling, Recipes, and Trainers › Expert First Aid Book (150-225)",
           "url": "https://www.wowhead.com/forever/guide/professions/first-aid/overview",
-          "date": "2026-12-02"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: First Aid Profession Overview in Forever - Leveling, Recipes, and Trainers › Artisan First Aid Quest (225-300)",
           "url": "https://www.wowhead.com/forever/guide/professions/first-aid/overview",
-          "date": "2026-12-02"
+          "date": "2026-12-12"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "profession:first-aid:overview"
       ],
