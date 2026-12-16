@@ -4900,8 +4900,8 @@
         "channel without interruption",
         "tranquility cooldown"
       ],
-      "text_es": "Tranquilidad cura al grupo cada 2 s mientras la canalizas y tiene 5 min de reutilización; Recuperación puede bajarla a 2 min con su talento y sus pulsos ya pueden ser críticos. Pielcorteza reduce el daño recibido un 20 % y evita que los golpes retrasen tus hechizos, así que se usa a la vez que Tranquilidad o Huracán. Es una cura de emergencia, no de rutina.",
-      "text_en": "Tranquility heals the group every 2 s while channeled and has a 5 min cooldown; Restoration can cut it to 2 min with its talent and its ticks can now crit. Barkskin reduces damage taken by 20% and stops hits from delaying your spells, so it is used together with Tranquility or Hurricane. It is an emergency heal, not a routine one.",
+      "text_es": "Tranquilidad cura al grupo cada 2 s durante 10 s mientras la canalizas y tiene 5 min de reutilización; Recuperación puede bajarla a 2 min con su talento y sus pulsos ya pueden ser críticos. Pielcorteza reduce el daño recibido un 20 % y evita que los golpes retrasen tus hechizos, así que se usa a la vez que Tranquilidad o Huracán. Es una cura de emergencia, no de rutina.",
+      "text_en": "Tranquility heals the group every 2 s for 10 s while channeled and has a 5 min cooldown; Restoration can cut it to 2 min with its talent and its ticks can now crit. Barkskin reduces damage taken by 20% and stops hits from delaying your spells, so it is used together with Tranquility or Hurricane. It is an emergency heal, not a routine one.",
       "tags": [
         "DRUID"
       ],
@@ -4910,7 +4910,7 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Abilities Guide - Forever › Healing Spells for Restoration Druids in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -4922,10 +4922,10 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Abilities Guide - Forever › Damage Spells for Restoration Druids in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:feral:abilities",
         "class:druid:restoration:abilities"
@@ -5096,8 +5096,8 @@
         "balance druid food",
         "elixir of the owl"
       ],
-      "text_es": "Consumibles de Equilibrio: Poción de explosión de hechizos sublime (+40 poder con hechizos, nivel 55) y Poción de maná sublime de emergencia; Runa oscura o Runa demoníaca, con reutilización. Elixires: Elixir superior arcano (+35; Elixir Arcano), Elixir de poder de la Naturaleza (55, solo Naturaleza), Elixir del búho (+25 intelecto, +2% crítico) y Elixir de sangre de mago superior (+20 maná cada 5 s; Poción de sangre de mago). Aceite de zahorí luminoso (+36; Aceite zahorí) y Salmón al horno (+28). Frascos: Frasco de poder supremo (+150) para banda y Frasco de sabiduría destilada (+2000 maná).",
-      "text_en": "Balance consumables: Major Spellblasting Potion (+40 Spell Power, level 55) and Major Mana Potion for emergencies; Dark Rune or Demonic Rune, on their own cooldown. Elixirs: Greater Arcane Elixir (+35; Arcane Elixir), Elixir of Nature Power (55, Nature only), Elixir of the Owl (+25 Intellect, +2% crit) and Greater Mageblood Elixir (+20 mana per 5 sec; Mageblood Elixir). Brilliant Wizard Oil (+36; Wizard Oil) and Baked Salmon (+28). Flasks: Flask of Supreme Power (+150) for raids and Flask of Distilled Wisdom (+2000 mana).",
+      "text_es": "Consumibles de Equilibrio: Poción de explosión de hechizos sublime (+47 poder con hechizos, nivel 55) y Poción de maná sublime de emergencia; Runa oscura o Runa demoníaca, con reutilización. Elixires: Elixir superior arcano (+35; Elixir Arcano), Elixir de poder de la Naturaleza (55, solo Naturaleza), Elixir del búho (+25 intelecto, +2% crítico) y Elixir de sangre de mago superior (+20 maná cada 5 s; Poción de sangre de mago). Aceite zahorí (+24) y Salmón al horno (+28). Frascos: Frasco de poder supremo (+150) para banda y Frasco de sabiduría destilada (+2000 maná).",
+      "text_en": "Balance consumables: Major Spellblasting Potion (+47 Spell Power, level 55) and Major Mana Potion for emergencies; Dark Rune or Demonic Rune, on their own cooldown. Elixirs: Greater Arcane Elixir (+35; Arcane Elixir), Elixir of Nature Power (55, Nature only), Elixir of the Owl (+25 Intellect, +2% crit) and Greater Mageblood Elixir (+20 mana per 5 sec; Mageblood Elixir). Wizard Oil (+24) and Baked Salmon (+28). Flasks: Flask of Supreme Power (+150) for raids and Flask of Distilled Wisdom (+2000 mana).",
       "tags": [
         "DRUID"
       ],
@@ -5106,10 +5106,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-12-03"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:balance:enchants"
       ],
@@ -5153,10 +5153,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Enchants & Consumables for Balance Druids in WoW: Forever › Best Balance Druid Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/enchants-consumables-pve-dps",
-          "date": "2026-12-03"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:balance:enchants"
       ],
@@ -5189,26 +5189,26 @@
         "forceful armor kit",
         "recovery weapon enchant"
       ],
-      "text_es": "Encantamientos de Feral al subir: Feral de daño: Encantar arma: recuperación y los Complementos para armadura fuertes (pesado, grueso o basto, según el nivel) en torso, manos, piernas y pies. Feral tanque: del 1 al 19, Encantar brazal: fuerza menor y Encantar torso: aguante menor; del 20 al 39, Encantar arma: revelación, Encantar collar: fuerza, Encantar pechera: estadísticas inferiores y Encantar botas: agilidad inferior; del 40 al 60, Encantar pechera: estadísticas y Encantar botas: agilidad.",
-      "text_en": "Feral enchants while leveling: Damage Feral: Enchant Weapon - Recovery and the Forceful Armor Kits (heavy, thick or rugged, by level) on chest, hands, legs and feet. Tank Feral: levels 1-19, Enchant Bracer - Minor Strength and Enchant Chest - Inferior Stamina; levels 20-39, Enchant Weapon - Revelation, Enchant Necklace - Strength, Enchant Chest - Lesser Stats and Enchant Boots - Lesser Agility; levels 40-60, Enchant Chest - Stats and Enchant Boots - Agility.",
+      "text_es": "Encantamientos de Feral al subir: Feral de daño: Encantar arma: recuperación y los Complementos para armadura fuertes (pesado, grueso o basto, según el nivel) en torso, manos, piernas y pies. Feral tanque: del 1 al 19, Encantar brazal: fuerza menor y Encantar torso: aguante menor; del 20 al 39, Encantar collar: fuerza, Encantar pechera: estadísticas inferiores y Encantar botas: agilidad inferior; del 40 al 60, Encantar pechera: estadísticas y Encantar botas: agilidad.",
+      "text_en": "Feral enchants while leveling: For damage, a Feral uses Enchant Weapon - Recovery and the forceful armor kits (heavy, thick or rugged, by level) on chest, hands, legs and feet. For tanking, levels 1-19, Enchant Bracer - Minor Strength and Enchant Chest - Inferior Stamina; levels 20-39, Enchant Necklace - Strength, Enchant Chest - Lesser Stats and Enchant Boots - Lesser Agility; levels 40-60, Enchant Chest - Stats and Enchant Boots - Agility.",
       "tags": [
         "DRUID"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Feral Druid DPS - Best Enchants & Consumables › Best Feral Druid Enchants for Leveling in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-dps",
-          "date": "2026-10-29"
+          "ref": "Wowhead: Feral Tank Druid Best Enchants & Consumables - WoW: Forever › Best Enchants for Feral Druid Tanks",
+          "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-tank",
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Feral Tank Druid Best Enchants & Consumables - WoW: Forever › Best Options by Level",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/feral/enchants-consumables-pve-tank",
-          "date": "2026-11-04"
+          "date": "2026-12-07"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:feral:enchants"
       ],
@@ -5242,8 +5242,8 @@
         "insight weapon enchant",
         "off-hand wisdom"
       ],
-      "text_es": "Encantar arma: perspicacia (1 o 2 manos) sube de media un 20% el Espíritu; con unos 250 con buffs (Bendición de los Reyes, Espíritu vivo, Inspiración macabra, Champiñón místico) gana al de sanación a 2 manos. Cabeza y piernas: Amalgama Arcana inferior. Encantar brazal: poder de curación; el inferior ahorra oro. Botas: Encantar botas: velocidad. Torso: Encantar pechera: estadísticas superiores. Mano izq.: Encantar mano izq.: sabiduría. Collar: Encantar collar: poder de sanación. Capa: Encantar capa: resistencia superior. Manos: Complemento basto para armadura místico; no hay uno de sanación.",
-      "text_en": "Restoration Druid: Enchant Weapon - Insight (1- or 2-hand) averages 20% more Spirit; with about 250 buffed Spirit (Blessing of Kings, Living Spirit, Dark Inspiration, Mystic Mushroom) beats the two-hand healing enchant. Head, legs: Lesser Arcane Amalgamation. Bracers: Enchant Bracer - Healing Power; the cheaper Lesser Healing Power saves gold. Boots: Enchant Boots - Speed. Chest: Enchant Chest - Greater Stats. Off-hand: Enchant Off-Hand - Wisdom. Neck: Enchant Necklace - Healing Power. Cloak: Enchant Cloak - Greater Resistance. Hands: Mystic Rugged Armor Kit; no healing glove enchant exists.",
+      "text_es": "Encantar arma: perspicacia (1 o 2 manos) sube de media un 20% el Espíritu; con unos 250 con buffs (Bendición de los Reyes, Espíritu vivo, Inspiración macabra, Champiñón místico) gana al de sanación a 2 manos. Cabeza y piernas: Amalgama Arcana inferior. Encantar brazal: poder de curación; el inferior ahorra oro. Encantar botas: velocidad. Encantar pechera: estadísticas superiores. Encantar mano izq.: espíritu excelente; Encantar mano izq.: sabiduría si es cara. Encantar collar: poder de sanación. Encantar capa: resistencia superior. Complemento basto para armadura místico; no hay uno que sane.",
+      "text_en": "Restoration Druid: Enchant Weapon - Insight (1- or 2-hand) averages 20% more Spirit; with about 250 buffed Spirit (Blessing of Kings, Living Spirit, Dark Inspiration, Mystic Mushroom) beats the two-hand healing enchant. Head, legs: Lesser Arcane Amalgamation. Enchant Bracer - Healing Power; cheaper Lesser Healing Power saves gold. Enchant Boots - Speed. Enchant Chest - Greater Stats. Enchant Off-Hand - Excellent Spirit; Enchant Off-Hand - Wisdom if it costs too much. Enchant Necklace - Healing Power. Enchant Cloak - Greater Resistance. Mystic Rugged Armor Kit; no healing glove enchant exists.",
       "tags": [
         "DRUID"
       ],
@@ -5252,10 +5252,10 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid - Best Enchants & Consumables › Best Restoration Druid Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/enchants-consumables-pve-healer",
-          "date": "2026-12-04"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:druid:restoration:enchants"
       ],
