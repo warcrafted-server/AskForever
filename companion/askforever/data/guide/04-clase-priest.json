@@ -2030,8 +2030,8 @@
         "spirit or intellect priest",
         "priest stat priority leveling"
       ],
-      "text_es": "Orden al subir; el de nivel 60 está en la ficha de estadísticas a 60. Primero poder de sanación: curas más fuertes piden menos lanzamientos y maná, y dejan más tiempo para regenerar. Después maná cada 5 segundos, activo también al lanzar. Tercero Espíritu: repone maná fuera de la regla de 5 segundos y, con Guía espiritual, también cura. Cuarto Intelecto: más maná máximo y crítico. Último crítico con hechizos: los críticos de cura suelen sobrar, pero activan Inspiración.",
-      "text_en": "Leveling order; the level 60 order is on the level 60 stats card. Healing Power first: stronger heals mean fewer casts and less Mana, leaving more time to regenerate. Mana per 5 seconds second: it works while you cast too. Spirit third: it returns Mana outside the 5-second rule and, with Spiritual Guidance, also heals. Intellect fourth: more maximum Mana and crit. Spell Crit last: healing crits often overheal but still trigger Inspiration.",
+      "text_es": "Orden al subir; el de nivel 60 está en la ficha de estadísticas a 60. Primero poder de sanación: curas más fuertes piden menos lanzamientos y maná, y dejan más tiempo para regenerar. Después maná cada 5 segundos, activo también al lanzar. Tercero Espíritu: repone maná fuera de la regla de 5 segundos y, con Guía espiritual, también cura. Cuarto Intelecto: más maná máximo y crítico. El poder de sanación solo cura; el poder con hechizos también daña, y el equipo de sanación trae más poder de sanación. Último crítico con hechizos: los críticos de cura suelen sobrar, pero activan Inspiración.",
+      "text_en": "Leveling order; the level 60 order is on the level 60 stats card. Healing Power first: stronger heals mean fewer casts and less Mana, leaving more time to regenerate. Mana per 5 seconds second: it works while you cast too. Spirit third: it returns Mana outside the 5-second rule and, with Spiritual Guidance, also heals. Intellect fourth: more maximum Mana and crit. Healing Power only heals; Spell Power also damages, and healing gear carries more Healing Power. Spell Crit last: healing crits often overheal but still trigger Inspiration.",
       "tags": [
         "PRIEST"
       ],
@@ -2051,6 +2051,12 @@
         {
           "type": "editorial",
           "ref": "Icy Veins: Forever Holy Priest Stat Priority › Spell Crit",
+          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
+          "date": "2026-11-04"
+        },
+        {
+          "type": "editorial",
+          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Healing Power",
           "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
           "date": "2026-11-04"
         }
@@ -2174,7 +2180,7 @@
         "dark rune priest",
         "priest food and drink"
       ],
-      "text_es": "Frasco de sabiduría destilada: 2000 de maná máximo 2 h, también tras morir; para progresión. Tres elixires a la vez: Elixir de clérigo superior (40 de sanación), Elixir de sangre de mago superior (20 de MP5) y Elixir de la ballena (25 de Espíritu, 2 % de crítico). Poción de maná sublime: hasta 2250 de maná. Runa oscura y Runa demoníaca: 900 a 1500 de maná por salud, sin compartir enfriamiento con las pociones; la demoníaca se liga al recoger. Comida: Té de salvia (bebida y 44 de sanación 15 min). Arma: Aceite de maná inferior (10 de MP5 y 20 de sanación).",
+      "text_es": "Frasco de sabiduría destilada: 2000 de maná máximo 2 h, también tras morir; para progresión. Tres elixires a la vez: Elixir de clérigo superior (40 de sanación), Elixir de sangre de mago superior (20 de MP5) y Elixir de la ballena (25 de Espíritu, 2% de crítico). Poción de maná sublime: hasta 2250 de maná. Runa oscura y Runa demoníaca: 900 a 1500 de maná por salud, sin compartir enfriamiento con pociones; la demoníaca se liga al recoger. Comida: Té de salvia (bebida, 44 de sanación 15 min). Arma: Aceite de maná inferior (10 de MP5, 20 de sanación).",
       "text_en": "Flask of Distilled Wisdom: 2000 max Mana for 2 hours, kept through death; for progression. Three elixirs at once: Greater Cleric's Elixir (40 healing), Greater Mageblood Elixir (20 MP5) and Elixir of the Whale (25 Spirit, 2% crit). Major Mana Potion: up to 2250 Mana. Dark Rune and Demonic Rune: 900 to 1500 Mana for some Health, off the potion cooldown; Demonic Rune binds on pickup. Food: Sage's Tea (a drink plus 44 Healing Power for 15 min). Weapon: Lesser Mana Oil (10 MP5 and 20 healing).",
       "tags": [
         "PRIEST"
@@ -3897,8 +3903,8 @@
         "alliance priest racials",
         "divine grace priest"
       ],
-      "text_es": "El Gnomo es la mejor raza de la Alianza para PvE y JcJ: ¡Eureka!, Mente expansiva, Artista del escape, Destello desconcertante y Plan de contingencia dan maná, escapes y una salvación de la muerte. El Humano es la mención de honor por Gracia divina, una cura instantánea externa que también quita Alma debilitada. El Enano mantiene Rezo desesperado y gana Castigar; el Elfo de la noche conserva Espíritu de fuego fatuo y Fusión de las Sombras, además de Gracia de Elune y Fragmentos estelares. Cualquier raza puede curar todo el contenido: si prefieres otra, úsala.",
-      "text_en": "Gnome is the best Alliance race for both PvE and PvP: Eureka!, Expansive Mind, Escape Artist, Confounding Flash and Contingency Plan bring Mana, escapes and a save from death. Human is the honourable mention thanks to Divine Grace, a heal that lands instantly on another player and removes Weakened Soul. Dwarf retains Desperate Prayer and picks up Chastise; Night Elf still brings Wisp Spirit and Shadowmeld plus Elune's Grace and Starshards. Every race can heal all content: if you prefer another one, use it.",
+      "text_es": "El Gnomo es la mejor de la Alianza para PvE y JcJ: ¡Eureka!, Mente expansiva, Artista del escape, Destello desconcertante y Plan de contingencia dan maná, escapes y una salvación de la muerte. El Humano es mención de honor por Gracia divina, cura instantánea que quita Alma debilitada; otra clasificación lo pone por delante porque El espíritu humano suma 10% de Espíritu y el Gnomo no lo tiene. El Enano mantiene Rezo desesperado y gana Castigar; el Elfo de la noche conserva Espíritu de fuego fatuo, Fusión de las Sombras, Gracia de Elune y Fragmentos estelares. Toda raza cura todo el contenido.",
+      "text_en": "Gnome is the best Alliance race for PvE and PvP: Eureka!, Expansive Mind, Escape Artist, Confounding Flash and Contingency Plan bring Mana, escapes and a save from death. Human is the honourable mention thanks to Divine Grace, an instant external heal that removes Weakened Soul. Another ranking puts Human slightly ahead because Holy lives on Spirit: The Human Spirit adds 10% Spirit and Gnome lacks it. Dwarf retains Desperate Prayer and picks up Chastise; Night Elf still brings Wisp Spirit, Shadowmeld, Elune's Grace and Starshards. Every race can heal all content.",
       "tags": [
         "PRIEST"
       ],
@@ -3945,8 +3951,8 @@
         "horde priest racials",
         "berserking priest"
       ],
-      "text_es": "El No-muerto es la mejor raza de la Horda y la más segura: Canibalizar sostiene salud y maná, Toque de la tumba suma daño y aguante, Sacrificio oscuro devuelve maná y Voluntad de los Renegados es clave en JcJ. El Trol es buena alternativa por su enfriamiento de rendimiento: Iracundia da 10 % de velocidad de lanzamiento 15 s cada 3 min, Regeneración sube un 20 % la regeneración de salud y otro 20 % sigue en combate, Maleficio de debilidad baja su ataque cuerpo a cuerpo y recorta un 20 % la curación que recibe, y Guardia de las Sombras daña a quien te ataca; Regeneración rápida también aguanta.",
-      "text_en": "Undead is the best Horde race and the safest all-round pick: Cannibalize keeps Health and Mana up, Touch of the Grave adds damage and survivability, Dark Sacrifice returns Mana, and Will of the Forsaken is key in PvP. Troll works well if you prefer a throughput cooldown: Berserking gives 10% casting speed for 15 seconds every 3 minutes, Regeneration raises Health regeneration by 20% and keeps 20% in combat, Hex of Weakness reduces its melee power and the healing it takes by 20%, and Shadowguard hurts attackers; Rapid Regeneration also helps it endure.",
+      "text_es": "El No-muerto es la mejor de la Horda y segura: Canibalizar sostiene salud y maná, Toque de la tumba daña y aguanta, Sacrificio oscuro devuelve maná y Voluntad de los Renegados es clave en JcJ. El Trol es alternativa: Iracundia da 10% de velocidad de lanzamiento 15 s cada 3 min, Regeneración sube 20% la salud y mantiene 20% en combate, Maleficio de debilidad baja su ataque y recorta 20% la curación, y Guardia de las Sombras daña a quien te ataca. Otra prefiere al Trol para JcJ por su supervivencia con Regeneración y Regeneración rápida, y al No-muerto para PvE por su maná.",
+      "text_en": "Undead is the best Horde race and the safest pick: Cannibalize keeps Health and Mana up, Touch of the Grave adds damage and survivability, Dark Sacrifice returns Mana, and Will of the Forsaken is key in PvP. Troll is the throughput alternative: Berserking gives 10% casting speed for 15 seconds every 3 minutes, Regeneration raises Health 20% and keeps 20% in combat, Hex of Weakness cuts its melee power and the healing it takes by 20%, and Shadowguard hurts attackers. Another prefers Troll for PvP survival with Regeneration and Rapid Regeneration, and Undead for PvE through its extra Mana.",
       "tags": [
         "PRIEST"
       ],
