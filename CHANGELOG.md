@@ -4,13 +4,15 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
-## [0.5.0-beta.7] - 2026-12-16
+## [0.5.0-beta.7] - 2026-12-17
 
 ### English
-- Changed: data patch 2026.12.16.1 from the December 16 wowdata update (client build 1.60.1.71427): item levels and Spanish item names, quests, NPCs and their positions, zone levels, dungeon bosses, talents and profession recipe difficulty.
+- Updated (guides up to December 16): 259 guide cards for every class plus professions, quests, dungeons, raid sets, reputations and PvP, with complete talent builds for leveling and level 60; outdated builds removed.
+- Changed: data patch 2026.12.17.1 from the December 16 wowdata update (client build 1.60.1.71427): item levels and Spanish item names, quests, NPCs and their positions, zone levels, dungeon bosses, talents and profession recipe difficulty.
 
 ### Español
-- Cambiado: parche de datos 2026.12.16.1 de la actualización de wowdata del 16 de diciembre (cliente 1.60.1.71427): niveles de objeto y nombres de objetos en español, misiones, PNJ y sus posiciones, niveles de zona, jefes de mazmorra, talentos y dificultad de las recetas de profesión.
+- Actualizado (guías hasta el 16 de diciembre): 259 fichas de todas las clases y de profesiones, misiones, mazmorras, conjuntos de banda, reputaciones y JcJ, con las builds de talentos completas para subir y a nivel 60; las builds superadas se han quitado.
+- Cambiado: parche de datos 2026.12.17.1 de la actualización de wowdata del 16 de diciembre (cliente 1.60.1.71427): niveles de objeto y nombres de objetos en español, misiones, PNJ y sus posiciones, niveles de zona, jefes de mazmorra, talentos y dificultad de las recetas de profesión.
 
 ## [0.5.0-beta.6] - 2026-12-12
 
