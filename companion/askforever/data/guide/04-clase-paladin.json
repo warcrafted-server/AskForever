@@ -1781,6 +1781,76 @@
       ]
     },
     {
+      "id": "clase-paladin-build-proteccion-comunitaria",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build comunitaria de Protección (8/43/0)",
+      "title_en": "Community Protection Build (8/43/0)",
+      "summary_es": "Reparto 8/43/0: el núcleo de Protección y 8 puntos en Sagrado para maná y sellos.",
+      "summary_en": "8/43/0 split: the Protection core and 8 Holy points for mana and seals.",
+      "keywords_es": [
+        "build protección comunitaria paladín",
+        "build 8/43/0 paladín",
+        "talentos protección paladín",
+        "build paladín tanque"
+      ],
+      "keywords_en": [
+        "community protection paladin build",
+        "8/43/0 paladin build",
+        "protection paladin talents",
+        "paladin tank build"
+      ],
+      "text_es": "Sagrado: Intelecto divino 5/5, Sellos mejorados 3/5. Protección: Dureza 5/5, Baluarte 5/5, Precisión 3/3, Anticipación 5/5, Furia justa mejorada 3/3, Especialización en escudos 2/2, Deber sagrado 2/2, Juicio presto 1/1, Baluarte de templario 1/1, La hora de la verdad 5/5, Credo férreo 3/3 y Escudo Sagrado 1/1. Reprensión no recibe puntos. Los talentos retirados dejan puntos libres para gastar. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Holy: Divine Intellect 5/5, Improved Seals 3/5. Protection: Toughness 5/5, Redoubt 5/5, Precision 3/3, Anticipation 5/5, Improved Righteous Fury 3/3, Shield Specialization 2/2, Sacred Duty 2/2, Swift Judgement 1/1, Templar's Bulwark 1/1, Reckoning 5/5, Iron Creed 3/3, and Holy Shield 1/1. Retribution gets no points. Retired talents leave those points free to spend. Provisional recommendation until tested at level 60.",
+      "tags": [
+        "PALADIN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: WoW: Forever (Crowd-Sourced Protection Paladin Guide) › The build: Community Prot (8/43/0)",
+          "url": "https://www.wowhead.com/forever/guide/wow-forever-crowd-sourced-protection-paladin-guide-35022",
+          "date": "2026-10-20"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "clase-paladin-build-proteccion-escudo-sagrado",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de Protección con Escudo Sagrado (0/31/20)",
+      "title_en": "Holy Shield Protection Build (0/31/20)",
+      "summary_es": "Reparto 0/31/20: Escudo Sagrado en Protección y 20 puntos en Reprensión para evasión y maná.",
+      "summary_en": "0/31/20 split: Holy Shield in Protection and 20 Retribution points for avoidance and mana.",
+      "keywords_es": [
+        "build protección escudo sagrado",
+        "build 0/31/20 paladín",
+        "talentos protección paladín",
+        "build paladín tanque subir"
+      ],
+      "keywords_en": [
+        "holy shield protection build",
+        "0/31/20 paladin build",
+        "protection paladin talents",
+        "protection paladin leveling build"
+      ],
+      "text_es": "Protección: Baluarte 5/5, Precisión 3/3, Anticipación 2/5, Furia justa mejorada 3/3, Especialización en escudos 2/2, Deber sagrado 2/2, Juicio presto 1/1, Baluarte de templario 1/1, La hora de la verdad 2/5, Credo férreo 3/3 y Escudo Sagrado 1/1. Reprensión: Desvío 5/5, Oración 5/5, Sentencia mejorada 2/2, Reivindicación 3/3, Sentencia santificada 3/3, Búsqueda de justicia 1/2 y Enjuiciador Sagrado 1/1. Sagrado no recibe puntos. Los talentos retirados dejan puntos libres para gastar. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Protection: Redoubt 5/5, Precision 3/3, Anticipation 2/5, Improved Righteous Fury 3/3, Shield Specialization 2/2, Sacred Duty 2/2, Swift Judgement 1/1, Templar's Bulwark 1/1, Reckoning 2/5, Iron Creed 3/3, and Holy Shield 1/1. Retribution: Deflection 5/5, Benediction 5/5, Improved Judgement 2/2, Vindication 3/3, Sanctified Judgement 3/3, Pursuit of Justice 1/2, and Sacred Arbiter 1/1. Holy gets no points. Retired talents leave those points free to spend. Provisional recommendation until tested at level 60.",
+      "tags": [
+        "PALADIN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: WoW: Forever (Holy Shield Protection Paladin Guide) › The build: Holy Shield Prot (0/31/20)",
+          "url": "https://www.wowhead.com/forever/guide/wow-forever-holy-shield-protection-paladin-guide-35021",
+          "date": "2026-10-20"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "clase-paladin-build-represion-pve-unsealed",
       "chapter": 4,
       "status": "editorial",
@@ -1976,6 +2046,41 @@
       ]
     },
     {
+      "id": "clase-paladin-build-represion-twist-of-light",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de Reprensión 12/8/31 (subida)",
+      "title_en": "Twist of Light Retribution Build (12/8/31)",
+      "summary_es": "Reparto 12/8/31: 12 puntos en Sagrado, 8 en Protección y 31 en Reprensión con Cólera desellada.",
+      "summary_en": "12/8/31 split: 12 Holy, 8 Protection, and 31 Retribution points with Unsealed Wrath.",
+      "keywords_es": [
+        "build reprensión twist of light",
+        "build reprensión 12/8/31",
+        "talentos reprensión subir",
+        "build paladín reprensión"
+      ],
+      "keywords_en": [
+        "twist of light retribution build",
+        "12/8/31 retribution build",
+        "retribution leveling talents",
+        "retribution paladin build"
+      ],
+      "text_es": "Sagrado: Fuerza divina 5/5, Intelecto divino 2/5, Enfoque espiritual 2/5 y Sellos mejorados 3/5. Protección: Dureza 5/5 y Precisión 3/3. Reprensión: Oración 5/5, Sentencia mejorada 2/2, Conducto Sagrado 1/2, Convicción 3/3, Sentencia santificada 3/3, Sello de orden 1/1, Búsqueda de justicia 2/2, Enjuiciador Sagrado 1/1, Especialización en armas de dos manos 3/3, Venganza 3/3, Campeón de la Luz 3/5 y Cólera desellada 1/1. Los talentos retirados dejan puntos libres para gastar. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "Holy: Divine Strength 5/5, Divine Intellect 2/5, Spiritual Focus 2/5, and Improved Seals 3/5. Protection: Toughness 5/5 and Precision 3/3. Retribution: Benediction 5/5, Improved Judgement 2/2, Holy Conduit 1/2, Conviction 3/3, Sanctified Judgement 3/3, Seal of Command 1/1, Pursuit of Justice 2/2, Sacred Arbiter 1/1, Two-Handed Weapon Specialization 3/3, Vengeance 3/3, Champion of the Light 3/5, and Unsealed Wrath 1/1. Retired talents leave those points free to spend. Provisional recommendation until tested at level 60.",
+      "tags": [
+        "PALADIN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: WoW: Forever (Twist of Light Retribution Paladin Guide) › The build: Twist of Light Ret (12/8/31)",
+          "url": "https://www.wowhead.com/forever/guide/wow-forever-twist-of-light-retribution-paladin-guide-35020",
+          "date": "2026-10-08"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "clase-paladin-stats-sagrado",
       "chapter": 4,
       "status": "editorial",
@@ -1993,8 +2098,8 @@
         "holy healing power",
         "holy intellect crit spirit"
       ],
-      "text_es": "Prioridad: poder de sanación > intelecto > golpe crítico > espíritu = Mp5. El poder de sanación cura más, y el intelecto sube maná y la probabilidad de crítico de hechizos; con Iluminación, el crítico ayuda a gestionar el maná. Reverencia solo deja pasar un 30% de la regeneración de espíritu mientras lanzas, la más débil entre sanadores. Las curas no requieren golpe; Precisión divina cubre el golpe de los hechizos ofensivos.",
-      "text_en": "Priority: healing power > intellect > critical strike > spirit = Mp5. Healing power increases healing, while intellect raises mana and the critical strike chance of spells; with Illumination, crit helps manage mana. Reverence only lets 30% of spirit regeneration continue while casting, the weakest among healers. Heals do not need hit; Divine Precision covers offensive spell hit.",
+      "text_es": "Prioridad: poder de sanación > intelecto > golpe crítico > espíritu = Mp5. El poder de sanación cura más; cada 60 de intelecto añade 1% de crítico de hechizos y más maná, y con Iluminación el crítico ayuda a gestionar el maná. Reverencia solo deja pasar un 30% de la regeneración de espíritu mientras lanzas, la más débil entre sanadores. Las curas no necesitan golpe; Precisión divina cubre el golpe de los hechizos ofensivos.",
+      "text_en": "Priority: healing power > intellect > critical strike > spirit = Mp5. Healing power increases healing; every 60 Intellect adds 1% spell critical strike chance and more mana, and with Illumination crit helps manage mana. Reverence only lets 30% of spirit regeneration continue while casting, the weakest among healers. Heals do not need hit; Divine Precision covers offensive spell hit.",
       "tags": [
         "PALADIN"
       ],
@@ -2010,9 +2115,15 @@
           "ref": "Wowhead: Holy Paladin Stat Priority & Attributes - WoW: Forever › Hit Chance",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/stat-priority-pve-healer",
           "date": "2026-12-06"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Paladin Stat Priority & Attributes - WoW: Forever › Main Attributes and what they do in WoW: Forever > Intellect",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/stat-priority-pve-healer",
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:paladin:holy:stats"
       ],
@@ -2711,8 +2822,8 @@
         "holy leveling talents",
         "holy paladin talent points"
       ],
-      "text_es": "Del 1 al 40: 19 puntos en Sagrado con Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino 1/1, Iluminación 5/5, Infusión de Luz 2/2 y Juramento de luz 1/1; 12 en Reprensión con Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3 y Búsqueda de justicia 2/2. Desde 40, reinicia el árbol principal en Sagrado para tener Vigilia de la Luz en mazmorras y añade Conducto Sagrado 2/2, Precisión divina 2/2, Suelo consagrado 2/2, Choque Sagrado 1/1, Luz sin límites 2/2, Poder Sagrado 5/5 e Intelecto divino 5/5; deja la segunda especialización de choque para las misiones.",
-      "text_en": "From 1 to 40: 19 points in Holy with Spiritual Focus 5, Healing Light 3, Reverence 2, Divine Favor 1, Illumination 5, Infusion of Light 2 and Oath of Light 1; 12 in Retribution with Benediction 5, Improved Judgement 2, Conviction 3 and Pursuit of Justice 2. From 40, reset the main tree into Holy for Light’s Vigil in dungeons and add Holy Conduit 2, Divine Precision 2, Consecrated Ground 2, Holy Shock 1, Boundless Light 2, Holy Power 5 and Divine Intellect 5; keep the shock off-spec for questing.",
+      "text_es": "Del 1 al 40: 19 puntos en Sagrado con Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino 1/1, Iluminación 5/5, Infusión de Luz 2/2 y Juramento de luz 1/1; 12 en Reprensión con Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3 y Búsqueda de justicia 2/2. Desde 40, reinicia el árbol principal en Sagrado para tener Vigilia de la Luz 1/1 en mazmorras y añade Conducto Sagrado 2/2, Precisión divina 2/2, Suelo consagrado 2/2, Choque Sagrado 1/1, Luz sin límites 2/2, Poder Sagrado 5/5 e Intelecto divino 5/5; deja la segunda especialización de choque para las misiones.",
+      "text_en": "From 1 to 40: 19 points in Holy with Spiritual Focus 5, Healing Light 3, Reverence 2, Divine Favor 1, Illumination 5, Infusion of Light 2 and Oath of Light 1; 12 in Retribution with Benediction 5, Improved Judgement 2, Conviction 3 and Pursuit of Justice 2. From 40, reset the main tree into Holy for Light’s Vigil 1/1 in dungeons and add Holy Conduit 2, Divine Precision 2, Consecrated Ground 2, Holy Shock 1, Boundless Light 2, Holy Power 5 and Divine Intellect 5; keep the shock off-spec for questing.",
       "tags": [
         "PALADIN"
       ],
@@ -2724,13 +2835,48 @@
           "date": "2026-11-29"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-17",
       "topics": [
         "class:paladin:holy:leveling"
       ],
       "source_hashes": [
         "section:097455c0b6b4c07acf3f0618a353ce106adaf1f3"
       ]
+    },
+    {
+      "id": "clase-paladin-build-represion-subir-shock",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de subida de Choque Sagrado (Sagrado/Reprensión)",
+      "title_en": "Holy Shock Leveling Off-Spec Build",
+      "summary_es": "Reparto 21/30: 21 puntos en Sagrado y 30 en Reprensión; segunda especialización para misiones.",
+      "summary_en": "21/30 split: 21 Holy and 30 Retribution points; the off-spec for questing.",
+      "keywords_es": [
+        "build shockadin subir paladín",
+        "build subida choque sagrado",
+        "talentos reprensión subir",
+        "segunda especialización paladín"
+      ],
+      "keywords_en": [
+        "shockadin leveling build",
+        "holy shock leveling paladin",
+        "holy paladin off-spec",
+        "paladin dual spec build"
+      ],
+      "text_es": "Sagrado: Sellos mejorados 5/5, Fuerza divina 5/5, Poder purificador 2/2, Conducto Sagrado 2/2, Precisión divina 2/2, Reverencia 2/2, Favor divino 1/1, Juramento de luz 1/1 y Choque Sagrado 1/1. Reprensión: Oración 5/5, Campeón de la Luz 5/5, Convicción 3/3, Sentencia mejorada 2/2, Búsqueda de justicia 2/2, Enjuiciador Sagrado 1/1, Sentencia santificada 3/3, Sello de orden 1/1, Reivindicación 2/3, Especialización en armas de dos manos 3/3 y Venganza 3/3. Es la secundaria de choque desde 40 para misiones porque conserva Choque Sagrado y se acerca al estilo Sagrado.",
+      "text_en": "Holy: Improved Seals 5/5, Divine Strength 5/5, Purifying Power 2/2, Holy Conduit 2/2, Divine Precision 2/2, Reverence 2/2, Divine Favor 1/1, Oath of Light 1/1, and Holy Shock 1/1. Retribution: Benediction 5/5, Champion of the Light 5/5, Conviction 3/3, Improved Judgement 2/2, Pursuit of Justice 2/2, Sacred Arbiter 1/1, Sanctified Judgement 3/3, Seal of Command 1/1, Vindication 2/3, Two-Handed Weapon Specialization 3/3, and Vengeance 3/3. It is the level-40 off-spec for questing because it keeps Holy Shock and plays closer to Holy.",
+      "tags": [
+        "PALADIN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Holy Paladin DPS in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
+          "date": "2026-12-06"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "id": "clase-paladin-build-proteccion-subir",
@@ -3565,8 +3711,8 @@
         "holy paladin consumables",
         "mana oil paladin"
       ],
-      "text_es": "Encantamientos: dos manos, mejora de mayor poder de sanación o revelación; una mano, revelación; escudo, sabiduría. Cabeza/piernas: Arcano de Enfoque. Collar: poder de sanación. Capa: resistencia superior. Torso: intelecto sublime. Brazales: poder de curación o sanación inferior (barato). Guantes/botas: Complemento basto para armadura místico; Búsqueda de justicia da velocidad. Consumibles: Frasco de sabiduría destilada; Elixir de clérigo superior, Elixir de sangre de mago superior, Elixir del búho; Té de salvia; Aceite de maná inferior; Poción de maná sublime; Runa oscura o Runa demoníaca.",
-      "text_en": "Enchants: two-handed, highest healing power enchant or Revelation; one-handed, Revelation; shield, Wisdom. Head/legs: Arcanum of Focus. Neck: Healing Power. Cloak: Greater Resistance. Chest: Major Intellect. Wrists: Healing Power or Lesser Healing Power (cheaper). Gloves/boots: Mystic Rugged Armor Kit; Pursuit of Justice grants speed. Consumables: Flask of Distilled Wisdom; Greater Cleric's Elixir, Greater Mageblood Elixir, and Elixir of the Owl; Sage's Tea; Lesser Mana Oil; Major Mana Potion; Dark Rune or Demonic Rune.",
+      "text_es": "Dos manos: mayor poder de sanación o Encantar arma: revelación; una mano, revelación; escudo, sabiduría. Cabeza/piernas: Arcano de Enfoque. Encantar collar: poder de sanación; Capa: resistencia superior; Encantar torso: intelecto sublime; Brazales: poder de curación o sanación inferior (barato); Guantes/botas: Complemento basto para armadura místico; Búsqueda de justicia da velocidad. Consumo: Frasco de sabiduría destilada; Elixir de clérigo superior, Elixir de sangre de mago superior, Elixir del búho; Té de salvia; Aceite de maná inferior; Poción de maná sublime; Runa oscura o Runa demoníaca.",
+      "text_en": "Enchants: two-handed, best healing power enchant or Enchant Weapon - Revelation; one-handed, Revelation; shield, Wisdom. Head/legs: Arcanum of Focus. Enchant Necklace - Healing Power; Cloak: Greater Resistance; Enchant Chest - Major Intellect; Wrists: Healing Power or Lesser Healing Power (cheaper); Gloves/boots: Mystic Rugged Armor Kit; Pursuit of Justice grants speed. Consumables: Flask of Distilled Wisdom; Greater Cleric's Elixir, Elixir of the Owl, and Greater Mageblood Elixir; Sage's Tea; Lesser Mana Oil; Major Mana Potion; Dark Rune or Demonic Rune.",
       "tags": [
         "PALADIN"
       ],
@@ -3584,7 +3730,7 @@
           "date": "2026-12-07"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:paladin:holy:enchants"
       ],
@@ -3796,8 +3942,8 @@
         "frost oil paladin",
         "retribution paladin food"
       ],
-      "text_es": "Los elixires duran mucho y se acumulan si el efecto difiere; para daño: Elixir superior arcano, Elixir de la mangosta y Elixir de poder Sagrado, y Elixir de la falange para sobrevivir. Un frasco: Frasco de poder supremo. Arma: Aceite de las Sombras a un objetivo; Aceite de zahorí luminoso en área. La Poción de explosión de hechizos sublime gana a la Poción de frenesí; lleva Poción de maná sublime. Bien alimentado da experiencia; los mejores bonus: poder con hechizos y fuerza; al máximo, Estofado de langosta o Salmón al horno, y luego Ají aliento de dragón, que escala con poder con hechizos.",
-      "text_en": "Retribution Paladin consumables: long-lasting elixirs stack if the buff differs; for damage: Greater Arcane Elixir, Elixir of the Mongoose, and a Holy Power elixir, and Elixir of the Phalanx for survivability. One flask: Flask of Supreme Power. Weapon: Shadow Oil on one target; Brilliant Wizard Oil in AoE. Major Spellblasting Potion beats Frenzy Potion; carry Major Mana Potion. Well Fed food gives experience; the best bonuses: Spell Power and Strength; at max level, Lobster Stew or Baked Salmon, then Dragonbreath Chili, which scales with spell power.",
+      "text_es": "Los elixires duran y se acumulan si el efecto cambia; daño: Elixir superior arcano, Elixir de la mangosta, Elixir de poder Sagrado y Elixir de la falange para aguantar. Frasco: Frasco de poder supremo. Arma: Aceite de las Sombras contra uno; Aceite de zahorí luminoso en área. Poción de explosión de hechizos sublime gana a la Poción de frenesí; lleva pociones de maná como la Poción de maná sublime: sin maná estás perdido. Bien alimentado da experiencia, poder con hechizos y fuerza; al máximo, Estofado de langosta o Salmón al horno; luego Ají aliento de dragón, que escala con poder con hechizos.",
+      "text_en": "Retribution Paladin consumables: long-lasting elixirs stack if the buff differs; for damage: Greater Arcane Elixir, Elixir of the Mongoose, Holy Power elixir, and Elixir of the Phalanx for survivability. Flask: Flask of Supreme Power. Weapon: Shadow Oil on one target; Brilliant Wizard Oil in AoE. Major Spellblasting Potion beats Frenzy Potion; carry mana potions such as Major Mana Potion: running out of mana is fatal. Well Fed food gives experience; best bonuses: Spell Power and Strength; at max level, Lobster Stew or Baked Salmon, then Dragonbreath Chili, which scales with spell power.",
       "tags": [
         "PALADIN"
       ],
@@ -3839,7 +3985,7 @@
           "date": "2026-12-13"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:paladin:retribution:enchants"
       ],
