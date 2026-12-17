@@ -30,28 +30,28 @@
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Overview of the Azeroth Commerce Authority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Azeroth Commerce Authority Camp Locations",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Overview of Durotar Supply and Logistics in Forever",
+          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Overview of Durotar Supply and Logistics in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/durotar-supply-and-logistics-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Durotar Supply and Logistics Camp Location in Forever",
+          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Durotar Supply and Logistics Camp Location in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/durotar-supply-and-logistics-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "general:azeroth-commerce-authority-reputation-professions",
         "general:durotar-supply-and-logistics-reputation-professions"
@@ -69,11 +69,11 @@
       "status": "editorial",
       "title_es": "Reputación con misiones de profesión",
       "title_en": "Raise Reputation with Profession Writs",
-      "summary_es": "Las Escrituras del artesano inician misiones diarias que otorgan reputación y se pueden comerciar.",
-      "summary_en": "Craftsman's Writs start daily quests that grant reputation and can be traded.",
+      "summary_es": "Las Escrituras del artesano inician misiones únicas que otorgan reputación y se pueden comerciar.",
+      "summary_en": "Craftsman's Writs start one-time quests that grant reputation and can be traded.",
       "keywords_es": [
         "subir reputación con profesiones",
-        "misiones diarias de profesión",
+        "misiones únicas de profesión",
         "reputación de la facción comercial",
         "objetos de profesión en subasta",
         "entregar misiones de profesión"
@@ -81,27 +81,27 @@
       "keywords_en": [
         "profession reputation",
         "Craftsman's Writs",
-        "daily profession quests",
+        "one-time profession quests",
         "trade faction reputation",
         "writs at the Auction House"
       ],
-      "text_es": "Las Escrituras del artesano son objetos que inician misiones diarias; al completar y entregar una misión, obtienes reputación según la calidad de los objetos requeridos. Se comercian en la casa de subastas, así que puedes elegir una cuyos requisitos te resulte más fácil reunir.",
-      "text_en": "Craftsman's Writs are items that start daily quests. Completing and turning one in grants reputation based on the quality of its required items. They can be traded at the Auction House, so you can choose one whose requirements are easier for you to gather.",
+      "text_es": "Las Escrituras del artesano son objetos comerciables que inician misiones únicas, no diarias. Entregar una otorga reputación según la calidad de los objetos pedidos: tras los ajustes del 8 de diciembre de 2026, las de Oficial dan 175 p. de reputación, las de Experto 225 y las de Artesano 300. Como se comercian en la casa de subastas, elige una cuyos materiales te resulte más fácil reunir.",
+      "text_en": "Craftsman's Writs are tradable items that start one-time, not daily, quests. Turning one in rewards reputation depending on the quality of the requested items: after the December 8, 2026 hotfixes, Journeyman writs grant 175 reputation, Expert writs 225, and Artisan writs 300. Because they can be traded on the Auction House, pick one whose materials are easiest for you to supply.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Best way to earn Reputation with the Azeroth Commerce Authority",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Best way to earn Reputation with Durotar Supply & Logistics",
           "url": "https://www.wowhead.com/forever/guide/durotar-supply-and-logistics-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "general:azeroth-commerce-authority-reputation-professions",
         "general:durotar-supply-and-logistics-reputation-professions"
@@ -133,17 +133,17 @@
         "Friendly reputation",
         "turn in supply crates"
       ],
-      "text_es": "Un personaje que alcance el rango Amistoso con una de las facciones puede comprar el Albarán falsificado en el campamento de su bando. Entregar un cajón de suministro con este objeto otorga 50 p. de reputación; si los cajones te salen más baratos, este método puede ahorrar oro y viajes.",
-      "text_en": "A character who reaches Friendly with either faction can buy a Forged Delivery Receipt at their faction's camp. Turning in a supply crate with it grants 50 reputation; if crates are cheaper for you, this method may save gold and travel time.",
+      "text_es": "Un personaje que alcance el rango Amistoso con una de las facciones puede comprar el Albarán falsificado en el campamento de su bando. Entregar un cajón de suministro con este objeto otorga 50 p. de reputación; si los cajones te salen más baratos, este método puede ahorrar oro y viajes. Ahora que las escrituras dan entre 175 y 300 p., completarlas junto a las nuevas misiones puede ser más rentable, pero el Albarán falsificado y la Pluma de falsificador siguen siendo una opción.",
+      "text_en": "A character who reaches Friendly with either faction can buy a Forged Delivery Receipt at their faction's camp. Turning in a supply crate with it grants 50 reputation; if crates are cheaper for you, this method may save gold and travel time. With writs now granting 175 to 300 reputation, completing them alongside the new quests may be more rewarding, but Forged Delivery Receipts and Forger's Quills remain an option.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Forged Delivery Receipt in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "general:azeroth-commerce-authority-reputation-professions"
       ],
@@ -180,16 +180,16 @@
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Mounts, Pets and Other Rewards from the Azeroth Commerce Authority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Overview of the Azeroth Commerce Authority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "general:azeroth-commerce-authority-reputation-professions"
       ],
@@ -227,16 +227,16 @@
           "type": "editorial",
           "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Profession Titles from the Azeroth Commerce Authority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Profession Titles from Durotar Supply and Logistics in Forever",
+          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Profession Titles from Durotar Supply and Logistics in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/durotar-supply-and-logistics-reputation-professions",
-          "date": "2026-11-15"
+          "date": "2026-12-09"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "general:azeroth-commerce-authority-reputation-professions",
         "general:durotar-supply-and-logistics-reputation-professions"
@@ -396,29 +396,35 @@
         "Buying Friendship: Gelkis",
         "centaurs in Desolace"
       ],
-      "text_es": "Los miembros del Centauro del clan Gelkis se encuentran al suroeste de Desolace y empiezas en Neutral. Puedes alcanzar Amistoso matando a miembros de la facción Centauro del clan Magram o completando Amistad comprada: Gelkis; esta misión desbloquea la entrega repetible de Tótem de los centauros tallados. Completa las misiones disponibles en Amistoso y Honorable y entrega tótems para avanzar hasta Exaltado.",
-      "text_en": "Gelkis Clan Centaur is in southwest Desolace, and you start at Neutral. You can reach Friendly by killing Magram centaurs or completing Buying Friendship: Gelkis; that quest unlocks a repeatable Carved Centaur Totem turn-in. Complete the quests available at Friendly and honored, then turn in totems to progress to Exalted.",
+      "text_es": "El Centauro del clan Gelkis está al suroeste de Desolace y empiezas en Neutral. Para llegar a Amistoso, mata miembros del Centauro del clan Magram o completa Amistad comprada: Gelkis, que desbloquea la entrega repetible de Tótem de los centauros tallados. Si antes apoyaste a los Magram, cambia de bando una vez completando El khan Hratha para Umarak en el sur de Desolace y sigue su diálogo, o ponte en guerra con los Magram y mátalos. En Amistoso, Extraña alianza o La alianza con los Gelkis abre misiones. Haz las misiones de Amistoso y Honorable y entrega tótems hasta Exaltado.",
+      "text_en": "Gelkis Clan Centaur is in southwest Desolace; you start at Neutral. To reach Friendly, kill Magram centaurs or complete Buying Friendship: Gelkis, which unlocks the repeatable Carved Centaur Totem turn-in. If you previously sided with Magram, you can switch once by finishing Khan Hratha for Umarak in southern Desolace and following his dialogue, or mark yourself at war with the Magram and kill them. At Friendly, Strange Alliance or Gelkis Alliance opens reputation quests. Friendly and Honored quests also help; then turn in totems to reach Exalted.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Gelkis Clan Centaur Reputation Guide - WoW: Forever › Gelkis Clan Centaur Location in Forever",
           "url": "https://www.wowhead.com/forever/guide/reputation/gelkis-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Gelkis Clan Centaur Reputation Guide - WoW: Forever › Unlocking Gelkis Clan Centaur in Forever",
           "url": "https://www.wowhead.com/forever/guide/reputation/gelkis-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Gelkis Clan Centaur Reputation Guide - WoW: Forever › Farming Gelkis Clan Centaur Reputation in Forever",
+          "url": "https://www.wowhead.com/forever/guide/reputation/gelkis-clan-centaur-quests-quartermaster-rewards",
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Gelkis Clan Centaur Reputation Guide - WoW: Forever › Best Way to Farm Gelkis Clan Centaur Reputation",
           "url": "https://www.wowhead.com/forever/guide/reputation/gelkis-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "reputation:gelkis-clan-centaur-quests-quartermaster-rewards"
       ],
@@ -497,29 +503,35 @@
         "Buying Friendship: Magram",
         "centaurs in Desolace"
       ],
-      "text_es": "Los miembros del Centauro del clan Magram están junto a un lago del sureste de Desolace y empiezas en Neutral. Puedes alcanzar Amistoso matando a miembros de la facción Centauro del clan Gelkis o completando Amistad comprada: Magram; esta misión desbloquea la entrega repetible de Tótem de los centauros tallados. Completa las misiones disponibles en Amistoso y Honorable y entrega tótems para avanzar hasta Exaltado.",
-      "text_en": "Magram Clan Centaur is by a lake in southeast Desolace, and you start at Neutral. You can reach Friendly by killing Gelkis centaurs or completing Buying Friendship: Magram; that quest unlocks a repeatable Carved Centaur Totem turn-in. Complete the quests available at Friendly and honored, then turn in totems to progress to Exalted.",
+      "text_es": "El Centauro del clan Magram está junto a un lago al sureste de Desolace y empiezas en Neutral. Para llegar a Amistoso, mata miembros del Centauro del clan Gelkis o completa Amistad comprada: Magram, que desbloquea la entrega repetible de Tótem de los centauros tallados. Si antes apoyaste a los Gelkis, cambia de bando una vez completando El khan Hratha para Umarak en el sur de Desolace y sigue su diálogo, o ponte en guerra con los Gelkis y mátalos. En Amistoso, Políticas brutales o La alianza con los Magram abre misiones. Haz las misiones de Amistoso y Honorable y entrega tótems hasta Exaltado.",
+      "text_en": "Magram Clan Centaur is by a lake in southeast Desolace; you start at Neutral. To reach Friendly, kill Gelkis centaurs or complete Buying Friendship: Magram, which unlocks the repeatable Carved Centaur Totem turn-in. If you previously sided with Gelkis, you can switch once by finishing Khan Hratha for Umarak in southern Desolace and following his dialogue, or mark yourself at war with the Gelkis and kill them. At Friendly, Brutal Politics or Magram Alliance opens reputation quests. Friendly and Honored quests also help; then turn in totems to reach Exalted.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Magram Clan Centaur Reputation Guide - WoW: Forever › Magram Clan Centaur Location in Forever",
           "url": "https://www.wowhead.com/forever/guide/reputation/magram-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Magram Clan Centaur Reputation Guide - WoW: Forever › Unlocking Magram Clan Centaur in Forever",
           "url": "https://www.wowhead.com/forever/guide/reputation/magram-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Magram Clan Centaur Reputation Guide - WoW: Forever › Farming Magram Clan Centaur Reputation in Forever",
+          "url": "https://www.wowhead.com/forever/guide/reputation/magram-clan-centaur-quests-quartermaster-rewards",
+          "date": "2026-12-12"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Magram Clan Centaur Reputation Guide - WoW: Forever › Best Way to Farm Magram Clan Centaur Reputation",
           "url": "https://www.wowhead.com/forever/guide/reputation/magram-clan-centaur-quests-quartermaster-rewards",
-          "date": "2026-11-16"
+          "date": "2026-12-12"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "reputation:magram-clan-centaur-quests-quartermaster-rewards"
       ],
