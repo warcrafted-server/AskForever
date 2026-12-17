@@ -3727,8 +3727,8 @@
       "status": "editorial",
       "title_es": "Encantamientos del Paladín Reprensión",
       "title_en": "Retribution Paladin enchants",
-      "summary_es": "Qué encantar con el Paladín Reprensión y qué mirar a nivel 60.",
-      "summary_en": "What to enchant as a Retribution Paladin and what to watch at level 60.",
+      "summary_es": "Qué encantar con el Paladín Reprensión y qué opciones tiene Shockadin.",
+      "summary_en": "What to enchant as a Retribution Paladin and which options Shockadin has.",
       "keywords_es": [
         "qué encanto siendo paladín",
         "qué encantamientos pongo de paladín",
@@ -3748,26 +3748,20 @@
         "holy power gloves",
         "spellblasting two-hand"
       ],
-      "text_es": "Paladín Reprensión: Arma: Encantar arma: cruzado es el mejor; Encantar arma 2M: explosión de hechizos pierde contra un objetivo y gana en área, y Contrapeso de hierro es la opción barata que casi los iguala. Collar: fuerza o poder con hechizos, casi iguales; el segundo gana en área. Pechera: estadísticas superiores. Brazales: poder con hechizos superior o fuerza excelente. Guantes: poder sagrado (50+) o velocidad menor o fuerza superior. Cabeza y piernas: Arcano de Rapidez o Arcano de Voracidad inferior (50+). Botas: agilidad superior. A 60, explosión de hechizos da +65 poder con hechizos.",
-      "text_en": "Retribution Paladin enchants: Weapon: Enchant Weapon - Crusader is the best, and Enchant 2H Weapon - Spellblasting is slightly worse on one target and better in AoE, while Iron Counterweight is the cheap option that nearly matches them. Neck: Strength or Spell Power, almost equal; spell power wins in AoE. Chest: Greater Stats. Bracers: Greater Spellpower or Superior Strength. Gloves: Holy Power (50+) or Minor Haste or Greater Strength. Head and legs: Arcanum of Rapidity or Lesser Arcanum of Voracity (50+). Boots: Greater Agility. At 60, Spellblasting gives +65 Spell Power.",
+      "text_es": "Paladín Reprensión: Encantar arma: cruzado es de los mejores; Encantar arma 2M: explosión de hechizos rinde algo peor a un objetivo y mejor en área (Shockadin); Contrapeso de hierro es la opción barata cercana. Collar: fuerza o poder con hechizos, casi iguales; el segundo gana en área. Pechera: estadísticas superiores. Brazales: poder con hechizos superior o fuerza excelente. Guantes: poder sagrado (50+) o velocidad menor o fuerza superior. Cabeza/piernas: Arcano de Rapidez (50+); Arcano de Enfoque (Shockadin). Botas: agilidad superior o Complemento basto para armadura místico (Shockadin).",
+      "text_en": "Retribution Paladin enchants: Weapon: Enchant Weapon - Crusader is one of the best, and Enchant 2H Weapon - Spellblasting is slightly worse on one target and slightly better in AoE (Shockadin); Iron Counterweight is the cheap option that nearly matches them. Neck: Strength or Spell Power, almost equal; spell power wins in AoE. Chest: Greater Stats. Bracers: Greater Spellpower or Superior Strength. Gloves: Holy Power (50+) or Minor Haste or Greater Strength. Head/legs: Arcanum of Rapidity (50+); Arcanum of Focus for Shockadin. Boots: Greater Agility or Mystic Rugged Armor Kit for Shockadin.",
       "tags": [
         "PALADIN"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Best Retribution Paladin Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Best Retribution Paladin Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Level 60 Weapon Enchants to Watch",
-          "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-25",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:retribution:enchants"
       ],
@@ -3802,44 +3796,50 @@
         "frost oil paladin",
         "retribution paladin food"
       ],
-      "text_es": "Los elixires duran 30 minutos y se acumulan si el beneficio es distinto: une fuerza y daño con hechizos (Elixir superior arcano). En el arma, Aceite de las Sombras gana a un objetivo y Aceite de zahorí luminoso en área; ambos escalan con tu poder con hechizos. Las pociones de explosión de hechizos superan a las de frenesí; lleva pociones de maná, porque sin maná estás perdido. Come siempre: Bien alimentado da experiencia y los mejores bonus son poder con hechizos o fuerza; al máximo nivel, Estofado de langosta. El Ají aliento de dragón se suma a la comida y escala con el poder con hechizos.",
-      "text_en": "Retribution Paladin consumables: Elixirs last 30 minutes and stack if the buff is different: pair strength with spell damage (Greater Arcane Elixir). On the weapon, Shadow Oil wins on one target and Brilliant Wizard Oil in AoE; both scale with your spell power. Spellblasting Potions beat Frenzy Potions for damage; carry Mana Potions, because without mana you are lost. Well Fed food gives experience and the best bonuses are Spell Power or strength; at max level, Lobster Stew. Dragonbreath Chili stacks with Well Fed and scales with spell power.",
+      "text_es": "Los elixires duran mucho y se acumulan si el efecto difiere; para daño: Elixir superior arcano, Elixir de la mangosta y Elixir de poder Sagrado, y Elixir de la falange para sobrevivir. Un frasco: Frasco de poder supremo. Arma: Aceite de las Sombras a un objetivo; Aceite de zahorí luminoso en área. La Poción de explosión de hechizos sublime gana a la Poción de frenesí; lleva Poción de maná sublime. Bien alimentado da experiencia; los mejores bonus: poder con hechizos y fuerza; al máximo, Estofado de langosta o Salmón al horno, y luego Ají aliento de dragón, que escala con poder con hechizos.",
+      "text_en": "Retribution Paladin consumables: long-lasting elixirs stack if the buff differs; for damage: Greater Arcane Elixir, Elixir of the Mongoose, and a Holy Power elixir, and Elixir of the Phalanx for survivability. One flask: Flask of Supreme Power. Weapon: Shadow Oil on one target; Brilliant Wizard Oil in AoE. Major Spellblasting Potion beats Frenzy Potion; carry Major Mana Potion. Well Fed food gives experience; the best bonuses: Spell Power and Strength; at max level, Lobster Stew or Baked Salmon, then Dragonbreath Chili, which scales with spell power.",
       "tags": [
         "PALADIN"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Best Retribution Paladin Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Best Retribution Paladin Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Flasks",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Potions",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Elixirs",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Weapon Buffs",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Enchants & Consumables - WoW: Forever › Food",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-25",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:retribution:enchants"
       ],
