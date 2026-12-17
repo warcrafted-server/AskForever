@@ -1171,18 +1171,18 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Demonology Warlock Leveling Guide - WoW: Forever › Single-Target Rotation",
+          "ref": "Wowhead: Demonology Warlock Leveling Guide - WoW: Forever › Leveling Rotation for Demonology Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Demonology Warlock Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Demonology Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:demonology:leveling"
       ],
@@ -1221,18 +1221,18 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Destruction Warlock Leveling Guide - WoW: Forever › Single-Target Rotation",
+          "ref": "Wowhead: Destruction Warlock Leveling Guide - WoW: Forever › Leveling Rotation for Destruction Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Destruction Warlock Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Destruction Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:destruction:leveling"
       ],
@@ -1532,8 +1532,8 @@
         "warlock hit cap",
         "warlock crit"
       ],
-      "text_es": "Prioridad: Poder con hechizos o daño de Sombras, golpe crítico, índice de golpe hasta 12% de equipo con Supresión 5/5, celeridad, penetración con hechizos, intelecto y espíritu. El poder de Sombras casi iguala al poder con hechizos; 1% de crítico vale cerca de 9 de poder con hechizos en Arruinar y 11 en SM Ruina, mientras 1% de golpe vale 7,5 y 9 respectivamente. Tras el límite, cambia golpe por poder con hechizos o crítico.",
-      "text_en": "Priority: Spell Power or Shadow Damage, Crit, Hit up to 12% from gear with 5/5 Suppression, Haste, Spell Pierce, Intellect, then Spirit. Shadow Damage is nearly equal to Spell Power; 1% Crit is worth about 9 Spell Power for Wrack and 11 for SM Ruin, while 1% Hit is worth 7.5 and 9 respectively. Past the cap, trade Hit for Spell Power or Crit.",
+      "text_es": "Prioridad: Poder con hechizos o daño de Sombras, crítico, golpe hasta 12% de equipo con Supresión 5/5, celeridad, intelecto, penetración con hechizos y espíritu. El daño de Sombras casi iguala al poder con hechizos. El crítico va por delante del golpe en la build de Arruinar; en SM Ruina empatan y la penetración supera al intelecto porque Descarga de las Sombras recibe todo su efecto. La celeridad no acelera los efectos periódicos ni Arruinar: vale poco con Arruinar y más con SM Ruina, pero menos que crítico o golpe. Pasado el límite, cambia golpe por poder con hechizos o crítico.",
+      "text_en": "Priority: Spell Power or Shadow Damage, Crit, Hit up to 12% from gear with 5/5 Suppression, Haste, Intellect, Spell Pierce, then Spirit. Shadow Damage is nearly equal to Spell Power. For the Wrack build, Crit beats Hit; in SM Ruin they are roughly equal, and Spell Pierce sits above Intellect because Shadow Bolt gets its full effect. Haste does not speed up DoT ticks or Wrack: it is worth little for Wrack and more for SM Ruin, but still less than Crit or Hit. Past the cap, trade Hit for Spell Power or Crit.",
       "tags": [
         "WARLOCK"
       ],
@@ -1542,10 +1542,10 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock DPS Attribute and Stat Guide - WoW: Forever › Affliction Warlock Stat Priority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/stat-priority-pve-dps",
-          "date": "2026-11-11"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:affliction:stats"
       ],
@@ -1559,8 +1559,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Demonología a nivel 60",
       "title_en": "Level 60 Demonology Stats",
-      "summary_es": "Poder con hechizos, golpe, crítico, celeridad, penetración, intelecto y espíritu; prioridad provisional.",
-      "summary_en": "Spell power, hit, crit, haste, spell pierce, intellect, and spirit; provisional priority.",
+      "summary_es": "Poder con hechizos, golpe, crítico, celeridad, penetración, intelecto y espíritu.",
+      "summary_en": "Spell power, hit, crit, haste, spell pierce, intellect, and spirit.",
       "keywords_es": [
         "estadísticas demonología brujo",
         "prioridad de Demonología",
@@ -1573,8 +1573,8 @@
         "demonology hit",
         "warlock spell power"
       ],
-      "text_es": "Prioridad provisional: Poder con hechizos o daño de Fuego/Sombras según la rama, golpe hasta 17% (resta 1% por cada punto de Supresión), crítico, celeridad, penetración con hechizos, intelecto y espíritu. El golpe ayuda también al demonio y cada 1% se estima en unos 10 puntos de poder con hechizos. En Sombras, 1% de crítico aporta alrededor de 10 puntos de poder con hechizos; en Fuego, unos 7. Por cada 1% de celeridad, las estimaciones son 7 y 6 respectivamente. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Provisional priority: Spell Power or Fire/Shadow Damage to match the build, Hit to 17% (subtract 1% per Suppression point), Crit, Haste, Spell Pierce, Intellect, then Spirit. Hit benefits your demon too, with each 1% estimated at about 10 Spell Power. The shadow setup estimates 1% Crit at roughly 10 Spell Power, while the fire setup puts it near 7. Each 1% Haste is valued at 7 and 6 respectively. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Poder con hechizos o daño de Fuego o Sombras según la build, golpe hasta 17% (menos 1% por punto de Supresión), crítico, celeridad, penetración con hechizos, intelecto y espíritu. El golpe también ayuda al demonio y supera claramente al crítico en ambas builds. El crítico vale más en Sombras porque cada crítico de Descarga de las Sombras activa Descarga de Sombras mejorada; ambas llevan 5/5 Ruina, que duplica el crítico de tus hechizos de Destrucción. La celeridad queda algo por debajo del crítico en Sombras y más lejos en Fuego, y solo acelera tus lanzamientos.",
+      "text_en": "Priority: Spell Power or Fire/Shadow Damage to match the build, Hit to 17% (minus 1% per Suppression point), Crit, Haste, Spell Pierce, Intellect, then Spirit. Hit helps your demon too and beats Crit comfortably in both builds. Shadow gets more from Crit because each Shadow Bolt crit triggers Improved Shadow Bolt; 5/5 Ruin doubles the damage of Destruction spell crits in both builds. Haste sits a little under Crit for Shadow and lower still for Fire, and only speeds up your own casts.",
       "tags": [
         "WARLOCK"
       ],
@@ -1583,10 +1583,10 @@
           "type": "editorial",
           "ref": "Wowhead: Demonology Warlock DPS Attribute and Stat Guide - WoW: Forever › Demonology Warlock Stat Priority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/stat-priority-pve-dps",
-          "date": "2026-11-03"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:demonology:stats"
       ],
@@ -1600,8 +1600,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Destrucción a nivel 60",
       "title_en": "Level 60 Destruction Stats",
-      "summary_es": "Poder con hechizos, crítico, golpe hasta 12%, celeridad, penetración, intelecto y espíritu; prioridad provisional.",
-      "summary_en": "Spell power, crit, hit to 12%, haste, spell pierce, intellect, and spirit; provisional priority.",
+      "summary_es": "Poder con hechizos, golpe hasta 12%, crítico, celeridad, penetración, intelecto y espíritu.",
+      "summary_en": "Spell power, hit to 12%, crit, haste, spell pierce, intellect, and spirit.",
       "keywords_es": [
         "estadísticas destrucción brujo",
         "prioridad de Destrucción",
@@ -1614,8 +1614,8 @@
         "destruction hit cap",
         "warlock fire damage"
       ],
-      "text_es": "Prioridad provisional: Poder con hechizos o daño de Fuego, crítico, golpe hasta 12% de equipo con Supresión 5/5, celeridad, penetración con hechizos, intelecto y espíritu. Como referencia, el daño de Fuego aporta aproximadamente dos tercios del valor del poder con hechizos. Crítico y golpe están casi empatados, alrededor de 9 puntos de poder con hechizos por cada 1%, con el crítico ligeramente por delante. Tras el límite, cambia golpe por poder con hechizos o crítico. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Provisional priority: Spell Power or Fire Damage, Crit, Hit to 12% from gear with 5/5 Suppression, Haste, Spell Pierce, Intellect, then Spirit. As a rough comparison, Fire Damage provides about two-thirds of the value of Spell Power. Crit and Hit are close, at around 9 Spell Power for each 1%, with Crit slightly ahead. Past the cap, trade Hit for Spell Power or Crit. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Poder con hechizos o daño de Fuego, golpe hasta 12% de equipo con Supresión 5/5, crítico, celeridad, penetración con hechizos, intelecto y espíritu. El daño de Fuego vale unos dos tercios del poder con hechizos. El golpe va por delante del crítico hasta el límite; pasado este, no aporta nada, así que cámbialo por poder con hechizos o crítico. Luego viene el crítico: 5/5 Ruina duplica el crítico de Destrucción y 3/3 Pandemia hace lo mismo con Corrupción y Terror de fatalidad. La celeridad queda por debajo de ambos y acelera Incinerar e Inmolar, pero no los efectos periódicos.",
+      "text_en": "Priority: Spell Power or Fire Damage, Hit up to 12% from gear with 5/5 Suppression, Crit, Haste, Spell Pierce, Intellect, then Spirit. Fire Damage provides about two-thirds of the value of Spell Power. Hit comes ahead of Crit until the cap; past it, Hit does nothing, so replace it with Spell Power or Crit instead. After that comes Crit: 5/5 Ruin doubles the damage of critical Destruction spells, while 3/3 Pandemic gives Corruption and Bane of Doom the same doubled crits. Haste is below both and speeds up Incinerate and Immolate, but not DoT ticks.",
       "tags": [
         "WARLOCK"
       ],
@@ -1624,10 +1624,10 @@
           "type": "editorial",
           "ref": "Wowhead: Destruction Warlock DPS Attribute and Stat Guide - WoW: Forever › Destruction Warlock Stat Priority in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/stat-priority-pve-dps",
-          "date": "2026-11-03"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:destruction:stats"
       ],
@@ -3024,16 +3024,16 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock DPS Guide - WoW: Forever › Affliction Warlock Specific Systems in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Affliction Warlock DPS Guide - WoW: Forever › Changes to Affliction Warlock in WoW: Forever > New Abilities and Talents in WoW: Forever",
+          "ref": "Wowhead: Affliction Warlock DPS Guide - WoW: Forever › New Abilities and Talents in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:affliction:overview"
       ],
@@ -3231,8 +3231,8 @@
         "Affliction warlock talents",
         "Affliction leveling talents"
       ],
-      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Drenajes mejorados 3/3, Terror de agonía mejorado 2/2, Concentración vil 3/3, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Ocaso 2/2, Succionar vida 1/1, Succión de alma 3/3, Maestría de las Sombras 5/5, Arruinar 1/1; Demonología: Poder profano 5/5, Energías demoníacas 2/2; Destrucción: Descarga de Sombras mejorada 3/5.",
-      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Improved Drains 3/3, Improved Bane of Agony 2/2, Fel Concentration 3/3, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Nightfall 2/2, Siphon Life 1/1, Soul Siphon 3/3, Shadow Mastery 5/5, Wrack 1/1; Demonology: Unholy Power 5/5, Demonic Energies 2/2; Destruction: Improved Shadow Bolt 3/5.",
+      "text_es": "Aflicción: 2/2 Transfusión de  vida mejorada, 5/5 Supresión, 5/5 Corrupción mejorado, 3/3 Drenajes mejorados, 2/2 Terror de agonía mejorado, 3/3 Concentración vil, 1/1 Amplificar maldición, 3/3 Pandemia, 5/5 Malevolencia, 2/2 Ocaso, 1/1 Succionar vida, 3/3 Succión de alma, 5/5 Maestría de las Sombras, 1/1 Arruinar; Demonología: 5/5 Poder profano, 2/2 Energías demoníacas; Destrucción: 3/5 Descarga de Sombras mejorada.",
+      "text_en": "Affliction: 2/2 Improved Life Tap, 5/5 Suppression, 5/5 Improved Corruption, 3/3 Improved Drains, 2/2 Improved Bane of Agony, 3/3 Fel Concentration, 1/1 Amplify Curse, 3/3 Pandemic, 5/5 Malevolence, 2/2 Nightfall, 1/1 Siphon Life, 3/3 Soul Siphon, 5/5 Shadow Mastery, 1/1 Wrack; Demonology: 5/5 Unholy Power, 2/2 Demonic Energies; Destruction: 3/5 Improved Shadow Bolt.",
       "tags": [
         "WARLOCK"
       ],
@@ -3241,10 +3241,10 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Affliction Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/dps-leveling-tips",
-          "date": "2026-11-11"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:affliction:leveling"
       ],
@@ -3270,8 +3270,8 @@
         "early Wrack Affliction build",
         "Affliction respec talents"
       ],
-      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Drenajes mejorados 3/3, Terror de agonía mejorado 2/2, Amplificar maldición 1/1, Pandemia 3/3, Succionar vida 1/1, Succión de alma 3/3, Maestría de las Sombras 5/5, Arruinar 1/1. Reasigna a nivel 40 para obtener Arruinar siete niveles antes; los puntos de Demonología quedan libres para gastar.",
-      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Improved Drains 3/3, Improved Bane of Agony 2/2, Amplify Curse 1/1, Pandemic 3/3, Siphon Life 1/1, Soul Siphon 3/3, Shadow Mastery 5/5, Wrack 1/1. Respec at level 40 to get Wrack seven levels earlier; the Demonology points are left free to spend.",
+      "text_es": "Aflicción: 2/2 Transfusión de  vida mejorada, 5/5 Supresión, 5/5 Corrupción mejorado, 3/3 Drenajes mejorados, 2/2 Terror de agonía mejorado, 1/1 Amplificar maldición, 3/3 Pandemia, 1/1 Succionar vida, 3/3 Succión de alma, 5/5 Maestría de las Sombras, 1/1 Arruinar. Reasigna a nivel 40 para obtener Arruinar siete niveles antes; los puntos de Demonología no se usan en esta build.",
+      "text_en": "Affliction: 2/2 Improved Life Tap, 5/5 Suppression, 5/5 Improved Corruption, 3/3 Improved Drains, 2/2 Improved Bane of Agony, 1/1 Amplify Curse, 3/3 Pandemic, 1/1 Siphon Life, 3/3 Soul Siphon, 5/5 Shadow Mastery, 1/1 Wrack. Respec at level 40 to get Wrack seven levels earlier; the Demonology points are not used in this build.",
       "tags": [
         "WARLOCK"
       ],
@@ -3280,10 +3280,10 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Affliction Warlock DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/dps-leveling-tips",
-          "date": "2026-11-11"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warlock:affliction:leveling"
       ],
