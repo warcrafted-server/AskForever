@@ -1871,53 +1871,6 @@
       ]
     },
     {
-      "id": "clase-mage-build-arcano-puro",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build PvE de Arcano puro (bandas y mazmorras)",
-      "title_en": "Pure Arcane PvE Build (raids and dungeons)",
-      "summary_es": "Alternativa Arcana para encuentros con enemigos inmunes al Fuego.",
-      "summary_en": "Arcane alternative for encounters with Fire-immune enemies.",
-      "keywords_es": [
-        "build arcano puro",
-        "arcano inmunidad fuego",
-        "talentos arcano puro",
-        "build contra fuego inmune"
-      ],
-      "keywords_en": [
-        "pure arcane build",
-        "arcane fire immune",
-        "pure arcane talents",
-        "fire immune build"
-      ],
-      "text_es": "Arcano: Canalización mejorada 5/5, Concentración Arcana 5/5, Mente Arcana 5/5, Impacto Arcano 3/3, Meditación Arcana 3/3, Inestabilidad Arcana 3/3, Sutileza Arcana 2/2, Tromba de misiles 2/2, Geometría Arcana 2/2, Contrahechizo mejorado 1/2, Explosión Arcana 1/1, Cólera Arcana 1/1, Presencia mental 1/1 y Poder Arcano 1/1. Fuego: Incineración 5/5 y Acelerante 5/5. Escarcha: Precisión 3/3. Hace menos daño que Arcano-Fuego, pero sirve contra inmunidad al Fuego; los puntos flexibles añaden área o utilidad.",
-      "text_en": "Arcane: Improved Channeling 5/5, Arcane Concentration 5/5, Arcane Mind 5/5, Arcane Impact 3/3, Arcane Meditation 3/3, Arcane Instability 3/3, Arcane Subtlety 2/2, Missile Barrage 2/2, Arcane Geometry 2/2, Improved Counterspell 1/2, Arcane Blast 1/1, Arcane Wrath 1/1, Presence of Mind 1/1, and Arcane Power 1/1. Fire: Incineration 5/5 and Accelerant 5/5. Frost: Precision 3/3. It deals less than Arcane-Fire but works against Fire immunity; flexible points add area damage or utility.",
-      "tags": [
-        "MAGE"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Arcane Mage Talent Tree Builds - WoW: Forever › Best Arcane Mage PvE Raid and Dungeon Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps",
-          "date": "2026-12-13"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Arcane Mage Talent Tree Builds - WoW: Forever › Best Arcane Mage PvP Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps",
-          "date": "2026-12-13"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:mage:arcane:talents"
-      ],
-      "source_hashes": [
-        "section:f9ebf727e929a683be20e2d819ffa92e19d0c858"
-      ]
-    },
-    {
       "id": "clase-mage-build-arcano-pvp",
       "chapter": 4,
       "status": "editorial",
@@ -1998,6 +1951,43 @@
       "source_hashes": [
         "section:d92131b94e74273154a3d6858b8f4d82ded7d0ab"
       ]
+    },
+    {
+      "id": "clase-mage-build-fuego-chamuscar",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build PvE de Fuego con Chamuscar",
+      "title_en": "Scorch Deep Fire PvE Build",
+      "summary_es": "Variante de Fuego profundo con Chamuscar: menos maná y más movilidad, con algo menos de daño.",
+      "summary_en": "Deep Fire variant using Scorch: better mana and mobility, with slightly less damage.",
+      "keywords_es": [
+        "build fuego con chamuscar",
+        "fuego profundo chamuscar",
+        "chamuscar mejorado build",
+        "build mago fuego maná",
+        "ola explosiva build mago"
+      ],
+      "keywords_en": [
+        "scorch deep fire build",
+        "fire mage scorch build",
+        "improved scorch build",
+        "fire mage mana build",
+        "blast wave fire build"
+      ],
+      "text_es": "Arcano: Meditación Arcana 2/3, Explosión Arcana 1/1, Tromba de misiles 2/2, Concentración Arcana 5/5, Sutileza Arcana 2/2 y Canalización mejorada 5/5. Fuego: Combustión 1/1, Poder de Fuego 3/3, Ola explosiva 1/1, Masa crítica 3/3, Maestro de los elementos 3/3, Calentamiento 1/1, Chamuscar mejorado 3/3, Explosión de Fuego mejorada 2/2, Piroexplosión 1/1, Alma ardiente 3/3, Ignición 5/5 e Incineración 5/5. Escarcha: Precisión 3/3. Usa Chamuscar en lugar de Bola de Fuego: gasta menos maná y sufre menos al moverse o cambiar de objetivo, con algo menos de daño.",
+      "text_en": "Arcane: Arcane Meditation 2/3, Arcane Blast 1/1, Missile Barrage 2/2, Arcane Concentration 5/5, Arcane Subtlety 2/2, and Improved Channeling 5/5. Fire: Combustion 1/1, Fire Power 3/3, Blast Wave 1/1, Critical Mass 3/3, Master of Elements 3/3, Heating Up 1/1, Improved Scorch 3/3, Improved Fire Blast 2/2, Pyroblast 1/1, Burning Soul 3/3, Ignite 5/5, and Incineration 5/5. Frost: Precision 3/3. Use Scorch instead of Fireball: spends less mana and suffers less while moving or swapping targets, with slightly less damage.",
+      "tags": [
+        "MAGE"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Fire Mage Talent Tree Builds - WoW: Forever › Best Fire Mage PvE Raid and Dungeon Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps",
+          "date": "2026-12-13"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "id": "clase-mage-build-fuego-pirofrio",
@@ -2183,8 +2173,8 @@
         "improved blizzard mage",
         "frost farm build"
       ],
-      "text_es": "Arcano: Especialización en varitas 2/2, Recuperación Arcana 3/3, Sutileza Arcana 2/2, Absorción mágica 2/2, Concentración Arcana 5/5, Geometría Arcana 2/2 y Meditación Arcana 3/3. Escarcha: Descarga de Escarcha mejorada 5/5, Precisión 3/3, Fragmentos de hielo 5/5, Escarcha permanente 3/3, Canalización de Escarcha 3/3, Ventisca mejorada 3/3, Lanza de hielo 1/1, Alcance ártico 2/2, Bloqueo de hielo 1/1, Trizar 3/3, Mordedura helada 1/1, Dedos de Escarcha 1/2 y Barrera de hielo 1/1. Renuncia a Mordiescarcha para no escalonar a los enemigos; agrúpalos y usa Ventisca con su trazado.",
-      "text_en": "Arcane: Wand Specialization 2/2, Arcane Resilience 3/3, Arcane Subtlety 2/2, Magic Absorption 2/2, Arcane Concentration 5/5, Arcane Geometry 2/2, Arcane Meditation 3/3. Frost: Improved Frostbolt 5/5, Precision 3/3, Ice Shards 5/5, Permafrost 3/3, Frost Channeling 3/3, Improved Blizzard 3/3, Ice Lance 1/1, Arctic Reach 2/2, Ice Block 1/1, Shatter 3/3, Cold Snap 1/1, Fingers of Frost 1/2, Ice Barrier 1/1. It skips Frostbite to avoid staggering enemies and keep them grouped; gather them and use Blizzard with their pathing.",
+      "text_es": "Arcano: Meditación Arcana 3/3, Geometría Arcana 1/2, Concentración Arcana 5/5, Absorción mágica 2/2, Sutileza Arcana 2/2, Recuperación Arcana 3/3 y Especialización en varitas 2/2. Escarcha: Barrera de hielo 1/1, Dedos de Escarcha 2/2, Mordedura helada 1/1, Trizar 3/3, Bloqueo de hielo 1/1, Alcance ártico 2/2, Lanza de hielo 1/1, Ventisca mejorada 3/3, Canalización de Escarcha 3/3, Escarcha permanente 3/3, Fragmentos de hielo 5/5, Precisión 3/3 y Descarga de Escarcha mejorada 5/5. Renuncia a Mordiescarcha para no escalonar a los enemigos; agrúpalos y usa Ventisca con su trazado.",
+      "text_en": "Arcane: Arcane Meditation 3/3, Arcane Geometry 1/2, Arcane Concentration 5/5, Magic Absorption 2/2, Arcane Subtlety 2/2, Arcane Resilience 3/3, and Wand Specialization 2/2. Frost: Ice Barrier 1/1, Fingers of Frost 2/2, Cold Snap 1/1, Shatter 3/3, Ice Block 1/1, Arctic Reach 2/2, Ice Lance 1/1, Improved Blizzard 3/3, Frost Channeling 3/3, Permafrost 3/3, Ice Shards 5/5, Precision 3/3, and Improved Frostbolt 5/5. It skips Frostbite to avoid staggering enemies and keep them grouped; gather them and use Blizzard with their pathing.",
       "tags": [
         "MAGE"
       ],
@@ -2193,16 +2183,53 @@
           "type": "editorial",
           "ref": "Wowhead: Best Frost Mage Talent Tree Builds - WoW: Forever › Best Frost Mage PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps",
-          "date": "2026-11-24"
+          "date": "2026-11-30"
         }
       ],
-      "updated": "2026-11-25",
+      "updated": "2026-12-17",
       "topics": [
         "class:mage:frost:talents"
       ],
       "source_hashes": [
         "section:17d757ee8eff07e4cb1a573df7351056a2a3d0fe"
       ]
+    },
+    {
+      "id": "clase-mage-build-escarcha-solo",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build PvE de Escarcha en solitario",
+      "title_en": "Frost Solo PvE Build",
+      "summary_es": "Build de 51 puntos con toda la utilidad de Escarcha; rinde muy bien en solitario o con tiempo para beber.",
+      "summary_en": "51-point build with all Frost utility; works very well solo or with plenty of time to drink.",
+      "keywords_es": [
+        "build escarcha en solitario",
+        "escarcha solo build",
+        "build mago escarcha utilidad",
+        "escarcha para mundo y mazmorras",
+        "build escarcha 51 puntos"
+      ],
+      "keywords_en": [
+        "frost solo build",
+        "frost mage solo build",
+        "frost utility build",
+        "frost open world build",
+        "51 point frost build"
+      ],
+      "text_es": "Fuego: Incineración 3/5. Escarcha: Barrera de hielo 1/1, Escalofrío del invierno 5/5, Dedos de Escarcha 2/2, Mordedura helada 1/1, Cono de frío mejorado 3/3, Trizar 3/3, Bloqueo de hielo 1/1, Alcance ártico 2/2, Lanza de hielo 1/1, Ventisca mejorada 3/3, Canalización de Escarcha 3/3, Escarcha permanente 3/3, Nova de Escarcha mejorada 2/2, Mordiescarcha 3/3, Fragmentos de hielo 5/5, Precisión 3/3, Descarga de Escarcha mejorada 5/5 y Custodia de Escarcha 2/2. Reúne toda la utilidad y fuerza posibles de Escarcha; rinde muy bien en solitario o en grupos con tiempo de sobra para beber.",
+      "text_en": "Fire: Incineration 3/5. Frost: Ice Barrier 1/1, Winter's Chill 5/5, Fingers of Frost 2/2, Cold Snap 1/1, Improved Cone of Cold 3/3, Shatter 3/3, Ice Block 1/1, Arctic Reach 2/2, Ice Lance 1/1, Improved Blizzard 3/3, Frost Channeling 3/3, Permafrost 3/3, Improved Frost Nova 2/2, Frostbite 3/3, Ice Shards 5/5, Precision 3/3, Improved Frostbolt 5/5, and Frost Warding 2/2. Collects all possible Frost utility and strength; works very well solo or in groups with plenty of time to drink.",
+      "tags": [
+        "MAGE"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Frost Mage Talent Tree Builds - WoW: Forever › Best Frost Mage PvE Dungeon Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/talent-builds-pve-dps",
+          "date": "2026-11-30"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "id": "clase-mage-build-escarcha-pvp",
@@ -2243,53 +2270,6 @@
       ],
       "source_hashes": [
         "section:3fcacbcab080df4554643ac7160c1b829145e07e"
-      ]
-    },
-    {
-      "id": "clase-mage-build-arcano-experimental",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build experimental Arcano-Fuego (bandas y mazmorras)",
-      "title_en": "Experimental Arcane-Fire Build (raids and dungeons)",
-      "summary_es": "Concepto para combates largos y gestión de maná; sacrifica Poder Arcano y daño en peleas breves.",
-      "summary_en": "Concept for long fights and mana control; sacrifices Arcane Power and short-fight damage.",
-      "keywords_es": [
-        "build experimental arcano fuego",
-        "talentos híbridos mago",
-        "arcano fuego combates largos",
-        "gestionar maná mago"
-      ],
-      "keywords_en": [
-        "experimental arcane fire build",
-        "mage hybrid talents",
-        "arcane fire long fights",
-        "mage mana management"
-      ],
-      "text_es": "Arcano: Canalización mejorada 5/5, Concentración Arcana 5/5, Mente Arcana 5/5, Impacto Arcano 3/3, Inestabilidad Arcana 3/3, Sutileza Arcana 2/2, Tromba de misiles 2/2, Meditación Arcana 2/3, Explosión Arcana 1/1 y Presencia mental 1/1. Fuego: Incineración 5/5, Ignición 5/5, Chamuscar mejorado 3/3, Alma ardiente 2/3, Explosión de Fuego mejorada 2/2, Piroexplosión 1/1 y Calentamiento 1/1. Escarcha: Precisión 3/3. Concepto para sostener el maná y el daño en combates largos, pero renuncia a Poder Arcano y rinde menos en peleas cortas. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Arcane: Improved Channeling 5/5, Arcane Concentration 5/5, Arcane Mind 5/5, Arcane Impact 3/3, Arcane Instability 3/3, Arcane Subtlety 2/2, Missile Barrage 2/2, Arcane Meditation 2/3, Arcane Blast 1/1, and Presence of Mind 1/1. Fire: Incineration 5/5, Ignite 5/5, Improved Scorch 3/3, Burning Soul 2/3, Improved Fire Blast 2/2, Pyroblast 1/1, and Heating Up 1/1. Frost: Precision 3/3. Concept for sustaining mana and damage in long fights, but gives up Arcane Power and performs worse in short fights. Provisional recommendation until tested at level 60.",
-      "tags": [
-        "MAGE"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Arcane Mage Talent Tree Builds - WoW: Forever › Best Arcane Mage PvE Raid and Dungeon Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps",
-          "date": "2026-12-13"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Fire Mage Talent Tree Builds - WoW: Forever › Best Fire Mage PvE Raid and Dungeon Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/talent-builds-pve-dps",
-          "date": "2026-12-13"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:mage:arcane:talents"
-      ],
-      "source_hashes": [
-        "section:f9ebf727e929a683be20e2d819ffa92e19d0c858"
       ]
     },
     {
