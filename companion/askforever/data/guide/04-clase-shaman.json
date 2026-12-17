@@ -664,8 +664,8 @@
         "shaman mana regeneration",
         "five second rule"
       ],
-      "text_es": "Gastar maná —también con tótems o hechizos instantáneos— pausa su regeneración de espíritu durante 5 s. Para aprovecharlo, remata con ataques automáticos y renueva Escudo de relámpagos al terminar. Mantén ese escudo para hacer daño eficiente hasta obtener Escudo de agua; después, conserva uno de los dos activo. Tótem Fuente de maná y Tótem de marea de maná también ayudan a sostener el maná del grupo.",
-      "text_en": "Spending mana—including on totems or instant spells—pauses Spirit regeneration for 5 seconds. To make use of this, finish with auto-attacks and refresh Lightning Shield after the fight. Keep that shield up for efficient damage until you get Water Shield; then maintain one of the two. Mana Spring Totem and Mana Tide Totem also help sustain the group's mana.",
+      "text_es": "Gastar maná —también con tótems o hechizos instantáneos— pausa su regeneración de espíritu durante 5 s. Para aprovecharlo, remata con ataques automáticos y renueva Escudo de relámpagos al terminar. Mantén ese escudo para hacer daño eficiente hasta obtener Escudo de agua; después, conserva uno de los dos activo. La rotación consume mucho maná, sobre todo antes de Llamada del trueno; si escasea, baja el rango de los hechizos. Tótem Fuente de maná y Tótem de marea de maná también ayudan a sostener el maná del grupo.",
+      "text_en": "Spending mana—including on totems or instant spells—pauses Spirit regeneration for 5 seconds. To make use of this, finish with auto-attacks and refresh Lightning Shield after the fight. Keep that shield up for efficient damage until you get Water Shield; then maintain one of the two. The rotation is very mana-intensive, especially before Call of Thunder; if mana runs low, use lower spell ranks. Mana Spring Totem and Mana Tide Totem also help sustain the group's mana.",
       "tags": [
         "SHAMAN"
       ],
@@ -680,13 +680,13 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Elemental Shaman",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-01"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-01"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -695,7 +695,7 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:extra:restoration-shaman-healing-guide-for-wow-forever"
@@ -837,8 +837,8 @@
         "stormstrike",
         "healing wave"
       ],
-      "text_es": "Elemental: arma imbuida, escudo y tótems de grupo; Tótem abrasador, Choque de llamas y Golpe de tormenta si tienes el talento. Usa Cadena de relámpagos con Conjuro libre o maná suficiente; Descarga de relámpagos es la opción a distancia. Mejora: arma imbuida, abre con Descarga de relámpagos o Choque de llamas; Golpe de tormenta si lo tienes, Choque de tierra y ataques automáticos. Recuperación: arma, escudo y tótems de grupo; Mareas vivas al aliado más herido, luego Onda de curación; Curación en cadena para el grupo y Onda inferior de curación en emergencias.",
-      "text_en": "Elemental: imbued weapon, shield, and group totems; Searing Totem, Flame Shock, and Stormstrike if talented. Use Chain Lightning with Clearcasting or enough mana; Lightning Bolt is the ranged option. Enhancement: imbued weapon, open with Lightning Bolt or Flame Shock; Stormstrike if talented, Earth Shock, and auto-attacks. Restoration: weapon, shield, and group totems; Riptide on the most injured ally, then Healing Wave; Chain Heal for the group and Lesser Healing Wave in emergencies.",
+      "text_es": "Elemental: arma imbuida, escudo y tótems de grupo; Tótem abrasador, Choque de llamas, Maestría de Relámpago y Descarga de relámpagos a distancia; Choque de tierra o Choque de Escarcha rematan o frenan enemigos cercanos. Cadena de relámpagos no compensa a un objetivo sin Maestría. Mejora: arma imbuida, abre con Descarga de relámpagos o Choque de llamas; Golpe de tormenta si lo tienes, Choque de tierra y ataques automáticos. Recuperación: arma, escudo y tótems de grupo; Mareas vivas al más herido, luego Onda de curación; Curación en cadena al grupo y Onda inferior de curación en emergencias.",
+      "text_en": "Elemental: imbued weapon, shield, and group totems; Searing Totem, Flame Shock, Lightning Mastery, and Lightning Bolt at range; Earth Shock or Frost Shock finish or slow close enemies. Chain Lightning barely adds single-target damage while leveling without Lightning Mastery active. Enhancement: imbued weapon, open with Lightning Bolt or Flame Shock, then Stormstrike if talented, Earth Shock, and auto-attacks. Restoration: weapon, shield, and group totems; Riptide on the most injured ally, then Healing Wave; Chain Heal for the group and Lesser Healing Wave in emergencies.",
       "tags": [
         "SHAMAN"
       ],
@@ -847,13 +847,13 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Enhancement Shaman DPS in WoW: Forever",
+          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW Forever › Leveling Rotation for Enhancement Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
@@ -868,7 +868,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:enhancement:leveling",
@@ -903,8 +903,8 @@
         "magma totem",
         "shaman multiple enemies"
       ],
-      "text_es": "Elemental: mantén imbuición, escudo y tótems de mejora; coloca Tótem de magma para daño de área y lanza Nova de Fuego, que aporta la mayor parte del daño pero consume mucho maná. Cadena de relámpagos se usa con la configuración Elemental a distancia; puedes omitir los choques. Mejora: coloca un tótem de fuego, usa Nova de Fuego y reparte Choque de llamas; espera a que el tanque genere amenaza y remata a un objetivo débil con ataques automáticos.",
-      "text_en": "Elemental: maintain an imbue, shield, and buff totems; place Magma Totem for AoE damage and cast Fire Nova, which deals most of the damage but uses a lot of mana. Chain Lightning is used with the ranged Elemental build; you can skip Shocks. Enhancement: place a Fire Totem, use Fire Nova, and spread Flame Shock; let the tank establish threat first and finish a weak target with auto-attacks.",
+      "text_es": "Elemental: mantén imbuición, escudo y tótems; coloca Tótem de magma si hará la mayoría de su daño antes de morir el objetivo y lanza Nova de Fuego. Gasta mucho maná, sobre todo antes de Llamada del trueno; si escasea, baja rangos de hechizos. Mantén Choque de llamas en hasta 3 objetivos, usa Cadena de relámpagos y Descarga de relámpagos; Tótem Garra de piedra distrae; Tótem Nexo Terrestre enraíza y ralentiza para alejarse. Mejora: coloca un tótem de fuego, usa Nova de Fuego y reparte Choque de llamas; espera a que el tanque genere amenaza y remata a un objetivo débil con ataques automáticos.",
+      "text_en": "Elemental: keep an imbue, shield, and totems; place Magma Totem if most of its damage will land before the target dies, and cast Fire Nova; the Elemental rotation burns mana fast, especially before Call of Thunder; if mana runs low, use lower spell ranks. Keep Flame Shock on up to 3 targets, use Chain Lightning and Lightning Bolt at range; Stoneclaw Totem distracts enemies; Earthbind Totem roots and slows them to gain distance. Enhancement: place a Fire Totem, use Fire Nova, and spread Flame Shock; let the tank establish threat first and finish a weak target with auto-attacks.",
       "tags": [
         "SHAMAN"
       ],
@@ -913,16 +913,16 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Enhancement Shaman DPS in WoW: Forever",
+          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW Forever › Leveling Rotation for Enhancement Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:enhancement:leveling"
@@ -1026,21 +1026,21 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW: Forever › Leveling Tips for Enhancement Shaman DPS in WoW: Forever",
+          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW Forever › Leveling Tips for Enhancement Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Leveling Consumables for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Leveling Professions for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
@@ -1049,7 +1049,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:enhancement:leveling"
@@ -1083,8 +1083,8 @@
         "shaman interrupt",
         "shaman resurrection"
       ],
-      "text_es": "En grupo, Tótem Fuerza de la tierra y Tótem Viento Furioso apoyan a los aliados; Tótem derribador, Tótem de tremor y Tótem Nexo Terrestre aportan utilidad o control. Choque de tierra interrumpe, Purgar elimina beneficios enemigos y Reencarnación permite volver tras morir. Mejora aporta Tótem Viento Furioso al grupo cuerpo a cuerpo; Recuperación cura con Onda de curación y Curación en cadena, y Tótem Marea de maná (Tótem de marea de maná) devuelve maná al grupo. Coloca y reubica los tótems para mantener a los aliados en su radio.",
-      "text_en": "In groups, Strength of Earth and Windfury totems support allies; Grounding Totem, Tremor Totem, and Earthbind Totem provide utility or control. Earth Shock interrupts, Purge removes enemy buffs, and Reincarnation helps recover after a wipe; in melee groups, Enhancement supplies Windfury Totem, while Restoration heals with Healing Wave and Chain Heal and supplies Mana Tide Totem. Place and move totems to keep allies in range.",
+      "text_es": "Tótem Fuerza de la tierra y Tótem Viento Furioso apoyan al grupo; Tótem derribador, Tótem de tremor y Tótem Nexo Terrestre aportan utilidad o control. Choque de tierra interrumpe, Purgar elimina beneficios enemigos y Reencarnación permite volver tras morir. Un Elemental híbrido cura de apoyo y hasta sana la mayoría de mazmorras al subir. Mejora aporta Tótem Viento Furioso al grupo cuerpo a cuerpo; Recuperación cura con Onda de curación y Curación en cadena, y Tótem Marea de maná (Tótem de marea de maná) devuelve maná al grupo. Coloca y mueve los tótems para mantener a los aliados en su radio.",
+      "text_en": "In groups, Strength of Earth and Windfury totems support allies; Grounding Totem, Tremor Totem, and Earthbind Totem provide utility or control. Earth Shock interrupts, Purge removes enemy buffs, and Reincarnation helps recover after a wipe. Elemental can off-heal and even heal most dungeons while leveling; in melee groups, Enhancement supplies Windfury Totem, while Restoration heals with Healing Wave and Chain Heal and supplies Mana Tide Totem. Place and move totems to keep allies in range.",
       "tags": [
         "SHAMAN"
       ],
@@ -1093,13 +1093,13 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Guide - WoW: Forever › Elemental Shaman for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › Viability of Enhancement Shamans in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
@@ -1126,7 +1126,7 @@
           "date": "2026-11-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:overview",
         "class:shaman:enhancement:overview",
@@ -1165,8 +1165,8 @@
         "fire nova",
         "shaman ranged damage"
       ],
-      "text_es": "Elemental lanza Descarga de relámpagos y Choque de llamas a distancia; Cadena de relámpagos y Nova de Fuego aportan cleave y área. Los talentos profundos aumentan su daño, pero al inicio es flojo y consume mucho maná. Es útil en mazmorras por el daño flexible, los tótems y la curación de apoyo. Vinculado a la tierra enraíza 5 s con Tótem Nexo Terrestre; Choque de tierra interrumpe.",
-      "text_en": "Elemental uses Lightning Bolt and Flame Shock at range; Chain Lightning and Fire Nova provide cleave and AoE. Deep talents raise its damage, but it is weak early and consumes much mana. It helps in dungeons with flexible damage, totems, and off-healing. Earthbound roots for 5 seconds with Earthbind Totem; Earth Shock interrupts.",
+      "text_es": "Elemental es un híbrido de hechizos: sencillo de jugar, pero más exigente de subir que otras ramas de daño. Lanza Descarga de relámpagos y Choque de llamas a distancia; Cadena de relámpagos y Nova de Fuego dan cleave y área, y ráfagas potentes con Maestría de Relámpago. Su daño a un objetivo suele ser menor; los talentos profundos lo mejoran y gasta mucho maná. En mazmorras aporta tótems y cura de apoyo; sana la mayoría al subir. Escudo de agua devuelve maná cuando te golpean o con críticos de hechizos. Vinculado a la tierra enraíza 5 s con Tótem Nexo Terrestre; Choque de tierra interrumpe.",
+      "text_en": "Elemental is a caster damage hybrid: simple to play, but harder to level than other DPS specs. It casts Lightning Bolt and Flame Shock at range; Chain Lightning and Fire Nova bring cleave and AoE, with powerful burst from Lightning Mastery. Its single-target damage is usually lower, while deep talents raise its damage; it consumes a lot of mana. It helps in dungeons with totems and off-healing, enough to heal most while leveling. Water Shield returns some mana when hit or on critical hits with your spells. Earthbound roots for 5 seconds with Earthbind Totem; Earth Shock interrupts.",
       "tags": [
         "SHAMAN"
       ],
@@ -1175,19 +1175,19 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Guide - WoW: Forever › Elemental Shaman for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
@@ -1196,7 +1196,7 @@
           "date": "2026-11-09"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:overview",
         "class:shaman:elemental:rotation"
@@ -1230,8 +1230,8 @@
         "windfury weapon",
         "enhancement self healing"
       ],
-      "text_es": "Mejora combate con dos manos, sin doble empuñadura; imbuye con Arma comerrocas, Arma lengua de Fuego o Arma tótem Viento Furioso. Golpe de tormenta llega a 25; Choque de tierra y otros choques completan los ataques. Arma vorágine permite Descarga de relámpagos instantánea y gratis con 5 cargas. Tiene ráfaga, autocuración y movilidad con Lobo fantasmal mejorado, pero maná y amenaza aprietan antes de Armas de espíritu; Nova de Fuego aporta área y Tótem Viento Furioso apoya a melee.",
-      "text_en": "Enhancement fights with a two-hander and no dual-wielding; it imbues weapons with Rockbiter Weapon, Flametongue Weapon, or Windfury Weapon. The spec gains Stormstrike at 25; Earth Shock and other Shocks fill out its attacks. Maelstrom Weapon gives a free instant Lightning Bolt at 5 stacks. It has burst and self-healing; mobility comes from Ghost Wolf and Improved Ghost Wolf, while mana and threat are concerns before Spirit Weapons. Fire Nova adds AoE and Windfury Totem supports melee.",
+      "text_es": "Mejora combate con dos manos, sin doble empuñadura; imbuye con Arma comerrocas, Arma lengua de Fuego o Arma tótem Viento Furioso, que junto con Ira del clarividente convierte su daño a un objetivo en un punto fuerte. Golpe de tormenta llega a 25; Choque de tierra y otros choques completan los ataques. Arma vorágine permite Descarga de relámpagos instantánea y gratis con 5 cargas. Tiene ráfaga, autocuración y movilidad con Lobo fantasmal mejorado, pero maná y amenaza aprietan antes de Armas de espíritu; Nova de Fuego aporta área y Tótem Viento Furioso apoya a melee.",
+      "text_en": "Enhancement fights with a two-hander and no dual-wielding; it imbues weapons with Rockbiter Weapon, Flametongue Weapon, or Windfury Weapon, which with Rage of the Farseer makes its single-target damage a strong suit. The spec gains Stormstrike at 25; Earth Shock and other Shocks fill out its attacks. Maelstrom Weapon gives a free instant Lightning Bolt at 5 stacks. It has burst and self-healing; mobility comes from Ghost Wolf and Improved Ghost Wolf, while mana and threat are concerns before Spirit Weapons. Fire Nova adds AoE and Windfury Totem supports melee.",
       "tags": [
         "SHAMAN"
       ],
@@ -1240,31 +1240,31 @@
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › Changes to Enhancement Shaman in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › Viability of Enhancement Shamans in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman DPS Guide - WoW: Forever › Enhancement Shaman Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/overview-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
@@ -1273,7 +1273,7 @@
           "date": "2026-11-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:enhancement:overview"
       ],
@@ -1430,8 +1430,8 @@
         "8% hit enhancement",
         "6.5% expertise enhancement"
       ],
-      "text_es": "Prioridad aproximada: golpe hasta 8% > pericia hasta 6.5% > Golpe crítico > fuerza > intelecto > Penetración de hechizo > celeridad > agilidad > daño con hechizos > poder de ataque > espíritu > aguante. El daño híbrido permite aprovechar intelecto y poder con hechizos; no sigas priorizando golpe tras el 8% inicial. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Approximate priority: hit to 8% > expertise to 6.5% > critical strike > strength > intellect > spell penetration > haste > agility > spell damage > attack power > spirit > stamina. Its hybrid damage makes intellect and spell damage useful; do not keep prioritizing hit after the initial 8%. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad a nivel 60: golpe hasta 8% > pericia hasta 6.5% > Golpe crítico > celeridad > intelecto > fuerza > daño con hechizos > Penetración de hechizo > agilidad > poder de ataque > espíritu > aguante. Arma vorágine da mucho golpe con hechizos sin ocupar equipo y te lleva al 17%; solo necesitas equipo para el tope de golpe cuerpo a cuerpo. El Golpe crítico afecta a habilidades y hechizos, muy fuerte para su daño dividido. Fuerza e intelecto valen parecido: evita perder demasiado de cualquiera al elegir mejoras.",
+      "text_en": "Level 60 priority: hit to 8% > expertise to 6.5% > critical strike > haste > intellect > strength > spell damage > spell penetration > agility > attack power > spirit > stamina. Maelstrom Weapon gives plenty of free spell hit and brings you to 17%, so you only need gear for the melee hit cap. Critical strike affects both abilities and spells, making it strong for its split damage. Strength and intellect are similar in value: avoid losing too much of either when choosing upgrades.",
       "tags": [
         "SHAMAN"
       ],
@@ -1440,10 +1440,10 @@
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman Stat Priority & Attributes - WoW: Forever › Enhancement Shaman Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/stat-priority-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:enhancement:stats"
       ],
