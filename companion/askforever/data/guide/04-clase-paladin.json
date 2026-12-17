@@ -257,8 +257,8 @@
         "paladin two handed",
         "paladin plate"
       ],
-      "text_es": "Las placas son la armadura característica del Paladín, aunque piezas de otras clases de armadura pueden servirle. Herrería puede fabricar malla o placas con poder con hechizos al subir Protección. Protección tanquea con escudo; Reprensión se orienta a armas a dos manos. Sello de orden favorece armas lentas y Sello de rectitud puede rendir mejor con armas rápidas.",
-      "text_en": "Plate is the Paladin’s signature armor, though useful items from other armor classes can also fit. Blacksmithing can craft mail or plate with spell power for Protection while leveling. Protection tanks with a shield; Retribution favors two-handed weapons. Seal of Command favors slower weapons, while Seal of Righteousness can perform better with faster ones.",
+      "text_es": "Las placas son la armadura característica del Paladín, aunque piezas de otras clases de armadura pueden servirle. Herrería puede fabricar malla o placas con poder con hechizos al subir Protección. Protección tanquea con escudo; Reprensión se orienta a armas a dos manos. Sello de orden rinde mejor con armas lentas (más lentas que 2,8 de velocidad) y da el mejor daño inicial; Sello de rectitud rinde mejor con armas rápidas.",
+      "text_en": "Plate is the Paladin’s signature armor, though useful items from other armor classes can also fit. Blacksmithing can craft mail or plate with spell power for Protection while leveling. Protection tanks with a shield; Retribution favors two-handed weapons. Seal of Command works better with slow weapons (slower than 2.8 speed) and gives the best opening burst; Seal of Righteousness performs better with fast weapons.",
       "tags": [
         "PALADIN"
       ],
@@ -279,16 +279,16 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › All Retribution Paladin DPS Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:overview",
         "class:paladin:protection:overview",
@@ -584,8 +584,8 @@
         "seal of light",
         "seal of fury"
       ],
-      "text_es": "Sentencia ya no consume el sello activo. Reprensión usa Sello de rectitud hasta 20 y luego Sello de orden con un arma lenta; con Cólera desellada 1/1, acumula 3 cargas y cambia a Sello de rectitud para un golpe, y vuelve a Sello de orden; puedes gastarlas antes si al enemigo le basta con menos. Protección mantiene Sello de furia al tanquear, pues Sentencia provoca; aplica Sello del Cruzado antes si el objetivo durará. Para curar, Sello de luz suele ser la opción habitual.",
-      "text_en": "Judgement no longer consumes your active seal. Retribution uses Seal of Righteousness until 20, then Seal of Command with a slow weapon; with Unsealed Wrath 1/1, build 3 stacks, switch to Seal of Righteousness for one swing, then return to Seal of Command; spend them earlier if the enemy needs less damage. Protection keeps Seal of Fury while tanking because Judgement taunts; apply Seal of the Crusader first if the target will live. For healing, Seal of Light is the usual choice.",
+      "text_es": "Sentencia ya no consume el sello activo. Reprensión usa Sello de rectitud hasta 20; desde 20, Sello de orden con un arma más lenta que 2,8 de velocidad, el mejor daño inicial (también en Shockadin), o Sello de rectitud con arma rápida. Con Cólera desellada 1/1, acumula 3 cargas y cambia a Sello de rectitud para un golpe que puede activar cada carga, y vuelve a Sello de orden; gástalas antes si el enemigo necesita menos. Protección mantiene Sello de furia al tanquear, pues Sentencia provoca; aplica Sello del Cruzado antes si el objetivo durará. Para curar, Sello de luz es lo habitual.",
+      "text_en": "Judgement no longer consumes your active seal. Retribution uses Seal of Righteousness until 20; from 20, Seal of Command with a weapon slower than 2.8 speed, the best opening burst (also Shockadin), or Seal of Righteousness with a fast weapon. With 1/1 Unsealed Wrath, build 3 stacks, switch to Seal of Righteousness for a swing that can trigger each stack, then return to Seal of Command; spend them early if the enemy needs less. Protection keeps Seal of Fury when tanking since Judgement taunts; apply Seal of the Crusader first if the target will live. For healing, use Seal of Light by default.",
       "tags": [
         "PALADIN"
       ],
@@ -594,19 +594,19 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Leveling Guide - WoW: Forever › Leveling Viability for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › All Retribution Paladin DPS Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin Leveling Guide - WoW: Forever › Single Target Rotation (Unsealed Wrath)",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/dps-leveling-tips",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -621,7 +621,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:leveling",
         "class:paladin:protection:leveling",
@@ -1151,10 +1151,10 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:overview",
         "class:paladin:holy:rotation",
@@ -1348,7 +1348,7 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Retribution Paladin DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -1369,7 +1369,7 @@
           "date": "2026-11-23"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:retribution:overview",
         "class:paladin:retribution:rotation"
@@ -1981,8 +1981,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Sagrado a nivel 60",
       "title_en": "Holy Level-60 Stats",
-      "summary_es": "Prioridad especulativa: sanación, intelecto, crítico y espíritu; el golpe no afecta a las curas.",
-      "summary_en": "Speculative order: healing, intellect, crit, and spirit; hit does not affect heals.",
+      "summary_es": "Prioridad: sanación, intelecto, crítico y espíritu = Mp5; el golpe no afecta a las curas.",
+      "summary_en": "Priority: healing, intellect, crit, and spirit = Mp5; hit does not affect heals.",
       "keywords_es": [
         "prioridad estadísticas sagrado paladín",
         "poder de sanación sagrado",
@@ -1993,8 +1993,8 @@
         "holy healing power",
         "holy intellect crit spirit"
       ],
-      "text_es": "Prioridad especulativa: poder de sanación > intelecto > golpe crítico > espíritu. Las curas no requieren golpe; Precisión divina cubre el golpe de los hechizos ofensivos. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Speculative priority: healing power > intellect > critical strike > spirit. Heals do not need hit; Divine Precision covers offensive spell hit. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: poder de sanación > intelecto > golpe crítico > espíritu = Mp5. El poder de sanación cura más, y el intelecto sube maná y la probabilidad de crítico de hechizos; con Iluminación, el crítico ayuda a gestionar el maná. Reverencia solo deja pasar un 30% de la regeneración de espíritu mientras lanzas, la más débil entre sanadores. Las curas no requieren golpe; Precisión divina cubre el golpe de los hechizos ofensivos.",
+      "text_en": "Priority: healing power > intellect > critical strike > spirit = Mp5. Healing power increases healing, while intellect raises mana and the critical strike chance of spells; with Illumination, crit helps manage mana. Reverence only lets 30% of spirit regeneration continue while casting, the weakest among healers. Heals do not need hit; Divine Precision covers offensive spell hit.",
       "tags": [
         "PALADIN"
       ],
@@ -2003,10 +2003,16 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Stat Priority & Attributes - WoW: Forever › Holy Paladin Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/stat-priority-pve-healer",
-          "date": "2026-10-29"
+          "date": "2026-12-06"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Paladin Stat Priority & Attributes - WoW: Forever › Hit Chance",
+          "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/stat-priority-pve-healer",
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:stats"
       ],
@@ -2517,8 +2523,8 @@
         "unsealed wrath stacks",
         "seal of command rotation"
       ],
-      "text_es": "Antes del pull, juzga Sello del Cruzado si el rival vivirá varios segundos y cambia a Sello de orden. Mantén el sello; usa Sentencia y Golpe Sagrado en reutilización, y Martillo de cólera bajo 20% de salud. Con Cólera desellada 1/1, guarda 3 acumulaciones y cambia una vez a Sello de rectitud para gastarlas; vuelve después a Sello de orden. Usa Exorcismo contra demonios o no-muertos y evita Consagración si el maná escasea.",
-      "text_en": "Before the pull, judge Seal of the Crusader if the target will live several seconds, then switch to Seal of Command. Keep the seal active; use Judgement and Holy Strike on cooldown, and Hammer of Wrath below 20% health. With 1/1 Unsealed Wrath, store 3 stacks, switch once to Seal of Righteousness to spend them, then return to Seal of Command. Use Exorcism against demons or undead; skip Consecration if mana is low.",
+      "text_es": "Antes del pull, juzga Sello del Cruzado si el rival vivirá varios segundos y cambia a Sello de orden. Mantén el sello; usa Sentencia y Golpe Sagrado en reutilización, y Martillo de cólera bajo 20% de salud. Con Cólera desellada 1/1, guarda 3 acumulaciones y cambia una vez a Sello de rectitud: el siguiente golpe puede activar cada carga guardada; vuelve después a Sello de orden. Usa Exorcismo contra demonios o no-muertos y evita Consagración si el maná escasea.",
+      "text_en": "Before the pull, judge Seal of the Crusader if the target will live several seconds, then switch to Seal of Command. Keep the seal active; use Judgement and Holy Strike on cooldown, and Hammer of Wrath below 20% health. With 1/1 Unsealed Wrath, store 3 stacks, switch once to Seal of Righteousness: the next swing can trigger each stored stack; then return to Seal of Command. Use Exorcism against demons or undead; skip Consecration if mana is low.",
       "tags": [
         "PALADIN"
       ],
@@ -2527,16 +2533,16 @@
           "type": "editorial",
           "ref": "Wowhead: Retribution Paladin DPS Rotation and Cooldowns - WoW: Forever › Single Target Rotation (Unsealed Wrath)",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Retribution Paladin Talent Tree Builds - WoW: Forever › Retribution (Unsealed Wrath) PvE DPS Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps",
-          "date": "2026-11-23"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:retribution:rotation",
         "class:paladin:retribution:talents"
@@ -2900,8 +2906,8 @@
         "which holy spells to train",
         "optional holy paladin spells"
       ],
-      "text_es": "Aprende el núcleo al desbloquearlo: Sentencia a nivel 4 (rango 1); Aura de castigo a 16; Consagración y Destello de Luz a 20; Sello de luz a 30. Para ahorrar oro, deja para después Sello de furia (10) y Furia justa (16), útiles como apoyo, y Sello de justicia (22) o Ahuyentar a no-muerto (24), de uso situacional; todos son de rango 1.",
-      "text_en": "Train the core as it unlocks: learn Judgement at level 4 (rank 1); add Retribution Aura at 16; train Consecration and Flash of Light at 20; take Seal of Light at 30. To save gold, delay Seal of Fury (10) and Righteous Fury (16) as utility, and Seal of Justice (22) or Turn Undead (24) as situational picks; each is rank 1.",
+      "text_es": "Aprende el núcleo al desbloquearlo: Sentencia a nivel 4 (rango 1); Aura de castigo a 16; Consagración y Destello de Luz a 20; Sello de luz a 30. Para ahorrar oro, deja para después Sello de furia (10) y Furia justa (10), útiles como apoyo, y Sello de justicia (22) o Ahuyentar a no-muerto (24), de uso situacional; todos son de rango 1.",
+      "text_en": "Train the core as it unlocks: learn Judgement at level 4 (rank 1); add Retribution Aura at 16; train Consecration and Flash of Light at 20; take Seal of Light at 30. To save gold, delay Seal of Fury (10) and Righteous Fury (10) as utility, and Seal of Justice (22) or Turn Undead (24) as situational picks; each is rank 1.",
       "tags": [
         "PALADIN"
       ],
@@ -2910,16 +2916,16 @@
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Holy Paladin",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Holy Paladin Leveling Guide - WoW: Forever › Optional Abilities to Train for Holy Paladin",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/healer-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:leveling"
       ],
@@ -3540,8 +3546,8 @@
       "status": "editorial",
       "title_es": "Encantamientos y consumibles del Paladín Sagrado",
       "title_en": "Holy Paladin enchants and consumables",
-      "summary_es": "Qué encantar y qué consumir con el Paladín Sagrado mientras subes.",
-      "summary_en": "What to enchant and consume as a Holy Paladin while leveling.",
+      "summary_es": "Qué encantar y qué consumir con el Paladín Sagrado a nivel 60.",
+      "summary_en": "What to enchant and consume as a Holy Paladin at level 60.",
       "keywords_es": [
         "qué encanto siendo paladín",
         "qué encantamientos pongo de paladín",
@@ -3559,26 +3565,26 @@
         "holy paladin consumables",
         "mana oil paladin"
       ],
-      "text_es": "Encantamientos y consumibles del Paladín Sagrado: Arma: Encantar arma: revelación. Collar: Encantar collar: poder con hechizos. Torso: Encantar torso: intelecto. Piernas: Complemento pesado para armadura místico. Botas: Encantar botas: velocidad menor. Consumibles: pociones de maná (menor, normal, excelente) y de curación, Aceite de maná (menor, inferior, luminoso) en el arma y comida como Ala de murciélago crujiente o Hachee de murciélago.",
-      "text_en": "Holy Paladin enchants and consumables: Weapon: Enchant Weapon - Revelation. Neck: Enchant Necklace - Spell Power. Chest: Enchant Chest - Intellect. Legs: Mystic Heavy Armor Kit. Boots: Enchant Boots - Minor Speed. Consumables: mana potions (minor, regular, superior) and healing potions, Mana Oil (minor, lesser, brilliant) on the weapon and food such as Crispy Bat Wing or Bat Hachee.",
+      "text_es": "Encantamientos: dos manos, mejora de mayor poder de sanación o revelación; una mano, revelación; escudo, sabiduría. Cabeza/piernas: Arcano de Enfoque. Collar: poder de sanación. Capa: resistencia superior. Torso: intelecto sublime. Brazales: poder de curación o sanación inferior (barato). Guantes/botas: Complemento basto para armadura místico; Búsqueda de justicia da velocidad. Consumibles: Frasco de sabiduría destilada; Elixir de clérigo superior, Elixir de sangre de mago superior, Elixir del búho; Té de salvia; Aceite de maná inferior; Poción de maná sublime; Runa oscura o Runa demoníaca.",
+      "text_en": "Enchants: two-handed, highest healing power enchant or Revelation; one-handed, Revelation; shield, Wisdom. Head/legs: Arcanum of Focus. Neck: Healing Power. Cloak: Greater Resistance. Chest: Major Intellect. Wrists: Healing Power or Lesser Healing Power (cheaper). Gloves/boots: Mystic Rugged Armor Kit; Pursuit of Justice grants speed. Consumables: Flask of Distilled Wisdom; Greater Cleric's Elixir, Greater Mageblood Elixir, and Elixir of the Owl; Sage's Tea; Lesser Mana Oil; Major Mana Potion; Dark Rune or Demonic Rune.",
       "tags": [
         "PALADIN"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Paladin Enchants & Consumables - WoW: Forever › Best Holy Paladin Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Holy Paladin Enchants & Consumables - WoW: Forever › Best Holy Paladin Enchants in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/enchants-consumables-pve-healer",
-          "date": "2026-11-04"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Holy Paladin Enchants & Consumables - WoW: Forever › Best Holy Paladin Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Holy Paladin Enchants & Consumables - WoW: Forever › Best Holy Paladin Consumables in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/paladin/holy/enchants-consumables-pve-healer",
-          "date": "2026-11-04"
+          "date": "2026-12-07"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:paladin:holy:enchants"
       ],
