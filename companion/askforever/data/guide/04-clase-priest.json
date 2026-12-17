@@ -2016,8 +2016,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Sagrado al subir",
       "title_en": "Holy Priest stats while leveling",
-      "summary_es": "Orden al subir: sanación, maná cada 5 s, Espíritu, Intelecto y crítico.",
-      "summary_en": "Leveling order: healing, mana every 5 seconds, Spirit, Intellect and crit.",
+      "summary_es": "Orden al subir: sanación, Intelecto y Espíritu; luego maná cada 5 s y crítico.",
+      "summary_en": "Leveling order: healing, Intellect and Spirit, then mana every 5 seconds and crit.",
       "keywords_es": [
         "prioridad estadísticas sagrado subir",
         "sanación con hechizos subir",
@@ -2030,38 +2030,56 @@
         "spirit or intellect priest",
         "priest stat priority leveling"
       ],
-      "text_es": "Orden al subir; el de nivel 60 está en la ficha de estadísticas a 60. Primero poder de sanación: curas más fuertes piden menos lanzamientos y maná, y dejan más tiempo para regenerar. Después maná cada 5 segundos, activo también al lanzar. Tercero Espíritu: repone maná fuera de la regla de 5 segundos y, con Guía espiritual, también cura. Cuarto Intelecto: más maná máximo y crítico. El poder de sanación solo cura; el poder con hechizos también daña, y el equipo de sanación trae más poder de sanación. Último crítico con hechizos: los críticos de cura suelen sobrar, pero activan Inspiración.",
-      "text_en": "Leveling order; the level 60 order is on the level 60 stats card. Healing Power first: stronger heals mean fewer casts and less Mana, leaving more time to regenerate. Mana per 5 seconds second: it works while you cast too. Spirit third: it returns Mana outside the 5-second rule and, with Spiritual Guidance, also heals. Intellect fourth: more maximum Mana and crit. Healing Power only heals; Spell Power also damages, and healing gear carries more Healing Power. Spell Crit last: healing crits often overheal but still trigger Inspiration.",
+      "text_es": "Al subir: poder de sanación, Intelecto y Espíritu; el orden a 60 está en su ficha. El poder de sanación suma cada punto a las curas y en Forever da un tercio como daño, útil con Acometida y Fuego Sagrado. El Intelecto es el atributo principal: más maná máximo y crítico. El Espíritu repone maná tras 5 segundos sin lanzar, conserva la mitad al lanzar con Meditación y, con Guía espiritual, también cura. El maná cada 5 s sigue activo al lanzar y es buena estadística. El crítico con hechizos va después y sirve por la armadura de Inspiración, que solo activan las curas no periódicas: Renovar no.",
+      "text_en": "While leveling: Healing Power, Intellect and Spirit; the level 60 order is on its card. Healing Power adds every point to your heals and in Forever gives a third as damage, useful with Smite and Holy Fire. Intellect is the main attribute: more maximum Mana and crit. Spirit restores Mana after 5 seconds without casting, keeps half while casting with Meditation and, with Spiritual Guidance, also heals. Mana per 5 seconds still ticks while casting and is a good stat. Spell Crit comes later and mostly helps the armor buff from Inspiration, which only non-periodic heals trigger: Renew does not.",
       "tags": [
         "PRIEST"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Icy Veins: World of Warcraft: Forever Holy Priest Leveling Guide › Stats",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-leveling",
-          "date": "2026-11-10"
+          "ref": "Wowhead: Holy Priest Leveling Guide - WoW: Forever › Leveling Tips for Holy Priest in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/healer-leveling-tips",
+          "date": "2026-12-09"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Holy Priest Stat Priority",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Holy Priest Stat Priority in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Spell Crit",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Healing Power",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         },
         {
           "type": "editorial",
-          "ref": "Icy Veins: Forever Holy Priest Stat Priority › Healing Power",
-          "url": "https://www.icy-veins.com/wow-forever/holy-priest-healer-pve-stat-priority",
-          "date": "2026-11-04"
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Intellect",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spirit",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Mana per 5 seconds",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Holy Priest Stat Priority & Attributes - WoW: Forever › Spell Critical Strike Chance",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/stat-priority-pve-healer",
+          "date": "2026-12-11"
         }
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-16",
       "topics": [
         "class:priest:holy:leveling",
         "class:priest:holy:stats"
