@@ -818,8 +818,8 @@
         "Fury rotation",
         "Protection rotation"
       ],
-      "text_es": "Armas (Embate mejorado 2/2, Golpe mortal 1/1): Embestir y Grito de guerra; Ataque de la victoria, Lanzazo pronto; Desgarrar, Golpe mortal (desde 40), Abrumar al activarse y Embate (desde 20) con talento; Trueno, Grito desmoralizador y Hender armadura. Furia (Sed de sangre 1/1): Golpes temerarios si superas el 30% de salud, Sed de sangre, Ataque de la victoria y Abrumar; Huracán en grupos y Deseo de la Muerte como facultad ofensiva contra enemigos difíciles o de dos en dos. Protección (Embate con escudo 1/1): Bloquear con escudo, Revancha y Embate con escudo; mantén Trueno y gritos en grupo.",
-      "text_en": "Arms (Improved Slam 2/2, Mortal Strike 1/1): Charge and Battle Shout; Victory Rush, Spearing Strike early; Rend, Mortal Strike (from 40), Overpower when it activates, and Slam (from 20) if talented; Thunder Clap, Demoralizing Shout, and Sunder Armor. Fury (Bloodthirst 1/1): Reckless Swings above 30% health, Bloodthirst, Victory Rush, and Overpower; Whirlwind on packs and Death Wish as the main offensive cooldown against difficult enemies or when pulling two. Protection (Shield Slam 1/1): Shield Block, Revenge, and Shield Slam; maintain Thunder Clap and Shouts in groups.",
+      "text_es": "Armas (Embate mejorado 2/2, Golpe mortal 1/1): Embestir y Grito de guerra; Ataque de la victoria y Lanzazo pronto, prioritario ante gigantes y dragonantes; Desgarrar, Golpe mortal (desde 40), Abrumar al activarse y Embate (desde 20) con talento; Trueno, Grito desmoralizador y Hender armadura. Furia (Sed de sangre 1/1): Golpes temerarios sobre 30% de salud, Sed de sangre, Ataque de la victoria y Abrumar; Huracán en grupos y Deseo de la Muerte ante enemigos difíciles o parejas. Protección (Embate con escudo 1/1): Bloquear con escudo, Revancha y Embate con escudo; mantén Trueno y gritos en grupo.",
+      "text_en": "Arms (Improved Slam 2/2, Mortal Strike 1/1): Charge and Battle Shout; Victory Rush and early Spearing Strike, prioritizing Giants and Dragonkin; Rend, Mortal Strike (from 40), Overpower when it activates, and Slam (from 20) if talented; Thunder Clap, Demoralizing Shout, and Sunder Armor. Fury (Bloodthirst 1/1): Reckless Swings above 30% health, Bloodthirst, Victory Rush, and Overpower; Whirlwind on packs and Death Wish against difficult enemies or pairs. Protection (Shield Slam 1/1): Shield Block, Revenge, and Shield Slam; maintain Thunder Clap and Shouts in groups.",
       "tags": [
         "WARRIOR"
       ],
@@ -879,7 +879,7 @@
           "date": "2026-11-06"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:warrior:arms:leveling",
         "class:warrior:fury:leveling",
@@ -1448,8 +1448,8 @@
         "Arms expertise",
         "Arms crit"
       ],
-      "text_es": "Prioriza probabilidad de golpe hasta 8%, pericia, golpe crítico, fuerza, agilidad, celeridad y, por último, más golpe.",
-      "text_en": "Prioritize hit chance to 8%, expertise, critical strike, Strength, Agility, Haste, and finally additional Hit.",
+      "text_es": "Prioriza probabilidad de golpe hasta 8%, pericia hasta 6,5%, golpe crítico, fuerza, agilidad, celeridad y, por último, más golpe. Necesitas 6,5% de pericia para evitar esquivas y 8% de golpe contra jefes, aunque contra nivel 60 basta un 5%.",
+      "text_en": "Prioritize hit chance to 8%, expertise to 6.5%, critical strike, Strength, Agility, Haste, and finally additional Hit. You need 6.5% expertise to avoid dodges and 8% hit against bosses, though level 60 enemies only need 5%.",
       "tags": [
         "WARRIOR"
       ],
@@ -1459,9 +1459,21 @@
           "ref": "Wowhead: Arms Warrior Stat Priority & Attributes - WoW: Forever › Arms Warrior Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/stat-priority-pve-dps",
           "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arms Warrior Stat Priority & Attributes - WoW: Forever › Expertise",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/stat-priority-pve-dps",
+          "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arms Warrior Stat Priority & Attributes - WoW: Forever › Hit Chance",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/stat-priority-pve-dps",
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:warrior:arms:stats"
       ],
@@ -1591,8 +1603,8 @@
         "Heroic Strike 50 Rage",
         "Arms Execute"
       ],
-      "text_es": "Mantén Grito de guerra antes del combate y lanza Golpes temerarios 0,75 s antes de atacar. Mantén Desgarrar y 5 acumulaciones de Hender armadura; luego usa Golpe mortal, Abrumar cuando esté disponible, Ejecutar por debajo del 20% de salud, Embate, Lanzazo por debajo de 85 de furia, Seccionar por encima de 45 y Golpe heroico por encima de 50, sin usarlo en la fase de Ejecutar. Cierra con Golpes temerarios y mantén Trueno y Grito desmoralizador.",
-      "text_en": "Keep Battle Shout up before combat and cast Reckless Swings 0.75 seconds before engaging. Maintain Rend and 5 Sunder Armor stacks, then use Mortal Strike, Overpower when available, Execute below 20% health, Slam, Spearing Strike below 85 Rage, Hamstring above 45 Rage, and Heroic Strike above 50 Rage, avoiding it during the Execute phase. Finish with Reckless Swings and maintain Thunder Clap and Demoralizing Shout.",
+      "text_es": "Mantén Grito de guerra antes del combate y lanza Golpes temerarios 0,75 s antes de atacar. Mantén Desgarrar y 5 acumulaciones de Hender armadura; luego usa Golpe mortal, Abrumar cuando esté disponible, Ejecutar por debajo del 20% de salud, Embate, Lanzazo por debajo del 85 de furia, Seccionar por encima de 45 y Golpe heroico por encima de 50, sin usarlo en la fase de Ejecutar. Como regla general, deja Golpe heroico para cuando tengas más de 40 de furia, para no quedarte sin furia antes de Golpe mortal. Cierra con Golpes temerarios y mantén Trueno y Grito desmoralizador.",
+      "text_en": "Keep Battle Shout up before combat and cast Reckless Swings 0.75 seconds before engaging. Maintain Rend and 5 Sunder Armor stacks, then use Mortal Strike, Overpower when available, Execute below 20% health, Slam, Spearing Strike below 85 Rage, Hamstring above 45 Rage, and Heroic Strike above 50 Rage, avoiding it during the Execute phase. As a rule of thumb, only use Heroic Strike above 40 Rage so you do not Rage-starve yourself before Mortal Strike. Finish with Reckless Swings and maintain Thunder Clap and Demoralizing Shout.",
       "tags": [
         "WARRIOR"
       ],
@@ -1604,7 +1616,7 @@
           "date": "2026-12-16"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:warrior:arms:rotation"
       ],
@@ -2728,10 +2740,51 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-12-01"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-17",
+      "topics": [
+        "class:warrior:fury:talents"
+      ],
+      "source_hashes": [
+        "section:7cefc44e9ec118a922d9e909a3081f097ab098ad"
+      ]
+    },
+    {
+      "id": "clase-warrior-furia-talentos-raid-dos-manos",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Furia: talentos de banda a dos manos",
+      "title_en": "Fury: Two-Handed Raid talents",
+      "summary_es": "Build de banda a dos manos con Sed de sangre y Aluvión, viable con Destino.",
+      "summary_en": "Two-handed raid build with Bloodthirst and Flurry, viable with Destiny.",
+      "keywords_es": [
+        "Furia a dos manos banda",
+        "talentos Furia dos manos",
+        "build Furia PvE dos manos",
+        "Destino Furia banda"
+      ],
+      "keywords_en": [
+        "Fury two-handed raid build",
+        "Fury two-handed talents",
+        "Fury PvE build",
+        "Destiny Fury raid"
+      ],
+      "text_es": "Furia a dos manos (Armas 20/Furia 31). Armas: Golpe heroico mejorado 3/3, Abrumar mejorado 2/2, Desgarrar mejorado 3/3, Maestría táctica mejorada 3/3, Especialización en armas de dos manos 3/3, Heridas profundas 3/3, Control de furia 1/1, Clavar 2/2. Furia: Crueldad 5/5, Enfurecer 5/5, Cólera desbocada 5/5, Deseo de la Muerte 1/1, Manía sangrienta 2/3, Aluvión 3/3, Sed de sangre 1/1, Golpes temerarios 1/1, Ejecutar mejorado 2/2, Intercepción mejorada 2/2, Ira rabiosa mejorada 2/2, Torbellino mejorado 2/2. A dos manos: viable con Destino; rinde menos que la doble empuñadura, pero jugable.",
+      "text_en": "Two-handed Fury PvE build (Arms 20/Fury 31). Arms: Improved Heroic Strike 3/3, Improved Overpower 2/2, Improved Rend 3/3, Improved Tactical Mastery 3/3, Two-Handed Weapon Specialization 3/3, Deep Wounds 3/3, Anger Management 1/1, Impale 2/2. Fury: Cruelty 5/5, Enrage 5/5, Unbridled Wrath 5/5, Death Wish 1/1, Blood Craze 2/3, Flurry 3/3, Bloodthirst 1/1, Reckless Swings 1/1, Improved Execute 2/2, Improved Intercept 2/2, Improved Berserker Rage 2/2, Improved Whirlwind 2/2. Two-handed option: viable with Destiny; it performs below dual wield, but playable.",
+      "tags": [
+        "WARRIOR"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvE Raid Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
+          "date": "2026-12-14"
+        }
+      ],
+      "updated": "2026-12-17",
       "topics": [
         "class:warrior:fury:talents"
       ],
@@ -4345,8 +4398,8 @@
         "warrior strength food",
         "weightstone mace"
       ],
-      "text_es": "Consumibles del Guerrero Armas: Elixires de fuerza (nivel 1 Elixir de fuerza menor, 20 Elixir de fuerza de ogro, 48 Elixir de gigantes, +25) y de agilidad (hasta Elixir de agilidad superior, nivel 38, +25). Los elixires se acumulan por atributo: dos del mismo atributo no se suman, ni las mejoras de golpe crítico. Piedra de afilar sube de basta a densa (+8 de daño a nivel 35) y elemental a nivel 50 (+2% crítico); con maza o bastón, Piedrafuerte. Se combinan con tótems como Viento Furioso. Comida de fuerza, hasta +20 (Bolas de masa del desierto ahumadas, nivel 45); da +5% de experiencia.",
-      "text_en": "Arms Warrior consumables: Strength elixirs (level 1 Minor Strength elixir, 20 Ogre Strength, 48 Strength elixir, +25) and Agility elixirs (up to Greater Agility at level 38, +25). Elixirs are per stat: two of the same stat do not add up, nor do critical strike increases. Sharpening stones go from Rough to Dense (+8 damage at level 35) and Elemental at level 50 (+2% crit); with a mace or staff, Weightstones. They combine with totems such as Windfury. Strength food, up to +20 (Smoked Desert Dumplings, level 45); gives +5% experience.",
+      "text_es": "Consumibles del Guerrero Armas: Elixires de fuerza (nivel 1 Elixir de fuerza menor o Elixir de fuerza de león, 20 Elixir de fuerza de ogro, 48 Elixir de gigantes, +25) y de agilidad (hasta Elixir de agilidad superior, nivel 38, +25). Los elixires se acumulan por atributo: dos iguales no se suman, ni las mejoras de golpe crítico. Piedra de afilar de basta a densa (+8 de daño a nivel 35) y elemental a nivel 50 (+2% crítico); con maza o bastón, Piedrafuerte. Combinan con tótems como Viento Furioso. Comida de fuerza hasta +20 (Bolas de masa del desierto ahumadas, nivel 45); da +5% de experiencia.",
+      "text_en": "Arms Warrior consumables: Strength elixirs (level 1 Minor Strength elixir, also named Elixir of Minor Strength, 20 Ogre Strength, 48 Strength elixir, +25) and Agility elixirs (up to Greater Agility at level 38, +25). Elixirs are per stat: two of the same stat do not add up, nor do critical strike increases. Sharpening stones go from Rough to Dense (+8 damage at level 35) and Elemental at level 50 (+2% crit); with a mace or staff, Weightstones. They combine with totems such as Windfury. Strength food, up to +20 (Smoked Desert Dumplings, level 45); gives +5% experience.",
       "tags": [
         "WARRIOR"
       ],
@@ -4376,7 +4429,7 @@
           "date": "2026-12-13"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:warrior:arms:enchants"
       ],
