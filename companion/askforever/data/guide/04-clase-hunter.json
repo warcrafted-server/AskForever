@@ -433,6 +433,111 @@
       ]
     },
     {
+      "id": "clase-hunter-talentos-dominio-subida",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de talentos de Dominio para subir",
+      "title_en": "Beast Mastery Leveling Talent Build",
+      "summary_es": "Build de subida con 31 puntos en Dominio, 16 en Puntería y 4 en Supervivencia.",
+      "summary_en": "Leveling build with 31 points in Beast Mastery, 16 in Marksmanship, and 4 in Survival.",
+      "keywords_es": [
+        "build dominio de bestias para subir",
+        "talentos dominio de bestias nivel 60",
+        "build cazador subir",
+        "talento rastreo mejorado"
+      ],
+      "keywords_en": [
+        "beast mastery leveling build",
+        "beast mastery level 60 talents",
+        "hunter leveling build",
+        "improved tracking talent"
+      ],
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 3/5, Fuego enfocado 2/2, Rapidez de bestias 1/1, Furia desatada 5/5, Ferocidad 5/5, Invocar halcón 1/1, Intimidación 1/1, Disciplina de bestias 2/2, Frenesí 5/5 e Ira de bestias 1/1. Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Matanza rápida 2/2 y Aura de disparo certero 1/1. Supervivencia: Rastreo mejorado 4/5. Reúne 51 puntos.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Endurance Training 3/5 and Focused Fire 2/2 and Bestial Swiftness 1/1 and Unleashed Fury 5/5 and Ferocity 5/5 and Summon Hawk 1/1 and Intimidation 1/1 and Bestial Discipline 2/2 and Frenzy 5/5 and Bestial Wrath 1/1. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3 and Careful Aim 5/5 and Rapid Killing 2/2 and Trueshot Aura 1/1. Survival: Improved Tracking 4/5. It totals 51 points.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Beast Mastery Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Beast Mastery Hunter DPS in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/dps-leveling-tips",
+          "date": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "clase-hunter-talentos-punteria-subida",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de talentos de Puntería para subir",
+      "title_en": "Marksmanship Leveling Talent Build",
+      "summary_es": "Build de subida con 15 puntos en Dominio de bestias y 36 en Puntería.",
+      "summary_en": "Leveling build with 15 points in Beast Mastery and 36 in Marksmanship.",
+      "keywords_es": [
+        "build puntería para subir",
+        "talentos puntería nivel 60",
+        "build cazador puntería subir",
+        "disparo disperso subir"
+      ],
+      "keywords_en": [
+        "marksmanship leveling build",
+        "marksmanship level 60 talents",
+        "hunter leveling build",
+        "scatter shot build"
+      ],
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 3/5, Fuego enfocado 2/2, Rapidez de bestias 1/1 y Furia desatada 4/5. Puntería: Ataques letales 5/5, Eficacia 5/5, Afinar la puntería 5/5, Matanza rápida 2/2, Disparo Arcano mejorado 5/5, Aura de disparo certero 1/1, Disparos mortales 5/5, Recuperación rápida 2/2, Disparo disperso 1/1 y Especialización en armas a distancia 5/5. Reúne 51 puntos.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Endurance Training 3/5 and Focused Fire 2/2 and Bestial Swiftness 1/1 and Unleashed Fury 4/5. Marksmanship: Lethal Attacks 5/5 and Efficiency 5/5 and Careful Aim 5/5 and Rapid Killing 2/2 and Improved Arcane Shot 5/5 and Trueshot Aura 1/1 and Mortal Shots 5/5 and Rapid Recuperation 2/2 and Scatter Shot 1/1 and Ranged Weapon Specialization 5/5. It totals 51 points.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Marksmanship Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Marksmanship Hunter DPS in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/dps-leveling-tips",
+          "date": "2026-12-04"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "clase-hunter-talentos-supervivencia-subida",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de talentos de Supervivencia para subir",
+      "title_en": "Survival Leveling Talent Build",
+      "summary_es": "Build de subida con 16 puntos en Dominio, 9 en Puntería y 26 en Supervivencia.",
+      "summary_en": "Leveling build with 16 points in Beast Mastery, 9 in Marksmanship, and 26 in Survival.",
+      "keywords_es": [
+        "build supervivencia para subir",
+        "talentos supervivencia nivel 60",
+        "build cazador supervivencia subir",
+        "patada de zancudo build"
+      ],
+      "keywords_en": [
+        "survival leveling build",
+        "survival level 60 talents",
+        "hunter leveling build",
+        "strider kick build"
+      ],
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 3/5, Fuego enfocado 2/2, Rapidez de bestias 1/1, Furia desatada 4/5 e Invocar halcón 1/1. Puntería: Ataques letales 5/5 y Afinar la puntería 4/5. Supervivencia: Rastreo mejorado 5/5, Golpes salvajes 2/2, Sobrevividor 3/5, Trampas inteligentes 1/2, Pies de plomo 3/3, Disuasión 1/1, Filo de depredador 5/5, Contraataque 1/1, Ingenio 2/2, Exponer presa 2/2 y Patada de zancudo 1/1. Reúne 51 puntos.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Endurance Training 3/5 and Focused Fire 2/2 and Bestial Swiftness 1/1 and Unleashed Fury 4/5 and Summon Hawk 1/1. Marksmanship: Lethal Attacks 5/5 and Careful Aim 4/5. Survival: Improved Tracking 5/5 and Savage Strikes 2/2 and Survivalist 3/5 and Clever Traps 1/2 and Surefooted 3/3 and Deterrence 1/1 and Predator's Edge 5/5 and Counterattack 1/1 and Resourcefulness 2/2 and Expose Prey 2/2 and Strider Kick 1/1. It totals 51 points.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Survival Hunter DPS in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
+          "date": "2026-12-14"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "clase-hunter-hitos",
       "chapter": 4,
       "status": "editorial",
@@ -1582,8 +1687,8 @@
         "hunter raid build",
         "pet damage talents"
       ],
-      "text_es": "Dominio de bestias: Aspectos letales, Furia desatada, Ferocidad y Frenesí 5/5; Fuego enfocado y Disciplina de bestias 2/2; Rapidez de bestias, Invocar halcón, Intimidación e Ira de bestias 1/1; y Entrenamiento en aguante 3/5. Esta rama centra la build en el daño de la mascota y el maná; los puntos no invertidos en Dominio no aumentan el daño.",
-      "text_en": "Beast Mastery: Deadly Aspects, Unleashed Fury, Ferocity and Frenzy at 5/5; Focused Fire and Bestial Discipline at 2/2; Bestial Swiftness, Summon Hawk, Intimidation and Bestial Wrath at 1/1; and Endurance Training at 3/5. This tree centers on pet damage and mana; unspent Beast Mastery points do not increase damage.",
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 3/5, Fuego enfocado 2/2, Rapidez de bestias 1/1, Furia desatada 5/5, Ferocidad 5/5, Invocar halcón 1/1, Intimidación 1/1, Disciplina de bestias 2/2, Frenesí 5/5 e Ira de bestias 1/1. Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Matanza rápida 2/2, Aura de disparo certero 1/1 y Disparos mortales 4/5. Prioriza daño de mascota y maná; lo no invertido en Dominio no daña. Ataques letales, Afinar la puntería y Aura también ayudan a la mascota; Disparos mortales supera algo a Rastreo mejorado.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Endurance Training 3/5 and Focused Fire 2/2 and Bestial Swiftness 1/1 and Unleashed Fury 5/5 and Ferocity 5/5 and Summon Hawk 1/1 and Intimidation 1/1 and Bestial Discipline 2/2 and Frenzy 5/5 and Bestial Wrath 1/1. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3 and Careful Aim 5/5 and Rapid Killing 2/2 and Trueshot Aura 1/1 and Mortal Shots 4/5. Prioritizes pet damage and mana; unspent Beast Mastery points add no damage. Lethal Attacks, Careful Aim, and Trueshot Aura also help the pet; Mortal Shots is slightly stronger than Improved Tracking.",
       "tags": [
         "HUNTER"
       ],
@@ -1595,7 +1700,7 @@
           "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:hunter:beast-mastery:talents"
       ],
@@ -2681,8 +2786,8 @@
         "two-handed hunter",
         "lacerating strikes"
       ],
-      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Disparo Arcano mejorado 1/5 y Lobo solitario 1/1, Picaduras mejoradas 3/3, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado, Filo de depredador y Reflejos de relámpago 5/5, Pies de plomo 3/3, Sobrevividor 3/5, Golpes salvajes, Trampas inteligentes, Ingenio y Exponer presa 2/2, Disciplina de superviviente 1/2, Golpes lacerantes 1/1. Con arma a dos manos Golpes lacerantes potencia Mordedura de mangosta y Puntería refuerza los disparos.",
-      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Arcane Shot 1/5 and Lone Wolf 1/1, Improved Stings 3/3, Trueshot Aura 1/1 and Mortal Shots 4/5. Survival: Improved Tracking, Predator’s Edge and Lightning Reflexes 5/5, Surefooted 3/3, Survivalist 3/5, Savage Strikes, Clever Traps, Resourcefulness and Expose Prey 2/2, Survivalist’s Discipline 1/2, Lacerating Strikes 1/1. With a two-handed weapon, Lacerating Strikes boosts Mongoose Bite while Marksmanship strengthens the shots.",
+      "text_es": "Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Disparo Arcano mejorado 1/5, Lobo solitario 1/1, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado 5/5, Golpes salvajes 2/2, Sobrevividor 3/5, Trampas inteligentes 2/2, Pies de plomo 3/3, Filo de depredador 5/5, Ingenio 2/2, Exponer presa 2/2, Disciplina de superviviente 1/2, Reflejos de relámpago 5/5 y Golpes lacerantes 1/1. Con un arma a dos manos, Golpes lacerantes potencia Mordedura de mangosta y Puntería refuerza los disparos.",
+      "text_en": "Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3 and Careful Aim 5/5 and Improved Arcane Shot 1/5 and Lone Wolf 1/1 and Trueshot Aura 1/1 and Mortal Shots 4/5. Survival: Improved Tracking 5/5 and Savage Strikes 2/2 and Survivalist 3/5 and Clever Traps 2/2 and Surefooted 3/3 and Predator’s Edge 5/5 and Resourcefulness 2/2 and Expose Prey 2/2 and Survivalist’s Discipline 1/2 and Lightning Reflexes 5/5 and Lacerating Strikes 1/1. With a two-handed weapon, Lacerating Strikes boosts Mongoose Bite while Marksmanship strengthens the shots.",
       "tags": [
         "HUNTER"
       ],
@@ -2694,7 +2799,7 @@
           "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:hunter:survival:talents"
       ],
@@ -2741,47 +2846,6 @@
       ],
       "source_hashes": [
         "section:ce9b471562f114f377435a96c630fa13d0f496d5"
-      ]
-    },
-    {
-      "id": "clase-hunter-talentos-dominio-secundarias",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Rama secundaria de Dominio PvE (bandas y mazmorras)",
-      "title_en": "Beast Mastery Secondary Tree (raids and dungeons)",
-      "summary_es": "Talentos secundarios de Puntería de la build de banda de Dominio y su aporte a la mascota.",
-      "summary_en": "Marksmanship talents in the Beast Mastery raid build and their benefit to the pet.",
-      "keywords_es": [
-        "talentos secundarios dominio",
-        "puntería build dominio",
-        "talentos mascota dominio",
-        "build dominio banda"
-      ],
-      "keywords_en": [
-        "beast mastery secondary talents",
-        "marksmanship in beast mastery",
-        "beast mastery pet talents",
-        "beast mastery raid build"
-      ],
-      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Picaduras mejoradas a 3/3, Matanza rápida a 2/2, Aura de disparo certero a 1/1 y Disparos mortales a 4/5. Ataques letales, Afinar la puntería y Aura de disparo certero también mejoran la mascota por la herencia de estadísticas. Disparos mortales resulta algo más fuerte que Rastreo mejorado como aumento general de daño, y el reparto le asigna 4/5.",
-      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Stings at 3/3, Rapid Killing at 2/2, Trueshot Aura at 1/1, and Mortal Shots at 4/5. Lethal Attacks, Careful Aim, and Trueshot Aura also help the pet through stat inheritance. Mortal Shots is slightly stronger than Improved Tracking as a blanket damage increase, and the allocation gives it 4/5.",
-      "tags": [
-        "HUNTER"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Beast Mastery Hunter Talent Tree Builds - WoW: Forever › Best Beast Mastery Hunter PvE Dungeon and Raid Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps",
-          "date": "2026-12-06"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:hunter:beast-mastery:talents"
-      ],
-      "source_hashes": [
-        "section:53d089b11307bfbfd8999db2c93d5b9747725389"
       ]
     },
     {
