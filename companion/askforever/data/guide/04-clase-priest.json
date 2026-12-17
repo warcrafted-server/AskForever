@@ -2134,7 +2134,7 @@
         "class:priest:holy:enchants"
       ],
       "source_hashes": [
-        "section:5f255573d98595b71f11d8dab32711be5854954c"
+        "section:60aa9696ddcc66f9f31f3e0db8494636b00e64ae"
       ]
     },
     {
@@ -2177,7 +2177,7 @@
         "class:priest:holy:enchants"
       ],
       "source_hashes": [
-        "section:5f255573d98595b71f11d8dab32711be5854954c"
+        "section:60aa9696ddcc66f9f31f3e0db8494636b00e64ae"
       ]
     },
     {
@@ -2729,7 +2729,7 @@
         "class:priest:holy:talents"
       ],
       "source_hashes": [
-        "section:73545cf5b5a9d3470cf3e114ea23dcdb2da94974"
+        "section:a7a0bef9e98ad9ee49b29f38699a8e90c1ba363a"
       ]
     },
     {
@@ -2767,7 +2767,13 @@
           "date": "2026-12-17"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:priest:holy:talents"
+      ],
+      "source_hashes": [
+        "section:9772a1043e705bc9625ecb4cd60b19a323207a56"
+      ]
     },
     {
       "id": "clase-priest-build-sagrado-mazmorra-60",
