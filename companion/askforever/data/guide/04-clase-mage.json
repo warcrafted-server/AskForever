@@ -2942,8 +2942,8 @@
         "pyroblast heating up",
         "improved fire blast"
       ],
-      "text_es": "Poder Arcano (talento) sube el daño y el coste de maná un 30 % durante 15 s. Combustión (talento) añade 10 % de crítico tras cada impacto hasta lograr 4 críticos de Fuego. Calentamiento reduce el tiempo de lanzamiento de Piroexplosión. Explosión de Fuego mejorada da +50 % de crítico tras matar a un enemigo de nivel adecuado, y es instantánea, así que se usa en movimiento.",
-      "text_en": "Arcane Power (talent) raises damage and mana cost by 30% for 15 s. Combustion (talent) adds 10% crit after each hit until you land 4 Fire crits. Heating Up reduces Pyroblast's cast time. Improved Fire Blast gives +50% crit after killing a level-appropriate enemy, and Fire Blast is instant, so it works while moving.",
+      "text_es": "Poder Arcano (talento) sube el daño y el coste de maná un 30 % durante 15 s. Combustión (talento) añade 10 % de crítico tras cada impacto hasta lograr 3 críticos de Fuego. Calentamiento reduce el tiempo de lanzamiento de Piroexplosión. Explosión de Fuego es instantánea, así que se usa en movimiento, y Explosión de Fuego mejorada mejora su alcance y su tiempo de reutilización. Además, Explosión de Fuego da una carga garantizada de Calentamiento, o dos si hace crítico.",
+      "text_en": "Arcane Power (talent) raises damage and mana cost by 30% for 15 s. Combustion (talent) adds 10% crit after each hit until you land 3 Fire crits. Heating Up shortens the cast time of Pyroblast. Fire Blast is instant, so it works while moving, and Improved Fire Blast improves its range and cooldown. Fire Blast also gives one guaranteed stack of Heating Up, or two if it crits.",
       "tags": [
         "MAGE"
       ],
@@ -2952,22 +2952,22 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Abilities Guide - Forever › Utility Abilities for Arcane Mages in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fire Mage Abilities Guide - Forever › Utility Abilities for Fire Mages in Forever Classic",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fire Mage Abilities Guide - Forever › Damage Spells for Fire Mages in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:abilities",
         "class:mage:fire:abilities"
@@ -3069,16 +3069,16 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Leveling Guide - WoW: Forever › Best Leveling Consumables for Arcane Mage DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/dps-leveling-tips",
-          "date": "2026-11-27"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Enchants",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
-          "date": "2026-12-01"
+          "date": "2026-12-07"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:enchants",
         "class:mage:arcane:leveling"
@@ -3125,28 +3125,28 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Consumables",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Elixirs",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-11-30"
+          "date": "2026-12-15"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Food",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-11-30"
+          "date": "2026-12-15"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Leveling Guide - WoW: Forever › Best Leveling Consumables for Arcane Mage DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/dps-leveling-tips",
-          "date": "2026-11-27"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:enchants",
         "class:mage:arcane:leveling",
@@ -3191,16 +3191,16 @@
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Best Frost Mage Scrolls for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-11-30"
+          "date": "2026-12-15"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fire Mage Leveling Guide - WoW: Forever › Best Leveling Consumables for Fire Mage DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/dps-leveling-tips",
-          "date": "2026-11-27"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:fire:leveling",
         "class:mage:frost:leveling"
