@@ -1352,8 +1352,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Fuego",
       "title_en": "Fire Stat Priority",
-      "summary_es": "Propuesta: 17% golpe, daño de hechizos/Fuego, crítico, penetración, celeridad, intelecto, espíritu y aguante.",
-      "summary_en": "Proposed order: hit to 17%, spell/Fire damage, crit, piercing, haste, Intellect, Spirit, Stamina.",
+      "summary_es": "Prioridad: 17% golpe, daño de hechizos/Fuego, crítico, celeridad, penetración, intelecto, espíritu y aguante.",
+      "summary_en": "Priority: hit to 17%, spell/Fire damage, crit, haste, spell piercing, Intellect, Spirit, Stamina.",
       "keywords_es": [
         "prioridad estadísticas fuego",
         "golpe fuego 17%",
@@ -1366,8 +1366,8 @@
         "mage fire damage stats",
         "ignite heating up stats"
       ],
-      "text_es": "La prioridad propuesta —especulativa y no probada a nivel 60— es golpe hasta 17%, Poder con hechizos y daño de Fuego, golpe crítico, penetración de hechizos, celeridad, intelecto, espíritu y aguante. El golpe evita lanzamientos fallidos; el crítico también potencia Ignición y ayuda a activar Calentamiento.",
-      "text_en": "The proposed order—speculative and untested at level 60—is hit to 17%, spell and Fire damage, critical strike, spell piercing, haste, Intellect, Spirit, and Stamina. Hit prevents missed casts; criticals also strengthen Ignite and help trigger Heating Up.",
+      "text_es": "La prioridad aproximada es golpe hasta 17%, Poder con hechizos y daño de Fuego, golpe crítico, celeridad, penetración de hechizos, intelecto, espíritu y aguante. Como las piezas suelen combinar varias estadísticas, valora cada objeto en conjunto. El golpe evita lanzamientos fallidos; el crítico aporta un 40% más de daño con Ignición y ayuda a activar Calentamiento.",
+      "text_en": "The approximate priority is hit to 17%, spell damage (and Fire damage), critical strike, haste, spell piercing, Intellect, Spirit, and Stamina. Because gear pieces usually combine several stats, evaluate each item as a whole. Hit prevents missed casts; criticals add 40% extra damage through Ignite and help trigger Heating Up.",
       "tags": [
         "MAGE"
       ],
@@ -1376,22 +1376,16 @@
           "type": "editorial",
           "ref": "Wowhead: Fire Mage DPS Attribute and Stat Guide - WoW: Forever › Fire Mage Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/stat-priority-pve-dps",
-          "date": "2026-11-03"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Fire Mage DPS Guide - WoW: Forever › Changes to Fire Mage in WoW Forever > New Abilities and Talents in WoW Forever",
+          "ref": "Wowhead: Fire Mage DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/overview-pve-dps",
-          "date": "2026-11-14"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Fire Mage DPS Guide - WoW: Forever › Changes to Fire Mage in WoW Forever > New Abilities and Talents in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:fire:overview",
         "class:mage:fire:stats"
@@ -1407,8 +1401,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Escarcha",
       "title_en": "Frost Stat Priority",
-      "summary_es": "Prioridad propuesta: golpe hasta 11–12% (5–6% por talentos), crítico, daño, intelecto, espíritu y aguante.",
-      "summary_en": "Proposed order: hit to 11–12% (5–6% from talents), crit, spell damage, Intellect, Spirit, Stamina.",
+      "summary_es": "Orden: golpe hasta 11–12% (5–6% por talentos), crítico, daño, intelecto, espíritu y aguante.",
+      "summary_en": "Order: hit to 11–12% (5–6% from talents), crit, spell damage, Intellect, Spirit, Stamina.",
       "keywords_es": [
         "prioridad estadísticas escarcha",
         "golpe escarcha 11 12",
@@ -1421,8 +1415,8 @@
         "frost hit talents",
         "frost spell damage crit"
       ],
-      "text_es": "La prioridad propuesta —especulativa y no probada a nivel 60— es golpe hasta 11–12% (5–6% provienen de talentos), golpe crítico, daño con hechizos de Escarcha y Arcano, intelecto, espíritu y aguante. Fuerza, agilidad y poder de ataque no aportan a esta especialización.",
-      "text_en": "The proposed order—speculative and untested at level 60—is hit to 11–12% (5–6% comes from talents), critical strike, Frost and Arcane spell damage, Intellect, Spirit, and Stamina. Strength, Agility, and Attack Power do not benefit this specialization.",
+      "text_es": "La prioridad aproximada es golpe hasta 11–12% (5–6% provienen de talentos), golpe crítico, daño con hechizos de Escarcha y Arcano, intelecto, espíritu y aguante. En general conviene reunir las máximas estadísticas posibles, y simular con herramientas como Wowsims para comparar su interacción. Fuerza, agilidad y poder de ataque no aportan a esta especialización.",
+      "text_en": "The approximate priority is hit to 11–12% (5–6% comes from talents), critical strike, Frost and Arcane spell damage, Intellect, Spirit, and Stamina. In general, more stats are better, so simulate with tools such as Wowsims to compare their interactions. Strength, Agility, and Attack Power do not benefit this specialization.",
       "tags": [
         "MAGE"
       ],
@@ -1431,10 +1425,10 @@
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Stat Priority & Attributes - WoW: Forever › Frost Mage Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/stat-priority-pve-dps",
-          "date": "2026-10-29"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:frost:stats"
       ],
@@ -1462,8 +1456,8 @@
         "three heating up stacks",
         "when to cast pyroblast"
       ],
-      "text_es": "En la build Arcano-Fuego, usa Piroexplosión con 3 acumulaciones de Calentamiento; Explosión de Fuego al estar disponible; Misiles Arcanos cuando se active Tromba de misiles; Explosión Arcana hasta 4 acumulaciones; y Cólera Arcana si no está en reutilización. Chamuscar es la opción final cuando lo anterior no está disponible. Evocación se usa cuando el maná está por agotarse.",
-      "text_en": "Single-target priority: use Pyroblast at 3 Heating Up stacks; Fire Blast when available; Arcane Missiles when Missile Barrage triggers; Arcane Blast up to its 4-stack limit; and Arcane Wrath when off cooldown. Scorch is the fallback when none of those are available. Use Evocation when mana is nearly depleted.",
+      "text_es": "En Arcano-Fuego: usa Piroexplosión con 3 Calentamiento, Explosión de Fuego si está lista, Misiles Arcanos con Tromba de misiles, Explosión Arcana hasta 4 acumulaciones, Cólera Arcana si está lista y Bola de Fuego (rango 1) de relleno. En combates de 90–120 s o menos rara vez llegas al relleno y rinde más Explosión Arcana con apoyo de maná; en los de 180–240 s o más, Bola de Fuego de rango 1 (10–15 lanzamientos) ayuda al maná y a Tromba de misiles. Deja Evocación para el final: primero Poción de maná y tu mejor Gema de maná conjurada, y solo si casi agotas el maná.",
+      "text_en": "Arcane Fire priority: use Pyroblast at 3 Heating Up, Fire Blast when ready, Arcane Missiles with Missile Barrage, Arcane Blast up to 4 stacks, Arcane Wrath when ready, and Fireball (Rank 1) as filler. In fights of 90–120 s or less you rarely reach the filler and extra Arcane Blast is better with mana support; at 180–240 s or more, that Rank 1 Fireball (10–15 casts) helps mana and Missile Barrage. Save Evocation for last: use Mana Potion and your best Conjured Mana Gem first, and cast it only when nearly out of mana.",
       "tags": [
         "MAGE"
       ],
@@ -1472,22 +1466,22 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Arcane Mages in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Arcane Mage DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Best Arcane Mage Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:rotation"
       ],
@@ -1527,34 +1521,34 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › All Arcane Mage DPS Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-10"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Arcane Mage DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-10"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Arcane Mages in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-10"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Arcane Mage DPS Guide - WoW: Forever › Best Arcane Mage PvE Raid and Dungeon Build",
+          "ref": "Wowhead: Best Arcane Mage Talent Tree Builds - WoW: Forever › Best Arcane Mage PvE Raid and Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Guide - WoW: Forever › Arcane Mage Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:overview",
         "class:mage:arcane:rotation",
@@ -1588,8 +1582,8 @@
         "flamestrike precast",
         "arcane power sequence"
       ],
-      "text_es": "En área, prelanza Fogonazo si tienes tiempo y la amenaza lo permite; después usa Deflagración Arcana. Para la ventana de Poder Arcano de Arcano puro, lanza primero Cólera Arcana; después, Explosión Arcana hasta 4 acumulaciones, activa Poder Arcano y continúa con la prioridad de rotación correspondiente.",
-      "text_en": "For area damage, pre-cast Flamestrike if you have time and threat allows, then use Arcane Explosion. For Full Arcane, pre-cast Arcane Wrath, then cast Arcane Blast up to 4 stacks, use Arcane Power, and continue with the appropriate rotation priority.",
+      "text_es": "En área, prelanza Fogonazo si tienes tiempo y la amenaza lo permite; después usa Deflagración Arcana. Usa Poder Arcano con varias acumulaciones de Explosión Arcana, idealmente con Tromba de misiles activa y Calentamiento a 3 o cerca; si no coinciden, úsalo pronto para no perder una carga en combates de más de 3 min (2 con Tier 1). Deja Evocación para el final: primero Poción de maná y tu mejor Gema de maná conjurada, y solo si casi agotas el maná; cancélala si ya te basta para el resto. Usa Presencia mental con Cólera Arcana si el jefe ya tiene Piroexplosión, o con Piroexplosión si no.",
+      "text_en": "For area damage, pre-cast Flamestrike if you have time and threat allows, then use Arcane Explosion. Use Arcane Power with several Arcane Blast stacks, ideally Missile Barrage active and Heating Up at 3 or close; if they do not line up, use it early to avoid wasting a charge in fights over 3 min (2 with Tier 1). Save Evocation for last: use Mana Potion and your best Conjured Mana Gem first, and only when nearly out of mana; cancel it if you already have enough for the rest. Use Presence of Mind with Arcane Wrath if the boss already has Pyroblast on it, or Pyroblast if not.",
       "tags": [
         "MAGE"
       ],
@@ -1598,16 +1592,16 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Arcane Mage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage DPS Rotation and Cooldowns - WoW: Forever › Best Arcane Mage Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/rotation-cooldowns-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-18",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:arcane:rotation"
       ],
@@ -1636,8 +1630,8 @@
         "three heating up stacks",
         "five scorch stacks"
       ],
-      "text_es": "En Fuego profundo, prelanza Piroexplosión y mantén Chamuscar con 5 acumulaciones. Usa Piroexplosión con 3 Calentamiento, Explosión de Fuego al estar disponible y Misiles Arcanos con Tromba de misiles; usa Bola de Fuego como relleno. La variante teórica añade Explosión Arcana a 1 acumulación y la renueva al expirar; Bola de Fuego si a Explosión de Fuego le quedan más de 3 segundos, Chamuscar si quedan menos.",
-      "text_en": "Single-target priority: pre-cast Pyroblast and maintain 5 Scorch stacks. Use Pyroblast at 3 Heating Up stacks, Fire Blast when ready, and Arcane Missiles on Missile Barrage; use Fireball as filler. The theoretical variant adds Arcane Blast at 1 stack and refreshes it when it expires; use Fireball if Fire Blast has over 3 seconds remaining, Scorch if under 3.",
+      "text_es": "En Fuego profundo, prelanza Piroexplosión y mantén Chamuscar con 5 acumulaciones. Usa Piroexplosión con 3 Calentamiento, Explosión de Fuego al estar disponible y Misiles Arcanos con Tromba de misiles; usa Bola de Fuego como relleno. La variante teórica añade Explosión Arcana a 1 acumulación y la renueva al expirar; Bola de Fuego si a Explosión de Fuego le quedan más de 3 segundos, Chamuscar si quedan menos. En la variante de Chamuscar, cambia Bola de Fuego por Chamuscar.",
+      "text_en": "Single-target priority: pre-cast Pyroblast and maintain 5 Scorch stacks. Use Pyroblast at 3 Heating Up stacks, Fire Blast when ready, and Arcane Missiles on Missile Barrage; use Fireball as filler. The theoretical variant adds Arcane Blast at 1 stack and refreshes it when it expires; use Fireball if Fire Blast has over 3 seconds remaining, Scorch if under 3. In the Scorch variant, swap Fireball for Scorch.",
       "tags": [
         "MAGE"
       ],
@@ -1646,10 +1640,10 @@
           "type": "editorial",
           "ref": "Wowhead: Fire Mage DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Fire Mages in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/rotation-cooldowns-pve-dps",
-          "date": "2026-10-31"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:fire:rotation"
       ],
@@ -1687,10 +1681,10 @@
           "type": "editorial",
           "ref": "Wowhead: Fire Mage DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Fire Mages in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/rotation-cooldowns-pve-dps",
-          "date": "2026-10-31"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:fire:rotation"
       ],
@@ -1718,8 +1712,8 @@
         "when to use combustion",
         "fire evocation mana"
       ],
-      "text_es": "Para área, prelanza Fogonazo durante el tiempo de agrupación si la amenaza lo permite; luego usa Ola explosiva si tienes el talento o Deflagración Arcana. Usa Combustión cuando esté disponible con Chamuscar al máximo y Calentamiento preparado. Activa Evocación cuando estés cerca de agotar el maná; puedes cancelarla si ya tienes suficiente para terminar el combate.",
-      "text_en": "For area damage, pre-cast Flamestrike while enemies gather if threat allows; then use Blast Wave if talented or Arcane Explosion. Use Combustion when ready with Scorch fully stacked and Heating Up prepared. Start Evocation when close to running out of mana; cancel early if you already have enough to finish the fight.",
+      "text_es": "Para área, prelanza Fogonazo mientras se agrupan si la amenaza lo permite; luego usa Ola explosiva si tienes el talento o Deflagración Arcana. Usa Combustión cuando esté disponible con Chamuscar al máximo, Calentamiento preparado e idealmente otros cooldowns como abalorios o Infusión de poder activos. Para maná, deja Evocación para el final: primero Poción de maná cuando falte lo que regenera, luego tu mejor Gema de maná conjurada cuando falte lo que restaura, y solo con el maná casi agotado o en una fase sin daño; puedes cancelarla si ya tienes suficiente para terminar el combate.",
+      "text_en": "For area damage, pre-cast Flamestrike while enemies gather if threat allows; then use Blast Wave if talented or Arcane Explosion. Use Combustion when ready with Scorch fully stacked, Heating Up prepared, and ideally other cooldowns such as trinkets or Power Infusion active. For mana, save Evocation for last: use Mana Potion first when missing the mana it restores, then your best Conjured Mana Gem when missing the mana it restores, and only when nearly out of mana or during a downtime phase; cancel it early if you already have enough to finish the fight.",
       "tags": [
         "MAGE"
       ],
@@ -1728,16 +1722,16 @@
           "type": "editorial",
           "ref": "Wowhead: Fire Mage DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Fire Mage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/rotation-cooldowns-pve-dps",
-          "date": "2026-10-31"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fire Mage DPS Rotation and Cooldowns - WoW: Forever › Best Fire Mage Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/fire/rotation-cooldowns-pve-dps",
-          "date": "2026-10-31"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:mage:fire:rotation"
       ],
