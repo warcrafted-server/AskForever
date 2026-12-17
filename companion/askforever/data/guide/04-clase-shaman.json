@@ -2609,10 +2609,10 @@
       "id": "clase-shaman-build-elemental-verdadero-recuperacion",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build Elemental verdadero · Recuperación (subida)",
-      "title_en": "True Elemental Build · Recuperación (levelling)",
-      "summary_es": "Reparto completo de Elemental verdadero, agrupado por rama.",
-      "summary_en": "Complete True Elemental allocation, grouped by tree.",
+      "title_es": "Build Elemental de subida · Recuperación",
+      "title_en": "Elemental Leveling Build · Restoration",
+      "summary_es": "Reparto de Recuperación de la build Elemental de subida.",
+      "summary_en": "Restoration split of the Elemental leveling build.",
       "keywords_es": [
         "talentos elemental verdadero chamán",
         "build elemental verdadero completa",
@@ -2623,8 +2623,8 @@
         "complete elemental verdadero build",
         "shaman talent points"
       ],
-      "text_es": "Recuperación: Enfoque de las mareas 5/5, Conciencia 3/3, Enfoque totémico 2/5, Escudo de agua 1/1.",
-      "text_en": "Restoration: Tidal Focus 5/5, Mindfulness 3/3, Totemic Focus 2/5, Water Shield 1/1.",
+      "text_es": "Recuperación: Tótem de marea de maná 1/1, Conciencia 3/3, Gracia natural 1/3, Enfoque de las mareas 5/5, Enfoque totémico 5/5, Escudo de agua 1/1.",
+      "text_en": "Restoration: Mana Tide Totem 1/1, Mindfulness 3/3, Natural Grace 1/3, Tidal Focus 5/5, Totemic Focus 5/5, Water Shield 1/1.",
       "tags": [
         "SHAMAN"
       ],
@@ -2633,10 +2633,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling"
       ],
@@ -3155,10 +3155,10 @@
       "id": "clase-shaman-ruta-spellhance",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Ruta de talentos Spellhance",
-      "title_en": "Spellhance Talent Path",
-      "summary_es": "Spellhance prioriza maná y movilidad antes de reinvertir en Mejora.",
-      "summary_en": "Spellhance prioritizes mana and mobility before respeccing into Enhancement.",
+      "title_es": "Ruta de talentos Elemental de subida",
+      "title_en": "Elemental Leveling Talent Path",
+      "summary_es": "Empieza con 8 puntos en Recuperación y sigue por Elemental hasta completar la build.",
+      "summary_en": "Starts with 8 points in Restoration, then follows Elemental to complete the build.",
       "keywords_es": [
         "ruta talentos spellhance",
         "subir con spellhance",
@@ -3169,8 +3169,8 @@
         "leveling spellhance",
         "hybrid shaman talents"
       ],
-      "text_es": "Del 10 al 31 prioriza Golpes de trueno 5/5, Conocimiento ancestral 2/5, Maña mental 3/3 y Enfoque chamanístico 1/1; invierte también en Enfoque de las mareas 5/5, Conciencia 3/3, Enfoque totémico 2/5 y Escudo de agua 1/1 para el maná. Al 31 (26 con puntos de Legado), cambia de talentos y acelera Golpe de tormenta mejorado 2/2; después toma Presura mental 2/2 y Armas de espíritu 1/1, vuelve a Recuperación y termina Elemental.",
-      "text_en": "From levels 10–31, prioritize Thundering Strikes 5/5, Ancestral Knowledge 2/5, Mental Dexterity 3/3, and Shamanistic Focus 1/1; also invest in Tidal Focus 5/5, Mindfulness 3/3, Totemic Focus 2/5, and Water Shield 1/1 for mana. At 31 (26 with Legacy Points), respec and rush Improved Stormstrike 2/2; then take Mental Quickness 2/2 and Spirit Weapons 1/1, return to Restoration, and finish Elemental.",
+      "text_es": "Empieza con 8 puntos en Recuperación: Enfoque de las mareas 5/5 y Conciencia 3/3, por la regeneración de maná al lanzar y el golpe extra contra enemigos de más nivel. Sigue en Elemental: Concusión 5/5 y Prontitud elemental 3/3, Llamada de la llama 3/3 y Enfoque elemental 1/1, Convección 3/5 y Vinculado a la tierra 1/1, Ojo de la tormenta 3/3 y Prueba de fuego 2/2, Llamada del trueno 1/1 y Sobrecarga de relámpagos 3/3, Furia elemental 5/5 y Maestría de Relámpago 1/1. Termina con Enfoque totémico 5/5, Escudo de agua 1/1, Gracia natural 1/3, Tótem de marea de maná 1/1 y Golpes de trueno 4/5.",
+      "text_en": "The build starts with 8 points in Restoration: Tidal Focus 5/5 and Mindfulness 3/3, for mana regeneration while casting and extra hit against higher-level enemies. It follows Elemental: Concussion 5/5 and Elemental Alacrity 3/3, Call of Flame 3/3 and Elemental Focus 1/1, Convection 3/5 and Earthbound 1/1, Eye of the Storm 3/3 and Trial by Fire 2/2, Call of Thunder 1/1 and Lightning Overload 3/3, Elemental Fury 5/5 and Lightning Mastery 1/1. It finishes with Totemic Focus 5/5, Water Shield 1/1, Natural Grace 1/3, Mana Tide Totem 1/1 and Thundering Strikes 4/5.",
       "tags": [
         "SHAMAN"
       ],
@@ -3179,10 +3179,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling"
       ],
@@ -3300,8 +3300,8 @@
         "elemental shaman spell ranks",
         "elemental spells by level"
       ],
-      "text_es": "Entrena Descarga de relámpagos para atraer enemigos, Choque de tierra para interrumpir, Tótem Fuerza de la tierra, Tótem Nexo Terrestre, Escudo de relámpagos, Choque de llamas, Tótem abrasador y Arma lengua de Fuego. Añade Nova de Fuego, Lobo fantasmal y Choque de Escarcha al 20, Tótem de magma al 26 y Cadena de relámpagos al 32. Si falta oro, puedes dejar Descarga por encima del rango 4 para más adelante; los tótems de resistencia son poco útiles al subir.",
-      "text_en": "Train Lightning Bolt for pulling, Earth Shock to interrupt, Strength of Earth Totem, Earthbind Totem, Lightning Shield, Flame Shock, Searing Totem, and Flametongue Weapon. Learn Fire Nova, Ghost Wolf and Frost Shock at 20, Magma Totem at 26, and Chain Lightning at 32. If short on gold, defer Lightning Bolt ranks above Rank 4; resistance totems are rarely useful while leveling.",
+      "text_es": "Entrena Descarga de relámpagos para atraer enemigos, Choque de tierra para interrumpir, Tótem Fuerza de la tierra, Tótem Nexo Terrestre, Escudo de relámpagos, Choque de llamas, Tótem abrasador y Arma lengua de Fuego. Añade Nova de Fuego al 12, Lobo fantasmal y Choque de Escarcha al 20, Tótem de magma al 26 y Cadena de relámpagos al 32. Si falta oro, puedes dejar Descarga por encima del rango 4 para más adelante; los tótems de resistencia son poco útiles al subir.",
+      "text_en": "Train Lightning Bolt for pulling, Earth Shock to interrupt, Strength of Earth Totem, Earthbind Totem, Lightning Shield, Flame Shock, Searing Totem, and Flametongue Weapon. Learn Fire Nova at 12, Ghost Wolf and Frost Shock at 20, Magma Totem at 26, and Chain Lightning at 32. If short on gold, defer Lightning Bolt ranks above Rank 4; resistance totems are rarely useful while leveling.",
       "tags": [
         "SHAMAN"
       ],
@@ -3310,10 +3310,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Elemental Shaman",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-01"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling"
       ],
@@ -3595,15 +3595,21 @@
         "lava burst flame shock",
         "elemental lightning bolt"
       ],
-      "text_es": "Antes de combatir, mantén Escudo de relámpagos o Escudo de agua, imbuye el arma y coloca tótems. Abre a distancia con Descarga de relámpagos; aplica Choque de llamas antes de Ráfaga de lava para que esta inflija un 20% más. Sigue con Descarga de relámpagos; usa Choque de tierra para rematar o interrumpir. Con Enfoque elemental gasta el lanzamiento gratuito en un hechizo caro. Contra varios enemigos, Nova de Fuego y Cadena de relámpagos consumen mucho maná.",
-      "text_en": "Before combat, maintain Lightning Shield or Water Shield, imbue your weapon, and place totems. Open at range with Lightning Bolt; apply Flame Shock before Lava Burst so it deals 20% more damage. Continue with Lightning Bolt; use Earth Shock to finish or interrupt. Spend the free cast from Elemental Focus on an expensive spell. Against several enemies, Fire Nova and Chain Lightning use substantial mana.",
+      "text_es": "Arma lengua de Fuego, Escudo de relámpagos o Escudo de agua, Tótem Fuerza de la tierra, Tótem Viento Furioso, Tótem abrasador. Choque de llamas si hará su daño antes de morir; Ráfaga de lava tras él da 20% más. Abre con Descarga de relámpagos; Choque de tierra (rango 1 interrumpe) o Choque de Escarcha rematan o atacan en melé. Enfoque elemental: usa el lanzamiento gratis en un hechizo caro. Cadena de relámpagos solo con Maestría de Relámpago. En área: Tótem de magma, Nova de Fuego, Cadena de relámpagos y Choque de llamas en 3 objetivos. Si falta maná, baja rangos antes de Llamada del trueno.",
+      "text_en": "Keep Flametongue Weapon, Lightning Shield or Water Shield, Strength of Earth Totem, Windfury Totem and Searing Totem. Flame Shock if it will deal its damage before the target dies; Lava Burst after it deals 20% more. Open with Lightning Bolt; Earth Shock (Rank 1 interrupts) or Frost Shock finish or hit in melee. Elemental Focus: spend its free cast on an expensive spell. Chain Lightning only with Lightning Mastery active. For AoE: Magma Totem, Fire Nova, Chain Lightning and Flame Shock on up to 3 targets. If short on mana, downrank before Call of Thunder.",
       "tags": [
         "SHAMAN"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide for WoW: Forever › Leveling playstyle > Levels 30–39: Lava Burst and Lightning Overload",
+          "ref": "Wowhead: Elemental Shaman Leveling Guide for WoW: Forever › Levels 20–29: Elemental Focus and Frost Shock",
+          "url": "https://www.wowhead.com/forever/guide/elemental-shaman-leveling-guide-for-wow-forever-35069",
+          "date": "2026-10-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Elemental Shaman Leveling Guide for WoW: Forever › Levels 30–39: Lava Burst and Lightning Overload",
           "url": "https://www.wowhead.com/forever/guide/elemental-shaman-leveling-guide-for-wow-forever-35069",
           "date": "2026-10-20"
         },
@@ -3611,10 +3617,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Leveling Rotation for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:extra:elemental-shaman-leveling-guide-for-wow-forever"
@@ -3681,8 +3687,8 @@
         "elemental enhancement weaknesses",
         "best solo shaman spec"
       ],
-      "text_es": "Elemental combina daño de área y utilidad de grupo, aunque sufre contra un objetivo y por el coste de maná. Spellhance ofrece una subida más rápida y eficiente en maná. Mejora aprovecha muchos atributos y puede dañar, sanar, tanquear y apoyar; sus límites son el maná, la amenaza y manejar más de uno o dos enemigos. Recuperación cura bien en grupo, pero su daño bajo hace lenta la subida en solitario.",
-      "text_en": "Elemental combines AoE damage with group utility, but struggles against one target and with mana costs. Spellhance offers faster, more mana-efficient leveling. Enhancement benefits from many stats and can damage, heal, tank, and support; its limits are mana, threat, and handling more than one or two enemies. Restoration heals well in groups, but its low damage makes solo leveling slow.",
+      "text_es": "Elemental destaca en daño de área, opciones híbridas y utilidad de grupo por tótems, pero le fallan el daño a un objetivo, el coste de maná y el control escaso sin talentos; es de las más difíciles en solitario y casi seguro más lenta que Mejora al principio. Despega al 38 (33 con Talentoso) con Llamada del trueno y Conciencia, y al 47 (42 con Talentoso) con Maestría de Relámpago. Mejora usa muchos atributos y puede dañar, sanar, tanquear y apoyar; sus límites son el maná, la amenaza y más de dos enemigos. Recuperación cura bien en grupo, pero su daño bajo hace lenta la subida en solitario.",
+      "text_en": "Elemental shines in AoE damage, hybrid options and group utility from totems, but it lacks single-target damage, has high mana costs and poor baseline crowd control; it is one of the hardest specs solo and almost certainly slower than Enhancement early. It comes online at 38 (33 with Talented) with Call of Thunder and Mindfulness, and at 47 (42 with Talented) with Lightning Mastery. Enhancement benefits from many stats and can damage, heal, tank, and support; its limits are mana, threat, and more than two enemies. Restoration heals well in groups, but its low damage makes solo leveling slow.",
       "tags": [
         "SHAMAN"
       ],
@@ -3691,25 +3697,25 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Pros",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Leveling Viability for Elemental Shaman DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW: Forever › Pros",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW: Forever › Cons",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
-          "date": "2026-11-16"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
@@ -3718,7 +3724,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:enhancement:leveling",
@@ -3916,16 +3922,16 @@
           "type": "editorial",
           "ref": "Wowhead: Shaman Tank Dungeon guide - WoW: Forever › Intro",
           "url": "https://www.wowhead.com/forever/guide/shaman-tank-dungeon-guide-wow-forever-34915",
-          "date": "2026-11-23"
+          "date": "2026-12-15"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Shaman Tank Dungeon guide - WoW: Forever › Talents",
           "url": "https://www.wowhead.com/forever/guide/shaman-tank-dungeon-guide-wow-forever-34915",
-          "date": "2026-11-23"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:extra:shaman-tank-dungeon-guide-wow-forever"
       ],
@@ -3962,10 +3968,10 @@
           "type": "editorial",
           "ref": "Wowhead: Shaman Tank Dungeon guide - WoW: Forever › Talents",
           "url": "https://www.wowhead.com/forever/guide/shaman-tank-dungeon-guide-wow-forever-34915",
-          "date": "2026-11-23"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:extra:shaman-tank-dungeon-guide-wow-forever"
       ],
@@ -4001,10 +4007,10 @@
           "type": "editorial",
           "ref": "Wowhead: Shaman Tank Dungeon guide - WoW: Forever › Talents",
           "url": "https://www.wowhead.com/forever/guide/shaman-tank-dungeon-guide-wow-forever-34915",
-          "date": "2026-11-23"
+          "date": "2026-12-15"
         }
       ],
-      "updated": "2026-11-24",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:extra:shaman-tank-dungeon-guide-wow-forever"
       ],
