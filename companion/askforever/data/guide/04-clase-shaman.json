@@ -1496,8 +1496,8 @@
       "status": "editorial",
       "title_es": "Rotación Elemental a un objetivo",
       "title_en": "Elemental Single-Target Rotation",
-      "summary_es": "Mantén tótems y Choque de llamas; condiciona Cadena de relámpagos al maná y al proc.",
-      "summary_en": "Maintain totems and Flame Shock; gate Chain Lightning on mana and procs.",
+      "summary_es": "Mantén tótems y Choque de llamas; Cadena de relámpagos es opcional y aporta poco daño.",
+      "summary_en": "Maintain totems and Flame Shock; Chain Lightning is optional and adds little damage.",
       "keywords_es": [
         "rotación elemental un objetivo",
         "maestría relámpago cadena",
@@ -1508,8 +1508,8 @@
         "lightning mastery chain lightning",
         "flame shock searing totem"
       ],
-      "text_es": "Mantén Tótem Fuerza de la tierra y Tótem Viento Furioso para el grupo; Tótem abrasador aporta daño pasivo eficiente y Tótem de magma solo un poco más de daño a cambio de un maná mucho mayor. Reaplica Choque de llamas en cuanto expire. Usa Maestría de Relámpago y otros enfriamientos, y guarda Cadena de relámpagos para cuando Conjuro libre esté activo y Maestría no: cuesta demasiado para usarla de forma habitual y no conviene cortar un lanzamiento por buscar el proc. Baja rangos de Choque de llamas y Descarga de relámpagos para ahorrar maná y lleva pociones como Poción de maná sublime.",
-      "text_en": "Keep Strength of Earth Totem and Windfury Totem up for the party; Searing Totem brings efficient passive damage and Magma Totem only slightly more damage for far more mana. Apply Flame Shock again as soon as it expires. Use Lightning Mastery and other cooldowns, and save Chain Lightning for when Clearcasting is active and Mastery is not: it costs too much for regular use, and you should not interrupt a cast to chase the proc. Use lower ranks of Flame Shock and Lightning Bolt to save mana and carry potions such as Major Mana Potion.",
+      "text_es": "Mantén Tótem Fuerza de la tierra y Tótem Viento Furioso para el grupo; Tótem abrasador aporta daño pasivo eficiente y Tótem de magma solo un poco más de daño a cambio de un maná mucho mayor. Reaplica Choque de llamas en cuanto expire. Usa Maestría de Relámpago y otros enfriamientos. Cadena de relámpagos es opcional cuando Maestría de Relámpago no está activa: con el ajuste actual apenas aumenta el daño (menos del 1%), siempre que no te quedes sin maná. Lleva pociones como Poción de maná sublime y Runa demoníaca.",
+      "text_en": "Keep Strength of Earth Totem and Windfury Totem up for the party; Searing Totem brings efficient passive damage and Magma Totem only slightly more damage for far more mana. Apply Flame Shock again as soon as it expires. Use Lightning Mastery and other cooldowns. Chain Lightning is optional while Lightning Mastery is not active: with current tuning it adds less than 1% damage, provided you do not run out of mana. Carry potions such as Major Mana Potion and Demonic Rune.",
       "tags": [
         "SHAMAN"
       ],
@@ -1518,10 +1518,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Elemental Shamans in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:rotation"
       ],
@@ -1535,8 +1535,8 @@
       "status": "editorial",
       "title_es": "Rotación Elemental en área",
       "title_en": "Elemental AoE Rotation",
-      "summary_es": "Prioriza tótems, Maestría y Nova; limita lanzamientos si el maná baja.",
-      "summary_en": "Prioritize totems, Mastery and Nova; limit casts when mana falls.",
+      "summary_es": "Mantén tótems y Tótem de magma; lanza Nova contra 5+ objetivos, Cadena y Nova en reutilización.",
+      "summary_en": "Maintain totems and Magma Totem; cast Nova on 5+ targets, then Chain Lightning and Nova on cooldown.",
       "keywords_es": [
         "rotación elemental área",
         "nova fuego elemental varios enemigos",
@@ -1547,8 +1547,8 @@
         "fire nova elemental multiple targets",
         "shaman magma totem aoe"
       ],
-      "text_es": "Mantén los tótems de mejora y coloca Tótem de magma. Activa Maestría de Relámpago y otros enfriamientos; lanza Cadena de relámpagos y Nova de Fuego en cuanto estén disponibles. Mantén Choque de llamas en hasta 3 objetivos solo si el maná lo permite y usa Descarga de relámpagos si puedes costearla. El área consume mucho maná: usa rangos bajos de Descarga de relámpagos y Choque de tierra para buscar procs de Conjuro libre y gastarlos en Cadena de relámpagos y Nova de Fuego, o quita Choque de llamas y Descarga de la rotación según la situación.",
-      "text_en": "Maintain buff totems and place Magma Totem. Use Lightning Mastery and other cooldowns; cast Chain Lightning and Fire Nova on cooldown. Keep Flame Shock on up to 3 targets only if mana allows and use Lightning Bolt if you can afford it. AoE drains mana fast: use cheap ranks of Lightning Bolt and Earth Shock to seek Clearcasting procs and spend them on Chain Lightning and Fire Nova, or drop Flame Shock and Lightning Bolt from the rotation when needed.",
+      "text_es": "Mantén los tótems de mejora y coloca Tótem de magma para daño pasivo. Activa Maestría de Relámpago y otros enfriamientos. Lanza Nova de Fuego en reutilización contra 5 o más objetivos, después Cadena de relámpagos en reutilización y de nuevo Nova de Fuego en reutilización. Mantén Choque de llamas en hasta 3 objetivos solo si el maná lo permite y usa Descarga de relámpagos si puedes costearla.",
+      "text_en": "Maintain buff totems and place Magma Totem for passive damage. Use Lightning Mastery and other cooldowns. Cast Fire Nova on cooldown against 5+ targets, then Chain Lightning on cooldown, and Fire Nova on cooldown again. Keep Flame Shock on up to 3 targets only if mana allows and use Lightning Bolt if you can afford it.",
       "tags": [
         "SHAMAN"
       ],
@@ -1557,10 +1557,10 @@
           "type": "editorial",
           "ref": "Wowhead: Elemental Shaman DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Elemental Shamans in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/rotation-cooldowns-pve-dps",
-          "date": "2026-11-26"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:rotation"
       ],
@@ -1855,8 +1855,8 @@
       "status": "editorial",
       "title_es": "Build Elemental de banda: Marea de maná",
       "title_en": "Elemental Mana Tide Raid Build",
-      "summary_es": "Reparto completo de build elemental de banda: marea de maná, con talentos agrupados por rama.",
-      "summary_en": "Complete elemental mana tide raid build talent allocation grouped by tree.",
+      "summary_es": "Reparto completo de la build elemental de marea de maná, con talentos por rama; sirve también en mazmorras.",
+      "summary_en": "Complete elemental mana tide build talent allocation by tree; also the best dungeon build.",
       "keywords_es": [
         "build chaman elemental para raides",
         "talentos chamán build completa",
@@ -1867,8 +1867,8 @@
         "shaman talent points level 60",
         "shaman build raid pvp"
       ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 5/5, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 1/2. Mejora: Golpes de trueno 4/5. Recuperación: Tótem de marea de maná 1/1, Conciencia 3/3, Gracia natural 1/3, Enfoque de las mareas 5/5, Enfoque totémico 5/5, Escudo de agua 1/1. Apoya a grupos de lanzadores con Tótem de marea de maná, aunque el maná sigue siendo un límite.",
-      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 5/5, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 1/2. Enhancement: Thundering Strikes 4/5. Restoration: Mana Tide Totem 1/1, Mindfulness 3/3, Natural Grace 1/3, Tidal Focus 5/5, Totemic Focus 5/5, Water Shield 1/1. Supports caster groups with Mana Tide Totem, though mana remains a constraint.",
+      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 3/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2. Mejora: Golpes de trueno 4/5. Recuperación: Tótem Marea de maná 1/1, Conciencia 3/3, Gracia natural 1/3, Enfoque de las mareas 5/5, Enfoque totémico 5/5, Escudo de agua 1/1. Da hasta 1 160 de maná a cada miembro del grupo por poco daño personal. También es la build más eficaz para mazmorras.",
+      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 3/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2. Enhancement: Thundering Strikes 4/5. Restoration: Mana Tide Totem 1/1, Mindfulness 3/3, Natural Grace 1/3, Tidal Focus 5/5, Totemic Focus 5/5, Water Shield 1/1. Restores up to 1 160 Mana to each party member for little personal DPS. It is also the most effective build for dungeons.",
       "tags": [
         "SHAMAN"
       ],
@@ -1877,10 +1877,16 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvE Dungeon Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
@@ -1906,8 +1912,8 @@
         "shaman talent points level 60",
         "shaman build raid pvp"
       ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Concusión 5/5, Convección 5/5, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2. Mejora: Conocimiento ancestral 5/5, Armas elementales 1/3, Golpes de trueno 5/5. Recuperación: Conciencia 3/3, Enfoque de las mareas 5/5. Reduce costes y amplía el maná; también se recomienda para mazmorras. La calculadora descarta un talento retirado; queda 1 punto libre.",
-      "text_en": "Elemental: Call of Flame 3/3, Concussion 5/5, Convection 5/5, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2. Enhancement: Ancestral Knowledge 5/5, Elemental Weapons 1/3, Thundering Strikes 5/5. Restoration: Mindfulness 3/3, Tidal Focus 5/5. Cuts mana costs and increases the mana pool; also suited to dungeons. The calculator drops a retired talent; 1 point remains free.",
+      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 4/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2. Mejora: Conocimiento ancestral 5/5, Enfoque chamanístico 1/1, Golpes de trueno 5/5. Recuperación: Conciencia 3/3, Enfoque de las mareas 5/5. Enfoque chamanístico abarata los choques y da golpe crítico con Golpes de trueno y Conocimiento ancestral; la rebaja de maná apenas hace falta por Llamada del trueno.",
+      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 4/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2. Enhancement: Ancestral Knowledge 5/5, Shamanistic Focus 1/1, Thundering Strikes 5/5. Restoration: Mindfulness 3/3, Tidal Focus 5/5. Enhancement boosts Critical Strike chance through Thundering Strikes and Ancestral Knowledge and cuts Shock costs with Shamanistic Focus; the mana reduction is usually not needed thanks to Call of Thunder.",
       "tags": [
         "SHAMAN"
       ],
@@ -1916,16 +1922,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
-        },
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvE Dungeon Build",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
@@ -1952,8 +1952,8 @@
         "shaman talent points",
         "level 60 shaman build"
       ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 5/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Alcance elemental 2/2, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3. Mejora: Anticipación 3/3, Garra de la Tierra 2/2, Tótems del Guardián 2/2, Lobo fantasmal mejorado 2/2, Escudo de relámpagos mejorado 2/3, Enfoque chamanístico 1/1, Golpes de trueno 5/5.",
-      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 5/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Elemental Reach 2/2, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3. Enhancement: Anticipation 3/3, Earth's Grasp 2/2, Guardian Totems 2/2, Improved Ghost Wolf 2/2, Improved Lightning Shield 2/3, Shamanistic Focus 1/1, Thundering Strikes 5/5.",
+      "text_es": "Elemental: Llamada del trueno 1/1, Concusión 5/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Alcance elemental 2/2, Ojo de la tormenta 3/3, Custodia elemental 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Reverberación 5/5.",
+      "text_en": "Elemental: Call of Thunder 1/1, Concussion 5/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Elemental Reach 2/2, Eye of the Storm 3/3, Elemental Warding 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Reverberation 5/5.",
       "tags": [
         "SHAMAN"
       ],
@@ -1962,10 +1962,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
@@ -1991,8 +1991,8 @@
         "shaman talent points",
         "level 60 shaman build"
       ],
-      "text_es": "Recuperación: Enfoque de las mareas 1/5. Maestría de Relámpago es el enfriamiento principal y los talentos de tierra añaden control.",
-      "text_en": "Restoration: Tidal Focus 1/5. Lightning Mastery is the main cooldown, with Earth talents adding control.",
+      "text_es": "Mejora: Conocimiento ancestral 2/5, Anticipación 3/3, Garra de la Tierra 2/2, Tótems del Guardián 2/2, Lobo fantasmal mejorado 2/2, Enfoque chamanístico 1/1, Golpe de tormenta 1/1, Golpes de trueno 5/5. Es la experiencia elemental tradicional: Maestría de Relámpago da una ráfaga potente cada 2 minutos y Lobo fantasmal mejorado aporta gran movilidad.",
+      "text_en": "Enhancement: Ancestral Knowledge 2/5, Anticipation 3/3, Earth's Grasp 2/2, Guardian Totems 2/2, Improved Ghost Wolf 2/2, Shamanistic Focus 1/1, Stormstrike 1/1, Thundering Strikes 5/5. This is the traditional Elemental experience: Lightning Mastery gives powerful burst every 2 minutes, and Improved Ghost Wolf adds great mobility.",
       "tags": [
         "SHAMAN"
       ],
@@ -2001,10 +2001,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
@@ -2030,8 +2030,8 @@
         "shaman talent points",
         "level 60 shaman build"
       ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Concusión 5/5, Convección 3/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Alcance elemental 1/2, Ojo de la tormenta 3/3, Sobrecarga de relámpagos 3/3, Prueba de fuego 1/2.",
-      "text_en": "Elemental: Call of Flame 3/3, Concussion 5/5, Convection 3/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Elemental Reach 1/2, Eye of the Storm 3/3, Lightning Overload 3/3, Trial by Fire 1/2.",
+      "text_es": "Elemental: Llamada del trueno 1/1, Concusión 5/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 4/5, Alcance elemental 2/2, Ojo de la tormenta 3/3, Custodia elemental 2/3, Sobrecarga de relámpagos 3/3, Reverberación 5/5.",
+      "text_en": "Elemental: Call of Thunder 1/1, Concussion 5/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 4/5, Elemental Reach 2/2, Eye of the Storm 3/3, Elemental Warding 2/3, Lightning Overload 3/3, Reverberation 5/5.",
       "tags": [
         "SHAMAN"
       ],
@@ -2040,10 +2040,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
@@ -2069,8 +2069,8 @@
         "shaman talent points",
         "level 60 shaman build"
       ],
-      "text_es": "Recuperación: Curación ancestral 3/3, Enfoque curativo 3/3, Reencarnación mejorada 2/2, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Enfoque de las mareas 5/5, Enfoque totémico 2/5, Escudo de agua 1/1. Prioriza Rapidez de la Naturaleza y la sanación híbrida; un punto retirado queda libre. La calculadora descarta un talento retirado; queda 1 punto libre.",
-      "text_en": "Restoration: Ancestral Healing 3/3, Healing Focus 3/3, Improved Reincarnation 2/2, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Tidal Focus 5/5, Totemic Focus 2/5, Water Shield 1/1. Centers on Nature’s Swiftness and hybrid healing; one retired point remains free. The calculator drops a retired talent; 1 point remains free.",
+      "text_es": "Recuperación: Curación ancestral 1/3, Enfoque curativo 3/3, Reencarnación mejorada 2/2, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Enfoque de las mareas 5/5, Maestría de las mareas 4/5, Escudo de agua 1/1. La build híbrida de Elemental y Recuperación ofrece daño y sanación sólidos e invierte más en Recuperación para obtener Rapidez de la Naturaleza.",
+      "text_en": "Restoration: Ancestral Healing 1/3, Healing Focus 3/3, Improved Reincarnation 2/2, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Tidal Focus 5/5, Tidal Mastery 4/5, Water Shield 1/1. This hybrid Elemental/Restoration build offers solid damage and healing and invests more in Restoration for Nature's Swiftness.",
       "tags": [
         "SHAMAN"
       ],
@@ -2079,10 +2079,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Elemental Shaman Talent Tree Builds - WoW: Forever › Best Elemental Shaman PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:shaman:elemental:talents"
       ],
