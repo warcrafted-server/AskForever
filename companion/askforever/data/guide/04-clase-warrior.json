@@ -4345,8 +4345,8 @@
         "warrior strength food",
         "weightstone mace"
       ],
-      "text_es": "Consumibles del Guerrero Armas: Elixires de fuerza (nivel 1 Elixir de fuerza menor, 20 Elixir de fuerza de ogro, 48 Elixir de gigantes, +25) y de agilidad (hasta Elixir de agilidad superior, nivel 38, +25); todos se acumulan. Piedra de afilar sube de basta a densa (+8 de daño a nivel 35) y elemental a nivel 50 (+2% crítico); con maza o bastón, la Piedrafuerte. Se pueden combinar con tótems como Viento Furioso. Comida de fuerza, hasta +20 (Bolas de masa del desierto ahumadas, nivel 45); da +5% de experiencia.",
-      "text_en": "Arms Warrior consumables: Strength elixirs (level 1 Elixir of Minor Strength, 20 Ogre Strength, 48 Elixir of Giants, +25) and Agility elixirs (up to Greater Agility at level 38, +25); all stack. Sharpening stones go from Rough to Dense (+8 damage at level 35) and Elemental at level 50 (+2% crit); with a mace or staff, use Weightstones. They can be combined with totems such as Windfury. Strength food, up to +20 (Smoked Desert Dumplings, level 45); it gives +5% experience.",
+      "text_es": "Consumibles del Guerrero Armas: Elixires de fuerza (nivel 1 Elixir de fuerza menor, 20 Elixir de fuerza de ogro, 48 Elixir de gigantes, +25) y de agilidad (hasta Elixir de agilidad superior, nivel 38, +25). Los elixires se acumulan por atributo: dos del mismo atributo no se suman, ni las mejoras de golpe crítico. Piedra de afilar sube de basta a densa (+8 de daño a nivel 35) y elemental a nivel 50 (+2% crítico); con maza o bastón, Piedrafuerte. Se combinan con tótems como Viento Furioso. Comida de fuerza, hasta +20 (Bolas de masa del desierto ahumadas, nivel 45); da +5% de experiencia.",
+      "text_en": "Arms Warrior consumables: Strength elixirs (level 1 Minor Strength elixir, 20 Ogre Strength, 48 Strength elixir, +25) and Agility elixirs (up to Greater Agility at level 38, +25). Elixirs are per stat: two of the same stat do not add up, nor do critical strike increases. Sharpening stones go from Rough to Dense (+8 damage at level 35) and Elemental at level 50 (+2% crit); with a mace or staff, Weightstones. They combine with totems such as Windfury. Strength food, up to +20 (Smoked Desert Dumplings, level 45); gives +5% experience.",
       "tags": [
         "WARRIOR"
       ],
@@ -4355,10 +4355,28 @@
           "type": "editorial",
           "ref": "Wowhead: Arms Warrior Enchants & Consumables Guide - WoW: Forever › Best Arms Warrior Consumables for Leveling in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arms Warrior Enchants & Consumables Guide - WoW: Forever › Elixirs",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps",
+          "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arms Warrior Enchants & Consumables Guide - WoW: Forever › Weapon Buffs",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps",
+          "date": "2026-12-13"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Arms Warrior Enchants & Consumables Guide - WoW: Forever › Food",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/enchants-consumables-pve-dps",
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:arms:enchants"
       ],
@@ -4370,17 +4388,17 @@
       "id": "clase-warrior-encantamientos-furia",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Encantamientos del Guerrero Furia",
-      "title_en": "Fury Warrior enchants",
-      "summary_es": "Qué encantar y consumir con el Guerrero Furia mientras subes.",
-      "summary_en": "What to enchant and consume as a Fury Warrior while leveling.",
+      "title_es": "Encantamientos y consumibles del Guerrero Furia",
+      "title_en": "Fury Warrior enchants and consumables",
+      "summary_es": "Qué encantar y consumir con el Guerrero Furia en la fase final.",
+      "summary_en": "What to enchant and consume as a Fury Warrior in the endgame.",
       "keywords_es": [
         "qué encanto siendo guerrero",
         "qué encantamientos pongo de guerrero",
         "encantamientos para guerrero",
         "encantamientos guerrero furia",
         "qué encantar guerrero furia",
-        "capa agilidad inferior guerrero",
+        "consumibles guerrero furia",
         "piedrafuerte densa"
       ],
       "keywords_en": [
@@ -4388,23 +4406,30 @@
         "best enchants for warrior",
         "fury warrior enchants",
         "what to enchant fury warrior",
-        "lesser agility cloak warrior",
+        "fury warrior raid enchants",
+        "fury warrior consumables",
         "dense weightstone"
       ],
-      "text_es": "Encantamientos del Guerrero Furia: Arma: Encantar arma: recuperación. Capa: Encantar capa: agilidad inferior. Torso: Encantar pechera: estadísticas inferiores. Botas: Encantar botas: velocidad menor. En el arma, Piedra de afilar densa o Piedrafuerte densa, o la piedra que te toque por nivel.",
-      "text_en": "Fury Warrior enchants: Weapon: Enchant Weapon - Recovery. Cloak: Enchant Cloak - Lesser Agility. Chest: Enchant Chest - Lesser Stats. Boots: Enchant Boots - Minor Speed. On the weapon, Dense Sharpening Stone or Dense Weightstone, or the stone for your level.",
+      "text_es": "Guerrero Furia para bandas: Encantar arma: cruzado; Arcano de Rapidez en cabeza y piernas; Encantar collar: fuerza; Manto del Alba cromático; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar guantes: fuerza superior; Encantar brazal: fuerza excelente; Encantar botas: velocidad. Consumibles: Frasco de agresividad natural, Poder juju, Elixir de la mangosta, Poderío juju, Elixir de la falange, R.O.I.D.S., Poción de ira poderosa, Piedra de afilar densa o Piedrafuerte densa, Bolas de masa del desierto ahumadas, Dinamita densa y Carga de zapador goblin.",
+      "text_en": "Fury Warrior for raids: Enchant Weapon - Crusader; Arcanum of Rapidity on head and legs; Enchant Necklace - Strength; Chromatic Mantle of the Dawn; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Gloves - Greater Strength; Enchant Bracer - Superior Strength; Enchant Boots - Speed. Consumables: Flask of Natural Aggression, Juju Power, Elixir of the Mongoose, Juju Might, Elixir of the Phalanx, R.O.I.D.S., Mighty Rage Potion, Dense Sharpening Stone or Dense Weightstone, Smoked Desert Dumplings, Dense Dynamite and Goblin Sapper Charge.",
       "tags": [
         "WARRIOR"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Fury Warrior Enchants & Consumables - WoW: Forever › Best Fury Warrior Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Fury Warrior Enchants & Consumables - WoW: Forever › Best Fury Warrior Enchants for Raiding in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/enchants-consumables-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-14"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Fury Warrior Enchants & Consumables - WoW: Forever › Best Fury Warrior Consumables for Raiding in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/enchants-consumables-pve-dps",
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:fury:enchants"
       ],
