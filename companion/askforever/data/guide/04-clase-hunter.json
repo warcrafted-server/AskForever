@@ -157,8 +157,8 @@
         "pets scale",
         "forever traps"
       ],
-      "text_es": "En Forever, Supervivencia pasa a ser una rama de melé que mezcla ataques y trampas, y Puntería gana Lobo solitario y Disparo de francotirador. Hoy la mascota rinde más que Lobo solitario. Dominio de bestias recibe Invocar halcón y sus mascotas escalan con estadísticas del personaje. Las trampas tienen 30 segundos de reutilización base y Atrapamiento las enraíza; además, cada familia de mascota tiene una habilidad propia. El Tiro automático sigue durante otros lanzamientos. Las trampas se colocan en combate sin Fingir muerte, y Multidisparo comparte reutilización con Tiro de puntería.",
-      "text_en": "In Forever, Survival becomes a melee tree mixing attacks and traps, while Marksmanship gains Lone Wolf and Sniper Shot. Right now, though, using a pet performs better than Lone Wolf. Beast Mastery gets Summon Hawk, and its pets scale with the Hunter stats. Traps have a 30-second base cooldown and Entrapment roots targets; every pet family also has a unique ability. Auto Shot continues during other casts. Traps can be placed in combat without Feign Death, and Multi-Shot shares its cooldown with Aimed Shot.",
+      "text_es": "En Forever, Supervivencia es una rama de melé que mezcla ataques y trampas, y Puntería gana Lobo solitario y Disparo de francotirador. Hoy la mascota supera a Lobo solitario. Dominio de bestias recibe Invocar halcón y sus mascotas escalan con tus estadísticas, incluido el 100 % de tu golpe a distancia. Las trampas tienen 30 segundos de reutilización base y Atrapamiento las enraíza; cada familia de mascota tiene una habilidad propia. Tiro automático sigue durante otros lanzamientos. Las trampas se colocan en combate sin Fingir muerte, y Multidisparo comparte reutilización con Tiro de puntería.",
+      "text_en": "In Forever, Survival becomes a melee tree mixing attacks and traps, while Marksmanship gains Lone Wolf and Sniper Shot. Right now, though, using a pet performs better than Lone Wolf. Beast Mastery gets Summon Hawk, and its pets scale with your stats, including 100% of your ranged hit chance. Traps have a 30-second base cooldown and Entrapment roots targets; every pet family has a unique ability. Auto Shot continues during other casts. Traps can be placed in combat without Feign Death, and Multi-Shot shares its cooldown with Aimed Shot.",
       "tags": [
         "HUNTER"
       ],
@@ -167,7 +167,7 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Changes to Beast Mastery Hunter in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -185,19 +185,19 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Beast Mastery Hunter Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -230,7 +230,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:beast-mastery:leveling",
         "class:hunter:beast-mastery:overview",
@@ -290,7 +290,7 @@
           "type": "editorial",
           "ref": "Wowhead: Best Survival Hunter Talent Tree Builds - WoW: Forever › Best Survival Hunter Weaving PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-06"
         },
         {
           "type": "editorial",
@@ -299,7 +299,7 @@
           "date": "2026-11-24"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:general:leveling-guide",
         "class:hunter:survival:talents"
@@ -576,8 +576,8 @@
         "pet family",
         "pet tank"
       ],
-      "text_es": "La mascota es tanque, fuente de daño y herramienta de utilidad; permite al personaje sobrevivir y matar cosas que otras clases no pueden. Escala con tus estadísticas: recibe salud de tu aguante, armadura, poder de ataque y crítico, y tiene evitación. Cada familia tiene al menos una habilidad propia, y las mascotas no reciben buffs de otras clases. Alimentarla mantiene su felicidad y su daño. La consigues a nivel 10. Cada mascota tiene una clasificación (Ferocidad, Astucia o Tenacidad), pero ninguna cambia su daño: todas hacen el mismo daño base.",
-      "text_en": "The pet is a tank, damage source, and utility tool; it lets the Hunter survive and kill things other classes cannot. It scales with your stats: it gains health from Stamina, armor, attack power, and crit, and it has avoidance. Every family has at least one unique ability, and pets cannot receive other classes buffs. Feeding it keeps happiness and damage up. You get it at level 10. Each pet has a classification (Ferocity, Cunning or Tenacity), but none changes its damage: all deal the same base damage.",
+      "text_es": "La mascota es tanque, fuente de daño y herramienta de utilidad; permite al personaje sobrevivir y matar cosas que otras clases no pueden. Escala con tus estadísticas: recibe salud de tu aguante, armadura, poder de ataque, crítico y el 100 % de tu golpe a distancia, y tiene evitación. Cada familia tiene al menos una habilidad propia, y las mascotas no reciben buffs de otras clases. Alimentarla mantiene su felicidad y su daño. La consigues a nivel 10. Cada mascota tiene una clasificación (Ferocidad, Astucia o Tenacidad), pero ninguna cambia su daño: todas hacen el mismo daño base.",
+      "text_en": "The pet is a tank, damage source, and utility tool; it lets the Hunter survive and kill things other classes cannot. It scales with your stats: it gains health from Stamina, armor, attack power, crit, and 100% of your ranged hit chance, and it has avoidance. Every family has at least one unique ability, and pets cannot receive other classes buffs. Feeding it keeps happiness and damage up. You get it at level 10. Each pet has a classification (Ferocity, Cunning or Tenacity), but none changes its damage: all deal the same base damage.",
       "tags": [
         "HUNTER"
       ],
@@ -586,7 +586,7 @@
           "type": "editorial",
           "ref": "Wowhead: Beast Mastery Hunter DPS Guide - WoW: Forever › Beast Mastery Hunter Specific Systems in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/overview-pve-dps",
-          "date": "2026-11-19"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
@@ -607,7 +607,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:beast-mastery:leveling",
         "class:hunter:beast-mastery:overview",
@@ -1352,16 +1352,16 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Stat Priority & Attributes - WoW: Forever › Survival Hunter Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/stat-priority-pve-dps",
-          "date": "2026-11-30"
+          "date": "2026-12-08"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Stat Priority & Attributes - WoW: Forever › Strength",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/stat-priority-pve-dps",
-          "date": "2026-11-30"
+          "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:survival:stats"
       ],
@@ -1582,8 +1582,8 @@
         "hunter raid build",
         "pet damage talents"
       ],
-      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 3/5, Fuego enfocado 2/2, Rapidez de bestias 1/1, Furia desatada 5/5, Ferocidad 5/5, Invocar halcón 1/1, Intimidación 1/1, Disciplina de bestias 2/2, Frenesí 5/5 e Ira de bestias 1/1. Esta rama centra la build en el daño de la mascota y el maná; los puntos no invertidos en Dominio no aumentan el daño.",
-      "text_en": "Beast Mastery: Deadly Aspects 5/5, Endurance Training 3/5, Focused Fire 2/2, Bestial Swiftness 1/1, Unleashed Fury 5/5, Ferocity 5/5, Summon Hawk 1/1, Intimidation 1/1, Bestial Discipline 2/2, Frenzy 5/5, and Bestial Wrath 1/1. This tree centers on pet damage and mana; unspent Beast Mastery points do not increase damage.",
+      "text_es": "Dominio de bestias: Aspectos letales, Furia desatada, Ferocidad y Frenesí 5/5; Fuego enfocado y Disciplina de bestias 2/2; Rapidez de bestias, Invocar halcón, Intimidación e Ira de bestias 1/1; y Entrenamiento en aguante 3/5. Esta rama centra la build en el daño de la mascota y el maná; los puntos no invertidos en Dominio no aumentan el daño.",
+      "text_en": "Beast Mastery: Deadly Aspects, Unleashed Fury, Ferocity and Frenzy at 5/5; Focused Fire and Bestial Discipline at 2/2; Bestial Swiftness, Summon Hawk, Intimidation and Bestial Wrath at 1/1; and Endurance Training at 3/5. This tree centers on pet damage and mana; unspent Beast Mastery points do not increase damage.",
       "tags": [
         "HUNTER"
       ],
@@ -1592,10 +1592,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Beast Mastery Hunter Talent Tree Builds - WoW: Forever › Best Beast Mastery Hunter PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:beast-mastery:talents"
       ],
@@ -2218,28 +2218,28 @@
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Leveling Rotation for Survival Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Leveling as a Survival Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Survival Hunter",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-14"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Survival Hunter Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Survival Hunter DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/dps-leveling-tips",
-          "date": "2026-12-05"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:survival:leveling"
       ],
@@ -2681,8 +2681,8 @@
         "two-handed hunter",
         "lacerating strikes"
       ],
-      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Disparo Arcano mejorado 2/5, Picaduras mejoradas 3/3, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado, Filo de depredador y Reflejos de relámpago 5/5, Pies de plomo 3/3, Sobrevividor 3/5, Golpes salvajes, Trampas inteligentes, Ingenio y Exponer presa 2/2, Disciplina de superviviente 1/2, Golpes lacerantes 1/1. Con arma a dos manos Golpes lacerantes potencia Mordedura de mangosta y Puntería refuerza los disparos.",
-      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Arcane Shot 2/5, Improved Stings 3/3, Trueshot Aura 1/1 and Mortal Shots 4/5. Survival: Improved Tracking, Predator’s Edge and Lightning Reflexes 5/5, Surefooted 3/3, Survivalist 3/5, Savage Strikes, Clever Traps, Resourcefulness and Expose Prey 2/2, Survivalist’s Discipline 1/2, Lacerating Strikes 1/1. With a two-handed weapon, Lacerating Strikes boosts Mongoose Bite while Marksmanship strengthens the shots.",
+      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Disparo Arcano mejorado 1/5 y Lobo solitario 1/1, Picaduras mejoradas 3/3, Aura de disparo certero 1/1 y Disparos mortales 4/5. Supervivencia: Rastreo mejorado, Filo de depredador y Reflejos de relámpago 5/5, Pies de plomo 3/3, Sobrevividor 3/5, Golpes salvajes, Trampas inteligentes, Ingenio y Exponer presa 2/2, Disciplina de superviviente 1/2, Golpes lacerantes 1/1. Con arma a dos manos Golpes lacerantes potencia Mordedura de mangosta y Puntería refuerza los disparos.",
+      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Arcane Shot 1/5 and Lone Wolf 1/1, Improved Stings 3/3, Trueshot Aura 1/1 and Mortal Shots 4/5. Survival: Improved Tracking, Predator’s Edge and Lightning Reflexes 5/5, Surefooted 3/3, Survivalist 3/5, Savage Strikes, Clever Traps, Resourcefulness and Expose Prey 2/2, Survivalist’s Discipline 1/2, Lacerating Strikes 1/1. With a two-handed weapon, Lacerating Strikes boosts Mongoose Bite while Marksmanship strengthens the shots.",
       "tags": [
         "HUNTER"
       ],
@@ -2691,10 +2691,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Survival Hunter Talent Tree Builds - WoW: Forever › Best Survival Hunter Weaving PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:survival:talents"
       ],
@@ -2763,8 +2763,8 @@
         "beast mastery pet talents",
         "beast mastery raid build"
       ],
-      "text_es": "Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Matanza rápida 2/2, Aura de disparo certero 1/1 y Disparos mortales 4/5. Estos talentos de Puntería también mejoran la mascota por la herencia de estadísticas. La explicación prefiere Rastreo mejorado a Disparos mortales como aumento general, aunque el reparto anotado asigna 4/5 a Disparos mortales.",
-      "text_en": "Marksmanship: Lethal Attacks 5/5, Improved Stings 3/3, Careful Aim 5/5, Rapid Killing 2/2, Trueshot Aura 1/1, and Mortal Shots 4/5. Several talents from the Marksmanship tree also help the pet through stat inheritance. The explanation favors Improved Tracking over Mortal Shots as a blanket damage increase, although the decoded allocation assigns Mortal Shots 4/5.",
+      "text_es": "Puntería: Ataques letales y Afinar la puntería a 5/5, Picaduras mejoradas a 3/3, Matanza rápida a 2/2, Aura de disparo certero a 1/1 y Disparos mortales a 4/5. Ataques letales, Afinar la puntería y Aura de disparo certero también mejoran la mascota por la herencia de estadísticas. Disparos mortales resulta algo más fuerte que Rastreo mejorado como aumento general de daño, y el reparto le asigna 4/5.",
+      "text_en": "Marksmanship: Lethal Attacks and Careful Aim at 5/5, Improved Stings at 3/3, Rapid Killing at 2/2, Trueshot Aura at 1/1, and Mortal Shots at 4/5. Lethal Attacks, Careful Aim, and Trueshot Aura also help the pet through stat inheritance. Mortal Shots is slightly stronger than Improved Tracking as a blanket damage increase, and the allocation gives it 4/5.",
       "tags": [
         "HUNTER"
       ],
@@ -2773,10 +2773,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Beast Mastery Hunter Talent Tree Builds - WoW: Forever › Best Beast Mastery Hunter PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps",
-          "date": "2026-11-16"
+          "date": "2026-12-06"
         }
       ],
-      "updated": "2026-11-16",
+      "updated": "2026-12-16",
       "topics": [
         "class:hunter:beast-mastery:talents"
       ],
