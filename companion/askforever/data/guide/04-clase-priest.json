@@ -2695,10 +2695,10 @@
       "id": "clase-priest-build-sagrado-banda-60",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build de banda de Sagrado",
-      "title_en": "Holy Raid Build",
-      "summary_es": "Build de banda con Rezo de alivio, Renovar mejorado y apoyo de Disciplina.",
-      "summary_en": "Raid build with Prayer of Mending, Improved Renew, and Discipline support.",
+      "title_es": "Build general de banda de Sagrado",
+      "title_en": "Holy General Raid Build",
+      "summary_es": "Build de banda general recomendada para casi todos, con Rezo de alivio, Furia divina y Enfoque interno.",
+      "summary_en": "General raid build recommended for most players, with Prayer of Mending, Divine Fury, and Inner Focus.",
       "keywords_es": [
         "build banda Sagrado sacerdote",
         "talentos Holy raid nivel 60",
@@ -2731,6 +2731,43 @@
       "source_hashes": [
         "section:73545cf5b5a9d3470cf3e114ea23dcdb2da94974"
       ]
+    },
+    {
+      "id": "clase-priest-build-sagrado-banda-rendimiento-60",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build de banda de rendimiento de Sagrado",
+      "title_en": "Holy Throughput Raid Build",
+      "summary_es": "Build de rendimiento: 3 % más de crítico y Nova Sagrada si se apilan; solo en grupo organizado, Curación superior a 3 s.",
+      "summary_en": "Throughput raid build: 3% more crit and Holy Nova if stacked; organized groups only, Greater Heal returns to 3 seconds.",
+      "keywords_es": [
+        "build banda rendimiento Sagrado sacerdote",
+        "talentos Sagrado banda crítico nivel 60",
+        "build Nova Sagrada banda",
+        "Especialización Sagrada build",
+        "build sacerdote grupo organizado"
+      ],
+      "keywords_en": [
+        "holy priest throughput raid build",
+        "holy raid talents crit level 60",
+        "holy nova raid build",
+        "holy specialization build",
+        "organized group priest build"
+      ],
+      "text_es": "Disciplina: Amparo de alma 1/1, Meditación 3/3, Poder de la palabra mejorado: escudo 3/3, Agilidad mental 3/3, Disciplinas gemelas 5/5, Fuerza mental 5/5. Sagrado: Nova Sagrada 1/1, Rezo de alivio 1/1, Vinculación sagrada 1/1, Espíritu de redencción 1/1, Letanía de la Luz 1/2, Alcance Sagrado 1/2, Curación espiritual 3/3, Enfoque crepuscular 3/3, Renovar mejorado 3/3, Curación mejorada 3/3, Inspiración 3/3, Guía espiritual 5/5, Especialización Sagrada 5/5. Máxima sanación de banda: cambia Furia divina y Enfoque interno por 3 % más de crítico y Nova Sagrada; Alcance Sagrado suma 10 % al radio.",
+      "text_en": "Discipline: Soul Warding 1/1, Meditation 3/3, Improved Power Word: Shield 3/3, Mental Agility 3/3, Twin Disciplines 5/5, Mental Strength 5/5. Holy: Holy Nova 1/1, Prayer of Mending 1/1, Holy Binding 1/1, Spirit of Redemption 1/1, Litany of Light 1/2, Holy Reach 1/2, Spiritual Healing 3/3, Twilight Focus 3/3, Improved Renew 3/3, Improved Healing 3/3, Inspiration 3/3, Spiritual Guidance 5/5, Holy Specialization 5/5. For the most raid healing: it swaps Divine Fury and Inner Focus for 3% more crit and Holy Nova; Holy Reach adds 10% to the radius.",
+      "tags": [
+        "PRIEST"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Holy Priest Talent Tree Builds - WoW: Forever › Throughput Raid Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/priest/holy/talent-builds-pve-healer",
+          "date": "2026-12-17"
+        }
+      ],
+      "updated": "2026-12-17"
     },
     {
       "id": "clase-priest-build-sagrado-mazmorra-60",
