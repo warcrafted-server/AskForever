@@ -240,11 +240,11 @@
       ],
       "source_hashes": [
         "section:180be50b22ce58200948bacf3dd1bada8f0f5b40",
-        "section:4939a183f78b0a1c03d678670f7ee1a6229ad897",
         "section:5952b507110dfbbf818e9b5b4b6fc6ced2b0a066",
         "section:5ff59e474cbf9510a7b457d68069b166a662901e",
         "section:65ee6c79512d806cee42e5c340f8fa6242350e23",
         "section:7934f62052a2fcc15ecbd2ebba4cee1f7b65b02d",
+        "section:7adae79d0ae9fd8614fa44835b6ad9eacec2ee87",
         "section:90b7020bc0f765f1573a07a3a40acc9413f95a2a",
         "section:b8006c8b3204db6f7355bb436c0925f319a4ab08",
         "section:bc385d3f8681b5b7ebedbd573d0d0b979c189466",
@@ -306,7 +306,7 @@
       ],
       "source_hashes": [
         "section:0ef2e774df033a39a56e3cc1137ba58774a6b8d8",
-        "section:120725aa912d0cd7e063522dc46944f2f3602952",
+        "section:d332566f54cee4cc7bdf93ce2aef47166653d5de",
         "section:e84e9c7ab1efb3df69df0047185e8629632bc8cf"
       ]
     },
@@ -465,7 +465,13 @@
           "date": "2026-12-04"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:hunter:beast-mastery:leveling"
+      ],
+      "source_hashes": [
+        "section:5805325cb29135fa0e478806c5e2755b278e13d7"
+      ]
     },
     {
       "id": "clase-hunter-talentos-punteria-subida",
@@ -500,7 +506,13 @@
           "date": "2026-12-04"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:hunter:marksmanship:leveling"
+      ],
+      "source_hashes": [
+        "section:59e51e5c05d0c9f0ed59e27f899c921b659a4716"
+      ]
     },
     {
       "id": "clase-hunter-talentos-supervivencia-subida",
@@ -535,7 +547,13 @@
           "date": "2026-12-14"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:hunter:survival:leveling"
+      ],
+      "source_hashes": [
+        "section:73805518585eb729c1d37cd2aae336da36362524"
+      ]
     },
     {
       "id": "clase-hunter-hitos",
@@ -721,7 +739,7 @@
       "source_hashes": [
         "section:3fd2c85381c63aa0e591e1c5d659d5d6de616578",
         "section:46fce6253cbf34cd5d9d7b0fe6d482c81867ee53",
-        "section:4939a183f78b0a1c03d678670f7ee1a6229ad897",
+        "section:7adae79d0ae9fd8614fa44835b6ad9eacec2ee87",
         "section:c6da153dc5599024b096fd97b07e326182df761e"
       ]
     },
@@ -1471,7 +1489,7 @@
         "class:hunter:survival:stats"
       ],
       "source_hashes": [
-        "section:b4fbe94ac0a09bc1ceeddd2b7b7454a96be57b72",
+        "section:7878717062107ab36869ae6d2966a2c43c9023b1",
         "section:b8b866cb0e67191cc2f7987f16c258d66b39e2fd"
       ]
     },
@@ -1705,7 +1723,7 @@
         "class:hunter:beast-mastery:talents"
       ],
       "source_hashes": [
-        "section:53d089b11307bfbfd8999db2c93d5b9747725389"
+        "section:f713cf9b6271160ec9284331bfa51a135de2f44e"
       ]
     },
     {
@@ -2351,8 +2369,8 @@
       "source_hashes": [
         "section:266c4597069711a8b677f5c650a0e8a722121840",
         "section:73805518585eb729c1d37cd2aae336da36362524",
-        "section:8fe0cca8ed654d25f6c971ee93cb9a79e532f5e4",
-        "section:90fefe58e78a03d60fcd5c50b4054918572d8dbc"
+        "section:90fefe58e78a03d60fcd5c50b4054918572d8dbc",
+        "section:f5325dedfd28036c3d8e2575e1c82e3302f31df4"
       ]
     },
     {
@@ -2804,7 +2822,7 @@
         "class:hunter:survival:talents"
       ],
       "source_hashes": [
-        "section:120725aa912d0cd7e063522dc46944f2f3602952"
+        "section:d332566f54cee4cc7bdf93ce2aef47166653d5de"
       ]
     },
     {
@@ -3166,7 +3184,7 @@
       ],
       "source_hashes": [
         "section:200382937180ac98e1df2ceffc30edfedb2c4b99",
-        "section:3fe188ebfd3ea43a1ede03dbf8971cdbdcb3c7a0",
+        "section:84e90d4b85cb95b899e5dc3ea7a138318136bba3",
         "section:d793f427c29376d90d9fd3d39255289ef8ff91b5"
       ]
     },
@@ -3224,9 +3242,9 @@
         "class:hunter:survival:enchants"
       ],
       "source_hashes": [
-        "section:819786aa6785f607922a79625c1adcdf6f7e1bc1",
-        "section:b53774696ca27fbbf38627dd98918f10a023b929",
-        "section:c417fa5222c6699b3d936f381eb95266a1ed2944"
+        "section:0b48d43284f32e0759e78dc3517eddf0f99c5748",
+        "section:68935631a9bc8f9479219d44dc1a520a16bbcf88",
+        "section:800e5c6f2ab7db12c6de7f00d22ab7a632a247b9"
       ]
     },
     {

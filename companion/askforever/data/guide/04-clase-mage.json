@@ -157,8 +157,8 @@
         "class:mage:frost:overview"
       ],
       "source_hashes": [
-        "guide:a8c431980f841ea4f7d2d877697dfb5953e2d676",
-        "guide:aa99cd273a0b763b29af769a66190a4ce8e2dd40",
+        "section:33eec1ad9b16b299c23a9b47ae1b0923e24bfc0e",
+        "section:343239a68e2c5bfa22730ef133eed5e065f890f2",
         "section:ac327191622fc9c82a948153cfbf7e8fad69e733"
       ]
     },
@@ -571,7 +571,7 @@
         "section:52adeb7f99ce10adf073446dff74caae575749e3",
         "section:65574cf48c680b433e518d65dbf0b3a5faa61118",
         "section:914bc874590c1cec0b4c7ebd4ed69ce1fa55c2ef",
-        "section:e0990595135260a100222015ade0ea912423e104"
+        "section:db71ee09190bfa406e4779d1b24e0cdcf0b93fef"
       ]
     },
     {
@@ -1034,7 +1034,7 @@
         "section:31c5609fc30e981608826a7629f1029c648be3e5",
         "section:5cdaf030dd2bda6d08876cb231e250832aeb043f",
         "section:65574cf48c680b433e518d65dbf0b3a5faa61118",
-        "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d",
+        "section:70fc85bf7c57781d95c9ca150b7be94f101d83e1",
         "section:88a03952f5984354db2f328a7dc5dd20af92f5b9",
         "section:8c691e5e76f6e3b1ff05679e0d1322adb36bc793",
         "section:973ff0349de45c993d35fdb60a73a5ce3fdf73c8",
@@ -1152,7 +1152,7 @@
         "class:mage:arcane:overview"
       ],
       "source_hashes": [
-        "guide:a8c431980f841ea4f7d2d877697dfb5953e2d676",
+        "section:343239a68e2c5bfa22730ef133eed5e065f890f2",
         "section:581db85b33ee3e85ded3e59f7d4c52940b198e8c",
         "section:befaff6edc623d1fd50d0d5d6708181e2244021d"
       ]
@@ -1203,7 +1203,7 @@
         "class:mage:fire:overview"
       ],
       "source_hashes": [
-        "section:502f561eb826d854374ac8213be3f23403bd4748",
+        "section:0b3dac2c22f9efee16cddaad0e1416eef9cd199c",
         "section:5302603b8b7a44c7903e0a4e315b5c4222234156"
       ]
     },
@@ -1254,7 +1254,7 @@
       ],
       "source_hashes": [
         "section:13076b6abda599255a51b5b2844ceb7954cf69f1",
-        "section:e79b13c2d05cdd97fbf0c249381b26d24a67bb1f"
+        "section:a78badb44f7fb396c1821ff70ed8019127ff425b"
       ]
     },
     {
@@ -1301,8 +1301,8 @@
         "class:mage:arcane:overview"
       ],
       "source_hashes": [
-        "guide:a8c431980f841ea4f7d2d877697dfb5953e2d676",
-        "section:3086d61e1603bd77328e37a6ed50953d13522230"
+        "section:3086d61e1603bd77328e37a6ed50953d13522230",
+        "section:343239a68e2c5bfa22730ef133eed5e065f890f2"
       ]
     },
     {
@@ -1343,7 +1343,7 @@
         "class:mage:arcane:stats"
       ],
       "source_hashes": [
-        "section:1357c896547602d519cc4ed0d222c96dedbfdfcb"
+        "section:12f8b546518959aacfc35446f6ad6cc91c3eb691"
       ]
     },
     {
@@ -1391,8 +1391,8 @@
         "class:mage:fire:stats"
       ],
       "source_hashes": [
-        "guide:aa99cd273a0b763b29af769a66190a4ce8e2dd40",
-        "section:ed0030c7d2ca489d2b0efe0bb449c9cfddabc5ff"
+        "section:25456dbfdd09112c7eae832b42533a88254ffdcc",
+        "section:33eec1ad9b16b299c23a9b47ae1b0923e24bfc0e"
       ]
     },
     {
@@ -1433,7 +1433,7 @@
         "class:mage:frost:stats"
       ],
       "source_hashes": [
-        "section:c285c32d9d20f1ea2bb23a7758ad93024201f92f"
+        "section:364c843b14367c32807ba1b12a16685e8137b557"
       ]
     },
     {
@@ -1486,9 +1486,9 @@
         "class:mage:arcane:rotation"
       ],
       "source_hashes": [
-        "section:6d749148c52f1075ce3201a7308a11704ff831fe",
-        "section:a37d63aac2e8b17dc5e110cde22bf3b8f85bda43",
-        "section:d8fbaf701242cbd51b55dd19ff1301ca6918a238"
+        "section:1d620b1880911e00403690cf3a261c19729adadc",
+        "section:608b5f372e5644ae43addb28faf94b021928cd8a",
+        "section:e64631c07c0dcc0f1fad4acca77b61a38e876b6b"
       ]
     },
     {
@@ -1555,11 +1555,11 @@
         "class:mage:arcane:talents"
       ],
       "source_hashes": [
+        "section:0271232bd765d1657ecf2b61db7d3bab08edf90b",
+        "section:1d620b1880911e00403690cf3a261c19729adadc",
         "section:3086d61e1603bd77328e37a6ed50953d13522230",
-        "section:5f9a0cc83d872d8fbc606574696ce8837d5b45b1",
-        "section:6d749148c52f1075ce3201a7308a11704ff831fe",
-        "section:a37d63aac2e8b17dc5e110cde22bf3b8f85bda43",
-        "section:f9ebf727e929a683be20e2d819ffa92e19d0c858"
+        "section:608b5f372e5644ae43addb28faf94b021928cd8a",
+        "section:7955dffbd442a23a8cfd5e3da35bbebca40153b9"
       ]
     },
     {
@@ -1607,7 +1607,7 @@
       ],
       "source_hashes": [
         "section:403f62142b48c094f0554aba3efcd34eb8c3bf10",
-        "section:d8fbaf701242cbd51b55dd19ff1301ca6918a238"
+        "section:e64631c07c0dcc0f1fad4acca77b61a38e876b6b"
       ]
     },
     {
@@ -1648,7 +1648,7 @@
         "class:mage:fire:rotation"
       ],
       "source_hashes": [
-        "section:08a94efa984bc36e232333b7fb1dd6c9006dbb33"
+        "section:428d3b79c7926a0dd1ac1dd25c3ea07e1990c0e3"
       ]
     },
     {
@@ -1689,7 +1689,7 @@
         "class:mage:fire:rotation"
       ],
       "source_hashes": [
-        "section:08a94efa984bc36e232333b7fb1dd6c9006dbb33"
+        "section:428d3b79c7926a0dd1ac1dd25c3ea07e1990c0e3"
       ]
     },
     {
@@ -1736,8 +1736,8 @@
         "class:mage:fire:rotation"
       ],
       "source_hashes": [
-        "section:98e680db5fd0d42de2bf422509899b009e957ba9",
-        "section:bc060394e015acbcb2bcc483364a3d90852458dd"
+        "section:51f4898a9b0f6a5f77fa09ac50fc98c2be27a3a6",
+        "section:98e680db5fd0d42de2bf422509899b009e957ba9"
       ]
     },
     {
@@ -1867,7 +1867,7 @@
         "class:mage:arcane:talents"
       ],
       "source_hashes": [
-        "section:f9ebf727e929a683be20e2d819ffa92e19d0c858"
+        "section:0271232bd765d1657ecf2b61db7d3bab08edf90b"
       ]
     },
     {
@@ -1949,7 +1949,7 @@
         "class:mage:fire:talents"
       ],
       "source_hashes": [
-        "section:d92131b94e74273154a3d6858b8f4d82ded7d0ab"
+        "section:dcb8733c8ab6a72338b6570cfdecdb3776ed42bc"
       ]
     },
     {
@@ -1987,7 +1987,13 @@
           "date": "2026-12-13"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:mage:fire:talents"
+      ],
+      "source_hashes": [
+        "section:dcb8733c8ab6a72338b6570cfdecdb3776ed42bc"
+      ]
     },
     {
       "id": "clase-mage-build-fuego-pirofrio",
@@ -2027,7 +2033,7 @@
         "class:mage:fire:talents"
       ],
       "source_hashes": [
-        "section:d92131b94e74273154a3d6858b8f4d82ded7d0ab"
+        "section:dcb8733c8ab6a72338b6570cfdecdb3776ed42bc"
       ]
     },
     {
@@ -2229,7 +2235,13 @@
           "date": "2026-11-30"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:mage:frost:talents"
+      ],
+      "source_hashes": [
+        "section:17d757ee8eff07e4cb1a573df7351056a2a3d0fe"
+      ]
     },
     {
       "id": "clase-mage-build-escarcha-pvp",
@@ -2683,7 +2695,7 @@
         "class:mage:arcane:leveling"
       ],
       "source_hashes": [
-        "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d"
+        "section:70fc85bf7c57781d95c9ca150b7be94f101d83e1"
       ]
     },
     {
@@ -2850,7 +2862,7 @@
         "class:mage:frost:abilities"
       ],
       "source_hashes": [
-        "section:f6dd8bde6f0bfe29dbd8b65b366a56b97624c75e"
+        "section:00fbee73b6821830762d3d016a5e604139bd9921"
       ]
     },
     {
@@ -2898,8 +2910,8 @@
         "class:mage:frost:abilities"
       ],
       "source_hashes": [
-        "section:c13c305f5763bbea55397f87bf3bf367dc39d2c5",
-        "section:f6dd8bde6f0bfe29dbd8b65b366a56b97624c75e"
+        "section:00fbee73b6821830762d3d016a5e604139bd9921",
+        "section:c13c305f5763bbea55397f87bf3bf367dc39d2c5"
       ]
     },
     {
@@ -2953,9 +2965,9 @@
         "class:mage:fire:abilities"
       ],
       "source_hashes": [
-        "section:20f78f6f5b5995262856a268dbcd27616112f304",
+        "section:2aa3bdc2b2c39be420f38ae8eb1bcdd9e1beaf91",
         "section:c5274d5ead709fb6f52660ce6136bf698590f167",
-        "section:ff5ca4780e654b8044625d80f582157df01a0456"
+        "section:e2d68cbeba6c35ac0603c967858901b6de71df8e"
       ]
     },
     {
@@ -3064,7 +3076,7 @@
         "class:mage:arcane:leveling"
       ],
       "source_hashes": [
-        "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d",
+        "section:70fc85bf7c57781d95c9ca150b7be94f101d83e1",
         "section:f509ed8f0eb4dfd278fa47245efa31bb272707b7"
       ]
     },
@@ -3134,9 +3146,9 @@
       ],
       "source_hashes": [
         "section:3bdcfbe87abd3bafe64021a6ec1ad64833e521be",
-        "section:7e6c16bcbf7d5cffe68d89d76fd0050ef6b2223d",
-        "section:b5875fc5aaeedf357eeb06dc422a8edb7e311182",
-        "section:b6af16406d7cc0735790020fb7f9a19644b2fafc"
+        "section:70fc85bf7c57781d95c9ca150b7be94f101d83e1",
+        "section:b6af16406d7cc0735790020fb7f9a19644b2fafc",
+        "section:e7e6e64ae70c3cb8641fe9824c9d3d46c5026f08"
       ]
     },
     {
@@ -3186,7 +3198,7 @@
         "class:mage:frost:leveling"
       ],
       "source_hashes": [
-        "section:65d241bdb00f8e1e4d224f3973343c62c472a4d8",
+        "section:76a57802e0abba96999160cb597f0e0d7338c636",
         "section:ec859a520f87e9fa9d332e27ae7c9668f3063a0e"
       ]
     }

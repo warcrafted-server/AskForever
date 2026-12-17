@@ -1185,8 +1185,8 @@
       "source_hashes": [
         "section:106e8b4f1c7186b410345f8c5c7aa72928dd3306",
         "section:140fcb3add1f5c53c4d97f2d63548c10ac3b35fb",
-        "section:1fcd085b883314811605a08ec64ef913cdd19176",
         "section:70c0e613f0789982fba49e0db47650ea1bbc9c57",
+        "section:aa19e84d25e63ea509098755a04e511fe7e501d2",
         "section:f7161381970c8f1dc06a46c24682373349b27da0"
       ]
     },
@@ -1543,17 +1543,19 @@
       ],
       "updated": "2026-12-16",
       "topics": [
-        "class:druid:balance:leveling",
+        "class:druid:balance:enchants",
+        "class:druid:balance:overview",
         "class:druid:feral:leveling",
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
         "section:1590205fbf3ac677abf9201b074ff553690750b4",
-        "section:488b7479faac4db85dbdd180f4ce6b795a779385",
         "section:4b4fd928916bf963a74bcb13aebdb13c8dd50215",
+        "section:80f49538898c270bf804943eb1127aa2ac4f27e9",
         "section:cb905fd9d86094c50c5532d94ccbcf525be9323e",
-        "section:d2513ec5ece2ae8b9b6e8ce25a644949a751c04c"
+        "section:d2513ec5ece2ae8b9b6e8ce25a644949a751c04c",
+        "section:d6145cf787460fea7ed50bc8bea658f89d37d006",
+        "section:dd48f9657d54ed5c3a7e6363a2bee4d21812bc7f"
       ]
     },
     {
@@ -1644,10 +1646,10 @@
         "section:5c32918820f271ad14a658515fde08fc4278bc1b",
         "section:60e162e18a9a45fa09e270b4d75e0cec729cb74d",
         "section:b153582525b63c9c9352975036c5517a51be2dbe",
-        "section:b70f4ec478ddf0a23d95abe846215a47f03cf436",
         "section:cb74403afcf67f32f4f298306119266186983090",
         "section:dd92549e3deed4432030445deb4101fe72e37c88",
-        "section:ddf87fac7dd5ef5c82e65aabdee91c9d97fd589e"
+        "section:ddf87fac7dd5ef5c82e65aabdee91c9d97fd589e",
+        "section:f07ae54817bc51f9620c95d69d94363bc31f5af5"
       ]
     },
     {
@@ -1700,7 +1702,7 @@
         "class:druid:balance:stats"
       ],
       "source_hashes": [
-        "section:52de31cb4bf74e245837d24ecac96c0e1188260e",
+        "section:1a94f880b9bfa355068331151b6dcfe86e007e97",
         "section:e7504b2080b6f08bfd2427035aa1873caec61be7",
         "section:ec16bdba7c32f33ad9c5d9d56ac65a9d3f16ae2e"
       ]
@@ -1816,9 +1818,10 @@
         "class:druid:feral:stats"
       ],
       "source_hashes": [
-        "section:011ef23da83937a1a78bc981b9bb4a7b902d451b",
         "section:211854d235b4e9cf635662913690dc90f0bea247",
-        "section:fbf2650c9abb48069ab98695ef222ad68d5b57ed"
+        "section:42b17260bb44d47fccb175c6512513ebdfac0ea2",
+        "section:7ca403a53e10bbd0baa5809b927183eddacbd3ed",
+        "section:f597996956f5d7a8c5de9f32809466919ea01cdc"
       ]
     },
     {
@@ -1866,7 +1869,7 @@
       ],
       "source_hashes": [
         "section:644caea9c1fe36fbbd25ab6421a11328dabd721c",
-        "section:ea48f95d5ac58f539870acc856cdb39c5ca584d0"
+        "section:ee177167ea27096868cf524d2f622fe39d9a2ddc"
       ]
     },
     {
@@ -2573,8 +2576,8 @@
         "class:druid:feral:talents"
       ],
       "source_hashes": [
-        "section:190a5d13f6ffb799b251c91c81ff5afac5e0573a",
-        "section:211854d235b4e9cf635662913690dc90f0bea247"
+        "section:211854d235b4e9cf635662913690dc90f0bea247",
+        "section:2add3b4a9002ee02807c4ae0068e153bac15ca53"
       ]
     },
     {
@@ -2620,8 +2623,8 @@
         "class:druid:feral:talents"
       ],
       "source_hashes": [
-        "section:190a5d13f6ffb799b251c91c81ff5afac5e0573a",
-        "section:211854d235b4e9cf635662913690dc90f0bea247"
+        "section:211854d235b4e9cf635662913690dc90f0bea247",
+        "section:2add3b4a9002ee02807c4ae0068e153bac15ca53"
       ]
     },
     {
@@ -2668,7 +2671,7 @@
       ],
       "source_hashes": [
         "section:211854d235b4e9cf635662913690dc90f0bea247",
-        "section:6704cab440462e6f8448cfc5c53a442731178ac4"
+        "section:9b491721114e61989e43952945aaa257ebe24056"
       ]
     },
     {
@@ -2715,7 +2718,7 @@
       ],
       "source_hashes": [
         "section:211854d235b4e9cf635662913690dc90f0bea247",
-        "section:6704cab440462e6f8448cfc5c53a442731178ac4"
+        "section:9b491721114e61989e43952945aaa257ebe24056"
       ]
     },
     {
@@ -2754,7 +2757,7 @@
         "class:druid:restoration:talents"
       ],
       "source_hashes": [
-        "section:5ff0fe833fa287774e21e471a0af5e544402a72c"
+        "section:9af76609ab29968f50c4449fe522af0ab4bc6dda"
       ]
     },
     {
@@ -2793,7 +2796,7 @@
         "class:druid:restoration:talents"
       ],
       "source_hashes": [
-        "section:5ff0fe833fa287774e21e471a0af5e544402a72c"
+        "section:9af76609ab29968f50c4449fe522af0ab4bc6dda"
       ]
     },
     {
@@ -2832,7 +2835,7 @@
         "class:druid:restoration:talents"
       ],
       "source_hashes": [
-        "section:7481687e5e339fccb85c4cc1f2562eecd4e0b74f"
+        "section:389bdb8c62ee7b3784deeb6925c4b47669c578e1"
       ]
     },
     {
@@ -2871,7 +2874,7 @@
         "class:druid:restoration:talents"
       ],
       "source_hashes": [
-        "section:7481687e5e339fccb85c4cc1f2562eecd4e0b74f"
+        "section:389bdb8c62ee7b3784deeb6925c4b47669c578e1"
       ]
     },
     {
@@ -4205,7 +4208,7 @@
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "section:4d7f88cefe2a825127ae27d83998150cba9988fb"
+        "section:e7d9b9a2b8056cbc437ffceceebef9472986cc07"
       ]
     },
     {
@@ -4625,7 +4628,7 @@
       ],
       "source_hashes": [
         "section:1590205fbf3ac677abf9201b074ff553690750b4",
-        "section:488b7479faac4db85dbdd180f4ce6b795a779385"
+        "section:d6145cf787460fea7ed50bc8bea658f89d37d006"
       ]
     },
     {
@@ -4932,8 +4935,8 @@
       ],
       "source_hashes": [
         "section:188c6e3c6e70c2bf75f3a312b20d7e0323495170",
-        "section:b85b1a6770083614760f43794a4956324872ef7b",
-        "section:bc8cd426850dcd14e70706250ab9d0e4802b44bc"
+        "section:5f2e101fff2e3bf059f2a30cdd063c1c4a75336b",
+        "section:67ecd6829e92a28aaa6bb96febe2008e86f09969"
       ]
     },
     {
@@ -5114,7 +5117,7 @@
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:bfef7353879d0e36d93ffeb7a59e2491c9163396"
+        "section:ebb8a59754ab5df6b0a1387cd2272fbe04dd7620"
       ]
     },
     {
@@ -5161,7 +5164,7 @@
         "class:druid:balance:enchants"
       ],
       "source_hashes": [
-        "section:bfef7353879d0e36d93ffeb7a59e2491c9163396"
+        "section:ebb8a59754ab5df6b0a1387cd2272fbe04dd7620"
       ]
     },
     {
@@ -5213,7 +5216,7 @@
         "class:druid:feral:enchants"
       ],
       "source_hashes": [
-        "section:73fadc03e607b5adc4821e17d897d7513dd2ac58",
+        "section:8f96a73ad9b106d5a7d31b5966d60fe2b2afbf5b",
         "section:d7f40bfe29645a5a7cde69041e1058290a7e441f"
       ]
     },
@@ -5260,7 +5263,7 @@
         "class:druid:restoration:enchants"
       ],
       "source_hashes": [
-        "section:3eb0c573842268d71aee11a0eab581605d9efad6"
+        "section:9e2db373787235da12d3f41f49d38673a8fa125d"
       ]
     },
     {
@@ -5296,7 +5299,13 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:druid:extra:balance-druid-leveling-guide-for-wow-forever"
+      ],
+      "source_hashes": [
+        "section:adf1c6a8080f6c4af9c3293759682010fe41dd7c"
+      ]
     },
     {
       "id": "clase-druid-build-moonglow-31-0-20",
@@ -5331,7 +5340,13 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:druid:extra:moonglow-druid-hybrid-guide-for-wow-forever"
+      ],
+      "source_hashes": [
+        "section:40cd7a5f0538abf51e904d41c6b5d9a22b09dcf4"
+      ]
     },
     {
       "id": "clase-druid-build-feral-tanque-cat-conscious",
@@ -5372,7 +5387,15 @@
           "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:druid:feral:stats",
+        "class:druid:feral:talents"
+      ],
+      "source_hashes": [
+        "section:211854d235b4e9cf635662913690dc90f0bea247",
+        "section:9b491721114e61989e43952945aaa257ebe24056"
+      ]
     },
     {
       "id": "clase-druid-build-restauracion-profunda-mazmorra",
@@ -5407,7 +5430,13 @@
           "date": "2026-12-15"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:druid:restoration:talents"
+      ],
+      "source_hashes": [
+        "section:389bdb8c62ee7b3784deeb6925c4b47669c578e1"
+      ]
     }
   ]
 }

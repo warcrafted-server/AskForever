@@ -295,10 +295,10 @@
         "class:paladin:retribution:rotation"
       ],
       "source_hashes": [
+        "section:37d2ebc0eacaa787f26dd78d4451180d1219de2f",
         "section:3ffebffbe805516d062763f5897dd2e0dd3b3cf6",
-        "section:73f897a1ad598057a2ff768e2aa91a5a5f33364d",
-        "section:b07086cea79a600fea410483650d49bcc16be54c",
-        "section:bbd23d7937186416a7c779a4fd77ffefaf43f620"
+        "section:bbd23d7937186416a7c779a4fd77ffefaf43f620",
+        "section:ef6e09ed63db4d28556a6f95795aeeeb2dc08964"
       ]
     },
     {
@@ -629,9 +629,9 @@
         "class:paladin:retribution:rotation"
       ],
       "source_hashes": [
+        "section:37d2ebc0eacaa787f26dd78d4451180d1219de2f",
         "section:51c329549311e5a273c56d8946086f5d06b9c7e3",
         "section:6a1ffdc9139a6c63030b4e76b7440488013de862",
-        "section:73f897a1ad598057a2ff768e2aa91a5a5f33364d",
         "section:9302163ba05ae3d46ad2581a4659c88fc01ca831",
         "section:a54433344f51d0ee224f4511ff1293be83e1084a"
       ]
@@ -1169,7 +1169,7 @@
         "section:576c08dc1e411b0103d71403b3e5d55105fcb5ab",
         "section:5f74e4ec70a3b103611846256100f72632224a09",
         "section:ad9869f833ef2f2fd5778eb85d32ba27b3058eb1",
-        "section:b07086cea79a600fea410483650d49bcc16be54c"
+        "section:ef6e09ed63db4d28556a6f95795aeeeb2dc08964"
       ]
     },
     {
@@ -1377,8 +1377,8 @@
       "source_hashes": [
         "section:30b090bf959261abd1625aafb9d2e0c43035d278",
         "section:6d50402e17783ba758a9eccee614c9fc0338fc7a",
-        "section:b07086cea79a600fea410483650d49bcc16be54c",
-        "section:b57620293c5e08723d5f9c042e8c86a9cc5a56d9"
+        "section:b57620293c5e08723d5f9c042e8c86a9cc5a56d9",
+        "section:ef6e09ed63db4d28556a6f95795aeeeb2dc08964"
       ]
     },
     {
@@ -1813,7 +1813,13 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:paladin:extra:wow-forever-crowd-sourced-protection-paladin-guide"
+      ],
+      "source_hashes": [
+        "section:53d08a6ad6f7160b619178092d192b5b3ab45322"
+      ]
     },
     {
       "id": "clase-paladin-build-proteccion-escudo-sagrado",
@@ -1848,7 +1854,13 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:paladin:extra:wow-forever-holy-shield-protection-paladin-guide"
+      ],
+      "source_hashes": [
+        "section:53fada01031f8e5bf8cb2899399dc936d15be3ae"
+      ]
     },
     {
       "id": "clase-paladin-build-represion-pve-unsealed",
@@ -2078,7 +2090,13 @@
           "date": "2026-10-08"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:paladin:extra:wow-forever-twist-of-light-retribution-paladin-guide"
+      ],
+      "source_hashes": [
+        "section:bd06a385da10a831c94aac9bc354e9477483ab4a"
+      ]
     },
     {
       "id": "clase-paladin-stats-sagrado",
@@ -2128,7 +2146,9 @@
         "class:paladin:holy:stats"
       ],
       "source_hashes": [
-        "section:87a602b46b76c9e79276f6db439077c984c8b201"
+        "guide:2b1d286325005a61bba0ad87b13712fcdc2d5d15",
+        "section:245569c041d72c9e186bb6c8ea92751b0efe3397",
+        "section:989a4d036e103f4b060272cc8bdc21803b832c3e"
       ]
     },
     {
@@ -2659,7 +2679,7 @@
         "class:paladin:retribution:talents"
       ],
       "source_hashes": [
-        "section:d48fbd09bd6cee4a5c32b4f1107df3fd2692bbb3",
+        "section:cf8b763f8bf53ebbb6f502ca4bf049a614d62036",
         "section:f17b176acf4f1908a0adddca519876afff7cfc44"
       ]
     },
@@ -2876,7 +2896,13 @@
           "date": "2026-12-06"
         }
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-17",
+      "topics": [
+        "class:paladin:holy:leveling"
+      ],
+      "source_hashes": [
+        "section:097455c0b6b4c07acf3f0618a353ce106adaf1f3"
+      ]
     },
     {
       "id": "clase-paladin-build-proteccion-subir",
@@ -3077,7 +3103,7 @@
       ],
       "source_hashes": [
         "section:1e41acc97d7aa841820103f515312b147446d28a",
-        "section:c993c87971cbcc8aa7f078530bf938d3262baccb"
+        "section:9fe91c495d6ad94a83c7b660a2484898fb8aac58"
       ]
     },
     {
@@ -3735,8 +3761,8 @@
         "class:paladin:holy:enchants"
       ],
       "source_hashes": [
-        "section:7bffdc2dbc6376fa423eba999f43a9be1f279af2",
-        "section:c9ebeb1ef686666fd6749d86ea7ef7cf35467310"
+        "section:d3c400c1a0b712bf99f929d41582e5376e7d3250",
+        "section:dba141b0f74a7b94f0dbcd550e8dda045d56b396"
       ]
     },
     {
@@ -3912,8 +3938,7 @@
         "class:paladin:retribution:enchants"
       ],
       "source_hashes": [
-        "section:11b412b09c60c8b361d4e3555672cb40ba6ad2d6",
-        "section:8e0df34445504ddacff882a4d27799763317455a"
+        "section:09a8ec3a57b1516186ef895f65ac822f23cc4aae"
       ]
     },
     {
@@ -3990,11 +4015,12 @@
         "class:paladin:retribution:enchants"
       ],
       "source_hashes": [
-        "section:32a9264fb304100ff499d6e06dbf20a0caf58d95",
-        "section:3de1c2f751de90489d613da9928325629345d439",
-        "section:5eabe06566cb868113311144a308960d72ab0027",
-        "section:7791d58619abe9c908a7b10ed625f62d277ffc9a",
-        "section:c3a4dd3dec67086546cac6b5e167fc0e04e4a781"
+        "section:0a630cd090f3b11e86c8975342dd0a9fba8f3eab",
+        "section:7ada262dfba9c2e0c567ef791891678f8120abe4",
+        "section:d3005aa00d7bb09c62b40ef57f4d300395c09dd4",
+        "section:e6b2314f3e9b33831bb349894cf12d0f9d1c220d",
+        "section:f41ff885ad31bb29bf66d24fcf53308214ae3bf2",
+        "section:f8de9e839f0f8f48c319be7ae9a838e865160807"
       ]
     }
   ]
