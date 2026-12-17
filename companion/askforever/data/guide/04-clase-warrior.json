@@ -2563,7 +2563,7 @@
         "Arms Mortal Strike"
       ],
       "text_es": "Armas: Golpe heroico mejorado 3/3, Desgarrar mejorado 3/3, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2, Control de furia 1/1, Heridas profundas 3/3, Lanzazo 1/1, Especialización en armas de dos manos 3/3, Clavar 2/2, Fragor de la sangre 2/2, Golpes de barrido 1/1, Maestro de armas 5/5, Embate mejorado 2/2, Golpe mortal 1/1.",
-      "text_en": "Arms: Improved Heroic Strike 3/3, Improved Rend 3/3, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management 1/1, Deep Wounds 3/3, Spearing Strike 1/1, Two-Handed Weapon Specialization 3/3, Impale 2/2, Bloodthrill 2/2, Sweeping Strikes 1/1, Weaponmaster 5/5, Improved Slam 2/2, Mortal Strike 1/1.",
+      "text_en": "Arms: Improved Heroic Strike 3/3, Improved Rend 3/3 and Improved Tactical Mastery 3/3, plus Improved Overpower 2/2, Anger Management 1/1 and Deep Wounds 3/3; then Spearing Strike 1/1 and Two-Handed Weapon Specialization 3/3, plus Impale 2/2 and Bloodthrill 2/2, Sweeping Strikes 1/1 and Weaponmaster 5/5; finally Improved Slam 2/2 and Mortal Strike 1/1.",
       "tags": [
         "WARRIOR"
       ],
@@ -2572,10 +2572,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Arms Warrior Talent Tree Builds - WoW: Forever › Best Arms Warrior PVE Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-16"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:arms:talents"
       ],
@@ -2601,8 +2601,8 @@
         "Arms Warrior build",
         "Arms Mortal Strike"
       ],
-      "text_es": "Furia: Crueldad 5/5, Ira persistente 5/5, Enfurecer 5/5, Ejecutar mejorado 2/2. Protección: Sanguinario mejorado 2/2. La build invierte mucho en Armas para conservar Golpe mortal; Deseo de la Muerte exigiría renunciar a él. Enfurecer es flexible: si no recibes ataques, Voz retumbante ayuda a mantener gritos o Cólera desbocada a generar furia.",
-      "text_en": "Fury: Cruelty 5/5, Lingering Rage 5/5, Enrage 5/5, Improved Execute 2/2. Protection: Improved Bloodrage 2/2. The build invests heavily in Arms to keep Mortal Strike; Death Wish would require giving it up. Enrage is flexible: if you will not take attacks, Booming Voice supports shouts or Unbridled Wrath adds Rage.",
+      "text_es": "Furia: Crueldad 5/5, Cólera desbocada 5/5, Enfurecer 5/5, Golpes temerarios 1/1, Ejecutar mejorado 2/2. Protección: Sanguinario mejorado 1/2. La build llega en Furia a Golpes temerarios, Enfurecer y Ejecutar mejorado; no toma Deseo de la Muerte porque exigiría dejar Golpe mortal. Dos puntos flexibles: Cólera desbocada aporta cerca de un 0.3% de daño a un objetivo y puede pasar a Ira persistente para el daño total fuera de jefes; Golpes temerarios frente a un punto extra en Sanguinario mejorado, porque complica la rotación por una mejora mínima y es mejor omitirlo si eres nuevo con Armas.",
+      "text_en": "Fury: Cruelty 5/5 and Unbridled Wrath 5/5, plus Enrage 5/5, Reckless Swings 1/1 and Improved Execute 2/2. Protection: Improved Bloodrage 1/2. The build reaches Reckless Swings, Enrage and Improved Execute in Fury; it skips Death Wish because that would mean dropping Mortal Strike. Two flex choices: Unbridled Wrath adds about 0.3% damage on one target and can move to Lingering Rage for overall damage outside boss fights; Reckless Swings versus an extra point in Improved Bloodrage, since it complicates the rotation for a tiny gain and is best avoided if you are new to Arms.",
       "tags": [
         "WARRIOR"
       ],
@@ -2611,10 +2611,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Arms Warrior Talent Tree Builds - WoW: Forever › Best Arms Warrior PVE Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-16"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:arms:talents"
       ],
@@ -2823,8 +2823,8 @@
       "status": "editorial",
       "title_es": "Furia: talentos JcJ (1/2)",
       "title_en": "Fury: PvP talents (1/2)",
-      "summary_es": "Build JcJ de Furia con aguante, movilidad y control.",
-      "summary_en": "Fury PvP build with sustain, mobility, and control.",
+      "summary_es": "Build JcJ de Furia con movilidad y control.",
+      "summary_en": "Fury PvP build with mobility and control.",
       "keywords_es": [
         "talentos Furia JcJ",
         "build PvP Guerrero Furia",
@@ -2836,7 +2836,7 @@
         "Improved Intercept"
       ],
       "text_es": "Armas: Desvío 3/5, Desgarrar mejorado 3/3, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2, Control de furia 1/1, Heridas profundas 3/3, Clavar 2/2. Furia: Voz retumbante 5/5, Crueldad 5/5, Precisión furiosa 1/3, Aullido penetrante 1/1, Manía sangrienta 3/3, Enfurecer 5/5, Golpes temerarios 1/1, Ira rabiosa mejorada 2/2.",
-      "text_en": "Arms: Deflection 3/5, Improved Rend 3/3, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management 1/1, Deep Wounds 3/3, Impale 2/2. Fury: Booming Voice 5/5, Cruelty 5/5, Furious Precision 1/3, Piercing Howl 1/1, Blood Craze 3/3, Enrage 5/5, Reckless Swings 1/1, Improved Berserker Rage 2/2.",
+      "text_en": "Arms: Deflection 3/5, Improved Rend 3/3 and Improved Tactical Mastery 3/3, plus Improved Overpower 2/2, Anger Management 1/1 and Deep Wounds 3/3; then Impale 2/2. Fury: Booming Voice 5/5, Cruelty 5/5 and Furious Precision 1/3, plus Piercing Howl 1/1 and Blood Craze 3/3, then Enrage 5/5, Reckless Swings 1/1 and Improved Berserker Rage 2/2.",
       "tags": [
         "WARRIOR"
       ],
@@ -2845,10 +2845,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:fury:talents"
       ],
@@ -2862,8 +2862,8 @@
       "status": "editorial",
       "title_es": "Furia: talentos JcJ (2/2)",
       "title_en": "Fury: PvP talents (2/2)",
-      "summary_es": "Build JcJ de Furia con aguante, movilidad y control.",
-      "summary_en": "Fury PvP build with sustain, mobility, and control.",
+      "summary_es": "Build JcJ de Furia con movilidad y control.",
+      "summary_en": "Fury PvP build with mobility and control.",
       "keywords_es": [
         "talentos Furia JcJ",
         "build PvP Guerrero Furia",
@@ -2874,8 +2874,8 @@
         "Fury Warrior PvP build",
         "Improved Intercept"
       ],
-      "text_es": "Furia: Deseo de la Muerte 1/1, Bebedor de entrañas 2/2, Intercepción mejorada 2/2, Torbellino mejorado 2/2, Aluvión 3/3, Sed de sangre 1/1. Aunque Furia es más débil que Armas en JcJ, la build añade aguante, permite quitar raíces y ralentizaciones con Ira rabiosa mejorada y acorta la reutilización de Interceptar.",
-      "text_en": "Fury: Death Wish 1/1, Gore Drinker 2/2, Improved Intercept 2/2, Improved Whirlwind 2/2, Flurry 3/3, Bloodthirst 1/1. In PvP, this build is weaker than Arms but adds sustain, removes roots and slows with Improved Berserker Rage, and reduces Intercept cooldown.",
+      "text_es": "Furia: Deseo de la Muerte 1/1, Bebedor de entrañas 2/2, Intercepción mejorada 2/2, Torbellino mejorado 2/2, Aluvión 3/3, Sed de sangre 1/1. Aunque Furia es más débil que Armas en JcJ, la build permite quitar raíces y ralentizaciones con Ira rabiosa mejorada y acorta la reutilización de Interceptar.",
+      "text_en": "Fury: Death Wish 1/1, Gore Drinker 2/2 and Improved Intercept 2/2, plus Improved Whirlwind 2/2, Flurry 3/3 and Bloodthirst 1/1. In PvP this build is weaker than Arms, but it can remove roots and slows with Improved Berserker Rage and lowers the Intercept cooldown.",
       "tags": [
         "WARRIOR"
       ],
@@ -2884,10 +2884,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:fury:talents"
       ],
@@ -3264,8 +3264,8 @@
         "Arms leveling build",
         "Improved Charge Warrior"
       ],
-      "text_es": "Armas: Desvío 5/5, Desgarrar mejorado 3/3, Embestir mejorado 2/2, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2, Control de furia 1/1, Heridas profundas 3/3, Especialización en armas de dos manos 3/3, Clavar 2/2, Fragor de la sangre 2/2, Golpes de barrido 1/1, Maestro de armas 5/5, Embate mejorado 2/2, Golpe mortal 1/1. Furia: Crueldad 5/5, Ira persistente 5/5, Aullido penetrante 1/1, Enfurecer 5/5. Para subir, omite Sanguinario mejorado y Golpe heroico mejorado: Golpe heroico gasta y frena la furia, mientras Sanguinario convierte furia en salud de forma ineficiente.",
-      "text_en": "Arms: Deflection 5/5, Improved Rend 3/3, Improved Charge 2/2, Improved Tactical Mastery 3/3, Improved Overpower 2/2, Anger Management 1/1, Deep Wounds 3/3, Two-Handed Weapon Specialization 3/3, Impale 2/2, Bloodthrill 2/2, Sweeping Strikes 1/1, Weaponmaster 5/5, Improved Slam 2/2, Mortal Strike 1/1. Fury: Cruelty 5/5, Lingering Rage 5/5, Piercing Howl 1/1, Enrage 5/5. For leveling, skip Improved Bloodrage and Improved Heroic Strike: Heroic Strike spends and stops Rage generation, while Bloodrage converts Rage to health inefficiently.",
+      "text_es": "Armas: Desvío 4/5, Desgarrar mejorado 3/3, Embestir mejorado 2/2, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2, Control de furia 1/1, Heridas profundas 3/3, Lanzazo 1/1, Especialización en armas de dos manos 3/3, Clavar 2/2, Fragor de la sangre 2/2, Golpes de barrido 1/1, Maestro de armas 5/5, Embate mejorado 2/2, Golpe mortal 1/1. Furia: Crueldad 5/5, Ira persistente 5/5, Aullido penetrante 1/1, Enfurecer 5/5. Para subir, omite Sanguinario mejorado y Golpe heroico mejorado: Golpe heroico gasta y frena la furia, mientras Sanguinario convierte furia en salud de forma ineficiente.",
+      "text_en": "Arms: Deflection 4/5, Improved Rend 3/3 and Improved Charge 2/2, Improved Tactical Mastery 3/3 and Improved Overpower 2/2, Anger Management 1/1 and Deep Wounds 3/3, Spearing Strike 1/1 and Two-Handed Weapon Specialization 3/3, Impale 2/2 and Bloodthrill 2/2, Sweeping Strikes 1/1 and Weaponmaster 5/5, Improved Slam 2/2 and Mortal Strike 1/1. Fury: Cruelty 5/5 and Lingering Rage 5/5, Piercing Howl 1/1 and Enrage 5/5. For leveling, skip Improved Bloodrage and Improved Heroic Strike: Heroic Strike spends and stops Rage generation, while Bloodrage converts Rage to health inefficiently.",
       "tags": [
         "WARRIOR"
       ],
@@ -3274,10 +3274,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Arms Warrior Talent Tree Builds - WoW: Forever › Best Arms Warrior Leveling Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-16"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:arms:talents"
       ],
@@ -3421,7 +3421,7 @@
         "Deflection and Tactical Mastery"
       ],
       "text_es": "Armas: Desvío 5/5, Maestría táctica mejorada 3/3, Abrumar mejorado 2/2 y Control de furia 1/1.",
-      "text_en": "Arms: Deflection 5/5, Improved Tactical Mastery 3/3, Improved Overpower 2/2, and Anger Management 1/1.",
+      "text_en": "Arms: Deflection 5/5 and Improved Tactical Mastery 3/3, plus Improved Overpower 2/2, with Anger Management 1/1.",
       "tags": [
         "WARRIOR"
       ],
@@ -3430,10 +3430,10 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Fury Warrior DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips",
-          "date": "2026-11-07"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:fury:leveling"
       ],
@@ -3459,8 +3459,8 @@
         "Fury tree talents leveling",
         "Bloodthirst leveling build"
       ],
-      "text_es": "Furia: Crueldad 5/5, Cólera desbocada 5/5, Precisión furiosa 3/3, Manía sangrienta 3/3, Enfurecer 5/5, Especialización en doble empuñadura 5/5, Golpes temerarios 1/1, Ejecutar mejorado 2/2, Ira rabiosa mejorada 2/2, Deseo de la Muerte 1/1, Bebedor de entrañas 2/2, Torbellino mejorado 2/2, Aluvión 3/3 y Sed de sangre 1/1.",
-      "text_en": "Fury: Cruelty 5/5, Unbridled Wrath 5/5, Furious Precision 3/3, Blood Craze 3/3, Enrage 5/5, Dual Wield Specialization 5/5, Reckless Swings 1/1, Improved Execute 2/2, Improved Berserker Rage 2/2, Death Wish 1/1, Gore Drinker 2/2, Improved Whirlwind 2/2, Flurry 3/3, and Bloodthirst 1/1.",
+      "text_es": "Furia: Crueldad 5/5, Cólera desbocada 5/5, Precisión furiosa 3/3, Manía sangrienta 3/3, Enfurecer 5/5, Especialización en doble empuñadura 5/5, Golpes temerarios 1/1, Ejecutar mejorado 2/2, Ira rabiosa mejorada 2/2, Deseo de la Muerte 1/1, Bebedor de entrañas 2/2, Torbellino mejorado 2/2, Aluvión 3/3 y Sed de sangre 1/1. Para subir, mantén Actitud de batalla cuando puedas y alterna a Actitud rabiosa para usar Huracán e Ira rabiosa.",
+      "text_en": "Fury: Cruelty 5/5 and Unbridled Wrath 5/5, plus Furious Precision 3/3, Blood Craze 3/3 and Enrage 5/5; then Dual Wield Specialization 5/5, Reckless Swings 1/1 and Improved Execute 2/2, plus Improved Berserker Rage 2/2 and Death Wish 1/1, then Gore Drinker 2/2 and Improved Whirlwind 2/2, Flurry 3/3 and Bloodthirst 1/1. While leveling, stay in Battle Stance when possible and switch to Berserker Stance for skills such as Whirlwind and Berserker Rage.",
       "tags": [
         "WARRIOR"
       ],
@@ -3469,10 +3469,10 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Fury Warrior DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/dps-leveling-tips",
-          "date": "2026-11-07"
+          "date": "2026-12-14"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:fury:leveling"
       ],
@@ -3664,16 +3664,16 @@
           "type": "editorial",
           "ref": "Wowhead: Arms Warrior Leveling Guide  - WoW: Forever › Mandatory Abilities to Train for Arms Warrior",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/dps-leveling-tips",
-          "date": "2026-11-15"
+          "date": "2026-12-13"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Arms Warrior Leveling Guide  - WoW: Forever › Optional Abilities to Train for Arms Warrior",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/arms/dps-leveling-tips",
-          "date": "2026-11-15"
+          "date": "2026-12-13"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-16",
       "topics": [
         "class:warrior:arms:leveling"
       ],
