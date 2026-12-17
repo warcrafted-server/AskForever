@@ -903,8 +903,8 @@
         "magma totem",
         "shaman multiple enemies"
       ],
-      "text_es": "Elemental: mantén imbuición, escudo y tótems; coloca Tótem de magma si hará la mayoría de su daño antes de morir el objetivo y lanza Nova de Fuego. Gasta mucho maná, sobre todo antes de Llamada del trueno; si escasea, baja rangos de hechizos. Mantén Choque de llamas en hasta 3 objetivos, usa Cadena de relámpagos y Descarga de relámpagos; Tótem Garra de piedra distrae; Tótem Nexo Terrestre enraíza y ralentiza para alejarse. Mejora: coloca un tótem de fuego, usa Nova de Fuego y reparte Choque de llamas; espera a que el tanque genere amenaza y remata a un objetivo débil con ataques automáticos.",
-      "text_en": "Elemental: keep an imbue, shield, and totems; place Magma Totem if most of its damage will land before the target dies, and cast Fire Nova; the Elemental rotation burns mana fast, especially before Call of Thunder; if mana runs low, use lower spell ranks. Keep Flame Shock on up to 3 targets, use Chain Lightning and Lightning Bolt at range; Stoneclaw Totem distracts enemies; Earthbind Totem roots and slows them to gain distance. Enhancement: place a Fire Totem, use Fire Nova, and spread Flame Shock; let the tank establish threat first and finish a weak target with auto-attacks.",
+      "text_es": "Elemental: mantén imbuición, escudo y tótems; coloca Tótem de magma si hará la mayoría de su daño antes de morir el enemigo y lanza Nova de Fuego. Gasta mucho maná, sobre todo antes de Llamada del trueno; si falta, baja rangos. Mantén Choque de llamas en hasta 3 enemigos, usa Cadena de relámpagos y Descarga de relámpagos; Tótem Garra de piedra distrae; Tótem Nexo Terrestre enraíza y ralentiza para huir. Mejora: coloca tótem de fuego, usa Nova de Fuego y reparte Choque de llamas; si falta maná, deja los choques; espera a que el tanque genere amenaza y remata a uno débil con ataques automáticos.",
+      "text_en": "Elemental: keep an imbue, shield, and totems; place Magma Totem if most of its damage will land before the target dies, and cast Fire Nova, as Elemental burns mana fast, especially before Call of Thunder; if mana runs low, lower your spell ranks. Keep Flame Shock on up to 3 targets, use Chain Lightning and Lightning Bolt at range; Stoneclaw Totem distracts enemies; Earthbind Totem roots and slows them to flee. Enhancement: place a Fire Totem, use Fire Nova, and spread Flame Shock; if mana is an issue, drop the shocks; let the tank get threat first and finish a weak target with auto-attacks.",
       "tags": [
         "SHAMAN"
       ],
@@ -922,7 +922,7 @@
           "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:elemental:leveling",
         "class:shaman:enhancement:leveling"
@@ -1508,8 +1508,8 @@
         "lightning mastery chain lightning",
         "flame shock searing totem"
       ],
-      "text_es": "Mantén Tótem Fuerza de la tierra y Tótem Viento Furioso para el grupo; Tótem abrasador aporta daño pasivo eficiente y Tótem de magma solo un poco más de daño a cambio de un maná mucho mayor. Reaplica Choque de llamas en cuanto expire. Usa Maestría de Relámpago y otros enfriamientos. Cadena de relámpagos es opcional cuando Maestría de Relámpago no está activa: con el ajuste actual apenas aumenta el daño (menos del 1%), siempre que no te quedes sin maná. Lleva pociones como Poción de maná sublime y Runa demoníaca.",
-      "text_en": "Keep Strength of Earth Totem and Windfury Totem up for the party; Searing Totem brings efficient passive damage and Magma Totem only slightly more damage for far more mana. Apply Flame Shock again as soon as it expires. Use Lightning Mastery and other cooldowns. Chain Lightning is optional while Lightning Mastery is not active: with current tuning it adds less than 1% damage, provided you do not run out of mana. Carry potions such as Major Mana Potion and Demonic Rune.",
+      "text_es": "Mantén Tótem Fuerza de la tierra y Tótem Viento Furioso para el grupo; Tótem abrasador aporta daño pasivo eficiente y Tótem de magma solo un poco más de daño a cambio de un maná mucho mayor. Reaplica Choque de llamas en cuanto expire. Usa Maestría de Relámpago y otros enfriamientos, y lanza Descarga de relámpagos. Cadena de relámpagos es opcional cuando Maestría de Relámpago no está activa: con el ajuste actual apenas aumenta el daño (menos del 1%), siempre que no te quedes sin maná. Lleva pociones como Poción de maná sublime y Runa demoníaca.",
+      "text_en": "Keep Strength of Earth Totem and Windfury Totem up for the party; Searing Totem brings efficient passive damage and Magma Totem only slightly more damage for far more mana. Apply Flame Shock again as soon as it expires. Use Lightning Mastery and other cooldowns, and cast Lightning Bolt. Chain Lightning is optional while Lightning Mastery is not active: with current tuning it adds less than 1% damage, provided you do not run out of mana. Carry potions such as Major Mana Potion and Demonic Rune.",
       "tags": [
         "SHAMAN"
       ],
@@ -1521,7 +1521,7 @@
           "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:elemental:rotation"
       ],
@@ -2372,181 +2372,27 @@
       ]
     },
     {
-      "id": "clase-shaman-build-spellhance-10-31",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Elemental 10–31 · Mejora y Recuperación",
-      "title_en": "Elemental 10–31 Build · Enhancement and Restoration",
-      "summary_es": "Reparto de Mejora y Recuperación de la build Elemental de subida.",
-      "summary_en": "Enhancement and Restoration split of the Elemental leveling build.",
-      "keywords_es": [
-        "talentos spellhance 10–31 chamán",
-        "build spellhance 10–31 completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "spellhance 10–31 shaman talents",
-        "complete spellhance 10–31 build",
-        "shaman talent points"
-      ],
-      "text_es": "Mejora: Golpes de trueno 4/5. Recuperación: Tótem de marea de maná 1/1, Conciencia 3/3, Gracia natural 1/3, Enfoque de las mareas 5/5, Enfoque totémico 5/5, Escudo de agua 1/1. La build empieza con 8 puntos en Recuperación para Enfoque de las mareas y Conciencia: la regeneración de maná al lanzar reduce las pausas para beber y el golpe extra ayuda contra enemigos de más nivel.",
-      "text_en": "Enhancement: Thundering Strikes 4/5. Restoration: Mana Tide Totem 1/1, Mindfulness 3/3, Natural Grace 1/3, Tidal Focus 5/5, Totemic Focus 5/5, Water Shield 1/1. The build starts with 8 points in Restoration to get Tidal Focus and Mindfulness: mana regeneration while casting reduces drinking downtime, and the extra hit helps against higher-level enemies.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-05"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:shaman:elemental:leveling"
-      ],
-      "source_hashes": [
-        "section:e3c5ebe129f3120c0d18c981fb2469eb7600a040"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-spellhance-31-60-elemental",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Elemental 31–60 · Elemental",
-      "title_en": "Elemental 31–60 Build · Elemental",
-      "summary_es": "Reparto de la rama Elemental de la build Elemental de subida.",
-      "summary_en": "Elemental tree split of the Elemental leveling build.",
-      "keywords_es": [
-        "talentos spellhance 31–60 chamán",
-        "build spellhance 31–60 completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "spellhance 31–60 shaman talents",
-        "complete spellhance 31–60 build",
-        "shaman talent points"
-      ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 3/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2.",
-      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 3/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-05"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:shaman:elemental:leveling"
-      ],
-      "source_hashes": [
-        "section:e3c5ebe129f3120c0d18c981fb2469eb7600a040"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-spellhance-31-60-mejora",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Elemental 31–60 · Mejora",
-      "title_en": "Elemental 31–60 Build · Enhancement",
-      "summary_es": "Reparto de la rama de Mejora de la build Elemental de subida.",
-      "summary_en": "Enhancement tree split of the Elemental leveling build.",
-      "keywords_es": [
-        "talentos spellhance 31–60 chamán",
-        "build spellhance 31–60 completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "spellhance 31–60 shaman talents",
-        "complete spellhance 31–60 build",
-        "shaman talent points"
-      ],
-      "text_es": "Mejora: Golpes de trueno 4/5.",
-      "text_en": "Enhancement: Thundering Strikes 4/5.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-05"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:shaman:elemental:leveling"
-      ],
-      "source_hashes": [
-        "section:e3c5ebe129f3120c0d18c981fb2469eb7600a040"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-spellhance-31-60-recuperacion",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Elemental 31–60 · Recuperación",
-      "title_en": "Elemental 31–60 Build · Restoration",
-      "summary_es": "Reparto de la rama de Recuperación de la build Elemental de subida.",
-      "summary_en": "Restoration tree split of the Elemental leveling build.",
-      "keywords_es": [
-        "talentos spellhance 31–60 chamán",
-        "build spellhance 31–60 completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "spellhance 31–60 shaman talents",
-        "complete spellhance 31–60 build",
-        "shaman talent points"
-      ],
-      "text_es": "Recuperación: Tótem de marea de maná 1/1, Conciencia 3/3, Gracia natural 1/3, Enfoque de las mareas 5/5, Enfoque totémico 5/5, Escudo de agua 1/1.",
-      "text_en": "Restoration: Mana Tide Totem 1/1, Mindfulness 3/3, Natural Grace 1/3, Tidal Focus 5/5, Totemic Focus 5/5, Water Shield 1/1.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-05"
-        }
-      ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:shaman:elemental:leveling"
-      ],
-      "source_hashes": [
-        "section:e3c5ebe129f3120c0d18c981fb2469eb7600a040"
-      ]
-    },
-    {
       "id": "clase-shaman-build-elemental-verdadero-elemental",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build Elemental de subida · Elemental",
-      "title_en": "Elemental Leveling Build · Elemental",
-      "summary_es": "Reparto Elemental y pautas de subida de la build Elemental.",
-      "summary_en": "Elemental allocation and leveling pointers for the Elemental build.",
+      "title_es": "Build Elemental de subida",
+      "title_en": "Elemental Leveling Build",
+      "summary_es": "Reparto de Elemental y Mejora de la build Elemental de subida, con pautas de subida.",
+      "summary_en": "Elemental and Enhancement allocation of the Elemental leveling build, with leveling pointers.",
       "keywords_es": [
-        "talentos elemental verdadero chamán",
-        "build elemental verdadero completa",
-        "puntos talentos chamán"
+        "build elemental de subida",
+        "talentos elemental subida",
+        "build elemental chamán",
+        "elemental y mejora chamán"
       ],
       "keywords_en": [
-        "elemental verdadero shaman talents",
-        "complete elemental verdadero build",
-        "shaman talent points"
+        "elemental leveling build",
+        "elemental leveling talents",
+        "elemental shaman build",
+        "elemental enhancement shaman"
       ],
-      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 3/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2. Al principio se lucha con choques y cuerpo a cuerpo; al alcanzar Vinculado a la tierra y Llamada del trueno, Descarga de relámpagos y Cadena de relámpagos rinden más, y Tótem Nexo Terrestre enraíza enemigos para tomar distancia.",
-      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 3/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2. Early on you fight with shocks and melee attacks; once you reach Earthbound and Call of Thunder, Lightning Bolt and Chain Lightning pay off more, and Earthbind Totem roots enemies so you can gain distance.",
+      "text_es": "Elemental: Llamada de la llama 3/3, Llamada del trueno 1/1, Concusión 5/5, Convección 3/5, Vinculado a la tierra 1/1, Prontitud elemental 3/3, Enfoque elemental 1/1, Furia elemental 5/5, Ojo de la tormenta 3/3, Maestría de Relámpago 1/1, Sobrecarga de relámpagos 3/3, Prueba de fuego 2/2. Mejora: Golpes de trueno 4/5. Al principio se lucha con choques y cuerpo a cuerpo; al alcanzar Vinculado a la tierra y Llamada del trueno, Descarga de relámpagos y Cadena de relámpagos rinden más, y Tótem Nexo Terrestre enraíza enemigos para tomar distancia.",
+      "text_en": "Elemental: Call of Flame 3/3, Call of Thunder 1/1, Concussion 5/5, Convection 3/5, Earthbound 1/1, Elemental Alacrity 3/3, Elemental Focus 1/1, Elemental Fury 5/5, Eye of the Storm 3/3, Lightning Mastery 1/1, Lightning Overload 3/3, Trial by Fire 2/2. Enhancement: Thundering Strikes 4/5. Early on you fight with shocks and melee attacks; once you reach Earthbound and Call of Thunder, Lightning Bolt and Chain Lightning pay off more, and Earthbind Totem roots enemies so you can gain distance.",
       "tags": [
         "SHAMAN"
       ],
@@ -2558,46 +2404,7 @@
           "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-16",
-      "topics": [
-        "class:shaman:elemental:leveling"
-      ],
-      "source_hashes": [
-        "section:e3c5ebe129f3120c0d18c981fb2469eb7600a040"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-elemental-verdadero-mejora",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Elemental de subida · Mejora",
-      "title_en": "Elemental Leveling Build · Enhancement",
-      "summary_es": "Reparto de Mejora de la build Elemental de subida.",
-      "summary_en": "Enhancement split of the Elemental leveling build.",
-      "keywords_es": [
-        "talentos elemental verdadero chamán",
-        "build elemental verdadero completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "elemental verdadero shaman talents",
-        "complete elemental verdadero build",
-        "shaman talent points"
-      ],
-      "text_es": "Mejora: Golpes de trueno 4/5. La rama de Mejora solo aporta ese talento a la build.",
-      "text_en": "Enhancement: Thundering Strikes 4/5. That is the only Enhancement talent in the build.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Elemental Shaman Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Elemental Shaman DPS in WoW Forever",
-          "url": "https://www.wowhead.com/forever/guide/classes/shaman/elemental/dps-leveling-tips",
-          "date": "2026-12-05"
-        }
-      ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:elemental:leveling"
       ],
@@ -2879,52 +2686,13 @@
       ]
     },
     {
-      "id": "clase-shaman-build-mejora-comunidad-elemental",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Mejora de grupo · Elemental (subida)",
-      "title_en": "Group Enhancement Build · Elemental (levelling)",
-      "summary_es": "Reparto completo de Mejora de grupo, agrupado por rama.",
-      "summary_en": "Complete Group Enhancement allocation, grouped by tree.",
-      "keywords_es": [
-        "talentos mejora de grupo chamán",
-        "build mejora de grupo completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "mejora de grupo shaman talents",
-        "complete mejora de grupo build",
-        "shaman talent points"
-      ],
-      "text_es": "Elemental: Concusión 5/5, Llamada de la llama 3/3.",
-      "text_en": "Elemental: Concussion 5/5, Call of Flame 3/3.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Leveling Guide for WoW: Forever › Branch B: Community Enhancement (8/33/10)",
-          "url": "https://www.wowhead.com/forever/guide/enhancement-shaman-leveling-guide-for-wow-forever-35070",
-          "date": "2026-10-20"
-        }
-      ],
-      "updated": "2026-11-17",
-      "topics": [
-        "class:shaman:extra:enhancement-shaman-leveling-guide-for-wow-forever"
-      ],
-      "source_hashes": [
-        "section:329bd4cd67cd00cd2bfd37207b091317a2b4f124"
-      ]
-    },
-    {
       "id": "clase-shaman-build-mejora-comunidad-mejora",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build Mejora de grupo · Mejora (subida)",
-      "title_en": "Group Enhancement Build · Mejora (levelling)",
-      "summary_es": "Reparto completo de Mejora de grupo, agrupado por rama.",
-      "summary_en": "Complete Group Enhancement allocation, grouped by tree.",
+      "title_es": "Build Mejora de grupo (subida)",
+      "title_en": "Community Enhancement Leveling Build",
+      "summary_es": "Reparto completo de la build Mejora de grupo para subir, por ramas.",
+      "summary_en": "Complete Community Enhancement leveling build allocation by tree.",
       "keywords_es": [
         "talentos mejora de grupo chamán",
         "build mejora de grupo completa",
@@ -2935,8 +2703,8 @@
         "complete mejora de grupo build",
         "shaman talent points"
       ],
-      "text_es": "Mejora: Golpes de trueno 5/5, Conocimiento ancestral 2/5, Maña mental 3/3, Lobo fantasmal mejorado 2/2, Armas elementales 3/3, Enfoque chamanístico 1/1, Aluvión 5/5, Golpe de tormenta 1/1, Armas de espíritu 1/1, Presura mental 2/2, Golpe de tormenta mejorado 2/2, Arma vorágine 5/5, Ira del clarividente 1/1.",
-      "text_en": "Enhancement: Thundering Strikes 5/5, Ancestral Knowledge 2/5, Mental Dexterity 3/3, Improved Ghost Wolf 2/2, Elemental Weapons 3/3, Shamanistic Focus 1/1, Flurry 5/5, Stormstrike 1/1, Spirit Weapons 1/1, Mental Quickness 2/2, Improved Stormstrike 2/2, Maelstrom Weapon 5/5, Rage of the Farseer 1/1.",
+      "text_es": "Elemental: Concusión 5/5, Llamada de la llama 3/3. Mejora: Golpes de trueno 5/5, Conocimiento ancestral 2/5, Maña mental 3/3, Lobo fantasmal mejorado 2/2, Armas elementales 3/3, Enfoque chamanístico 1/1, Aluvión 5/5, Golpe de tormenta 1/1, Armas de espíritu 1/1, Presura mental 2/2, Golpe de tormenta mejorado 2/2, Arma vorágine 5/5, Ira del clarividente 1/1. Recuperación: Onda de curación mejorada 5/5, Enfoque totémico 5/5.",
+      "text_en": "Elemental: Concussion 5/5, Call of Flame 3/3. Enhancement: Thundering Strikes 5/5, Ancestral Knowledge 2/5, Mental Dexterity 3/3, Improved Ghost Wolf 2/2, Elemental Weapons 3/3, Shamanistic Focus 1/1, Flurry 5/5, Stormstrike 1/1, Spirit Weapons 1/1, Mental Quickness 2/2, Improved Stormstrike 2/2, Maelstrom Weapon 5/5, Rage of the Farseer 1/1. Restoration: Improved Healing Wave 5/5, Totemic Focus 5/5.",
       "tags": [
         "SHAMAN"
       ],
@@ -2948,46 +2716,7 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-11-17",
-      "topics": [
-        "class:shaman:extra:enhancement-shaman-leveling-guide-for-wow-forever"
-      ],
-      "source_hashes": [
-        "section:329bd4cd67cd00cd2bfd37207b091317a2b4f124"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-mejora-comunidad-recuperacion",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build Mejora de grupo · Recuperación (subida)",
-      "title_en": "Group Enhancement Build · Recuperación (levelling)",
-      "summary_es": "Reparto completo de Mejora de grupo, agrupado por rama.",
-      "summary_en": "Complete Group Enhancement allocation, grouped by tree.",
-      "keywords_es": [
-        "talentos mejora de grupo chamán",
-        "build mejora de grupo completa",
-        "puntos talentos chamán"
-      ],
-      "keywords_en": [
-        "mejora de grupo shaman talents",
-        "complete mejora de grupo build",
-        "shaman talent points"
-      ],
-      "text_es": "Recuperación: Onda de curación mejorada 5/5, Enfoque totémico 5/5.",
-      "text_en": "Restoration: Improved Healing Wave 5/5, Totemic Focus 5/5.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Enhancement Shaman Leveling Guide for WoW: Forever › Branch B: Community Enhancement (8/33/10)",
-          "url": "https://www.wowhead.com/forever/guide/enhancement-shaman-leveling-guide-for-wow-forever-35070",
-          "date": "2026-10-20"
-        }
-      ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:extra:enhancement-shaman-leveling-guide-for-wow-forever"
       ],
@@ -3778,91 +3507,13 @@
       ]
     },
     {
-      "id": "clase-shaman-build-recuperacion-sanador-elemental",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build sanadora 5/10/36 · Elemental",
-      "title_en": "5/10/36 Healing Build · Elemental",
-      "summary_es": "Talentos de la rama Elemental para la build sanadora de grupo.",
-      "summary_en": "Elemental talents for the group-healing build.",
-      "keywords_es": [
-        "build sanadora elemental chamán",
-        "talentos elemental 5 10 36",
-        "convección chamán sanador"
-      ],
-      "keywords_en": [
-        "shaman healer elemental build",
-        "5 10 36 elemental talents",
-        "restoration healer convection"
-      ],
-      "text_es": "Elemental: Convección 5/5.",
-      "text_en": "Elemental: Convection 5/5.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Restoration Shaman Healing Guide for WoW: Forever › The build: Restoration Healer (5/10/36)",
-          "url": "https://www.wowhead.com/forever/guide/restoration-shaman-healing-guide-for-wow-forever-35071",
-          "date": "2026-10-20"
-        }
-      ],
-      "updated": "2026-11-17",
-      "topics": [
-        "class:shaman:extra:restoration-shaman-healing-guide-for-wow-forever"
-      ],
-      "source_hashes": [
-        "section:cc8464af6fa2f613426aa168627782258f685061"
-      ]
-    },
-    {
-      "id": "clase-shaman-build-recuperacion-sanador-mejora",
-      "chapter": 4,
-      "status": "editorial",
-      "title_es": "Build sanadora 5/10/36 · Mejora",
-      "title_en": "5/10/36 Healing Build · Enhancement",
-      "summary_es": "Talentos de la rama Mejora para la build sanadora de grupo.",
-      "summary_en": "Enhancement talents for the group-healing build.",
-      "keywords_es": [
-        "build sanadora mejora chamán",
-        "talentos mejora 5 10 36",
-        "golpes de trueno sanador chamán"
-      ],
-      "keywords_en": [
-        "shaman healer enhancement build",
-        "5 10 36 enhancement talents",
-        "thundering strikes healer"
-      ],
-      "text_es": "Mejora: Golpes de trueno 5/5, Conocimiento ancestral 5/5.",
-      "text_en": "Enhancement: Thundering Strikes 5/5, Ancestral Knowledge 5/5.",
-      "tags": [
-        "SHAMAN"
-      ],
-      "sources": [
-        {
-          "type": "editorial",
-          "ref": "Wowhead: Restoration Shaman Healing Guide for WoW: Forever › The build: Restoration Healer (5/10/36)",
-          "url": "https://www.wowhead.com/forever/guide/restoration-shaman-healing-guide-for-wow-forever-35071",
-          "date": "2026-10-20"
-        }
-      ],
-      "updated": "2026-11-17",
-      "topics": [
-        "class:shaman:extra:restoration-shaman-healing-guide-for-wow-forever"
-      ],
-      "source_hashes": [
-        "section:cc8464af6fa2f613426aa168627782258f685061"
-      ]
-    },
-    {
       "id": "clase-shaman-build-recuperacion-sanador-recuperacion",
       "chapter": 4,
       "status": "editorial",
-      "title_es": "Build sanadora 5/10/36 · Recuperación",
-      "title_en": "5/10/36 Healing Build · Restoration",
-      "summary_es": "Talentos de Recuperación para la build sanadora de grupo.",
-      "summary_en": "Restoration talents for the group-healing build.",
+      "title_es": "Build sanadora 5/10/36",
+      "title_en": "Restoration Healer Build (5/10/36)",
+      "summary_es": "Reparto completo de la build sanadora 5/10/36, con talentos por rama.",
+      "summary_en": "Complete 5/10/36 healer build allocation with talents by tree.",
       "keywords_es": [
         "build sanadora recuperación chamán",
         "talentos recuperación 5 10 36",
@@ -3873,8 +3524,8 @@
         "5 10 36 restoration talents",
         "group healer shaman build"
       ],
-      "text_es": "Recuperación: Onda de curación mejorada 5/5, Conciencia 3/3, Enfoque totémico 5/5, Enfoque curativo 1/3, Escudo de agua 1/1, Maestría de las mareas 5/5, Tótens restauradores 5/5, Tótem de marea de maná 1/1, Forma curativa 3/3, Rapidez de la Naturaleza 1/1, Purificación 5/5, Mareas vivas 1/1.",
-      "text_en": "Restoration: Improved Healing Wave 5/5, Mindfulness 3/3, Totemic Focus 5/5, Healing Focus 1/3, Water Shield 1/1, Tidal Mastery 5/5, Restorative Totems 5/5, Mana Tide Totem 1/1, Healing Way 3/3, Nature's Swiftness 1/1, Purification 5/5, Riptide 1/1.",
+      "text_es": "Elemental: Convección 5/5. Mejora: Golpes de trueno 5/5, Conocimiento ancestral 5/5. Recuperación: Onda de curación mejorada 5/5, Conciencia 3/3, Enfoque totémico 5/5, Enfoque curativo 1/3, Escudo de agua 1/1, Maestría de las mareas 5/5, Tótens restauradores 5/5, Tótem de marea de maná 1/1, Forma curativa 3/3, Rapidez de la Naturaleza 1/1, Purificación 5/5, Mareas vivas 1/1.",
+      "text_en": "Elemental: Convection 5/5. Enhancement: Thundering Strikes 5/5, Ancestral Knowledge 5/5. Restoration: Improved Healing Wave 5/5, Mindfulness 3/3, Totemic Focus 5/5, Healing Focus 1/3, Water Shield 1/1, Tidal Mastery 5/5, Restorative Totems 5/5, Mana Tide Totem 1/1, Healing Way 3/3, Nature's Swiftness 1/1, Purification 5/5, Riptide 1/1.",
       "tags": [
         "SHAMAN"
       ],
@@ -3886,7 +3537,7 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:extra:restoration-shaman-healing-guide-for-wow-forever"
       ],
@@ -4183,6 +3834,47 @@
       "source_hashes": [
         "section:9dadd101902afc940109f9f21ae7e050b0ac7066",
         "section:f8c90e0461ffed6ad9221bf0c578c19d3e52df7c"
+      ]
+    },
+    {
+      "id": "clase-shaman-build-mejora-subir",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build Mejora para subir",
+      "title_en": "Enhancement Leveling Build",
+      "summary_es": "Reparto completo de la build Mejora para subir de nivel, por ramas.",
+      "summary_en": "Complete Enhancement leveling build allocation by tree.",
+      "keywords_es": [
+        "build mejora para subir",
+        "talentos mejora subida",
+        "subir con mejora chamán",
+        "build chamán nivel 60"
+      ],
+      "keywords_en": [
+        "enhancement leveling build",
+        "enhancement leveling talents",
+        "shaman leveling build",
+        "level 60 shaman build"
+      ],
+      "text_es": "Elemental: Concusión 5/5, Llamada de la llama 3/3, Prueba de fuego 2/2, Devastación elemental 3/3, Enfoque elemental 1/1, Reverberación 3/5. Mejora: Golpes de trueno 5/5, Golpe de tormenta 1/1, Conocimiento ancestral 3/5, Lobo fantasmal mejorado 2/2, Maña mental 3/3, Armas de espíritu 1/1, Armas elementales 3/3, Presura mental 2/2, Enfoque chamanístico 1/1, Golpe de tormenta mejorado 2/2, Aluvión 2/5, Arma vorágine 1/5. Recuperación: Enfoque de las mareas 5/5, Conciencia 3/3. Sube en Mejora y toma Lobo fantasmal mejorado pronto; a 60, con piezas de mazmorra, pásate a la de mazmorras.",
+      "text_en": "Elemental: Concussion 5/5, Call of Flame 3/3, Trial by Fire 2/2, Elemental Devastation 3/3, Elemental Focus 1/1, Reverberation 3/5. Enhancement: Thundering Strikes 5/5, Stormstrike 1/1, Ancestral Knowledge 3/5, Improved Ghost Wolf 2/2, Mental Dexterity 3/3, Spirit Weapons 1/1, Elemental Weapons 3/3, Mental Quickness 2/2, Shamanistic Focus 1/1, Improved Stormstrike 2/2, Flurry 2/5, Maelstrom Weapon 1/5. Restoration: Tidal Focus 5/5, Mindfulness 3/3. Level in Enhancement and take Improved Ghost Wolf early; at 60, with a few dungeon pieces, switch to the dungeon build.",
+      "tags": [
+        "SHAMAN"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Enhancement Shaman Leveling Guide - WoW Forever › Best Talent Builds for Leveling as Enhancement Shaman DPS in WoW Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/dps-leveling-tips",
+          "date": "2026-12-08"
+        }
+      ],
+      "updated": "2026-12-17",
+      "topics": [
+        "class:shaman:enhancement:leveling"
+      ],
+      "source_hashes": [
+        "section:1f37051fd2db5fcb5eb2ee16ce5c3904bd0ec3d9"
       ]
     },
     {
@@ -4577,8 +4269,8 @@
         "restoration shaman consumables",
         "elixir of the grizzly"
       ],
-      "text_es": "Poción de maná sublime, Runa demoníaca (enfriamiento aparte), Frasco de poder supremo, Elixir superior arcano. Elemental: Poción de explosión de hechizos sublime, Aceite zahorí. Específico: Elixir de poder de la Naturaleza, Elixir de poder de Fuego, Elixir de poder de las Sombras. Mejora: Elixir de la mangosta, Poder juju, Elixir de la falange, R.O.I.D.S., Runa oscura, Aceite de las Sombras, Hachee de murciélago, Ají aliento de dragón. Elixir de intelecto superior y Elixir de los sabios no se acumulan con Mago/Sacerdote. Restauración: Elixir de clérigo superior, aceites de maná y Té de salvia.",
-      "text_en": "Major Mana Potion, Demonic Rune (separate cooldown), Flask of Supreme Power, Greater Arcane Elixir. Elemental: Major Spellblasting Potion, Wizard Oil. Specific: Elixir of Nature Power, Elixir of Fire Power and Elixir of Shadow Power; for Enhancement: Elixir of the Mongoose, Juju Power, Elixir of the Phalanx, R.O.I.D.S., Dark Rune, Shadow Oil, Bat Hachee, Dragonbreath Chili. Elixir of Greater Intellect and Elixir of the Sages do not stack with Mage/Priest buffs. Restoration: Greater Cleric's Elixir, mana oils and Sage's Tea.",
+      "text_es": "Poción de maná sublime/Runa demoníaca/Frasco de poder supremo/Elixir superior arcano, Elixir de sangre de mago superior. Elem Poción de explosión de hechizos sublime/Aceite zahorí/Elixir de poder de la Naturaleza/Elixir de poder de Fuego/Elixir de poder de las Sombras. Mej. Elixir de la mangosta/Poder juju/Elixir de la falange/Piroagua de los Nevada/Piroagua destilada/Poderío juju/R.O.I.D.S./Runa oscura/Aceite de las Sombras/Hachee de murciélago/Ají aliento de dragón. Elixir de intelecto superior/Elixir de los sabios no con Mago/Sac. Rec Elixir de clérigo superior/aceites de maná/Té de salvia.",
+      "text_en": "Major Mana Potion/Demonic Rune/Flask of Supreme Power/Greater Arcane Elixir/Greater Mageblood Elixir. Elemental: Major Spellblasting Potion/Wizard Oil/Elixir of Fire Power/Elixir of Nature Power/Elixir of Shadow Power. Use these for Enhancement: Elixir of the Mongoose/Juju Power/Elixir of the Phalanx/Winterfall Firewater/Distilled Firewater/Juju Might/R.O.I.D.S./Dark Rune/Shadow Oil/Bat Hachee/Dragonbreath Chili. Elixir of Greater Intellect/Elixir of the Sages do not stack with Mage/Priest. Restoration: Greater Cleric's Elixir/mana oils/Sage's Tea.",
       "tags": [
         "SHAMAN"
       ],
@@ -4602,7 +4294,7 @@
           "date": "2026-12-04"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "topics": [
         "class:shaman:elemental:enchants",
         "class:shaman:enhancement:enchants",
