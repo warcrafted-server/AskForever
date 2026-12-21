@@ -241,11 +241,11 @@
       "source_hashes": [
         "section:180be50b22ce58200948bacf3dd1bada8f0f5b40",
         "section:5952b507110dfbbf818e9b5b4b6fc6ced2b0a066",
+        "section:5c0d1e9ad23b0f4f3512b4c55977cecbb44ed5ad",
         "section:5ff59e474cbf9510a7b457d68069b166a662901e",
         "section:65ee6c79512d806cee42e5c340f8fa6242350e23",
         "section:7934f62052a2fcc15ecbd2ebba4cee1f7b65b02d",
-        "section:7adae79d0ae9fd8614fa44835b6ad9eacec2ee87",
-        "section:90b7020bc0f765f1573a07a3a40acc9413f95a2a",
+        "section:b04f1800ac32f06c66c5921fdcdf896c0e34c550",
         "section:b8006c8b3204db6f7355bb436c0925f319a4ab08",
         "section:bc385d3f8681b5b7ebedbd573d0d0b979c189466",
         "section:cbb1cb3f670b84fb68bb10ea657eeb04fcef8982",
@@ -739,7 +739,7 @@
       "source_hashes": [
         "section:3fd2c85381c63aa0e591e1c5d659d5d6de616578",
         "section:46fce6253cbf34cd5d9d7b0fe6d482c81867ee53",
-        "section:7adae79d0ae9fd8614fa44835b6ad9eacec2ee87",
+        "section:5c0d1e9ad23b0f4f3512b4c55977cecbb44ed5ad",
         "section:c6da153dc5599024b096fd97b07e326182df761e"
       ]
     },
@@ -906,7 +906,7 @@
         "class:hunter:survival:leveling"
       ],
       "source_hashes": [
-        "section:266c4597069711a8b677f5c650a0e8a722121840",
+        "section:3e8f4808c962d5f2deb68ae2ad1574bc9dc8a230",
         "section:65ee6c79512d806cee42e5c340f8fa6242350e23"
       ]
     },
@@ -1013,8 +1013,8 @@
         "class:hunter:beast-mastery:leveling"
       ],
       "source_hashes": [
-        "section:a1fefdafb92016b202a0ab22c82cc0ce0fb15bed",
-        "section:c6da153dc5599024b096fd97b07e326182df761e"
+        "section:c6da153dc5599024b096fd97b07e326182df761e",
+        "section:e4026c3ec46a94febd7f1c8eb7fdef17a40d44c3"
       ]
     },
     {
@@ -1123,8 +1123,8 @@
       "source_hashes": [
         "section:32c04eecda9e0252775bbf8bca6167ff719d4161",
         "section:5494d2ff365d919ead7e233f658064b219ee61f0",
-        "section:88560907f787cadc42eb06c965b31b60556e1bbb",
-        "section:bc6cf0411feff7e7b0f8fc8944755d3b5701d97c"
+        "section:624f89870b5b6f37b58a63ee43f60872c6b65834",
+        "section:88560907f787cadc42eb06c965b31b60556e1bbb"
       ]
     },
     {
@@ -1545,9 +1545,9 @@
         "class:hunter:beast-mastery:rotation"
       ],
       "source_hashes": [
-        "section:215b822afe3053f67eb5e3d8fe01e6db18f39889",
+        "section:caacda1715ed2d9963b6956661764956687f9ba3",
         "section:cdfaa7106d66913948c21767e0596be5f48c1bc1",
-        "section:e33613fb4ec1fd1261af9ff5690ca34ce92521bf"
+        "section:f9e3312ad781c53dc4fbdd9ebd9b9b35a9510316"
       ]
     },
     {
@@ -1608,10 +1608,10 @@
         "class:hunter:marksmanship:rotation"
       ],
       "source_hashes": [
-        "section:1eeb68d35561e70225d5ee8c1113f774e1016c3c",
+        "section:0d7b8eb08762dab2f28209df71ac10c03d9c4ad9",
         "section:3edd5dabc49a6d317dce484d01b79c97ccbf7ea3",
         "section:676d3cba2e3813ab6024208de02ec826069a5242",
-        "section:7e23bbd3f11c1d9a3ca93aaec22599032ff11afd"
+        "section:7b4ed86599cecb01c7ea30e0b10f678a03de9feb"
       ]
     },
     {
@@ -1680,7 +1680,7 @@
       "source_hashes": [
         "section:099dbbe98c9c184d1506faaf95f53cda69f85ce9",
         "section:0a8e8baa66d829c24c69f9cf8097325c22f28c24",
-        "section:3c8e743df1e83e3e6af83ab081ebd36faab27a85",
+        "section:40b408d1d4e684a832b51e8ee7b69ff6209c6fbc",
         "section:6bf80e3872834bba60622b5f55b5e6b6a13a2101",
         "section:6f0eb031f96b102175d7d7c8a878e47d4570ebc3"
       ]
@@ -2255,8 +2255,8 @@
         "class:hunter:beast-mastery:leveling"
       ],
       "source_hashes": [
-        "section:a1fefdafb92016b202a0ab22c82cc0ce0fb15bed",
-        "section:c6da153dc5599024b096fd97b07e326182df761e"
+        "section:c6da153dc5599024b096fd97b07e326182df761e",
+        "section:e4026c3ec46a94febd7f1c8eb7fdef17a40d44c3"
       ]
     },
     {
@@ -2305,8 +2305,8 @@
         "class:hunter:marksmanship:leveling"
       ],
       "source_hashes": [
-        "section:04e3b88ebf92a895216aebf238d208261241fed8",
-        "section:d5eb540b33a276eb4e90415fad83951c1e7f4b36"
+        "section:d5eb540b33a276eb4e90415fad83951c1e7f4b36",
+        "section:e8b811d97b2b15d14546bd979ae5c7cae13b7d93"
       ]
     },
     {
@@ -2367,7 +2367,7 @@
         "class:hunter:survival:leveling"
       ],
       "source_hashes": [
-        "section:266c4597069711a8b677f5c650a0e8a722121840",
+        "section:3e8f4808c962d5f2deb68ae2ad1574bc9dc8a230",
         "section:73805518585eb729c1d37cd2aae336da36362524",
         "section:90fefe58e78a03d60fcd5c50b4054918572d8dbc",
         "section:f5325dedfd28036c3d8e2575e1c82e3302f31df4"
@@ -2420,7 +2420,7 @@
       ],
       "source_hashes": [
         "section:5f4b7821e0aa6e0f194924a2ec964f58e3b53bd0",
-        "section:a1fefdafb92016b202a0ab22c82cc0ce0fb15bed"
+        "section:e4026c3ec46a94febd7f1c8eb7fdef17a40d44c3"
       ]
     },
     {
@@ -2613,7 +2613,7 @@
         "class:hunter:beast-mastery:leveling"
       ],
       "source_hashes": [
-        "section:0041cb6a1f6559252001117ffddfb532a74864d2"
+        "section:aba95845adfb81145eb23ccf733df9817f92f007"
       ]
     },
     {
@@ -3183,9 +3183,9 @@
         "class:hunter:survival:enchants"
       ],
       "source_hashes": [
-        "section:200382937180ac98e1df2ceffc30edfedb2c4b99",
-        "section:84e90d4b85cb95b899e5dc3ea7a138318136bba3",
-        "section:d793f427c29376d90d9fd3d39255289ef8ff91b5"
+        "section:2435771fc6ba9aa83a3690ab0282831ac510bd91",
+        "section:2b092ab3e12d2eb1e95f8152cb02ed1af892d006",
+        "section:cae763b20fa8b5bbae1f137824550c34c7d9258c"
       ]
     },
     {
@@ -3242,9 +3242,9 @@
         "class:hunter:survival:enchants"
       ],
       "source_hashes": [
-        "section:0b48d43284f32e0759e78dc3517eddf0f99c5748",
-        "section:68935631a9bc8f9479219d44dc1a520a16bbcf88",
-        "section:800e5c6f2ab7db12c6de7f00d22ab7a632a247b9"
+        "section:9008aa77b116c1ec16294675e794b75bb6ca3749",
+        "section:de7ba025774fa138e24028fd89e9caaca98cb859",
+        "section:e9e7d4e35ca104d89f5b2f12f752c28a645b30de"
       ]
     },
     {

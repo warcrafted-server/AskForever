@@ -248,7 +248,7 @@
         "class:druid:feral:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
+        "section:45af757bbdd606585ac13a9c083bf125d303004b",
         "section:8feb19b0cd776899b4173e841646a400a9fd0187"
       ]
     },
@@ -324,10 +324,10 @@
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
         "section:0ac527b04f3eb0f2a45a6c485d8788a196a61bb1",
         "section:106e8b4f1c7186b410345f8c5c7aa72928dd3306",
         "section:689514092a1abbe3bef699ee6945f4444ceec310",
+        "section:78013f4bb29d6da601d972f9e1852cfa2a0e75a9",
         "section:aeb1a3bbb1e36bad5a8144f9c2245cf4ac98ed37",
         "section:d5782c6b0e17b711364ee9b6dc57abdd1d2484c1"
       ]
@@ -480,13 +480,14 @@
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
         "section:106e8b4f1c7186b410345f8c5c7aa72928dd3306",
         "section:140fcb3add1f5c53c4d97f2d63548c10ac3b35fb",
+        "section:1601823e69bcd33d8c3f5cac1ef4fa4374067d9f",
         "section:3564818d26ac3c01ce49fe83e4db3bf6fd54064e",
         "section:38d2cf69d5143692192e3d97916f938c71b14df1",
         "section:44594d89fcbf7877991accd3594ef91382ff8b01",
         "section:7c2ea6f78fb506ac6b4d10a1eba8feb98fd2665e",
+        "section:c7a0c89a460f0808c1515181b1bb367447c4a0fb",
         "section:f7791fea3371c1c0a47547f6606cdaba1d94b3c7"
       ]
     },
@@ -927,7 +928,8 @@
       "source_hashes": [
         "section:1687dd4bcafdb858c7ee9e665295d7d14f62fedc",
         "section:3a57516c6f9be01c02e40229bcbc0762dfbd66cd",
-        "section:a36ad137ad7e1d4b0907d17f24661a2a48242647",
+        "section:3fe66141a919e0c2049242263ed5eb4b481130f9",
+        "section:578236f6d5df025a678bbb1f404fb9f433a662f9",
         "section:ddf87fac7dd5ef5c82e65aabdee91c9d97fd589e"
       ]
     },
@@ -990,9 +992,9 @@
         "class:druid:feral:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
         "section:4fb483f54ce653e037c6a19516f3f36c4d4e3be6",
         "section:75e5b9aa49514b3b649becce2948636459d27089",
+        "section:78013f4bb29d6da601d972f9e1852cfa2a0e75a9",
         "section:a4b6a4ef13d8c1b34dbe70b87e0cc67c19304e68"
       ]
     },
@@ -1049,8 +1051,8 @@
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
-        "guide:a31bedad17a1c4722de76250b73f48fbad5dc044",
+        "section:45af757bbdd606585ac13a9c083bf125d303004b",
+        "section:75e5b9aa49514b3b649becce2948636459d27089",
         "section:a1648def6f29e2dfc0d359eaf256cc320af937b2"
       ]
     },
@@ -1119,9 +1121,11 @@
         "class:druid:extra:feral-cat-druid-leveling-guide-for-wow-forever"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
+        "section:45af757bbdd606585ac13a9c083bf125d303004b",
+        "section:78013f4bb29d6da601d972f9e1852cfa2a0e75a9",
         "section:a4d8643db1baafb49d8a46964a402d2237856d83",
-        "section:b1e66aee306df18255743146083f372e2e3ae2fc"
+        "section:b1e66aee306df18255743146083f372e2e3ae2fc",
+        "section:c7a0c89a460f0808c1515181b1bb367447c4a0fb"
       ]
     },
     {
@@ -1398,9 +1402,9 @@
         "class:druid:restoration:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9",
         "section:106e8b4f1c7186b410345f8c5c7aa72928dd3306",
         "section:3b8dbf3e27815c46ac798e0e0b74fc5a78cca2dc",
+        "section:45af757bbdd606585ac13a9c083bf125d303004b",
         "section:d2513ec5ece2ae8b9b6e8ce25a644949a751c04c",
         "section:e5eccf2dc535398a36a2948127fda5ebea015d4e"
       ]
@@ -2220,7 +2224,7 @@
       ],
       "source_hashes": [
         "section:3a57516c6f9be01c02e40229bcbc0762dfbd66cd",
-        "section:a36ad137ad7e1d4b0907d17f24661a2a48242647"
+        "section:3fe66141a919e0c2049242263ed5eb4b481130f9"
       ]
     },
     {
@@ -2261,7 +2265,7 @@
         "class:druid:restoration:rotation"
       ],
       "source_hashes": [
-        "section:a36ad137ad7e1d4b0907d17f24661a2a48242647"
+        "section:3fe66141a919e0c2049242263ed5eb4b481130f9"
       ]
     },
     {
@@ -2302,7 +2306,7 @@
         "class:druid:restoration:rotation"
       ],
       "source_hashes": [
-        "section:a36ad137ad7e1d4b0907d17f24661a2a48242647"
+        "section:3fe66141a919e0c2049242263ed5eb4b481130f9"
       ]
     },
     {
@@ -3863,7 +3867,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "guide:9545c7c3ed8ea9fdd74da5b5068c7f63d84ad9cd"
       ]
     },
     {
@@ -3902,7 +3906,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "guide:9545c7c3ed8ea9fdd74da5b5068c7f63d84ad9cd"
       ]
     },
     {
@@ -3941,7 +3945,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "guide:9545c7c3ed8ea9fdd74da5b5068c7f63d84ad9cd"
       ]
     },
     {
@@ -3980,7 +3984,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "guide:9545c7c3ed8ea9fdd74da5b5068c7f63d84ad9cd"
       ]
     },
     {
@@ -4346,7 +4350,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "section:84029e499dec9c61e87154d37613149d415aa847"
       ]
     },
     {
@@ -4673,7 +4677,7 @@
         "class:druid:balance:leveling"
       ],
       "source_hashes": [
-        "guide:03b43aca03350e1fc039d54852b490a052981dc9"
+        "section:45af757bbdd606585ac13a9c083bf125d303004b"
       ]
     },
     {

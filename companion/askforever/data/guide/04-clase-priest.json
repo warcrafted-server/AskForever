@@ -165,11 +165,11 @@
         "class:priest:shadow:stats"
       ],
       "source_hashes": [
-        "section:1aceaeaab70b05a6b2045fb40e1d706f25197370",
         "section:1ddd6f44d686c7563d5a6aaa7750175b3feeb7d3",
         "section:3f6b02cef8e24afd490fa11da84a294fa72834ec",
         "section:58dfb97a319e745ce959f969624712e0a0654d88",
         "section:5bf681477996a39c8a2ad88aabfbd920ee62ee6b",
+        "section:a2a7db58e8cb326bb88c8e52bb44ad5bccf69f33",
         "section:d1358e21a441b2925d901b2c8337928112e72446",
         "section:d380dfa41ecf4fec94c77f78a430960df75e499d"
       ]
@@ -262,8 +262,8 @@
       "source_hashes": [
         "section:3eda63caf12e3af6dd5df140623d227b79097752",
         "section:55d75d07623298cf581bcbac94c37554b9c0a87d",
+        "section:726faa449a105a2ff21382ea4dabc05b9d6cd90e",
         "section:966a75ae2924af99581c3ad0eaf27492ddb9ff0a",
-        "section:a7374298402b26c70c0ce660ddcf1c09fd199803",
         "section:b61a87e320d0d9897da8a231c446f75b878cce59",
         "section:cd452977fdfd1c4161ccf65c87f846e38a747c32",
         "section:d44694ab6274d406550755c345ddb4ee576b6bed",
@@ -1529,8 +1529,8 @@
       ],
       "source_hashes": [
         "section:1ddd6f44d686c7563d5a6aaa7750175b3feeb7d3",
-        "section:736b430ab05b03d69b44f392e5ebe3a3649358ee",
         "section:91a96ce17f134094025bee50617c064af1eaf8b4",
+        "section:b599f36695ce2902c3491eaa02a8c4739d096894",
         "section:cd452977fdfd1c4161ccf65c87f846e38a747c32",
         "section:d1358e21a441b2925d901b2c8337928112e72446"
       ]
@@ -1857,9 +1857,9 @@
         "class:priest:discipline:stats"
       ],
       "source_hashes": [
-        "section:1aceaeaab70b05a6b2045fb40e1d706f25197370",
         "section:8394a63953d4fd7c46f9f6c2ff4c352b032bc719",
-        "section:ce77a0abb7e9ab59316d1eecb644bc95f0367fa8",
+        "section:a2a7db58e8cb326bb88c8e52bb44ad5bccf69f33",
+        "section:b136fed642f693acfc085dbfa8b64c4d36adfa4a",
         "section:d2d60e83b740efd54bd7daa992b8bf1c196674c9"
       ]
     },
@@ -4091,7 +4091,7 @@
         "class:priest:holy:abilities"
       ],
       "source_hashes": [
-        "section:419decbdcc4d300945ee617d4fc4e581edabaeaf",
+        "section:667b3483b5b65c61b7600264d6d35013e751c471",
         "section:ad2b2e58dc520322680f3514b84aefab45cbb459"
       ]
     },

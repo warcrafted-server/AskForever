@@ -734,7 +734,7 @@
         "guide:7e76df9ec6765aca0de4cb9efcdd8cbfa15cc14f",
         "section:013a89de454282218e0589804a7d6057e60b2459",
         "section:0698c3113c1bd59420ddef3d47bbace514bd6877",
-        "section:687a2dd55be7b658719a5e906a3735d28a3ddc28",
+        "section:d1044a7c0fea12a73796285b624feabf5e71558f",
         "section:e995767953b72c764ea6dd9e79cc923aacb64134"
       ]
     },
@@ -892,9 +892,9 @@
         "section:173e0f59a81fa77a5e06fcf57a33d6f5baab9c23",
         "section:39818bff86e958d25fcdabdc55b3b46cf50ab664",
         "section:4cd906f4d290f8eeb1a4d9a55893501e47bc41db",
-        "section:687a2dd55be7b658719a5e906a3735d28a3ddc28",
         "section:a5b1c9bd47e7e5a15c7153ac3d184ec28949bd1b",
-        "section:cd2bb478ad28c47ef109a76e587c4be7f3eb8ce3"
+        "section:cd2bb478ad28c47ef109a76e587c4be7f3eb8ce3",
+        "section:d1044a7c0fea12a73796285b624feabf5e71558f"
       ]
     },
     {
@@ -987,8 +987,8 @@
         "section:39818bff86e958d25fcdabdc55b3b46cf50ab664",
         "section:4cd906f4d290f8eeb1a4d9a55893501e47bc41db",
         "section:65cdbc0282a9e192365c4bb6f95957447ac8e5af",
-        "section:687a2dd55be7b658719a5e906a3735d28a3ddc28",
-        "section:cd2bb478ad28c47ef109a76e587c4be7f3eb8ce3"
+        "section:cd2bb478ad28c47ef109a76e587c4be7f3eb8ce3",
+        "section:d1044a7c0fea12a73796285b624feabf5e71558f"
       ]
     },
     {
@@ -1291,9 +1291,9 @@
         "class:warrior:arms:rotation"
       ],
       "source_hashes": [
+        "section:30c833bd6f631da43fae3921e5380accc3c441b3",
         "section:45f42514601b5b2f27a9cbe823095945f92d0a75",
-        "section:befdd2a65bd8adae4de376a5422f84b7be1fd22d",
-        "section:dd3d10a427c730c0aa7232d13a9fa24eef01b027"
+        "section:9fc20449659d39a7ce211da8abd65a01a75df5a1"
       ]
     },
     {
@@ -1623,7 +1623,7 @@
         "class:warrior:arms:rotation"
       ],
       "source_hashes": [
-        "section:befdd2a65bd8adae4de376a5422f84b7be1fd22d"
+        "section:9fc20449659d39a7ce211da8abd65a01a75df5a1"
       ]
     },
     {
@@ -1666,7 +1666,7 @@
         "class:warrior:arms:rotation"
       ],
       "source_hashes": [
-        "section:dd3d10a427c730c0aa7232d13a9fa24eef01b027"
+        "section:30c833bd6f631da43fae3921e5380accc3c441b3"
       ]
     },
     {
@@ -4554,7 +4554,7 @@
       ],
       "source_hashes": [
         "section:51c6e35e7f0037168597abec13490816594eea42",
-        "section:66a6596044998cf34286cf424172bc478303a0c4",
+        "section:a279c5d026ec99902d6ee6ef972ae727c6ad2ee2",
         "section:e033b0f7202b18a02c6c1c48c2366edb70e28b20"
       ]
     }
