@@ -105,8 +105,8 @@
         "priest shadow damage",
         "which priest spec"
       ],
-      "text_es": "Disciplina previene daño con escudos y mitigación, y destaca en un objetivo, aunque cura menos en área. Sagrado ofrece curas directas y de grupo, pero consume mucho maná y carece de movilidad. Sombra es daño a distancia con efectos periódicos; Unirse a vampírica aporta curación pasiva y su utilidad ayuda al grupo. Las tres especializaciones dependen del maná.",
-      "text_en": "Discipline prevents damage with shields and mitigation and excels at single-target healing, though it has weaker area healing. Holy offers direct and group heals but is mana-intensive and lacks mobility. Shadow deals ranged damage over time; Vampiric Embrace provides passive healing, and its utility supports the group. All three specializations rely on mana.",
+      "text_es": "Disciplina previene daño con escudos y mitigación y destaca en un objetivo, aunque cura menos en área; en el contenido final es aceptable pero no muy fuerte, y un Sagrado con medio árbol de Disciplina logra casi todas sus ventajas, incluidas las absorciones. Infusión de poder rinde menos que las herramientas de curación de Sagrado. Sagrado ofrece curas directas y de grupo, pero consume mucho maná y carece de movilidad. Sombra es daño a distancia con efectos periódicos; Unirse a vampírica aporta curación pasiva y su utilidad ayuda al grupo. Las tres especializaciones dependen del maná.",
+      "text_en": "Discipline prevents damage with shields and mitigation and excels at single-target healing, though it has weaker area healing; in the endgame it is acceptable but not particularly strong, and a Holy priest with half a Discipline tree gets most of its advantages, including absorbs. Power Infusion is generally worse than the better healing tools from the Holy tree. Holy offers direct and group heals but is mana-intensive and lacks mobility. Shadow deals ranged damage over time; Vampiric Embrace provides passive healing, and its utility supports the group. All three specializations rely on mana.",
       "tags": [
         "PRIEST"
       ],
@@ -115,7 +115,7 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Discipline Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/overview-pve-healer",
-          "date": "2026-11-26"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
@@ -139,7 +139,7 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Discipline Priest Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
@@ -154,7 +154,7 @@
           "date": "2026-12-08"
         }
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-21",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:stats",
@@ -206,13 +206,13 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/overview-pve-healer",
-          "date": "2026-11-26"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/overview-pve-healer",
-          "date": "2026-11-26"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
@@ -248,10 +248,10 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Rotation and Cooldowns - WoW: Forever › Single Target Healing Rotation for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/rotation-cooldowns-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-21",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:rotation",
@@ -1483,8 +1483,8 @@
         "shadow priest group",
         "priest utility"
       ],
-      "text_es": "Disciplina mantiene seguro al tanque con Palabra de poder: escudo, Penitencia y Curar. Sagrado combina curas directas con Rezo de curación para el grupo y Rezo de alivio entre aliados. Sombra aporta daño y ayuda a los sanadores con Unirse a vampírica y la bonificación de Espíritu de Inspiración macabra. El Sacerdote ofrece Palabra de poder: entereza, Espíritu divino, disipación y control; si atraes amenaza, Desvanecer permite al tanque recuperarla.",
-      "text_en": "Discipline keeps the tank safe with Power Word: Shield, Penance, and Heal. Holy combines direct heals with Prayer of Healing for the group and Prayer of Mending between allies. Shadow adds damage and helps healers with Vampiric Embrace and the Spirit bonus from Dark Inspiration. Priests provide Power Word: Fortitude, Divine Spirit, dispels, and control; if you draw aggro, Fade lets the tank regain it.",
+      "text_es": "Disciplina mantiene seguro al tanque con Palabra de poder: escudo, Penitencia y Curar; sus absorciones vuelven a resultar muy potentes tras el ajuste de la banda. Sagrado combina curas directas con Rezo de curación para el grupo y Rezo de alivio entre aliados. Sombra aporta daño y ayuda a los sanadores con Unirse a vampírica y la bonificación de Espíritu de Inspiración macabra. El Sacerdote ofrece Palabra de poder: entereza, Espíritu divino, disipación y control; si atraes amenaza, Desvanecer permite al tanque recuperarla.",
+      "text_en": "Discipline keeps the tank safe with Power Word: Shield, Penance, and Heal; its absorbs are again very potent after the raid adjustment. Holy combines direct heals with Prayer of Healing for the group and Prayer of Mending between allies. Shadow adds damage and helps healers with Vampiric Embrace and the Spirit bonus from Dark Inspiration. Priests provide Power Word: Fortitude, Divine Spirit, dispels, and control; if you draw aggro, Fade lets the tank regain it.",
       "tags": [
         "PRIEST"
       ],
@@ -1493,7 +1493,7 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Discipline Priest in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/rotation-cooldowns-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
@@ -1511,7 +1511,7 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Healer Guide - WoW: Forever › Strengths and Weaknesses of Discipline Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/overview-pve-healer",
-          "date": "2026-11-26"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
@@ -1520,7 +1520,7 @@
           "date": "2026-12-11"
         }
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-21",
       "topics": [
         "class:priest:discipline:overview",
         "class:priest:discipline:rotation",
@@ -1807,8 +1807,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Disciplina a nivel 60",
       "title_en": "Discipline Level-60 Stats",
-      "summary_es": "Orden propuesto de sanación, maná, crítico y aguante; no probado a nivel 60.",
-      "summary_en": "Suggested healing, mana, crit, and stamina order; untested at level 60.",
+      "summary_es": "Orden de estadísticas de Disciplina a nivel 60 y cómo compartir el equipo con Sagrado.",
+      "summary_en": "Discipline level-60 stat order and how to share gear with Holy.",
       "keywords_es": [
         "prioridad estadísticas disciplina sacerdote",
         "sanación con hechizos disciplina",
@@ -1821,8 +1821,8 @@
         "discipline intellect and spirit",
         "discipline level 60 stats"
       ],
-      "text_es": "Prioridad: Sanación con hechizos > Intelecto > Espíritu > Crítico con hechizos > Poder con hechizos > Aguante. La Sanación con hechizos aporta alrededor de un tercio de ese valor al daño. Cada punto de Intelecto da 15 de maná y unos 59 puntos, 1% de crítico; cada punto de Aguante, 10 de salud. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Priority: Healing Power > Intellect > Spirit > Crit Chance > Spell Damage > Stamina. Healing Power adds about one-third of its value to damage. You gain 15 Mana per Intellect point; about 59 points yield 1% spell crit; each Stamina gives 10 health. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Sanación con hechizos > Intelecto > Espíritu > Crítico con hechizos > Poder con hechizos > Aguante. La Sanación con hechizos aporta alrededor de un tercio de ese valor al daño. Cada punto de Intelecto da 15 de maná y unos 59 puntos, 1% de crítico; cada punto de Aguante, 15 de salud. Decide cuánto equipo quieres compartir con Sagrado salvo que solo juegues Disciplina: mantener dos conjuntos retrasa y complica reunir equipo.",
+      "text_en": "Priority: Healing Power > Intellect > Spirit > Crit Chance > Spell Damage > Stamina. Healing Power adds about one-third of its value to damage. You gain 15 Mana per Intellect point; about 59 points yield 1% spell crit; each Stamina gives 15 health. Decide how much gear to share with Holy unless you only play Discipline: keeping two sets makes gearing slower and more cumbersome.",
       "tags": [
         "PRIEST"
       ],
@@ -1831,28 +1831,28 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Discipline Priest Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Healing Power",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Intellect",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Stat Priority & Attributes - WoW: Forever › Stamina",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/stat-priority-pve-healer",
-          "date": "2026-10-30"
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:priest:discipline:stats"
       ],
@@ -4082,10 +4082,10 @@
           "type": "editorial",
           "ref": "Wowhead: Discipline Priest Abilities Guide - Forever › Damage Spells for Discipline Priests in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/priest/discipline/healer-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-21",
       "topics": [
         "class:priest:discipline:abilities",
         "class:priest:holy:abilities"
