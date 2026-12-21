@@ -4,6 +4,16 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.8] - 2026-12-21
+
+### English
+- Updated (guides up to December 21): 53 guide cards for Warrior, Hunter, Rogue, Priest, Warlock and Druid, plus Dawn Waker quest status, raid set appearances and dungeon tier lists, with the talent builds checked against the new guides.
+- Changed: data patch 2026.12.21.1 from the December 21 wowdata update (client build 1.60.1.71542): new items and quests, requirements, quest givers, NPC and object positions, zone levels, spells and Spanish item names.
+
+### Español
+- Actualizado (guías hasta el 21 de diciembre): 53 fichas de Guerrero, Cazador, Pícaro, Sacerdote, Brujo y Druida, además del estado de las misiones de Dawn Waker, las apariencias de conjuntos de banda y las tier lists de mazmorras, con las builds de talentos comprobadas contra las guías nuevas.
+- Cambiado: parche de datos 2026.12.21.1 de la actualización de wowdata del 21 de diciembre (cliente 1.60.1.71542): objetos y misiones nuevos, requisitos, dadores de misión, posiciones de PNJ y objetos, niveles de zona, hechizos y nombres de objetos en español.
+
 ## [0.5.0-beta.7] - 2026-12-17
 
 ### English
