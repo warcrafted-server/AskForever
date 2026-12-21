@@ -2195,8 +2195,8 @@
         "regrowth damage spikes",
         "swiftmend emergency"
       ],
-      "text_es": "Con daño leve, usa Rejuvenecimiento y añade Recrecimiento si no basta. Ante un pico, lanza Recrecimiento; si el daño es letal, usa Arreglo rápido si hay un HoT activo. Sin HoT, aplica Rejuvenecimiento y luego Arreglo rápido. Si Arreglo rápido está en reutilización o un segundo es demasiado, combina Rapidez de la Naturaleza con Toque curativo.",
-      "text_en": "For light damage, use Rejuvenation and add Regrowth if needed. For a spike, cast Regrowth; if damage is lethal, use Swiftmend when a HoT is active. Without a HoT, apply Rejuvenation then Swiftmend. If it is on cooldown or waiting a second is too long, combine Nature’s Swiftness with Healing Touch.",
+      "text_es": "Con daño leve, usa Rejuvenecimiento y añade Recrecimiento si no basta. Ante un pico, lanza Recrecimiento; si el daño es letal, usa Arreglo rápido si hay un HoT activo. Sin HoT, aplica Rejuvenecimiento y luego Arreglo rápido. Si Arreglo rápido está en reutilización o 1,5 segundos es demasiado, combina Rapidez de la Naturaleza con Toque curativo.",
+      "text_en": "For light damage, use Rejuvenation and add Regrowth if needed. For a spike, cast Regrowth; if damage is lethal, use Swiftmend when a HoT is active. Without a HoT, apply Rejuvenation then Swiftmend. If it is on cooldown or waiting 1.5 seconds is too long, combine Nature’s Swiftness with Healing Touch.",
       "tags": [
         "DRUID"
       ],
@@ -2205,16 +2205,16 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Healing Rotation and Cooldowns - WoW: Forever › All Restoration Druid Healing Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/rotation-cooldowns-pve-healer",
-          "date": "2026-11-01"
+          "date": "2026-12-19"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Healing Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Restoration Druid Healing in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/rotation-cooldowns-pve-healer",
-          "date": "2026-11-01"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:restoration:rotation"
       ],
@@ -2253,10 +2253,10 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Healing Rotation and Cooldowns - WoW: Forever › All Restoration Druid Healing Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/rotation-cooldowns-pve-healer",
-          "date": "2026-11-01"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:restoration:rotation"
       ],
@@ -2294,10 +2294,10 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Druid Healing Rotation and Cooldowns - WoW: Forever › All Restoration Druid Healing Rotations in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/restoration/rotation-cooldowns-pve-healer",
-          "date": "2026-11-01"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:restoration:rotation"
       ],
@@ -3853,12 +3853,12 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Abilities to Train for Balance Druid DPS in WoW: Forever > Mandatory Abilities to Train for Balance Druid",
+          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Talent Build for Leveling as Balance Druid DPS in WoW Forever > Mandatory Abilities to Train for Balance Druid",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:balance:leveling"
       ],
@@ -3892,12 +3892,12 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Abilities to Train for Balance Druid DPS in WoW: Forever > Mandatory Abilities to Train for Balance Druid",
+          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Talent Build for Leveling as Balance Druid DPS in WoW Forever > Mandatory Abilities to Train for Balance Druid",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:balance:leveling"
       ],
@@ -3931,12 +3931,12 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Abilities to Train for Balance Druid DPS in WoW: Forever > Mandatory Abilities to Train for Balance Druid",
+          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Talent Build for Leveling as Balance Druid DPS in WoW Forever > Mandatory Abilities to Train for Balance Druid",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:balance:leveling"
       ],
@@ -3970,12 +3970,12 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Abilities to Train for Balance Druid DPS in WoW: Forever > Optional Abilities to Train for Balance Druid",
+          "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Talent Build for Leveling as Balance Druid DPS in WoW Forever > Optional Abilities to Train for Balance Druid",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:balance:leveling"
       ],
@@ -4328,8 +4328,8 @@
         "druid profession buffs",
         "druid rested experience"
       ],
-      "text_es": "Alquimia aporta regeneración de maná, útil para reducir pausas; Botánica, intelecto; Peletería, 5% de experiencia descansada; Desollar, crítico (útil antes del nivel 40); Costura, espíritu. Escoge los efectos según tus pausas para beber y las mejoras que ya tengas.",
-      "text_en": "Alchemy adds mana regeneration to reduce downtime; Herbalism adds Intellect; Leatherworking gives 5% rested experience; Skinning grants crit, useful only before level 40; Tailoring gives Spirit. Choose buffs according to your drinking downtime and effects you already have.",
+      "text_es": "Alquimia aporta regeneración de maná, útil para reducir pausas; Botánica, intelecto; Peletería, 5% de experiencia descansada; Desollar, 2% de crítico (útil antes del nivel 40); Costura, espíritu. Escoge los efectos según tus pausas para beber y las mejoras que ya tengas.",
+      "text_en": "Alchemy adds mana regeneration to reduce downtime; Herbalism adds Intellect; Leatherworking gives 5% rested experience; Skinning grants 2% crit, useful only before level 40; Tailoring gives Spirit. Choose buffs according to your drinking downtime and effects you already have.",
       "tags": [
         "DRUID"
       ],
@@ -4338,10 +4338,10 @@
           "type": "editorial",
           "ref": "Wowhead: Balance Druid Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Balance Druid DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/druid/balance/dps-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-19"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "topics": [
         "class:druid:balance:leveling"
       ],
