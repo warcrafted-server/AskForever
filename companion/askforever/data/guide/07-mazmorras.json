@@ -13707,16 +13707,16 @@
           "type": "editorial",
           "ref": "Wowhead: Forever Tier Set Overview for Season 1 - Appearances and Bonuses › (intro)",
           "url": "https://www.wowhead.com/forever/guide/season-1-tier-set-bonus-appearance-overview",
-          "date": "2026-12-10"
+          "date": "2026-12-17"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Forever Tier Set Overview for Season 1 - Appearances and Bonuses › Obtaining Tier 1 Gear in Forever",
           "url": "https://www.wowhead.com/forever/guide/season-1-tier-set-bonus-appearance-overview",
-          "date": "2026-12-10"
+          "date": "2026-12-17"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "topics": [
         "general:season-1-tier-set-bonus-appearance-overview"
       ],
@@ -14377,8 +14377,8 @@
       "status": "editorial",
       "title_es": "Clasificación de DPS JcE",
       "title_en": "PvE DPS Rankings",
-      "summary_es": "El Pícaro Sutileza, el Chamán Mejora y el Cazador Supervivencia ocupan el nivel S de daño JcE.",
-      "summary_en": "Subtlety Rogue, Enhancement Shaman, and Survival Hunter make up the S tier for PvE damage.",
+      "summary_es": "El Pícaro Sutileza, el Chamán Mejora y el Pícaro Asesinato ocupan el nivel S de daño JcE.",
+      "summary_en": "Subtlety Rogue, Enhancement Shaman, and Assassination Rogue make up the S tier for PvE damage.",
       "keywords_es": [
         "mejores DPS JcE",
         "clasificación DPS",
@@ -14391,35 +14391,47 @@
         "S-tier DPS specs",
         "damage rankings"
       ],
-      "text_es": "En daño JcE, el nivel S lo forman Pícaro Sutileza, Chamán Mejora y Cazador Supervivencia; Puntería baja a A y Dominio de bestias a B. Sutileza es el mayor daño a un objetivo y no tiene área salvo objetos y consumibles; Mejora pega mucho en un objetivo y en área, y sus tótems hacen que las bandas pidan al menos 2 chamanes. Supervivencia lidera en un objetivo y es la única que alterna melé y distancia sin agotar maná; Puntería rinde como torreta y Dominio de bestias aporta mascota, pero sufre de maná. Todas pueden completar el contenido. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "For PvE damage, the S tier is Subtlety Rogue, Enhancement Shaman, and Survival Hunter; Marksmanship Hunter falls to A and Beast Mastery Hunter to B. Subtlety is top single-target but lacks area outside trinkets and consumables; Enhancement hits hard on single target and area, and its totems make raids want at least 2 Shamans. Survival leads single-target damage and is the only spec alternating melee and ranged without running out of mana; Marksmanship is a turret; Beast Mastery has a pet but struggles with mana. All can clear the content. Provisional recommendation until tested at level 60.",
+      "text_es": "En JcE, S lo forman Pícaro Sutileza, Chamán Mejora y Pícaro Asesinato; Cazador Supervivencia baja a A; Puntería y Dominio de bestias, en A y B. Sutileza lidera a un objetivo sin área salvo objetos y consumibles; Mejora pega en objetivo y área, y sus tótems hacen que las bandas pidan al menos 2 chamanes. Asesinato pega algo menos a un objetivo que Sutileza y es más fácil; solo tiene área con objetos, pociones e ingenios y flojea ante inmunes a veneno. Puntería es torreta; Dominio de bestias, mascota. Todas pueden completarlo. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "PvE S tier is Subtlety Rogue, Enhancement Shaman, and Assassination Rogue; Survival Hunter drops to A; Marksmanship Hunter is A and Beast Mastery Hunter B. Subtlety leads single-target; only trinkets and consumables add area. Enhancement hits single-target and area; totems make raids want at least 2 Shamans. Assassination has slightly less single-target damage than Subtlety but is easier; its only area is trinkets, potions, and tinkers; it struggles with poison-immune targets. Marksmanship is a turret; Beast Mastery, a pet. All can clear it. Provisional recommendation until tested at level 60.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best DPS Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › S-Tier DPS Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › A-Tier DPS Specs in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+          "date": "2026-12-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › B-Tier DPS Specs in Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › How We Ranked This Tier List",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: DPS Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Changelog",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/dps-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "topics": [
         "tierlist:dps-pve-rankings"
       ],
@@ -14436,8 +14448,8 @@
       "status": "editorial",
       "title_es": "Clasificación de sanadores JcE",
       "title_en": "PvE Healer Rankings",
-      "summary_es": "Druida Restauración y Sacerdote Sagrado están en S; Chamán Restauración, en A.",
-      "summary_en": "Restoration Druid and Holy Priest rank S; Restoration Shaman ranks A.",
+      "summary_es": "Druida Restauración y Sacerdote Sagrado están en S; Sacerdote Disciplina y Chamán Restauración, en A.",
+      "summary_en": "Restoration Druid and Holy Priest rank S; Discipline Priest and Restoration Shaman rank A.",
       "keywords_es": [
         "mejores sanadores JcE",
         "clasificación de sanadores",
@@ -14450,29 +14462,41 @@
         "healing rankings",
         "top healer specs"
       ],
-      "text_es": "En sanación JcE, Druida Restauración y Sacerdote Sagrado están en S; Chamán Restauración, en A. El druida ofrece la mayor sanación de banda, sobre todo contra daño continuo, y encaja especialmente en Hyjal Summit; el sacerdote combina eficiencia de maná con un gran rendimiento en varios objetivos, mientras que el chamán destaca por sus tótems y por sanar al tanque y a varios objetivos. Todas las especializaciones pueden completar el contenido; las diferencias dependen del encuentro y la clasificación puede cambiar.",
-      "text_en": "For PvE healing, Restoration Druid and Holy Priest rank S; Restoration Shaman ranks A. The Druid offers the highest raid healing output, especially against sustained damage, and fits Hyjal Summit particularly well. The Shaman stands out for totems and healing the tank and multiple targets, while the Priest combines mana efficiency with strong multi-target healing. Every specialization can clear the content; strengths vary by encounter and the ranking can change.",
+      "text_es": "En sanación JcE, Druida Restauración y Sacerdote Sagrado son S; Disciplina y Chamán Restauración, A. El druida lidera la sanación de banda ante daño continuo, ideal en Hyjal Summit; Sagrado ahorra maná y sana a varios; el chamán destaca por tótems y sanar tanque y grupo. Disciplina rinde con poco daño de banda y foco al tanque; aporta utilidad y daño, pero sana menos con chamán o paladín sagrado. Doble especialización: alterna con Sagrado según la pelea. Todas pueden completarlo; el rendimiento y la clasificación varían por encuentro. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "For PvE healing, Restoration Druid and Holy Priest are S; Discipline Priest and Restoration Shaman are A. The Druid leads raid healing against sustained damage, ideal in Hyjal Summit; Holy Priest saves mana and heals several targets. The Shaman stands out for totems and healing the tank and group. Discipline Priest shines with low raid damage and tank focus; it brings utility and damage but heals less with a Shaman or Holy Paladin. Dual spec: swap with Holy Priest as the fight needs. All can clear it; performance and ranking vary by fight. Provisional recommendation until tested at level 60.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best Healer Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-12-10"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › S-Tier Healing Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-12-10"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › A-Tier Healing Specs in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
-          "date": "2026-12-10"
+          "date": "2026-12-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › How We Ranked This Tier List",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
+          "date": "2026-12-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Healer Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Changelog",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/healer-pve-rankings",
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "topics": [
         "tierlist:healer-pve-rankings"
       ],
@@ -14488,8 +14512,8 @@
       "status": "editorial",
       "title_es": "Clasificación de tanques JcE",
       "title_en": "PvE Tank Rankings",
-      "summary_es": "Druida Feral lidera por aguante; Guerrero y Paladín Protección están en A.",
-      "summary_en": "Feral Druid leads for durability; Protection Warrior and Paladin rank A.",
+      "summary_es": "Druida Feral lidera por aguante; Paladín y Guerrero Protección están en A.",
+      "summary_en": "Feral Druid leads for durability; Protection Paladin and Warrior rank A.",
       "keywords_es": [
         "mejores tanques JcE",
         "clasificación de tanques",
@@ -14502,23 +14526,29 @@
         "tank rankings",
         "top tank specs"
       ],
-      "text_es": "En tanque JcE, Druida Feral está en S; Guerrero Protección y Paladín Protección, en A. El druida destaca por aguante, amenaza a un objetivo y función de tanque secundario; el guerrero aporta fuertes defensivos y perjuicios de banda, pero gestiona mal el daño mágico y no puede activar Revancha si el objetivo inflige daño no físico; el paladín suma utilidad y responde bien al daño mágico, aunque es más vulnerable a picos de daño. Cualquier especialización puede completar el contenido; la clasificación es temprana y puede cambiar.",
-      "text_en": "For PvE tanking, Feral Druid ranks S; Protection Warrior and Protection Paladin rank A. Feral stands out for durability, single-target threat, and off-tanking; Protection Warrior brings strong defensive abilities and raid debuffs, but manages magical damage poorly and cannot proc Revenge against non-physical damage; Protection Paladin adds utility and handles magical damage well, though it is more vulnerable to damage spikes. Any specialization can clear the content; the ranking is an early prediction and can change.",
+      "text_es": "En tanque JcE, Druida Feral está en S; Paladín Protección y Guerrero Protección, en A. El druida destaca por aguante, amenaza a un objetivo y tanque secundario; el guerrero aporta fuertes defensivos y perjuicios de banda, pero maneja mal el daño mágico, no activa Revancha ante daño no físico y flojea en área; el paladín suma utilidad, responde bien al daño mágico y hace daño y amenaza, sobre todo en área, aunque sufre picos por golpes aplastantes. Cualquier especialización puede completarlo; la clasificación es temprana y cambiante. Recomendación provisional hasta que se pruebe a nivel 60.",
+      "text_en": "For PvE tanking, Feral Druid is S; Protection Paladin and Protection Warrior are A. Feral stands out for durability, single-target threat, and off-tanking; the Warrior brings strong defensive cooldowns and raid debuffs, but handles magical damage poorly, cannot proc Revenge against non-physical damage, and is weak in area; the Paladin adds utility, handles magical damage well, and deals solid damage and threat, especially in area, though spike damage from crushes hurts it. Any specialization can clear it; the ranking is early and varies. Provisional recommendation until tested at level 60.",
       "sources": [
         {
           "type": "editorial",
           "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › Best Tank Spec Tier List for WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › WOW: Forever Tank Tier List Breakdown and Explanations",
           "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
-          "date": "2026-12-09"
+          "date": "2026-12-20"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Tank Tier List for World of Warcraft: Forever - Best Specs & PvE Rankings › How We Ranked This Tier List",
+          "url": "https://www.wowhead.com/forever/guide/classes/tier-lists/tank-pve-rankings",
+          "date": "2026-12-20"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "topics": [
         "tierlist:tank-pve-rankings"
       ],
