@@ -4,6 +4,12 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+### English
+- Changed: the window uses the game's own colors (tooltip-style dark blue background, grey borders, Blizzard gold titles and white text) instead of the brown ones.
+
+### Español
+- Cambiado: la ventana usa los colores del juego (fondo azul oscuro de tooltip, bordes grises, títulos en dorado Blizzard y texto blanco) en lugar de los marrones.
+
 ## [0.5.0-beta.8] - 2026-12-21
 
 ### English
