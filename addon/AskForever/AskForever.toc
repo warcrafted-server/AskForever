@@ -20,6 +20,7 @@ core/Json.lua
 core/Strip.lua
 core/Transport.lua
 ui/Theme.lua
+ui/Skin.lua
 ui/Window.lua
 ui/MainFrame.lua
 ui/CopyBox.lua

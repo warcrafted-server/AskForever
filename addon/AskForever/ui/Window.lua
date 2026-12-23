@@ -75,8 +75,10 @@ end
 
 function ns.UI.CreateWindow(name, width, height, title)
     local frame = TryCreateFrame('Frame', name, UIParent, 'ButtonFrameTemplate')
+    local native = frame ~= nil
     if not frame then
         frame = TryCreateFrame('Frame', name, UIParent, 'PortraitFrameTemplate')
+        native = frame ~= nil
     end
     if not frame then
         frame = TryCreateFrame('Frame', name, UIParent, 'BackdropTemplate')
@@ -137,7 +139,10 @@ function ns.UI.CreateWindow(name, width, height, title)
     local body = CreateFrame('Frame', nil, inset)
     body:SetPoint('TOPLEFT', inset, 'TOPLEFT', 2, -2)
     body:SetPoint('BOTTOMRIGHT', inset, 'BOTTOMRIGHT', -2, 2)
-    StylePanel(body, colors.windowBg, colors.panelBorder)
+    -- La página va en el cuerpo: el Inset de ButtonFrameTemplate tiene fondo propio y la taparía en el marco.
+    if not (native and ns.UI.Skin.Background(body)) then
+        StylePanel(body, colors.windowBg, colors.panelBorder)
+    end
     frame.body = body
 
     return frame
@@ -145,7 +150,9 @@ end
 
 function ns.UI.CreatePanel(parent)
     local panel = CreateFrame('Frame', nil, parent)
-    StylePanel(panel, colors.panelBg, colors.panelBorder)
+    if not ns.UI.Skin.Panel(panel) then
+        StylePanel(panel, colors.panelBg, colors.panelBorder)
+    end
     return panel
 end
 

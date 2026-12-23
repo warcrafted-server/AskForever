@@ -15,15 +15,15 @@ local function font(name, fallback)
     return _G[name] or _G[fallback]
 end
 
--- Colores de las ventanas y tooltips del juego: fondo azul oscuro, bordes grises, títulos dorados.
+-- Aspecto de la ventana de profesiones del juego: fondos marrones, bordes de bronce y títulos en dorado.
 ns.UI.Theme = {
     colors = {
-        windowBg = hex('0f0f1f'),
-        barBg = hex('161630'),
-        panelBg = hex('131328'),
-        highlightBg = hex('23234a'),
-        windowBorder = hex('999999'),
-        panelBorder = hex('595966'),
+        windowBg = hex('1a120a'),
+        barBg = hex('291c0f'),
+        panelBg = hex('0d0905'),
+        highlightBg = hex('422e17'),
+        windowBorder = hex('9e804d'),
+        panelBorder = hex('735938'),
         title = hex('ffd100'),
         sectionLabel = hex('ffd100'),
         text = hex('ffffff'),

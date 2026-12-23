@@ -5,10 +5,10 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 ## [Unreleased]
 
 ### English
-- Changed: the window uses the game's own colors (tooltip-style dark blue background, grey borders, Blizzard gold titles and white text) instead of the brown ones.
+- Changed: the window looks like the game's profession window (parchment background, the game's own list panels, brown and bronze, Blizzard gold titles).
 
 ### Español
-- Cambiado: la ventana usa los colores del juego (fondo azul oscuro de tooltip, bordes grises, títulos en dorado Blizzard y texto blanco) en lugar de los marrones.
+- Cambiado: la ventana tiene el aspecto de la ventana de profesiones del juego (fondo de página, paneles del juego, marrón y bronce, títulos en dorado Blizzard).
 
 ## [0.5.0-beta.8] - 2026-12-21
 
