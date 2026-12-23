@@ -4,10 +4,16 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.9] - 2026-12-23
+
 ### English
+- Updated (guides up to December 23): 23 guide cards, mostly Warlock, plus Druid Restoration builds, Hunter consumables, Elemental Shaman enchants and PvP honor, with the talent builds checked against the new guides.
+- Changed: new data base data-2026.12.23 (client build 1.60.1.71619) from the December 23 wowdata update: new items, quests, NPCs and positions, dungeon bosses, zone levels, spells and Spanish item names. The data patch is small again; AskForever App downloads the new base from GitHub once.
 - Changed: the window looks like the game's profession window (parchment background, the game's own list panels, brown and bronze, Blizzard gold titles).
 
 ### Español
+- Actualizado (guías hasta el 23 de diciembre): 23 fichas, sobre todo de Brujo, además de las builds de Druida Restauración, los consumibles de Cazador, los encantamientos de Chamán Elemental y el honor de JcJ, con las builds de talentos comprobadas contra las guías nuevas.
+- Cambiado: base de datos nueva data-2026.12.23 (cliente 1.60.1.71619) de la actualización de wowdata del 23 de diciembre: objetos, misiones, PNJ y posiciones nuevos, jefes de mazmorra, niveles de zona, hechizos y nombres de objetos en español. El parche de datos vuelve a ser pequeño; AskForever App descarga la base nueva de GitHub una vez.
 - Cambiado: la ventana tiene el aspecto de la ventana de profesiones del juego (fondo de página, paneles del juego, marrón y bronce, títulos en dorado Blizzard).
 
 ## [0.5.0-beta.8] - 2026-12-21
