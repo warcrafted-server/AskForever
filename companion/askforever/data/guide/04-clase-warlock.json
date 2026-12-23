@@ -1656,8 +1656,8 @@
         "Shadow Trance",
         "Soul Siphon"
       ],
-      "text_es": "Prioridad de banda: Terror de agonía, maldición asignada, Corrupción, Succionar vida; usa Descarga de las Sombras solo con Trance de las Sombras y Transfusión de vida tras un Arruinar completo si necesitas maná; rellena con Arruinar. Amplificar maldición potencia Terror de agonía cuando esté disponible; no renueves el efecto con menos de 12 s de combate. Mantén los tres efectos periódicos para que Arruinar y Succión de alma los aprovechen; no uses Terror de fatalidad en esta configuración.",
-      "text_en": "Raid priority: Bane of Agony, assigned Curse, Corruption, Siphon Life; use Shadow Bolt only on a Shadow Trance proc and Life Tap after a full Wrack if mana is needed; fill with Wrack. Amplify Curse boosts Bane of Agony when ready; do not refresh the Bane with under 12 seconds left. Keep all three DoTs active for Wrack and Soul Siphon; do not use Bane of Doom with this build.",
+      "text_es": "Orden: Terror de agonía, maldición asignada, Corrupción, Succionar vida; Descarga de las Sombras solo con Trance de las Sombras; Transfusión de vida tras Arruinar si falta maná; rellena con Arruinar. Amplificar maldición potencia Terror de agonía al estar listo; no lo renueves con menos de 12 s. Mantén tres efectos para Arruinar y Succión de alma; no uses Terror de fatalidad. Sin maldición asignada: Maldición de los Elementos con más lanzadores o Maldición de Temeridad con más cuerpo a cuerpo; con Fuego feérico de druida, usa la de los Elementos igual: no se suman sus reducciones de armadura.",
+      "text_en": "Order: Bane of Agony, assigned Curse, Corruption, Siphon Life; Shadow Bolt only on a Shadow Trance proc; Life Tap after Wrack if mana is needed; fill with Wrack. Amplify Curse boosts Bane of Agony when ready; do not refresh it with under 12 seconds left. Keep three effects up for Wrack and Soul Siphon; do not use Bane of Doom. With no assigned Curse: Curse of the Elements with more casters or Curse of Recklessness with more melee; with Faerie Fire from a Druid, use Curse of the Elements too: those armor reductions do not stack.",
       "tags": [
         "WARLOCK"
       ],
@@ -1666,10 +1666,10 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock DPS Rotation and Cooldowns - WoW: Forever › Single Target Wrack Rotation for Affliction Warlocks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/rotation-cooldowns-pve-dps",
-          "date": "2026-11-11"
+          "date": "2026-12-22"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:affliction:rotation"
       ],
@@ -1697,8 +1697,8 @@
         "warlock Bane of Doom",
         "Affliction raid rotation"
       ],
-      "text_es": "Prioridad: Terror de fatalidad si queda al menos un minuto; si no, Amplificar maldición con Terror de agonía; después, maldición asignada, Corrupción, Succionar vida e Inmolar. Lanza primero Descarga de las Sombras si falta el efecto de Descarga de Sombras mejorada y luego úsala como relleno; con Trance de las Sombras, es instantánea y se lanza enseguida. Usa Transfusión de vida entre renovaciones o al moverte; cerca del final, solo si no puedes pagar el siguiente hechizo.",
-      "text_en": "Priority: Bane of Doom if a minute or more remains; otherwise Amplify Curse with Bane of Agony; then your assigned Curse, Corruption, Siphon Life, and Immolate. Cast Shadow Bolt first if Improved Shadow Bolt is down, then use it as filler; a Shadow Trance proc makes it instant, so cast it at once. Life Tap between refreshes or while moving; near the end, use it only if you cannot pay for the next spell.",
+      "text_es": "Orden: Terror de fatalidad con 1 minuto o más; si no, Amplificar maldición con Terror de agonía; maldición asignada (o, si no: Maldición de los Elementos con más lanzadores o Maldición de Temeridad con más cuerpo a cuerpo; con Fuego feérico de druida, usa la de los Elementos igual: no se suman sus reducciones de armadura), Corrupción, Succionar vida e Inmolar. Lanza Descarga de las Sombras si falta Descarga de Sombras mejorada y luego de relleno; Trance de las Sombras la hace instantánea. Transfusión de vida entre renovaciones o al moverte; al final, solo si no pagas el siguiente hechizo.",
+      "text_en": "Order: Bane of Doom with 1 minute or more left; otherwise Amplify Curse with Bane of Agony; assigned Curse (or, if none: Curse of the Elements with more casters or Curse of Recklessness with more melee; with Faerie Fire from a Druid, use Curse of the Elements too: those armor reductions do not stack), Corruption, Siphon Life, and Immolate. Cast Shadow Bolt first if Improved Shadow Bolt is down, then use it as filler; Shadow Trance makes it instant. Life Tap between refreshes or while moving; near the end, only if you cannot pay for the next spell.",
       "tags": [
         "WARLOCK"
       ],
@@ -1707,10 +1707,10 @@
           "type": "editorial",
           "ref": "Wowhead: Affliction Warlock DPS Rotation and Cooldowns - WoW: Forever › Single Target SM Ruin Rotation for Affliction Warlocks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/rotation-cooldowns-pve-dps",
-          "date": "2026-11-11"
+          "date": "2026-12-22"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:affliction:rotation"
       ],
@@ -1738,8 +1738,8 @@
         "Demonic Brand rotation",
         "warlock Soul Fire"
       ],
-      "text_es": "Prioridad: Dolor abrasador si falta Marca demoníaca; Terror de fatalidad si queda al menos un minuto (si no, Terror de agonía); maldición asignada, Inmolar y Corrupción. Lanza Fuego de alma mientras Exterminio esté activo. Usa Transfusión de vida antes de quedarte sin maná y para reponer el del diablillo con Energías demoníacas; rellena con Dolor abrasador.",
-      "text_en": "Priority: Searing Pain if Demonic Brand is missing; Bane of Doom with at least a minute left (otherwise Bane of Agony); assigned Curse, Immolate, and Corruption. Cast Soul Fire while Decimation is active. Life Tap before you run out of mana and to refill the Imp through Demonic Energies; fill with Searing Pain.",
+      "text_es": "Prioridad: Dolor abrasador si falta Marca demoníaca; Terror de fatalidad si queda al menos un minuto (si no, Terror de agonía); maldición asignada, Inmolar y Corrupción. Lanza Fuego de alma mientras Exterminio esté activo. Usa Transfusión de vida antes de quedarte sin maná y para reponer el del diablillo con Energías demoníacas; rellena con Dolor abrasador. Sin maldición asignada: Maldición de los Elementos con más lanzadores o Maldición de Temeridad con más cuerpo a cuerpo; con Fuego feérico de druida, usa la de los Elementos igual: no se suman sus reducciones de armadura.",
+      "text_en": "Priority: Searing Pain if Demonic Brand is missing; Bane of Doom with at least a minute left (otherwise Bane of Agony); assigned Curse, Immolate, and Corruption. Cast Soul Fire while Decimation is active. Life Tap before you run out of mana and to refill the Imp through Demonic Energies; fill with Searing Pain. With no assigned Curse: Curse of the Elements with more casters or Curse of Recklessness with more melee; with Faerie Fire from a Druid, use Curse of the Elements too: those armor reductions do not stack.",
       "tags": [
         "WARLOCK"
       ],
@@ -1748,10 +1748,10 @@
           "type": "editorial",
           "ref": "Wowhead: Demonology Warlock DPS Rotation and Cooldowns - WoW: Forever › Single Target Fire Rotation for Demonology Warlocks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/rotation-cooldowns-pve-dps",
-          "date": "2026-10-26"
+          "date": "2026-12-22"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:demonology:rotation"
       ],
@@ -1779,8 +1779,8 @@
         "Demonic Brand",
         "warlock Bane of Doom"
       ],
-      "text_es": "Prioridad: Terror de fatalidad si queda al menos un minuto; si no, Terror de agonía; maldición asignada; Dolor abrasador si falta Marca demoníaca; Inmolar y Corrupción; luego Transfusión de vida entre renovaciones o al moverte y Descarga de las Sombras como relleno. Marca demoníaca dura 10 s o 6 ataques de la súcubo/íncubo, lo que ocurra primero: renueva Dolor abrasador al caer. Fuego de alma no forma parte de esta rotación, ni siquiera durante Exterminio.",
-      "text_en": "Priority: Bane of Doom with a minute or more remaining; otherwise Bane of Agony; assigned Curse; Searing Pain if Demonic Brand is missing; Immolate and Corruption; then Life Tap between refreshes or while moving and Shadow Bolt as filler. Demonic Brand lasts 10 seconds or 6 Sayaad attacks, whichever comes first: refresh Searing Pain when it drops. Soul Fire is not part of this rotation, even during Decimation.",
+      "text_es": "Orden: Terror de fatalidad con 1 minuto o más; si no, Terror de agonía; maldición asignada (o, si no: Maldición de los Elementos con más lanzadores o Maldición de Temeridad con más cuerpo a cuerpo; con Fuego feérico de druida, usa la de los Elementos igual: no se suman sus reducciones de armadura); Dolor abrasador sin Marca demoníaca; Inmolar y Corrupción; Transfusión de vida entre renovaciones o al mover y Descarga de las Sombras de relleno. Marca demoníaca dura 10 s o 6 ataques de la súcubo/íncubo, lo que pase antes: renueva Dolor abrasador al caer. Fuego de alma no se usa ni con Exterminio.",
+      "text_en": "Order: Bane of Doom with 1 minute or more left; otherwise Bane of Agony; assigned Curse (or, if none: Curse of the Elements with more casters or Curse of Recklessness with more melee; with Faerie Fire from a Druid, use Curse of the Elements too: those armor reductions do not stack); Searing Pain without Demonic Brand; Immolate and Corruption; Life Tap between refreshes or while moving and Shadow Bolt as filler. Demonic Brand lasts 10 seconds or 6 Sayaad attacks, whichever comes first: refresh Searing Pain when it drops. Soul Fire is not used here, even during Decimation.",
       "tags": [
         "WARLOCK"
       ],
@@ -1789,10 +1789,10 @@
           "type": "editorial",
           "ref": "Wowhead: Demonology Warlock DPS Rotation and Cooldowns - WoW: Forever › Single Target Shadow Rotation for Demonology Warlocks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/rotation-cooldowns-pve-dps",
-          "date": "2026-10-26"
+          "date": "2026-12-22"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:demonology:rotation"
       ],
@@ -1820,8 +1820,8 @@
         "Conflagrate cooldown",
         "raid Shadowburn"
       ],
-      "text_es": "Prioridad: Terror de fatalidad si queda al menos un minuto; si no, Amplificar maldición y Terror de agonía; maldición asignada, Inmolar, Corrupción, Conflagrar, Quemadura de las Sombras, Transfusión de vida entre renovaciones o al moverte e Incinerar como relleno. Con 5/5 Sombras y llamas, Conflagrar no consume Inmolar y Quemadura de las Sombras devuelve su fragmento; lanza ambas al estar disponibles. En enemigos que mueren en segundos, no gastes tiempo en Corrupción ni en el terror.",
-      "text_en": "Priority: Bane of Doom with a minute or more left; otherwise Amplify Curse and Bane of Agony; assigned Curse, Immolate, Corruption, Conflagrate, Shadowburn, Life Tap between refreshes or while moving, then Incinerate as filler. With 5/5 Shadow and Flame, Conflagrate does not consume Immolate and Shadowburn refunds its shard; cast both when ready. For enemies that fall quickly, save casts by leaving Corruption and the Bane out.",
+      "text_es": "Terror de fatalidad con 1 minuto o más; si no, Amplificar maldición y Terror de agonía; maldición asignada (si no: Maldición de los Elementos con más lanzadores o Maldición de Temeridad con más cuerpo a cuerpo; con Fuego feérico de druida, usa la de los Elementos igual: no se suman sus reducciones de armadura), Inmolar, Corrupción, Conflagrar, Quemadura de las Sombras, Transfusión de vida al mover o en huecos e Incinerar de relleno. Con 5/5 Sombras y llamas, Conflagrar deja Inmolar y Quemadura de las Sombras devuelve su fragmento; úsalas al recargar. Si caen rápido, omite Corrupción y terror.",
+      "text_en": "Order: Bane of Doom with 1 minute or more left; otherwise Amplify Curse and Bane of Agony; assigned Curse (or, if none: Curse of the Elements with more casters or Curse of Recklessness with more melee; with Faerie Fire from a Druid, use Curse of the Elements too: those armor reductions do not stack), Immolate, Corruption, Conflagrate, Shadowburn, Life Tap in gaps or while moving, and Incinerate as filler. With 5/5 Shadow and Flame, Conflagrate leaves Immolate and Shadowburn refunds its shard; cast both on cooldown. If they fall quickly, skip Corruption and the Bane.",
       "tags": [
         "WARLOCK"
       ],
@@ -1830,16 +1830,16 @@
           "type": "editorial",
           "ref": "Wowhead: Destruction Warlock DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Destruction Warlocks in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/rotation-cooldowns-pve-dps",
-          "date": "2026-11-03"
+          "date": "2026-12-22"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Destruction Warlock DPS Guide - WoW: Forever › Changes to Destruction Warlock in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/destruction/overview-pve-dps",
-          "date": "2026-11-14"
+          "date": "2026-12-05"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:destruction:overview",
         "class:warlock:destruction:rotation"
@@ -2279,20 +2279,20 @@
         "Warlock Imp build",
         "Fire Demonic Pact"
       ],
-      "text_es": "Aflicción: Supresión 1/5, Corrupción mejorado 1/5; Demonología: Diablillo mejorado 3/3, Poder profano 5/5, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Exterminio 2/2, Marca demoníaca 3/3, Vínculo de alma 1/1, Conocimiento demoníaco 3/3, Maestro demonogista 5/5, Pacto demoníaco 1/1; Destrucción: Aterrar 5/5, Secuelas 5/5, Ruina 5/5, Llamas agonizantes 3/3. Sacrifica a la súcubo/íncubo y mantén al diablillo: Pacto demoníaco conserva el bonus de sacrificio mientras el demonio activo aporta daño de Fuego.",
-      "text_en": "Affliction: Suppression 1/5, Improved Corruption 1/5; Demonology: Improved Imp 3/3, Unholy Power 5/5, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Decimation 2/2, Demonic Brand 3/3, Soul Link 1/1, Demonic Knowledge 3/3, Master Demonologist 5/5, Demonic Pact 1/1; Destruction: Bane 5/5, Aftermath 5/5, Ruin 5/5, Agonizing Flames 3/3. Sacrifice the Sayaad and keep the Imp: Demonic Pact preserves the sacrifice bonus while the active demon adds Fire damage.",
+      "text_es": "Afl: Supresión 1, Corrupción mejorado 1; Demo: Diablillo mejorado 3, Poder profano 5, Vitalidad vil 3, Energías demoníacas 2, Sacrificio demoníaco 1, Maestro invocador 2, Exterminio 2, Marca demoníaca 3, Vínculo de alma 1, Conocimiento demoníaco 3, Maestro demonogista 5, Pacto demoníaco 1; Destr: Aterrar 5, Secuelas 5, Ruina 5, Llamas agonizantes 3. Sacrifica a la súcubo/íncubo, deja al diablillo: Pacto demoníaco conserva su bonus; el diablillo añade Fuego. 2 pts: Supresión (1% golpe, -4% amenaza) y Corrupción mejorado (de 2 a 1,6 s; el 2.º solo 0,1 s); o Alcance destructivo (menos daño).",
+      "text_en": "Afl: Suppression 1, Improved Corruption 1; Demo: Improved Imp 3, Unholy Power 5, Fel Vitality 3, Demonic Energies 2, Demonic Sacrifice 1, Master Summoner 2, Decimation 2, Demonic Brand 3, Soul Link 1, Demonic Knowledge 3, Master Demonologist 5, Demonic Pact 1; Destr: Bane 5, Aftermath 5, Ruin 5, Agonizing Flames 3. Sacrifice the Sayaad, keep the Imp: Demonic Pact preserves its bonus; the Imp adds Fire. 2 pts: Suppression (1% Hit, -4% threat) and Improved Corruption (from 2 to 1.6 s; the 2nd only 0.1 s); or Destructive Reach (less damage).",
       "tags": [
         "WARLOCK"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Demonology Warlock Talent Tree Builds - WoW: Forever › Best Demonology Warlock PvE Raid Build > Fire or Shadow?",
+          "ref": "Wowhead: Best Demonology Warlock Talent Tree Builds - WoW: Forever › Fire or Shadow?",
           "url": "https://www.wowhead.com/forever/guide/classes/warlock/demonology/talent-builds-pve-dps",
-          "date": "2026-11-04"
+          "date": "2026-12-22"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-23",
       "topics": [
         "class:warlock:demonology:talents"
       ],
