@@ -4,14 +4,19 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.10] - 2026-12-27
+
 ### English
+- Updated (guides up to December 27): 51 guide cards, mostly Warlock, plus Fury Warrior, Subtlety Rogue, Shaman consumables, Herbalism and quest rewards; new card with the Affliction progression raid build.
+- Fixed: new data base data-2026.12.27. The previous base had wrong values in items, spells, zones and other tables where Blizzard had hotfixed them, and lost some class trainer spells. AskForever App downloads the new base from GitHub once.
 - Changed: sharper icon, also on the minimap.
+- Changed: in the game's addon list, all Campfire Addons are grouped together, and pointing at one shows the website address.
 
 ### Español
+- Actualizado (guías hasta el 27 de diciembre): 51 fichas, sobre todo de Brujo, además de Guerrero Furia, Pícaro Sutileza, consumibles de Chamán, Herboristería y recompensas de misión; ficha nueva con la build de progresión de Aflicción para banda.
+- Corregido: base de datos nueva data-2026.12.27. La anterior tenía valores erróneos en objetos, hechizos, zonas y otras tablas donde Blizzard había aplicado ajustes, y perdía algunos hechizos de instructor de clase. AskForever App descarga la base nueva de GitHub una vez.
 - Cambiado: icono más nítido, también en el minimapa.
-
-### Changed
-- In the game's addon list, all Campfire Addons are grouped together, and pointing at one shows the website address.
+- Cambiado: en la lista de addons del juego, todos los Campfire Addons salen juntos y al señalar uno aparece la dirección de la web.
 
 ## [0.5.0-beta.9] - 2026-12-23
 
