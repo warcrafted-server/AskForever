@@ -1999,8 +1999,47 @@
         "level 60 Warlock talents",
         "Affliction Demonic Sacrifice"
       ],
-      "text_es": "Aflicción: 1/1 Arruinar, 5/5 Maestría de las Sombras, 3/3 Succión de alma, 1/1 Succionar vida, 2/2 Ocaso, 5/5 Malevolencia, 3/3 Pandemia, 1/1 Amplificar maldición, 2/2 Terror de agonía mejorado, 5/5 Corrupción mejorado, 5/5 Supresión, 2/2 Transfusión de  vida mejorada; Demonología: 1/1 Sacrificio demoníaco, 3/3 Vitalidad vil, 2/2 Égida demoníaca, 5/5 Abrazo demoníaco; Destrucción: 5/5 Descarga de Sombras mejorada. Sacrifica al diablillo: +15% de daño de Sombras. Arruinar potencia DoTs. Transfusión de vida mejorada ayuda al maná. SM Ruina usa Aterrar 5/5 para acelerar Descarga de las Sombras.",
-      "text_en": "Affliction: 1/1 Wrack, 5/5 Shadow Mastery, 3/3 Soul Siphon, 1/1 Siphon Life, 2/2 Nightfall, 5/5 Malevolence, 3/3 Pandemic, 1/1 Amplify Curse, 2/2 Improved Bane of Agony, 5/5 Improved Corruption, 5/5 Suppression, 2/2 Improved Life Tap; Demonology: 1/1 Demonic Sacrifice, 3/3 Fel Vitality, 2/2 Demonic Aegis, 5/5 Demonic Embrace; Destruction: 5/5 Improved Shadow Bolt. Sacrifice the Imp for +15% Shadow damage. Wrack boosts DoTs. Improved Life Tap supports mana. SM Ruin uses Bane 5/5 to speed Shadow Bolt.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Terror de agonía mejorado 2/2, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Ocaso 2/2, Succionar vida 1/1, Succión de alma 3/3, Maestría de las Sombras 5/5, Arruinar 1/1; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Sacrificio demoníaco 1/1; Destrucción: Descarga de Sombras mejorada 5/5. Sacrifica al diablillo: +15% de daño de Sombras. Arruinar potencia DoTs. Transfusión de vida mejorada ayuda al maná. SM Ruina usa Aterrar 5/5 para acelerar Descarga de las Sombras.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Improved Bane of Agony 2/2, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Nightfall 2/2, Siphon Life 1/1, Soul Siphon 3/3, Shadow Mastery 5/5, Wrack 1/1; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Sacrifice 1/1; Destruction: Improved Shadow Bolt 5/5. Sacrifice the Imp for +15% Shadow damage. Wrack boosts DoTs. Improved Life Tap supports mana. SM Ruin uses Bane 5/5 to speed Shadow Bolt.",
+      "tags": [
+        "WARLOCK"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Affliction Warlock Talent Tree Builds - WoW: Forever › Best Affliction Warlock PvE Raid Build > Which Build Should You Pick?",
+          "url": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps",
+          "date": "2026-12-23"
+        }
+      ],
+      "updated": "2026-12-27",
+      "topics": [
+        "class:warlock:affliction:talents"
+      ],
+      "source_hashes": [
+        "guide:f306e25a88b49e17bfa306010b01c5cab18dedac"
+      ]
+    },
+    {
+      "id": "clase-warlock-build-afliccion-progresion-raid",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Brujo Aflicción: build de progresión para banda",
+      "title_en": "Affliction Warlock: progression raid build",
+      "summary_es": "Arruinar sin Ocaso, con protección contra el retroceso y una ralentización.",
+      "summary_en": "Wrack without Nightfall, with pushback protection and a slow.",
+      "keywords_es": [
+        "build de progresión aflicción",
+        "talentos brujo para aprender jefes",
+        "aflicción con ralentización"
+      ],
+      "keywords_en": [
+        "affliction progression build",
+        "warlock talents for learning bosses",
+        "affliction build with a slow"
+      ],
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Alcance macabro 2/2, Drenajes mejorados 1/3, Terror de agonía mejorado 2/2, Concentración vil 3/3, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Maldición de agotamiento 1/1, Succionar vida 1/1, Succión de alma 3/3, Maestría de las Sombras 5/5, Arruinar 1/1; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Sacrificio demoníaco 1/1. Para aprender jefes con retroceso o que pidan ralentizar; hace algo menos de daño.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Grim Reach 2/2, Improved Drains 1/3, Improved Bane of Agony 2/2, Fel Concentration 3/3, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Curse of Exhaustion 1/1, Siphon Life 1/1, Soul Siphon 3/3, Shadow Mastery 5/5, Wrack 1/1; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Sacrifice 1/1. For learning bosses with pushback or that need a slow; slightly less damage.",
       "tags": [
         "WARLOCK"
       ],
@@ -2040,8 +2079,8 @@
         "Affliction demon build",
         "Warlock raid talents"
       ],
-      "text_es": "Aflicción: 5/5 Maestría de las Sombras, 1/1 Succionar vida, 2/2 Ocaso, 5/5 Malevolencia, 3/3 Pandemia, 1/1 Amplificar maldición, 1/2 Terror de agonía mejorado, 5/5 Corrupción mejorado, 5/5 Supresión, 2/2 Transfusión de  vida mejorada; Destrucción: 3/3 Llamas agonizantes, 5/5 Ruina, 3/3 Cataclismo, 5/5 Aterrar, 5/5 Descarga de Sombras mejorada. Mantén a la súcubo/íncubo y rellena con Descarga de las Sombras; Transfusión de vida mejorada ayuda a gestionar el maná. Elige esta build si prefieres lanzar en vez de canalizar Arruinar.",
-      "text_en": "Affliction: 5/5 Shadow Mastery, 1/1 Siphon Life, 2/2 Nightfall, 5/5 Malevolence, 3/3 Pandemic, 1/1 Amplify Curse, 1/2 Improved Bane of Agony, 5/5 Improved Corruption, 5/5 Suppression, 2/2 Improved Life Tap; Destruction: 3/3 Agonizing Flames, 5/5 Ruin, 3/3 Cataclysm, 5/5 Bane, 5/5 Improved Shadow Bolt. Keep the Sayaad and fill with Shadow Bolt; Improved Life Tap helps manage mana. Choose this build if you prefer casts to channeling Wrack.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Terror de agonía mejorado 1/2, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Ocaso 2/2, Succionar vida 1/1, Maestría de las Sombras 5/5; Destrucción: Descarga de Sombras mejorada 5/5, Aterrar 5/5, Cataclismo 3/3, Ruina 5/5, Llamas agonizantes 3/3. Mantén a la súcubo/íncubo y rellena con Descarga de las Sombras; Transfusión de vida mejorada ayuda a gestionar el maná. Elige esta build si prefieres lanzar en vez de canalizar Arruinar.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Improved Bane of Agony 1/2, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Nightfall 2/2, Siphon Life 1/1, Shadow Mastery 5/5; Destruction: Improved Shadow Bolt 5/5, Bane 5/5, Cataclysm 3/3, Ruin 5/5, Agonizing Flames 3/3. Keep the Sayaad and fill with Shadow Bolt; Improved Life Tap helps manage mana. Choose this build if you prefer casts to channeling Wrack.",
       "tags": [
         "WARLOCK"
       ],
@@ -2081,8 +2120,8 @@
         "Warlock Shadowburn",
         "Warlock mobility build"
       ],
-      "text_es": "Aflicción: 2/2 Transfusión de  vida mejorada, 5/5 Supresión, 5/5 Corrupción mejorado, 1/2 Terror de agonía mejorado, 1/1 Amplificar maldición, 3/3 Pandemia, 5/5 Malevolencia, 2/2 Ocaso, 1/1 Succionar vida, 5/5 Maestría de las Sombras; Destrucción: 5/5 Descarga de Sombras mejorada, 5/5 Aterrar, 2/3 Cataclismo, 5/5 Ruina, 1/1 Quemadura de las Sombras, 3/3 Llamas agonizantes. Cambia un punto de Cataclismo por Quemadura de las Sombras: el lanzamiento instantáneo ayuda a recolocarse y rematar enemigos huidizos.",
-      "text_en": "Affliction: 2/2 Improved Life Tap, 5/5 Suppression, 5/5 Improved Corruption, 1/2 Improved Bane of Agony, 1/1 Amplify Curse, 3/3 Pandemic, 5/5 Malevolence, 2/2 Nightfall, 1/1 Siphon Life, 5/5 Shadow Mastery; Destruction: 5/5 Improved Shadow Bolt, 5/5 Bane, 2/3 Cataclysm, 5/5 Ruin, 1/1 Shadowburn, 3/3 Agonizing Flames. Trade one Cataclysm point for Shadowburn: its instant cast helps reposition and finish fleeing enemies.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Terror de agonía mejorado 1/2, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Ocaso 2/2, Succionar vida 1/1, Maestría de las Sombras 5/5; Destrucción: Descarga de Sombras mejorada 5/5, Aterrar 5/5, Cataclismo 2/3, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3. Cambia un punto de Cataclismo por Quemadura de las Sombras: el lanzamiento instantáneo ayuda a recolocarse y rematar enemigos huidizos.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Improved Bane of Agony 1/2, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Nightfall 2/2, Siphon Life 1/1, Shadow Mastery 5/5; Destruction: Improved Shadow Bolt 5/5, Bane 5/5, Cataclysm 2/3, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3. Trade one Cataclysm point for Shadowburn: its instant cast helps reposition and finish fleeing enemies.",
       "tags": [
         "WARLOCK"
       ],
@@ -2122,8 +2161,8 @@
         "Warlock Battleground build",
         "Warlock PvP talents"
       ],
-      "text_es": "Parte 1/2, talentos de Aflicción: Transfusión de  vida mejorada 2, Supresión 2, Corrupción mejorado 5, Alcance macabro 2, Terror de agonía mejorado 2, Amplificar maldición 1, Pandemia 3, Malevolencia 4, Ocaso 2, Maldición de agotamiento 1, Succionar vida 1, Maestría de las Sombras 5. Esta parte contiene los talentos de Aflicción.",
-      "text_en": "Part 1/2, Affliction talents: Improved Life Tap 2, Suppression 2, Improved Corruption 5, Grim Reach 2, Improved Bane of Agony 2, Amplify Curse 1, Pandemic 3, Malevolence 4, Nightfall 2, Curse of Exhaustion 1, Siphon Life 1, Shadow Mastery 5. This part lists the Affliction talents.",
+      "text_es": "Parte 1/2, talentos de Aflicción: Transfusión de  vida mejorada 2/2, Supresión 2/5, Corrupción mejorado 5/5, Alcance macabro 2/2, Terror de agonía mejorado 2/2, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 4/5, Ocaso 2/2, Maldición de agotamiento 1/1, Succionar vida 1/1, Maestría de las Sombras 5/5. Esta parte contiene los talentos de Aflicción.",
+      "text_en": "Part 1/2, Affliction talents: Improved Life Tap 2/2, Suppression 2/5, Improved Corruption 5/5, Grim Reach 2/2, Improved Bane of Agony 2/2, Amplify Curse 1/1, Pandemic 3/3, Malevolence 4/5, Nightfall 2/2, Curse of Exhaustion 1/1, Siphon Life 1/1, Shadow Mastery 5/5. This part lists the Affliction talents.",
       "tags": [
         "WARLOCK"
       ],
@@ -2163,8 +2202,8 @@
         "Warlock Battleground build",
         "Warlock PvP talents"
       ],
-      "text_es": "Parte 2/2, Demonología: Abrazo demoníaco 5, Égida demoníaca 2, Abisario mejorado 3, Vitalidad vil 3, Energías demoníacas 2, Sacrificio demoníaco 1, Maestro invocador 2, Dominio de lo maldito 1, Marca demoníaca 1, Vínculo de alma 1. Mantén vivo al demonio y aguanta el foco con Vínculo de alma; está pensada para campos de batalla en solitario y requiere poca microgestión de la mascota.",
-      "text_en": "Part 2/2, demonology branch: Demonic Embrace 5, Demonic Aegis 2, Improved Voidwalker 3, Fel Vitality 3, Demonic Energies 2, Demonic Sacrifice 1, Master Summoner 2, Fel Domination 1, Demonic Brand 1, Soul Link 1. Keep the demon alive and withstand focus with Soul Link; this build is aimed at solo Battlegrounds and needs little pet micromanagement.",
+      "text_es": "Parte 2/2, Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Abisario mejorado 3/3, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Dominio de lo maldito 1/1, Marca demoníaca 1/3, Vínculo de alma 1/1. Mantén vivo al demonio y aguanta el foco con Vínculo de alma; está pensada para campos de batalla en solitario y requiere poca microgestión de la mascota.",
+      "text_en": "Part 2/2, demonology branch: Demonic Embrace 5/5, Demonic Aegis 2/2, Improved Voidwalker 3/3, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Fel Domination 1/1, Demonic Brand 1/3, Soul Link 1/1. Keep the demon alive and withstand focus with Soul Link; this build is aimed at solo Battlegrounds and needs little pet micromanagement.",
       "tags": [
         "WARLOCK"
       ],
@@ -2204,8 +2243,8 @@
         "Warlock Ruin talents",
         "Warlock PvP burst"
       ],
-      "text_es": "Aflicción: Transfusión de  vida mejorada 2, Supresión 1, Corrupción mejorado 5, Alcance macabro 2, Terror de agonía mejorado 2, Amplificar maldición 1, Pandemia 3, Malevolencia 5, Ocaso 2, Maldición de agotamiento 1, Succionar vida 1, Maestría de las Sombras 4; Destrucción: Alcance destructivo 2, Aterrar 5, Secuelas 5, Ruina 5, Quemadura de las Sombras 1, Llamas agonizantes 3, Conflagrar 1. Se orienta al estallido de Descarga de las Sombras y Conflagrar; el equipo debe protegerte porque renuncia a la defensa del demonio.",
-      "text_en": "Affliction: Improved Life Tap 2, Suppression 1, Improved Corruption 5, Grim Reach 2, Improved Bane of Agony 2, Amplify Curse 1, Pandemic 3, Malevolence 5, Nightfall 2, Curse of Exhaustion 1, Siphon Life 1, Shadow Mastery 4; Destruction: Destructive Reach 2, Bane 5, Aftermath 5, Ruin 5, Shadowburn 1, Agonizing Flames 3, Conflagrate 1. It emphasizes Shadow Bolt and Conflagrate burst; teammates should protect you because it gives up the pet-based defense.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 1/5, Corrupción mejorado 5/5, Alcance macabro 2/2, Terror de agonía mejorado 2/2, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 5/5, Ocaso 2/2, Maldición de agotamiento 1/1, Succionar vida 1/1, Maestría de las Sombras 4/5; Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1. Se orienta al estallido de Descarga de las Sombras y Conflagrar; el equipo debe protegerte porque renuncia a la defensa del demonio.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 1/5, Improved Corruption 5/5, Grim Reach 2/2, Improved Bane of Agony 2/2, Amplify Curse 1/1, Pandemic 3/3, Malevolence 5/5, Nightfall 2/2, Curse of Exhaustion 1/1, Siphon Life 1/1, Shadow Mastery 4/5; Destruction: Destructive Reach 2/2, Bane 5/5, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1. It emphasizes Shadow Bolt and Conflagrate burst; teammates should protect you because it gives up the pet-based defense.",
       "tags": [
         "WARLOCK"
       ],
@@ -2245,8 +2284,8 @@
         "Warlock Fel Concentration",
         "Warlock drain talents"
       ],
-      "text_es": "Aflicción: Corrupción mejorado 5, Alcance macabro 2, Drenajes mejorados 3, Concentración vil 3, Amplificar maldición 1, Pandemia 3, Malevolencia 1, Ocaso 2, Maldición de agotamiento 1, Succionar vida 1, Succión de alma 3, Maestría de las Sombras 5, Arruinar 1; Demonología: Abrazo demoníaco 5, Égida demoníaca 2; Destrucción: Alcance destructivo 2, Descarga de Sombras mejorada 5, Piel de arrabio 5, Quemadura de las Sombras 1. Potencia drenajes y evita su retroceso; se recomienda si disfrutas ese estilo y ya tienes equipo fuerte.",
-      "text_en": "Affliction: Improved Corruption 5, Grim Reach 2, Improved Drains 3, Fel Concentration 3, Amplify Curse 1, Pandemic 3, Malevolence 1, Nightfall 2, Curse of Exhaustion 1, Siphon Life 1, Soul Siphon 3, Shadow Mastery 5, Wrack 1; Demonology: Demonic Embrace 5, Demonic Aegis 2; Destruction: Destructive Reach 2, Improved Shadow Bolt 5, Molten Skin 5, Shadowburn 1. This option suits geared characters who want to center their play on drains; Fel Concentration reduces channel interruption.",
+      "text_es": "Aflicción: Corrupción mejorado 5/5, Alcance macabro 2/2, Drenajes mejorados 3/3, Concentración vil 3/3, Amplificar maldición 1/1, Pandemia 3/3, Malevolencia 1/5, Ocaso 2/2, Maldición de agotamiento 1/1, Succionar vida 1/1, Succión de alma 3/3, Maestría de las Sombras 5/5, Arruinar 1/1; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2; Destrucción: Alcance destructivo 2/2, Descarga de Sombras mejorada 5/5, Piel de arrabio 5/5, Quemadura de las Sombras 1/1. Potencia drenajes y evita su retroceso; se recomienda si disfrutas ese estilo y ya tienes equipo fuerte.",
+      "text_en": "Affliction: Improved Corruption 5/5, Grim Reach 2/2, Improved Drains 3/3, Fel Concentration 3/3, Amplify Curse 1/1, Pandemic 3/3, Malevolence 1/5, Nightfall 2/2, Curse of Exhaustion 1/1, Siphon Life 1/1, Soul Siphon 3/3, Shadow Mastery 5/5, Wrack 1/1; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2; Destruction: Destructive Reach 2/2, Improved Shadow Bolt 5/5, Molten Skin 5/5, Shadowburn 1/1. This option suits geared characters who want to center their play on drains; Fel Concentration reduces channel interruption.",
       "tags": [
         "WARLOCK"
       ],
@@ -2327,8 +2366,8 @@
         "Warlock Sayaad build",
         "Demonology Shadow Bolt"
       ],
-      "text_es": "Aflicción: Supresión 1, Corrupción mejorado 1; Demonología: Poder profano 5, Vitalidad vil 3, Energías demoníacas 2, Sayaad mejorado 3, Sacrificio demoníaco 1, Maestro invocador 2, Exterminio 2, Marca demoníaca 3, Vínculo de alma 1, Conocimiento demoníaco 3, Maestro demonogista 5, Pacto demoníaco 1; Destrucción: Descarga de Sombras mejorada 5, Aterrar 5, Ruina 5, Llamas agonizantes 3. Sacrifica al diablillo y mantén a la súcubo/íncubo; ideal con equipo de Sombras o combates cortos. Aterrar acelera Descarga de las Sombras; Exterminio suma un 6% a cualquier salud, no solo bajo el 35%.",
-      "text_en": "Affliction: Suppression 1, Improved Corruption 1; Demonology: Unholy Power 5, Fel Vitality 3, Demonic Energies 2, Improved Sayaad 3, Demonic Sacrifice 1, Master Summoner 2, Decimation 2, Demonic Brand 3, Soul Link 1, Demonic Knowledge 3, Master Demonologist 5, Demonic Pact 1; Destruction: Improved Shadow Bolt 5, Bane 5, Ruin 5, Agonizing Flames 3. Sacrifice the Imp and keep the Sayaad; ideal with Shadow gear or short fights. Bane shortens Shadow Bolt casts; Decimation adds 6% at any health, not just under 35%.",
+      "text_es": "Aflicción: Supresión 1/5, Corrupción mejorado 1/5; Demonología: Poder profano 5/5, Vitalidad vil 3/3, Energías demoníacas 2/2, Sayaad mejorado 3/3, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Exterminio 2/2, Marca demoníaca 3/3, Vínculo de alma 1/1, Conocimiento demoníaco 3/3, Maestro demonogista 5/5, Pacto demoníaco 1/1; Destrucción: Descarga de Sombras mejorada 5/5, Aterrar 5/5, Ruina 5/5, Llamas agonizantes 3/3. Sacrifica al diablillo. Para equipo de Sombras o combates cortos; Exterminio da 6% a cualquier salud.",
+      "text_en": "Affliction: Suppression 1/5 and Improved Corruption 1/5; Demonology: Unholy Power 5/5, Fel Vitality 3/3 and Demonic Energies 2/2, Improved Sayaad 3/3 and Demonic Sacrifice 1/1, Master Summoner 2/2 and Decimation 2/2, Demonic Brand 3/3 and Soul Link 1/1, Demonic Knowledge 3/3 and Master Demonologist 5/5, Demonic Pact 1/1; Destruction: Improved Shadow Bolt 5/5 and Bane 5/5, Ruin 5/5 and Agonizing Flames 3/3. Sacrifice the Imp. For Shadow gear or short fights; Decimation gives 6% at any health.",
       "tags": [
         "WARLOCK"
       ],
@@ -2409,8 +2448,8 @@
         "Warlock Drain Mana",
         "Warlock duel talents"
       ],
-      "text_es": "Parte 1/2, Aflicción: Amplificar maldición 1/1, Maldición de agotamiento 1/1, Concentración vil 3/3, Alcance macabro 2/2, Corrupción mejorado 5/5, Drenajes mejorados 3/3, Ocaso 2/2, Pandemia 3/3. Esta parte recoge los talentos de Aflicción.",
-      "text_en": "Part 1/2, Affliction: Amplify Curse 1/1, Curse of Exhaustion 1/1, Fel Concentration 3/3, Grim Reach 2/2, Improved Corruption 5/5, Improved Drains 3/3, Nightfall 2/2, Pandemic 3/3. This part lists the Affliction talents.",
+      "text_es": "Parte 1/2, Aflicción: Corrupción mejorado 5/5, Alcance macabro 2/2, Drenajes mejorados 3/3, Concentración vil 3/3, Amplificar maldición 1/1, Pandemia 3/3, Ocaso 2/2, Maldición de agotamiento 1/1. Esta parte recoge los talentos de Aflicción.",
+      "text_en": "Part 1/2, Affliction: Improved Corruption 5/5, Grim Reach 2/2, Improved Drains 3/3, Fel Concentration 3/3, Amplify Curse 1/1, Pandemic 3/3, Nightfall 2/2, Curse of Exhaustion 1/1. This part lists the Affliction talents.",
       "tags": [
         "WARLOCK"
       ],
@@ -2450,8 +2489,8 @@
         "Warlock Drain Mana",
         "Warlock duel talents"
       ],
-      "text_es": "Parte 2/2, Demonología: Égida demoníaca 2/2, Marca demoníaca 1/3, Abrazo demoníaco 5/5, Energías demoníacas 2/2, Conocimiento demoníaco 1/3, Pacto demoníaco 1/1, Sacrificio demoníaco 1/1, Dominio de lo maldito 1/1, Vitalidad vil 3/3, Manáfago mejorado 3/3, Abisario mejorado 3/3, Maestro demonogista 5/5, Maestro invocador 2/2, Vínculo de alma 1/1. Está pensada para duelos y JcJ de mundo: Drenajes mejorados también vacía maná y Pacto permite cambiar de demonio sin perder el bonus de sacrificio.",
-      "text_en": "Part 2/2, Demonology: Demonic Aegis 2/2, Demonic Brand 1/3, Demonic Embrace 5/5, Demonic Energies 2/2, Demonic Knowledge 1/3, Demonic Pact 1/1, Demonic Sacrifice 1/1, Fel Domination 1/1, Fel Vitality 3/3, Improved Felhunter 3/3, Improved Voidwalker 3/3, Master Demonologist 5/5, Master Summoner 2/2, Soul Link 1/1. It is aimed at duels and world PvP: Improved Drains also removes mana, and Pact lets you swap demons without losing the sacrifice bonus.",
+      "text_es": "Parte 2/2, Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Abisario mejorado 3/3, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Dominio de lo maldito 1/1, Marca demoníaca 1/3, Manáfago mejorado 3/3, Vínculo de alma 1/1, Conocimiento demoníaco 1/3, Maestro demonogista 5/5, Pacto demoníaco 1/1. Está pensada para duelos y JcJ de mundo: Drenajes mejorados también vacía maná y Pacto permite cambiar de demonio sin perder el bonus de sacrificio.",
+      "text_en": "Part 2/2, Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Improved Voidwalker 3/3, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Fel Domination 1/1, Demonic Brand 1/3, Improved Felhunter 3/3, Soul Link 1/1, Demonic Knowledge 1/3, Master Demonologist 5/5, Demonic Pact 1/1. It is aimed at duels and world PvP: Improved Drains also removes mana, and Pact lets you swap demons without losing the sacrifice bonus.",
       "tags": [
         "WARLOCK"
       ],
@@ -2491,8 +2530,8 @@
         "Warlock PvP burst talents",
         "Demonic Pact PvP"
       ],
-      "text_es": "Parte 1/2, Aflicción: Alcance macabro 2/2, Corrupción mejorado 5/5; Demonología: Égida demoníaca 2/2, Marca demoníaca 1/3, Abrazo demoníaco 5/5, Energías demoníacas 2/2, Conocimiento demoníaco 3/3, Pacto demoníaco 1/1, Sacrificio demoníaco 1/1, Dominio de lo maldito 1/1, Vitalidad vil 3/3, Manáfago mejorado 3/3, Abisario mejorado 3/3, Maestro demonogista 5/5, Maestro invocador 2/2, Vínculo de alma 1/1. Esta parte reúne las ramas de Aflicción y Demonología.",
-      "text_en": "Part 1/2, Affliction: Grim Reach 2/2, Improved Corruption 5/5; Demonology: Demonic Aegis 2/2, Demonic Brand 1/3, Demonic Embrace 5/5, Demonic Energies 2/2, Demonic Knowledge 3/3, Demonic Pact 1/1, Demonic Sacrifice 1/1, Fel Domination 1/1, Fel Vitality 3/3, Improved Felhunter 3/3, Improved Voidwalker 3/3, Master Demonologist 5/5, Master Summoner 2/2, Soul Link 1/1. This part lists the Affliction and Demonology trees.",
+      "text_es": "Parte 1/2, Aflicción: Corrupción mejorado 5/5, Alcance macabro 2/2; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Abisario mejorado 3/3, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Dominio de lo maldito 1/1, Marca demoníaca 1/3, Manáfago mejorado 3/3, Vínculo de alma 1/1, Conocimiento demoníaco 3/3, Maestro demonogista 5/5, Pacto demoníaco 1/1. Esta parte reúne las ramas de Aflicción y Demonología.",
+      "text_en": "Part 1/2, Affliction: Improved Corruption 5/5, Grim Reach 2/2; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Improved Voidwalker 3/3, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Fel Domination 1/1, Demonic Brand 1/3, Improved Felhunter 3/3, Soul Link 1/1, Demonic Knowledge 3/3, Master Demonologist 5/5, Demonic Pact 1/1. This part lists the Affliction and Demonology trees.",
       "tags": [
         "WARLOCK"
       ],
@@ -2573,8 +2612,8 @@
         "Curse of Exhaustion talents",
         "Demonology PvP talents"
       ],
-      "text_es": "Parte 1/2, Aflicción: Amplificar maldición 1/1, Maldición de agotamiento 1/1, Alcance macabro 2/2, Corrupción mejorado 5/5, Transfusión de  vida mejorada 2/2, Pandemia 3/3, Supresión 2/5; Demonología: Égida demoníaca 2/2, Marca demoníaca 2/3, Exterminio 2/2, Abrazo demoníaco 5/5, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Dominio de lo maldito 1/1, Vitalidad vil 3/3, Manáfago mejorado 3/3, Maestro invocador 2/2, Vínculo de alma 1/1. Esta parte contiene las ramas de Aflicción y Demonología.",
-      "text_en": "Part 1/2, Affliction: Amplify Curse 1/1, Curse of Exhaustion 1/1, Grim Reach 2/2, Improved Corruption 5/5, Improved Life Tap 2/2, Pandemic 3/3, Suppression 2/5; Demonology: Demonic Aegis 2/2, Demonic Brand 2/3, Decimation 2/2, Demonic Embrace 5/5, Demonic Energies 2/2, Demonic Sacrifice 1/1, Fel Domination 1/1, Fel Vitality 3/3, Improved Felhunter 3/3, Master Summoner 2/2, Soul Link 1/1. This part lists the Affliction and Demonology trees.",
+      "text_es": "Parte 1/2, Aflicción: Transfusión de  vida mejorada 2/2, Supresión 2/5, Corrupción mejorado 5/5, Alcance macabro 2/2, Amplificar maldición 1/1, Pandemia 3/3, Maldición de agotamiento 1/1; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Exterminio 2/2, Dominio de lo maldito 1/1, Marca demoníaca 2/3, Manáfago mejorado 3/3, Vínculo de alma 1/1. Esta parte contiene las ramas de Aflicción y Demonología.",
+      "text_en": "Part 1/2, Affliction: Improved Life Tap 2/2, Suppression 2/5, Improved Corruption 5/5, Grim Reach 2/2, Amplify Curse 1/1, Pandemic 3/3, Curse of Exhaustion 1/1; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Decimation 2/2, Fel Domination 1/1, Demonic Brand 2/3, Improved Felhunter 3/3, Soul Link 1/1. This part lists the Affliction and Demonology trees.",
       "tags": [
         "WARLOCK"
       ],
@@ -2614,8 +2653,8 @@
         "Destruction Incinerate",
         "level 60 Warlock talents"
       ],
-      "text_es": "Aflicción: Amplificar maldición 1/1, Corrupción mejorado 3/5, Transfusión de  vida mejorada 2/2, Pandemia 3/3, Supresión 5/5; Demonología: Poder profano 4/5; Destrucción: Llamas agonizantes 3/3, Secuelas 5/5, Aterrar 5/5, Terror de caos 1/1, Cataclismo 3/3, Conflagrar 1/1, Incinerar 1/1, Fuego y azufre 3/3, Ruina 5/5, Sombras y llamas 5/5, Quemadura de las Sombras 1/1. Mantén a la súcubo/íncubo: es la opción de más daño si sobrevive. Incinerar hace 25% más con Inmolar activo; Transfusión de vida ayuda con el maná.",
-      "text_en": "Affliction: Amplify Curse 1/1, Improved Corruption 3/5, Improved Life Tap 2/2, Pandemic 3/3, Suppression 5/5; Demonology: Unholy Power 4/5; Destruction: Agonizing Flames 3/3, Aftermath 5/5, Bane 5/5, Bane of Havoc 1/1, Cataclysm 3/3, Conflagrate 1/1, Incinerate 1/1, Fire and Brimstone 3/3, Ruin 5/5, Shadow and Flame 5/5, Shadowburn 1/1. Keep the Sayaad for highest damage when it survives; Incinerate deals 25% more while Immolate is active. Improved Life Tap helps manage mana.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 3/5, Amplificar maldición 1/1, Pandemia 3/3; Demonología: Poder profano 4/5; Destrucción: Aterrar 5/5, Cataclismo 3/3, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Mantén a la súcubo/íncubo: es la opción de más daño si sobrevive. Incinerar hace 25% más con Inmolar activo; Transfusión de vida ayuda con el maná.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 3/5, Amplify Curse 1/1, Pandemic 3/3; Demonology: Unholy Power 4/5; Destruction: Bane 5/5, Cataclysm 3/3, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. Keep the Sayaad for highest damage when it survives; Incinerate deals 25% more while Immolate is active. Improved Life Tap helps manage mana.",
       "tags": [
         "WARLOCK"
       ],
@@ -2655,8 +2694,8 @@
         "Demonic Energies",
         "Warlock Firebolt"
       ],
-      "text_es": "Aflicción: Amplificar maldición 1/1, Corrupción mejorado 3/5, Transfusión de  vida mejorada 2/2, Pandemia 3/3, Supresión 5/5; Demonología: Energías demoníacas 1/2, Diablillo mejorado 3/3, Poder profano 2/5; Destrucción: Aterrar 5/5, Secuelas 3/5, Llamas agonizantes 3/3, Terror de caos 1/1, Cataclismo 3/3, Conflagrar 1/1, Incinerar 1/1, Fuego y azufre 3/3, Ruina 5/5, Sombras y llamas 5/5, Quemadura de las Sombras 1/1. Frente a la variante de súcubo, el diablillo ataca a distancia y Pacto de sangre da aguante al grupo; Transfusión de vida sostiene sus lanzamientos.",
-      "text_en": "Affliction: Amplify Curse 1/1, Improved Corruption 3/5, Improved Life Tap 2/2, Pandemic 3/3, Suppression 5/5; Demonology: Demonic Energies 1/2, Improved Imp 3/3, Unholy Power 2/5; Destruction: Bane 5/5, Aftermath 3/5, Agonizing Flames 3/3, Bane of Havoc 1/1, Cataclysm 3/3, Conflagrate 1/1, Incinerate 1/1, Fire and Brimstone 3/3, Ruin 5/5, Shadow and Flame 5/5, Shadowburn 1/1. This ranged-pet variant uses the Imp, whose Blood Pact adds party Stamina; Life Tap sustains its casts.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 3/5, Amplificar maldición 1/1, Pandemia 3/3; Demonología: Diablillo mejorado 3/3, Poder profano 2/5, Energías demoníacas 1/2; Destrucción: Aterrar 5/5, Cataclismo 3/3, Secuelas 3/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Frente a la variante de súcubo, el diablillo ataca a distancia y Pacto de sangre da aguante al grupo; Transfusión de vida sostiene sus lanzamientos.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 3/5, Amplify Curse 1/1, Pandemic 3/3; Demonology: Improved Imp 3/3, Unholy Power 2/5, Demonic Energies 1/2; Destruction: Bane 5/5, Cataclysm 3/3, Aftermath 3/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. This ranged-pet variant uses the Imp, whose Blood Pact adds party Stamina; Life Tap sustains its casts.",
       "tags": [
         "WARLOCK"
       ],
@@ -2696,8 +2735,8 @@
         "sacrifice Sayaad",
         "Destruction raid talents"
       ],
-      "text_es": "Aflicción: Corrupción mejorado 5/5, Transfusión de  vida mejorada 2/2; Demonología: Égida demoníaca 2/2, Abrazo demoníaco 5/5, Sacrificio demoníaco 1/1, Vitalidad vil 3/3; Destrucción: Aterrar 5/5, Secuelas 5/5, Llamas agonizantes 3/3, Terror de caos 1/1, Cataclismo 3/3, Conflagrar 1/1, Incinerar 1/1, Fuego y azufre 3/3, Ruina 5/5, Sombras y llamas 5/5, Quemadura de las Sombras 1/1. Sacrifica a la súcubo/íncubo por 15% de daño de Fuego y juega sin demonio. Corrupción es instantánea y no llevas Amplificar maldición. Transfusión de vida ayuda con el maná.",
-      "text_en": "Affliction: Improved Corruption 5/5, Improved Life Tap 2/2; Demonology: Demonic Aegis 2/2, Demonic Embrace 5/5, Demonic Sacrifice 1/1, Fel Vitality 3/3; Destruction: Bane 5/5, Aftermath 5/5, Agonizing Flames 3/3, Bane of Havoc 1/1, Cataclysm 3/3, Conflagrate 1/1, Incinerate 1/1, Fire and Brimstone 3/3, Ruin 5/5, Shadow and Flame 5/5, Shadowburn 1/1. Sacrifice the Sayaad for 15% Fire damage and play without a demon. Corruption is instant and you don't have Amplify Curse. Improved Life Tap helps manage mana.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Corrupción mejorado 5/5; Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Sacrificio demoníaco 1/1; Destrucción: Aterrar 5/5, Cataclismo 3/3, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Sacrifica a la súcubo/íncubo por 15% de daño de Fuego y juega sin demonio. Transfusión de vida ayuda con el maná. Corrupción es instantánea y no llevas Amplificar maldición.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Improved Corruption 5/5; Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Sacrifice 1/1; Destruction: Bane 5/5, Cataclysm 3/3, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. Sacrifice the Sayaad for 15% Fire damage and play without a demon. Improved Life Tap helps manage mana. Corruption is instant and you do not have Amplify Curse.",
       "tags": [
         "WARLOCK"
       ],
@@ -2737,8 +2776,8 @@
         "Destruction Malevolence",
         "Warlock Improved Corruption talents"
       ],
-      "text_es": "Aflicción: Corrupción mejorado 5/5, Transfusión de  vida mejorada 2/2, Malevolencia 3/5, Pandemia 3/3, Supresión 5/5; Destrucción: Aterrar 5/5, Secuelas 5/5, Llamas agonizantes 3/3, Terror de caos 1/1, Cataclismo 3/3, Conflagrar 1/1, Incinerar 1/1, Fuego y azufre 3/3, Ruina 5/5, Sombras y llamas 5/5, Quemadura de las Sombras 1/1. Omite Demonología para mejorar Corrupción y el crítico de Sombras; su rendimiento es parecido. Transfusión de vida también mejora el maná.",
-      "text_en": "Affliction: Improved Corruption 5/5, Improved Life Tap 2/2, Malevolence 3/5, Pandemic 3/3, Suppression 5/5; Destruction: Bane 5/5, Aftermath 5/5, Agonizing Flames 3/3, Bane of Havoc 1/1, Cataclysm 3/3, Conflagrate 1/1, Incinerate 1/1, Fire and Brimstone 3/3, Ruin 5/5, Shadow and Flame 5/5, Shadowburn 1/1. This version skips Demonology in favor of Corruption and Shadow crits; performance is similar. Improved Life Tap also supports mana.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 5/5, Corrupción mejorado 5/5, Pandemia 3/3, Malevolencia 3/5; Destrucción: Aterrar 5/5, Cataclismo 3/3, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Omite Demonología para mejorar Corrupción y el crítico de Sombras; su rendimiento es parecido. Transfusión de vida también mejora el maná.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 5/5, Improved Corruption 5/5, Pandemic 3/3, Malevolence 3/5; Destruction: Bane 5/5, Cataclysm 3/3, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. This version skips Demonology in favor of Corruption and Shadow crits; performance is similar. Improved Life Tap also supports mana.",
       "tags": [
         "WARLOCK"
       ],
@@ -2778,8 +2817,8 @@
         "Warlock dungeon Suppression",
         "Destruction PvE talents"
       ],
-      "text_es": "Aflicción: Amplificar maldición 1/1, Corrupción mejorado 5/5, Transfusión de  vida mejorada 2/2, Pandemia 3/3, Supresión 3/5; Demonología: Poder profano 4/5; Destrucción: Aterrar 5/5, Secuelas 5/5, Llamas agonizantes 3/3, Terror de caos 1/1, Cataclismo 3/3, Conflagrar 1/1, Incinerar 1/1, Fuego y azufre 3/3, Ruina 5/5, Sombras y llamas 5/5, Quemadura de las Sombras 1/1. Respecto a la build de banda de súcubo, mueve 2 puntos de Supresión a Corrupción mejorado para volver Corrupción instantánea, útil al moverte y repartirla.",
-      "text_en": "Affliction: Amplify Curse 1/1, Improved Corruption 5/5, Improved Life Tap 2/2, Pandemic 3/3, Suppression 3/5; Demonology: Unholy Power 4/5; Destruction: Bane 5/5, Aftermath 5/5, Agonizing Flames 3/3, Bane of Havoc 1/1, Cataclysm 3/3, Conflagrate 1/1, Incinerate 1/1, Fire and Brimstone 3/3, Ruin 5/5, Shadow and Flame 5/5, Shadowburn 1/1. Compared with the Sayaad raid build, move 2 Suppression points to Improved Corruption for an instant Corruption that is useful while moving and spreading it.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 3/5, Corrupción mejorado 5/5, Amplificar maldición 1/1, Pandemia 3/3; Demonología: Poder profano 4/5; Destrucción: Aterrar 5/5, Cataclismo 3/3, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Respecto a la build de banda de súcubo, mueve 2 puntos de Supresión a Corrupción mejorado para volver Corrupción instantánea, útil al moverte y repartirla.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 3/5, Improved Corruption 5/5, Amplify Curse 1/1, Pandemic 3/3; Demonology: Unholy Power 4/5; Destruction: Bane 5/5, Cataclysm 3/3, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. Compared with the Sayaad raid build, move 2 Suppression points to Improved Corruption for an instant Corruption that is useful while moving and spreading it.",
       "tags": [
         "WARLOCK"
       ],
@@ -2819,8 +2858,8 @@
         "Soul Link talents",
         "Warlock PvP talents"
       ],
-      "text_es": "Demonología: Égida demoníaca 2/2, Exterminio 2/2, Marca demoníaca 1/3, Abrazo demoníaco 5/5, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Dominio de lo maldito 1/1, Vitalidad vil 3/3, Cauce de salud mejorado 1/2, Maestro invocador 2/2, Vínculo de alma 1/1; Destrucción: Alcance destructivo 2/2, Piel de arrabio 5/5, Aterrar 5/5, Secuelas 5/5, Llamas agonizantes 3/3, Quemadura de las Sombras 1/1, Ruina 5/5, Fuego y azufre 3/3, Conflagrar 1/1. Para aguantar y conservar estallido, en grupo o en solitario; Vínculo de alma y Piel de arrabio protegen, Conflagrar y Quemadura rematan.",
-      "text_en": "Demonology: Demonic Aegis 2/2, Decimation 2/2, Demonic Brand 1/3, Demonic Embrace 5/5, Demonic Energies 2/2, Demonic Sacrifice 1/1, Fel Domination 1/1, Fel Vitality 3/3, Improved Health Funnel 1/2, Master Summoner 2/2, Soul Link 1/1; Destruction: Destructive Reach 2/2, Molten Skin 5/5, Bane 5/5, Aftermath 5/5, Agonizing Flames 3/3, Shadowburn 1/1, Ruin 5/5, Fire and Brimstone 3/3, Conflagrate 1/1. Built for durability plus burst in groups or solo; Soul Link and Molten Skin protect while Conflagrate and Shadowburn finish targets.",
+      "text_es": "Demonología: Cauce de salud mejorado 1/2, Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Exterminio 2/2, Dominio de lo maldito 1/1, Marca demoníaca 1/3, Vínculo de alma 1/1; Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Piel de arrabio 5/5, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Fuego y azufre 3/3. Para aguantar y conservar estallido, en grupo o en solitario; Vínculo de alma y Piel de arrabio protegen, Conflagrar y Quemadura rematan.",
+      "text_en": "Demonology: Improved Health Funnel 1/2, Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Decimation 2/2, Fel Domination 1/1, Demonic Brand 1/3, Soul Link 1/1; Destruction: Destructive Reach 2/2, Bane 5/5, Molten Skin 5/5, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Fire and Brimstone 3/3. Built for durability plus burst in groups or solo; Soul Link and Molten Skin protect while Conflagrate and Shadowburn finish targets.",
       "tags": [
         "WARLOCK"
       ],
@@ -2858,8 +2897,8 @@
         "Soul Link Conflagrate range",
         "SL/Conflagrate variant"
       ],
-      "text_es": "Aflicción: Alcance macabro 2/2, Corrupción mejorado 5/5; Demonología: Égida demoníaca 2/2, Exterminio 2/2, Marca demoníaca 1/3, Abrazo demoníaco 5/5, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Dominio de lo maldito 1/1, Vitalidad vil 3/3, Cauce de salud mejorado 1/2, Maestro invocador 2/2, Vínculo de alma 1/1; Destrucción: Aterrar 5/5, Secuelas 5/5, Alcance destructivo 2/2, Llamas agonizantes 3/3, Quemadura de las Sombras 1/1, Ruina 5/5, Fuego y azufre 1/3, Conflagrar 1/1. Cambia Piel de arrabio y 2 rangos de Fuego y azufre por más alcance.",
-      "text_en": "Affliction: Grim Reach 2/2, Improved Corruption 5/5; Demonology: Demonic Aegis 2/2, Decimation 2/2, Demonic Brand 1/3, Demonic Embrace 5/5, Demonic Energies 2/2, Demonic Sacrifice 1/1, Fel Domination 1/1, Fel Vitality 3/3, Improved Health Funnel 1/2, Master Summoner 2/2, Soul Link 1/1; Destruction: Bane 5/5, Aftermath 5/5, Destructive Reach 2/2, Agonizing Flames 3/3, Shadowburn 1/1, Ruin 5/5, Fire and Brimstone 1/3, Conflagrate 1/1. It gives up Molten Skin and 2 ranks of Fire and Brimstone for extra range.",
+      "text_es": "Aflicción: Corrupción mejorado 5/5, Alcance macabro 2/2; Demonología: Cauce de salud mejorado 1/2, Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Exterminio 2/2, Dominio de lo maldito 1/1, Marca demoníaca 1/3, Vínculo de alma 1/1; Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Fuego y azufre 1/3. Cambia Piel de arrabio y 2 rangos de Fuego y azufre por más alcance.",
+      "text_en": "Affliction: Improved Corruption 5/5, Grim Reach 2/2; Demonology: Improved Health Funnel 1/2, Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Decimation 2/2, Fel Domination 1/1, Demonic Brand 1/3, Soul Link 1/1; Destruction: Destructive Reach 2/2, Bane 5/5, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Fire and Brimstone 1/3. It gives up Molten Skin and 2 ranks of Fire and Brimstone for extra range.",
       "tags": [
         "WARLOCK"
       ],
@@ -2899,8 +2938,8 @@
         "Warlock demon control talents",
         "Conflagrate PvP"
       ],
-      "text_es": "Demonología: 5/5 Abrazo demoníaco, 2/2 Égida demoníaca, 3/3 Vitalidad vil, 2/2 Energías demoníacas, 1/1 Sacrificio demoníaco, 2/2 Maestro invocador, 1/1 Dominio de lo maldito; Destrucción: 2/2 Alcance destructivo, 5/5 Aterrar, 5/5 Secuelas, 5/5 Ruina, 1/1 Quemadura de las Sombras, 3/3 Intensidad, 3/3 Llamas agonizantes, 1/1 Conflagrar, 1/1 Terror de caos, 3/3 Fuego y azufre, 5/5 Sombras y llamas, 1/1 Incinerar. Elige esta build por su estallido y control: Dominio de lo maldito acelera la nueva invocación si muere el demonio, e Intensidad reduce las interrupciones al lanzar.",
-      "text_en": "Demonology: 5/5 Demonic Embrace, 2/2 Demonic Aegis, 3/3 Fel Vitality, 2/2 Demonic Energies, 1/1 Demonic Sacrifice, 2/2 Master Summoner, 1/1 Fel Domination; Destruction: 2/2 Destructive Reach, 5/5 Bane, 5/5 Aftermath, 5/5 Ruin, 1/1 Shadowburn, 3/3 Intensity, 3/3 Agonizing Flames, 1/1 Conflagrate, 1/1 Bane of Havoc, 3/3 Fire and Brimstone, 5/5 Shadow and Flame, 1/1 Incinerate. Choose this for burst and control: Fel Domination speeds a resummon if your demon dies, while Intensity reduces cast pushback.",
+      "text_es": "Demonología: Abrazo demoníaco 5/5, Égida demoníaca 2/2, Vitalidad vil 3/3, Energías demoníacas 2/2, Sacrificio demoníaco 1/1, Maestro invocador 2/2, Dominio de lo maldito 1/1; Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Intensidad 3/3, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Elige esta build por su estallido y control: Dominio de lo maldito acelera la nueva invocación si muere el demonio, e Intensidad reduce las interrupciones al lanzar.",
+      "text_en": "Demonology: Demonic Embrace 5/5, Demonic Aegis 2/2, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice 1/1, Master Summoner 2/2, Fel Domination 1/1; Destruction: Destructive Reach 2/2, Bane 5/5, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Intensity 3/3, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. Choose this for burst and control: Fel Domination speeds a resummon if your demon dies, while Intensity reduces cast pushback.",
       "tags": [
         "WARLOCK"
       ],
@@ -2940,8 +2979,8 @@
         "Warlock Nightfall talents",
         "Warlock anti-melee build"
       ],
-      "text_es": "Aflicción: 2/2 Transfusión de  vida mejorada, 2/5 Supresión, 5/5 Corrupción mejorado, 2/2 Alcance macabro, 1/1 Amplificar maldición, 3/3 Pandemia, 2/2 Ocaso, 1/1 Maldición de agotamiento; Destrucción: 2/2 Alcance destructivo, 5/5 Aterrar, 1/5 Piel de arrabio, 5/5 Secuelas, 5/5 Ruina, 1/1 Quemadura de las Sombras, 3/3 Llamas agonizantes, 1/1 Conflagrar, 1/1 Terror de caos, 3/3 Fuego y azufre, 5/5 Sombras y llamas, 1/1 Incinerar. Está pensada para mantener a raya a enemigos cuerpo a cuerpo: Maldición de agotamiento ralentiza mientras la rama de Destrucción aporta estallido.",
-      "text_en": "Affliction: 2/2 Improved Life Tap, 2/5 Suppression, 5/5 Improved Corruption, 2/2 Grim Reach, 1/1 Amplify Curse, 3/3 Pandemic, 2/2 Nightfall, 1/1 Curse of Exhaustion; Destruction: 2/2 Destructive Reach, 5/5 Bane, 1/5 Molten Skin, 5/5 Aftermath, 5/5 Ruin, 1/1 Shadowburn, 3/3 Agonizing Flames, 1/1 Conflagrate, 1/1 Bane of Havoc, 3/3 Fire and Brimstone, 5/5 Shadow and Flame, 1/1 Incinerate. Built to keep melee enemies at range: Curse of Exhaustion slows them while Destruction supplies burst.",
+      "text_es": "Aflicción: Transfusión de  vida mejorada 2/2, Supresión 2/5, Corrupción mejorado 5/5, Alcance macabro 2/2, Amplificar maldición 1/1, Pandemia 3/3, Ocaso 2/2, Maldición de agotamiento 1/1; Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Piel de arrabio 1/5, Secuelas 5/5, Ruina 5/5, Quemadura de las Sombras 1/1, Llamas agonizantes 3/3, Conflagrar 1/1, Terror de caos 1/1, Fuego y azufre 3/3, Sombras y llamas 5/5, Incinerar 1/1. Está pensada para mantener a raya a enemigos cuerpo a cuerpo: Maldición de agotamiento ralentiza mientras la rama de Destrucción aporta estallido.",
+      "text_en": "Affliction: Improved Life Tap 2/2, Suppression 2/5, Improved Corruption 5/5, Grim Reach 2/2, Amplify Curse 1/1, Pandemic 3/3, Nightfall 2/2, Curse of Exhaustion 1/1; Destruction: Destructive Reach 2/2, Bane 5/5, Molten Skin 1/5, Aftermath 5/5, Ruin 5/5, Shadowburn 1/1, Agonizing Flames 3/3, Conflagrate 1/1, Bane of Havoc 1/1, Fire and Brimstone 3/3, Shadow and Flame 5/5, Incinerate 1/1. Built to keep melee enemies at range: Curse of Exhaustion slows them while Destruction supplies burst.",
       "tags": [
         "WARLOCK"
       ],
@@ -2981,8 +3020,8 @@
         "Curse of Exhaustion talents",
         "Demonology PvP talents"
       ],
-      "text_es": "Parte 2/2, Destrucción: 2/2 Alcance destructivo, 5/5 Aterrar, 3/5 Piel de arrabio, 1/1 Quemadura de las Sombras. La build ralentiza grupos con Maldición de agotamiento y combina aguante con daño explosivo; Manáfago mejorado reduce 6 s el tiempo de reutilización de Bloqueo de hechizo.",
-      "text_en": "Part 2/2, Destruction: 2/2 Destructive Reach, 5/5 Bane, 3/5 Molten Skin, 1/1 Shadowburn. The build slows groups with Curse of Exhaustion and combines durability with burst; Improved Felhunter cuts the Spell Lock cooldown by 6 seconds.",
+      "text_es": "Parte 2/2, Destrucción: Alcance destructivo 2/2, Aterrar 5/5, Piel de arrabio 3/5, Quemadura de las Sombras 1/1. La build ralentiza grupos con Maldición de agotamiento y combina aguante con daño explosivo; Manáfago mejorado reduce 6 s el tiempo de reutilización de Bloqueo de hechizo.",
+      "text_en": "Part 2/2, Destruction: Destructive Reach 2/2, Bane 5/5, Molten Skin 3/5, Shadowburn 1/1. The build slows groups with Curse of Exhaustion and combines durability with burst; Improved Felhunter cuts the Spell Lock cooldown by 6 seconds.",
       "tags": [
         "WARLOCK"
       ],
