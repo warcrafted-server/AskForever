@@ -1691,8 +1691,8 @@
         "Heroic Strike 65 Rage",
         "Hamstring 85 Rage"
       ],
-      "text_es": "Mantén Grito de guerra y, si el grupo lo aplica, Hender armadura. El orden es Ejecutar, Huracán y Sed de sangre; usa Abrumar por debajo de 40 de furia, Golpe heroico por encima de 65 y Seccionar por encima de 85. Abrumar y Desgarrar exigen cambiar de Actitud rabiosa a Actitud de batalla; renunciar a ese baile cuesta cerca de un 5% de DPS (un 2% solo por Desgarrar) y, mal ejecutado, puede provocar una pérdida notable.",
-      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor. The order is Execute, Whirlwind, then Bloodthirst; use Overpower below 40 Rage, Heroic Strike above 65, and Hamstring above 85. Overpower and Rend require swapping from Berserker Stance to Battle Stance; skipping that stance dance costs about 5% DPS (2% from Rend alone), and doing it badly can cause a significant loss.",
+      "text_es": "Mantén Grito de guerra y, si el grupo lo aplica, Hender armadura. El orden es Huracán, Ejecutar, Sed de sangre, Abrumar bajo 40 de furia, Golpes temerarios, Desgarrar, Lanzazo y luego Golpe heroico sobre 65 de furia y Seccionar sobre 85. Lanzazo solo si ya estás en Actitud de batalla y Huracán y Sed de sangre tienen más de 1.5 s de reutilización; úsalo al cambiar para Abrumar o Desgarrar y vuelve pronto a Actitud rabiosa. El baile de actitudes cuesta cerca de un 5% de DPS (un 2% solo por Desgarrar) y, mal hecho, puede costar mucho; no sacrifiques Huracán ni Sed de sangre por Desgarrar.",
+      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor. The order is Whirlwind, Execute, Bloodthirst, Overpower below 40 Rage, Reckless Swings, Rend, Spearing Strike, then Heroic Strike above 65 Rage and Hamstring above 85. Use Spearing Strike only if already in Battle Stance and Whirlwind and Bloodthirst have more than 1.5 seconds of cooldown left; cast it when swapping for Overpower or Rend and return to Berserker Stance quickly. Skipping the stance dance costs about 5% DPS (2% from Rend alone) and doing it badly can cost a lot; do not sacrifice Whirlwind or Bloodthirst for Rend.",
       "tags": [
         "WARRIOR"
       ],
@@ -1701,16 +1701,16 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Fury Warrior in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-11-29"
+          "date": "2026-12-25"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Fury Warrior in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-11-29"
+          "date": "2026-12-25"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-27",
       "topics": [
         "class:warrior:fury:rotation"
       ],
@@ -1741,8 +1741,8 @@
         "Cleave 60 Rage",
         "Execute priority target"
       ],
-      "text_es": "Mantén Grito de guerra y, si el grupo lo usa, Hender armadura en el objetivo principal. El orden es Huracán, Ejecutar si hay un objetivo prioritario, Sed de sangre y Abrumar por debajo de 30 de furia; Mellar se usa por encima de 60 de furia.",
-      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor on the primary target. The order is Whirlwind, Execute if a priority target is present, Bloodthirst, and Overpower below 30 Rage; use Cleave above 60 Rage.",
+      "text_es": "Mantén Grito de guerra y, si el grupo lo usa, Hender armadura en el objetivo principal. El orden es Huracán, Ejecutar si hay un objetivo prioritario, Sed de sangre, Golpes temerarios y Abrumar por debajo de 30 de furia; Mellar se usa por encima de 60 de furia.",
+      "text_en": "Maintain Battle Shout and, if your party uses it, Sunder Armor on the primary target. The order is Whirlwind, Execute if a priority target is present, Bloodthirst, Reckless Swings, and Overpower below 30 Rage; use Cleave above 60 Rage.",
       "tags": [
         "WARRIOR"
       ],
@@ -1751,10 +1751,10 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Fury Warrior in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/rotation-cooldowns-pve-dps",
-          "date": "2026-11-29"
+          "date": "2026-12-25"
         }
       ],
-      "updated": "2026-12-01",
+      "updated": "2026-12-27",
       "topics": [
         "class:warrior:fury:rotation"
       ],
@@ -2732,8 +2732,8 @@
         "Fury Warrior PvE build",
         "Fury Death Wish"
       ],
-      "text_es": "Armas: Desgarrar mejorado 3/3, Heridas profundas 3/3, Golpe heroico mejorado 3/3, Control de furia 1/1, Maestría táctica mejorada 3/3, Clavar 2/2, Abrumar mejorado 2/2. Furia: Deseo de la Muerte 1/1, Aluvión 3/3, Sed de sangre 1/1, Torbellino mejorado 2/2, Especialización en doble empuñadura 5/5, Enfurecer 4/5, Precisión furiosa 3/3, Crueldad 5/5, Ejecutar mejorado 2/2, Golpes temerarios 1/1, Ira rabiosa mejorada 2/2, Cólera desbocada 5/5. Variante a dos manos (Armas 20 / Furia 31): viable con Destino; rinde menos que la doble empuñadura, pero es jugable. Clavar potencia los críticos.",
-      "text_en": "Arms: Improved Rend 3/3, Deep Wounds 3/3, Improved Heroic Strike 3/3, Anger Management 1/1, Improved Tactical Mastery 3/3, Impale 2/2, Improved Overpower 2/2. Fury: Death Wish 1/1, Flurry 3/3, Bloodthirst 1/1, Improved Whirlwind 2/2, Dual Wield Specialization 5/5, Enrage 4/5, Furious Precision 3/3, Cruelty 5/5, Improved Execute 2/2, Reckless Swings 1/1, Improved Berserker Rage 2/2, Unbridled Wrath 5/5. Two-handed variant (Arms 20 / Fury 31): viable with Destiny; it performs below dual wield, but it is playable. Impale boosts critical strikes.",
+      "text_es": "Armas: Desgarrar mejorado 3/3, Heridas profundas 3/3, Golpe heroico mejorado 3/3, Control de furia 1/1, Maestría táctica mejorada 3/3, Lanzazo 1/1, Clavar 2/2 (críticos), Abrumar mejorado 2/2. Furia: Deseo de la Muerte 1/1, Aluvión 3/3, Sed de sangre 1/1, Torbellino mejorado 2/2, Especialización en doble empuñadura 5/5, Enfurecer 3/5, Precisión furiosa 3/3, Crueldad 5/5, Ejecutar mejorado 2/2, Golpes temerarios 1/1, Ira rabiosa mejorada 2/2, Cólera desbocada 5/5. Lanzazo puede dar su punto a Enfurecer si te cuesta; mejor aprenderlo. A dos manos (20/31): viable con Destino, inferior a la doble.",
+      "text_en": "Arms: Improved Rend 3/3, Deep Wounds 3/3, Improved Heroic Strike 3/3, Anger Management 1/1, Improved Tactical Mastery 3/3, Spearing Strike 1/1, Impale 2/2 (crits), Improved Overpower 2/2. Fury: Death Wish 1/1, Flurry 3/3, Bloodthirst 1/1, Improved Whirlwind 2/2, Dual Wield Specialization 5/5, Enrage 3/5, Furious Precision 3/3, Cruelty 5/5, Improved Execute 2/2, Reckless Swings 1/1, Improved Berserker Rage 2/2, Unbridled Wrath 5/5. Spearing Strike can give its point to Enrage if it is hard for you; it is better to learn it. Two-handed (20/31): viable with Destiny, weaker than dual wield.",
       "tags": [
         "WARRIOR"
       ],
@@ -2742,10 +2742,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-12-14"
+          "date": "2026-12-25"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-27",
       "topics": [
         "class:warrior:fury:talents"
       ],
@@ -2783,10 +2783,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Fury Warrior Talent Tree Builds - WoW: Forever › Best Fury Warrior PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
-          "date": "2026-12-14"
+          "date": "2026-12-25"
         }
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-27",
       "topics": [
         "class:warrior:fury:talents"
       ],
@@ -4457,7 +4457,7 @@
         "encantamientos guerrero furia",
         "qué encantar guerrero furia",
         "consumibles guerrero furia",
-        "piedrafuerte densa"
+        "piedra de afilar elemental"
       ],
       "keywords_en": [
         "what to enchant as a warrior",
@@ -4466,10 +4466,10 @@
         "what to enchant fury warrior",
         "fury warrior raid enchants",
         "fury warrior consumables",
-        "dense weightstone"
+        "elemental sharpening stone"
       ],
-      "text_es": "Guerrero Furia para bandas: Encantar arma: cruzado; Arcano de Rapidez en cabeza y piernas; Encantar collar: fuerza; Manto del Alba cromático; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar guantes: fuerza superior; Encantar brazal: fuerza excelente; Encantar botas: velocidad. Consumibles: Frasco de agresividad natural, Poder juju, Elixir de la mangosta, Poderío juju, Elixir de la falange, R.O.I.D.S., Poción de ira poderosa, Piedra de afilar densa o Piedrafuerte densa, Bolas de masa del desierto ahumadas, Dinamita densa y Carga de zapador goblin.",
-      "text_en": "Fury Warrior for raids: Enchant Weapon - Crusader; Arcanum of Rapidity on head and legs; Enchant Necklace - Strength; Chromatic Mantle of the Dawn; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Gloves - Greater Strength; Enchant Bracer - Superior Strength; Enchant Boots - Speed. Consumables: Flask of Natural Aggression, Juju Power, Elixir of the Mongoose, Juju Might, Elixir of the Phalanx, R.O.I.D.S., Mighty Rage Potion, Dense Sharpening Stone or Dense Weightstone, Smoked Desert Dumplings, Dense Dynamite and Goblin Sapper Charge.",
+      "text_es": "Guerrero Furia para bandas: Encantar arma: cruzado; Arcano de Rapidez en cabeza y piernas; Encantar collar: fuerza; Manto del Alba cromático; Encantar capa: agilidad; Encantar pechera: estadísticas superiores; Encantar guantes: fuerza superior; Encantar brazal: fuerza excelente; Encantar botas: velocidad. Consumibles: Frasco de agresividad natural, Poder juju, Elixir de la mangosta, Poderío juju, Elixir de la falange, R.O.I.D.S., Poción de ira poderosa, Piedra de afilar elemental, Bolas de masa del desierto ahumadas, Dinamita densa y Carga de zapador goblin.",
+      "text_en": "Fury Warrior for raids: Enchant Weapon - Crusader; Arcanum of Rapidity on head and legs; Enchant Necklace - Strength; Chromatic Mantle of the Dawn; Enchant Cloak - Agility; Enchant Chest - Greater Stats; Enchant Gloves - Greater Strength; Enchant Bracer - Superior Strength; Enchant Boots - Speed. Consumables: Flask of Natural Aggression, Juju Power, Elixir of the Mongoose, Juju Might, Elixir of the Phalanx, R.O.I.D.S., Mighty Rage Potion, Elemental Sharpening Stone, Smoked Desert Dumplings, Dense Dynamite and Goblin Sapper Charge.",
       "tags": [
         "WARRIOR"
       ],
@@ -4478,16 +4478,16 @@
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior Enchants & Consumables - WoW: Forever › Best Fury Warrior Enchants for Raiding in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/enchants-consumables-pve-dps",
-          "date": "2026-12-14"
+          "date": "2026-12-25"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Fury Warrior Enchants & Consumables - WoW: Forever › Best Fury Warrior Consumables for Raiding in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/warrior/fury/enchants-consumables-pve-dps",
-          "date": "2026-12-14"
+          "date": "2026-12-25"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-27",
       "topics": [
         "class:warrior:fury:enchants"
       ],
