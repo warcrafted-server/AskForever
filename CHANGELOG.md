@@ -10,6 +10,9 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 ### Español
 - Cambiado: icono más nítido, también en el minimapa.
 
+### Changed
+- In the game's addon list, all Campfire Addons are grouped together, and pointing at one shows the website address.
+
 ## [0.5.0-beta.9] - 2026-12-23
 
 ### English
