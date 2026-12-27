@@ -4,6 +4,12 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+### English
+- Changed: sharper icon, also on the minimap.
+
+### Español
+- Cambiado: icono más nítido, también en el minimapa.
+
 ## [0.5.0-beta.9] - 2026-12-23
 
 ### English
