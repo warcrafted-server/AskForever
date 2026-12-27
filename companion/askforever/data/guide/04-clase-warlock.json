@@ -107,8 +107,8 @@
       "source_hashes": [
         "section:0139ca37032359782a7de7e3dc75a8f3e46a8d63",
         "section:68d4afc3e198df667cbca5caa503b1b201ba63a2",
-        "section:cef868b49045ced15dae7827f315484f5c42190e",
-        "section:d3a5b6ab1fd735b5fb8e1fcd7aec8e6b231de92e"
+        "section:d3a5b6ab1fd735b5fb8e1fcd7aec8e6b231de92e",
+        "section:e2d69e87fe85e8ecca3ef7d965390479f274a230"
       ]
     },
     {
@@ -1375,10 +1375,10 @@
         "class:warlock:general:warlock-class-overview"
       ],
       "source_hashes": [
+        "section:291154264a7c625f054a469b0a08ba9807eacb65",
         "section:613b699a225e90853da48de95c6282bc2ac79d16",
         "section:68a86ca3337957eb0595d58bfb592787f30dd9b6",
         "section:68d4afc3e198df667cbca5caa503b1b201ba63a2",
-        "section:aaa309fb5c340fcb1a5dd7dd3f8a8ab2c193bd3c",
         "section:e204be83f9bac6cb4a1f4336722a0ceea4f473af"
       ]
     },
@@ -1456,9 +1456,9 @@
       ],
       "source_hashes": [
         "section:204cd5a2aa40c9a9e31a1c21d73a3e8f06489cf4",
+        "section:291154264a7c625f054a469b0a08ba9807eacb65",
         "section:593b77a3081bf9c5b31ab3406fab66dcafd6a5ea",
         "section:613b699a225e90853da48de95c6282bc2ac79d16",
-        "section:aaa309fb5c340fcb1a5dd7dd3f8a8ab2c193bd3c",
         "section:bdc468605d13da4eb3f4f6fec521e8fbf7864e3e",
         "section:f3424175a486b8c8eff6a0771032e6a6130d77e2"
       ]
@@ -1551,7 +1551,7 @@
         "class:warlock:affliction:stats"
       ],
       "source_hashes": [
-        "section:96c7818cbf784a729889aa231352f21938c9ff01"
+        "section:f275d9ccadd3e4411a111c91ca2eda9b7baf8e96"
       ]
     },
     {
@@ -1592,7 +1592,7 @@
         "class:warlock:demonology:stats"
       ],
       "source_hashes": [
-        "section:dee9d58a5db5b8cb5a359a63e7110f54128b00f6"
+        "section:f4fe0d35f6100939f67bd80048f00037ffbd6a88"
       ]
     },
     {
@@ -1633,7 +1633,7 @@
         "class:warlock:destruction:stats"
       ],
       "source_hashes": [
-        "section:4ba04676699b8fd3fdefb600f48e2fbce3a9be34"
+        "section:99c038f88dd177a92217545caa55f11f1cc4d49f"
       ]
     },
     {
@@ -1797,7 +1797,7 @@
         "class:warlock:demonology:rotation"
       ],
       "source_hashes": [
-        "section:363db2614ff12f90b361f5a2a3d2b7a6d3057472"
+        "section:990e82e74b0cb71da576c4d22b8445e9c0f10b3f"
       ]
     },
     {
@@ -1852,7 +1852,8 @@
       ],
       "source_hashes": [
         "section:0139ca37032359782a7de7e3dc75a8f3e46a8d63",
-        "section:14360a8d033541cff2e571a6f702214d91e97585"
+        "section:4b3b9d911491fbc093805cbc8f144800e9ad078d",
+        "section:53c93e3fff5247f677ce07cd67b6a9779cf1c950"
       ]
     },
     {
@@ -1934,7 +1935,7 @@
         "class:warlock:demonology:rotation"
       ],
       "source_hashes": [
-        "section:40762d07d25d5e60449986d4866e2f8d148853e7"
+        "section:30881688ca070ae75c82658b5d9119308cdaf9aa"
       ]
     },
     {
@@ -2016,7 +2017,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "guide:1b05b9dd39b68dabdc2ca13ec6bc90f4a22c721d"
+        "guide:f306e25a88b49e17bfa306010b01c5cab18dedac"
       ]
     },
     {
@@ -2057,7 +2058,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "guide:1b05b9dd39b68dabdc2ca13ec6bc90f4a22c721d"
+        "guide:f306e25a88b49e17bfa306010b01c5cab18dedac"
       ]
     },
     {
@@ -2098,7 +2099,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "section:9c85c6503d2172fd2e9a7ec18968afe6691e03e7"
+        "section:15ded6f5c17fca03d992283ba062abeb2e8be3f2"
       ]
     },
     {
@@ -2139,7 +2140,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "section:bacb08554ba3a07f54c2b2e46ecbda1e59a9cfdd"
+        "section:7204a18bfdfb9059ba4293eaae1e9842c65bcd53"
       ]
     },
     {
@@ -2180,7 +2181,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "section:bacb08554ba3a07f54c2b2e46ecbda1e59a9cfdd"
+        "section:7204a18bfdfb9059ba4293eaae1e9842c65bcd53"
       ]
     },
     {
@@ -2221,7 +2222,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "section:bacb08554ba3a07f54c2b2e46ecbda1e59a9cfdd"
+        "section:7204a18bfdfb9059ba4293eaae1e9842c65bcd53"
       ]
     },
     {
@@ -2262,7 +2263,7 @@
         "class:warlock:affliction:talents"
       ],
       "source_hashes": [
-        "section:bacb08554ba3a07f54c2b2e46ecbda1e59a9cfdd"
+        "section:7204a18bfdfb9059ba4293eaae1e9842c65bcd53"
       ]
     },
     {
@@ -2303,7 +2304,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:2c7ac8404d5c592c34daed020bcd53ec5499d5e0"
+        "section:d41e8f566867f3ee4a0b4c060fe8f0c85b58e93d"
       ]
     },
     {
@@ -2344,7 +2345,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:2c7ac8404d5c592c34daed020bcd53ec5499d5e0"
+        "section:d41e8f566867f3ee4a0b4c060fe8f0c85b58e93d"
       ]
     },
     {
@@ -2426,7 +2427,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -2467,7 +2468,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -2508,7 +2509,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -2549,7 +2550,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -2590,7 +2591,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -2631,7 +2632,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "guide:ed91bdc8dfb3915d834a46750646d7024e8019be"
+        "guide:4c7e8264dab566c7ea6bf1f5dbcbf9bb65348b52"
       ]
     },
     {
@@ -2672,7 +2673,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "guide:ed91bdc8dfb3915d834a46750646d7024e8019be"
+        "guide:4c7e8264dab566c7ea6bf1f5dbcbf9bb65348b52"
       ]
     },
     {
@@ -2713,7 +2714,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "guide:ed91bdc8dfb3915d834a46750646d7024e8019be"
+        "guide:4c7e8264dab566c7ea6bf1f5dbcbf9bb65348b52"
       ]
     },
     {
@@ -2754,7 +2755,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "guide:ed91bdc8dfb3915d834a46750646d7024e8019be"
+        "guide:4c7e8264dab566c7ea6bf1f5dbcbf9bb65348b52"
       ]
     },
     {
@@ -2795,7 +2796,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "section:4aa2bd1e4869690ff7bf2322b29a99d22e4d4a03"
+        "section:dc9ebc5c0038d105adf2fbcd8d87605259faabb2"
       ]
     },
     {
@@ -2836,7 +2837,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "section:be892c4482665f79bcaedac285f17376d8d1b0ad"
+        "section:3d15f2fcaa6784fd16c3ade8154304be2c8829e1"
       ]
     },
     {
@@ -2875,7 +2876,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "section:be892c4482665f79bcaedac285f17376d8d1b0ad"
+        "section:3d15f2fcaa6784fd16c3ade8154304be2c8829e1"
       ]
     },
     {
@@ -2916,7 +2917,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "section:be892c4482665f79bcaedac285f17376d8d1b0ad"
+        "section:3d15f2fcaa6784fd16c3ade8154304be2c8829e1"
       ]
     },
     {
@@ -2957,7 +2958,7 @@
         "class:warlock:destruction:talents"
       ],
       "source_hashes": [
-        "section:be892c4482665f79bcaedac285f17376d8d1b0ad"
+        "section:3d15f2fcaa6784fd16c3ade8154304be2c8829e1"
       ]
     },
     {
@@ -2998,7 +2999,7 @@
         "class:warlock:demonology:talents"
       ],
       "source_hashes": [
-        "section:67179661bae715778877c457c33236637d5e037c"
+        "section:c4b0a912a28b658f72c3c5c40d2d58d2e85ae770"
       ]
     },
     {
@@ -3045,8 +3046,8 @@
         "class:warlock:affliction:overview"
       ],
       "source_hashes": [
-        "section:cef868b49045ced15dae7827f315484f5c42190e",
-        "section:dd92e40e4aa9fd8583935882c16cf2b4f7e5f66b"
+        "section:dd92e40e4aa9fd8583935882c16cf2b4f7e5f66b",
+        "section:e2d69e87fe85e8ecca3ef7d965390479f274a230"
       ]
     },
     {
@@ -3135,7 +3136,7 @@
         "class:warlock:demonology:rotation"
       ],
       "source_hashes": [
-        "section:c641ee26dcfdf9d4ad5d80b8bc957e8f9decec82"
+        "section:8414f0ca1cd7f4642248dcd9616ffb9b099f72d6"
       ]
     },
     {
@@ -3920,8 +3921,8 @@
         "class:warlock:destruction:enchants"
       ],
       "source_hashes": [
-        "section:53a1c1cca1f30362f206db80a69aed750d2fb7b2",
-        "section:637dfda2b0b06a3d9b0bfa011d29f1bbf3c725f5",
+        "section:0b0312b74499ad0d60ace3280373f92b430f9d2d",
+        "section:1af4617db86f24d798c127b1c38185021ada3586",
         "section:8a36ac90db74438a222ce410c05c078f30d1b2c0"
       ]
     },
@@ -4000,7 +4001,7 @@
         "section:0254c0480740b74381f13958019aed85717d46b3",
         "section:239aa93d0b289382bdc1746035f1790364c76a5f",
         "section:7b2d5c4be982785d552c5687dcdc1758e42b3d8c",
-        "section:de660369af010f40bf7d9a9a0ed1c7b4184b78cf",
+        "section:a1d30b2495f6bb249fad4791253fb327fda70759",
         "section:fc8c5276496a116eb8703bcaf1eb7dbb5f08cfa9"
       ]
     }
