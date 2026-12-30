@@ -143,25 +143,84 @@ def test_build_toc_filters_other_classes_and_races(sections):
     assert [identifier for identifier, _line in named] == ['general', 'hunter']
 
 
-def test_route_parses_json_drops_unknown_and_caps(monkeypatch):
+def test_plan_parses_json_drops_unknown_and_caps(monkeypatch):
     monkeypatch.setattr(router, 'build_toc', lambda *_args, **_kwargs: [
         ('a', 'a | A | A'), ('b', 'b | B | B'), ('c', 'c | C | C')])
     provider = FakeProvider(['texto {"ids": ["a", "nope", "b", "c"]} final'])
-    assert router.route(provider, 'pregunta', 'es', {}, timeout=1) == ['a', 'b', 'c']
-    assert provider.calls[0][2] == 300
+    plan = router.plan(provider, 'pregunta', 'es', {}, timeout=1)
+    assert (plan.ids, plan.searches, plan.wiki) == (['a', 'b', 'c'], [], [])
     assert provider.calls[0][3] == 0
 
 
-def test_route_empty_and_failures(monkeypatch):
+def test_plan_keeps_only_catalogue_searches(monkeypatch):
+    monkeypatch.setattr(router, 'build_toc', lambda *_args, **_kwargs: [])
+    provider = FakeProvider([json.dumps({'ids': [], 'wiki': ['Bag vendor', 7, 'Bag vendor'], 'buscar': [
+        {'tipo': 'comprar', 'texto': ' bolsa ', 'huecos': '8', 'zona': None, 'sql': 'x'},
+        {'tipo': 'borrar', 'texto': 'x'}, 'suelto',
+        {'tipo': 'instructor', 'profesion': 'pesca', 'nivel': 'alto'},
+        {'tipo': 'npc', 'texto': 'Hogger'}, {'tipo': 'npc', 'texto': 'Otro'}]})])
+    plan = router.plan(provider, 'pregunta', 'es', {})
+    assert plan.searches == [
+        {'tipo': 'comprar', 'texto': 'bolsa', 'huecos': 8},
+        {'tipo': 'instructor', 'profesion': 'pesca'},
+        {'tipo': 'npc', 'texto': 'Hogger'}]
+    assert plan.wiki == ['Bag vendor']
+
+
+def test_plan_sees_player_and_last_turn(monkeypatch):
+    monkeypatch.setattr(router, 'build_toc', lambda *_args, **_kwargs: [])
+    provider = FakeProvider(['{"ids": []}'])
+    router.plan(provider, '¿Y más cerca?', 'es',
+                {'lvl': 20, 'fac': 'Alianza', 'zone': 'Páramos', 'pf': {'prof': [['Pesca', 75, 150]]}},
+                [{'question': '¿Dónde pesco?', 'answer': 'En el lago.'}])
+    user = provider.calls[0][1]
+    for text in ('nivel 20', 'Alianza', 'Páramos', 'Pesca 75', '¿Dónde pesco?', 'En el lago.'):
+        assert text in user
+
+
+def test_plan_failures(monkeypatch):
     monkeypatch.setattr(router, 'build_toc', lambda *_args, **_kwargs: [
         ('a', 'a | A | A')])
-    assert router.route(FakeProvider(['{"ids": []}']), 'p', 'es', {}) == []
-    assert router.route(FakeProvider(['no json']), 'p', 'es', {}) is None
-    assert router.route(FakeProvider(['{"ids": 4}']), 'p', 'es', {}) is None
-    assert router.route(FakeProvider(errors=[ProviderError('rate_limit', 'x')]),
-                        'p', 'es', {}) is None
-    assert router.route(FakeProvider(['{"ids": ["a"]}'], delay=0.2),
-                        'p', 'es', {}, timeout=0.01) is None
+    assert router.plan(FakeProvider(['{"ids": []}']), 'p', 'es', {}).ids == []
+    assert router.plan(FakeProvider(['no json']), 'p', 'es', {}) is None
+    assert router.plan(FakeProvider(['{"ids": 4}']), 'p', 'es', {}) is None
+    assert router.plan(FakeProvider(errors=[ProviderError('rate_limit', 'x')]),
+                       'p', 'es', {}) is None
+    assert router.plan(FakeProvider(['{"ids": ["a"]}'], delay=0.2),
+                       'p', 'es', {}, timeout=0.01) is None
+
+
+def test_search_results_go_first_and_skip_the_wiki(sections, monkeypatch):
+    from askforever.engine import answer as answer_module
+    from askforever.engine import search
+
+    class Web:
+        def lookup(self, *_args, **_kwargs):
+            raise AssertionError('no hace falta la wiki')
+
+    seen = []
+
+    def fake_run(_db, searches, _ctx, lang, _question):
+        seen.append((searches, lang))
+        return search.Found(['Bolsa de lino: la vende Ana.'], ['search:comprar'], [])
+
+    monkeypatch.setattr(answer_module.search, 'run', fake_run)
+    provider = FakeProvider(['{"ids": [], "buscar": [{"tipo": "comprar", "texto": "bolsa"}]}',
+                             'La respuesta'])
+    result = answer_message(_message('¿Dónde compro bolsas?'), provider, db=GuideDb(), web=Web())
+    assert seen == [([{'tipo': 'comprar', 'texto': 'bolsa'}], 'es')]
+    assert result.router == 'ok:search:comprar'
+    assert result.facts[0] == 'Bolsa de lino: la vende Ana.'
+    assert result.facts_text.splitlines()[1] == 'Bolsa de lino: la vende Ana.'
+    assert len(provider.calls) == 2
+
+
+def test_direct_results_are_not_cut_by_other_facts():
+    from askforever.engine.retriever import Facts
+    facts = Facts(lines=['relleno ' * 40] * 20, direct=['Dato buscado.'])
+    text = facts.render('esES')
+    assert text.splitlines()[1] == 'Dato buscado.'
+    assert text.endswith('…')
 
 
 def test_answer_router_on_adds_section_first_and_keeps_answer(sections):

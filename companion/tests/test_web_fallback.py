@@ -162,20 +162,20 @@ def test_search_provider_failure_leaves_no_web():
 
 
 def test_entity_facts_skip_web(monkeypatch):
-    provider = FakeProvider(['La respuesta'])
+    provider = FakeProvider(['{"ids": []}', 'La respuesta'])
     web = FakeWeb()
     facts = Facts(lines=['Misión «X»: la da alguien.'], sources=['quest:1'])
     monkeypatch.setattr(answer, 'retrieve', lambda message, db: facts)
 
     result = answer_message(_data('¿Dónde entrego X?'), provider, db=object(), web=web)
 
-    assert len(provider.calls) == 1
+    assert len(provider.calls) == 2
     assert web.calls == []
     assert result.web_titles == []
 
 
 def test_route_question_skips_web(monkeypatch):
-    provider = FakeProvider(['La respuesta'])
+    provider = FakeProvider(['{"ids": []}', 'La respuesta'])
     web = FakeWeb()
     facts = Facts(missing=['ruta completa entre Forjaz y Auberdine'])
     monkeypatch.setattr(answer, 'retrieve', lambda message, db: facts)
@@ -183,7 +183,7 @@ def test_route_question_skips_web(monkeypatch):
     result = answer_message(_data('¿Cómo voy de Forjaz a Auberdine?'), provider,
                             db=object(), web=web)
 
-    assert len(provider.calls) == 1
+    assert len(provider.calls) == 2
     assert web.calls == []
     assert result.web_titles == []
 

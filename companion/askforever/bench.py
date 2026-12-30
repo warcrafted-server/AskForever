@@ -10,11 +10,9 @@ from pathlib import Path
 from typing import Callable, Optional
 
 from askforever import config
-from askforever.engine import router
-from askforever.engine.answer import web_fallback
+from askforever.engine.answer import gather
 from askforever.engine.conversation import Turn
 from askforever.engine.prompt import build_prompt
-from askforever.engine.retriever import add_guide_sections, retrieve
 from askforever.providers.openai_compat import ProviderError, provider_from_config
 
 DEFAULT_QUESTIONS = Path(__file__).resolve().parent.parent / 'bench' / 'questions.es.json'
@@ -210,49 +208,14 @@ def run_bench(
                     sleep(pause)
                 calls += 1
                 message = build_message(question)
-                facts_obj = None
-                facts_text = ''
-                sources = []
-                router_outcome = 'off'
                 started = clock()
-                if db is not None:
-                    try:
-                        facts_obj = retrieve(message, db)
-                        if not facts_obj.lines and not facts_obj.missing and previous_question:
-                            follow_message = dict(message)
-                            follow_message['q'] = f'{previous_question} {question.text}'.strip()
-                            follow = retrieve(follow_message, db)
-                            if follow.lines or follow.missing:
-                                facts_obj = follow
-                        if (getattr(facts_obj, 'guide_eligible', False)
-                                and config.get_guide_router_enabled()):
-                            try:
-                                ids = router.route(provider, question.text, question.lang,
-                                                   question.ctx, history)
-                                if ids:
-                                    add_guide_sections(facts_obj, db, ids, question.lang)
-                                    router_outcome = 'ok:' + ','.join(ids)
-                                elif ids == []:
-                                    router_outcome = 'empty'
-                                else:
-                                    router_outcome = 'fallback'
-                            except Exception:
-                                router_outcome = 'fallback'
-                        sources = list(facts_obj.sources)
-                        facts_text = facts_obj.render(question.lang)
-                    except Exception:
-                        facts_obj = None
-                        facts_text, sources = '', []
-                        router_outcome = 'off'
-                web_excerpts, web_titles = web_fallback(
-                    web, provider, message, facts_obj, question.text, history=history,
-                    previous_question=previous_question)
-                for title in web_titles:
-                    source = f'wiki:{title}'
-                    if source not in sources:
-                        sources.append(source)
+                found = gather(message, provider, db=db, history=history,
+                               previous_question=previous_question, web=web)
+                facts_text, sources = found.text, found.sources
+                web_titles, router_outcome = found.web_titles, found.router
                 system, user = build_prompt(message, facts_text, history=history,
-                                            web_excerpts=web_excerpts or None)
+                                            web_excerpts=found.web_excerpts or None,
+                                            no_info=found.no_info, glossary=found.glossary)
                 try:
                     text = provider.chat(system, user, max_tokens=max_tokens,
                                          temperature=temperature)

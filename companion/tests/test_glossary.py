@@ -137,7 +137,7 @@ def test_build_prompt_without_glossary_keeps_current_output():
 
 
 def test_answer_message_passes_glossary_to_provider(db):
-    provider = FakeProvider(['Well Fed', 'La respuesta'])
+    provider = FakeProvider(['{"ids": [], "buscar": [], "wiki": ["Well Fed"]}', 'La respuesta'])
     web = FakeWeb({'Well Fed': [_excerpt()]})
     data = json.dumps({
         'v': 1,

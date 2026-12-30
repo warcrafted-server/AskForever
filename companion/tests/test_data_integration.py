@@ -139,7 +139,7 @@ def test_answer_message_with_database(db_path):
     assert result.ok is True
     assert 'quest:1338' in result.sources
     assert any('Furen Barbalarga' in line for line in result.facts)
-    call = provider.calls[0]
+    call = provider.calls[-1]
     assert 'Furen Barbalarga' in call['user']
     assert 'DATOS VERIFICADOS' in call['user']
     assert call['temperature'] == 0.2
@@ -219,7 +219,7 @@ def test_run_bench_and_markdown_with_database(db_path, tmp_path):
     assert len(results) == 1
     assert 'quest:1338' in results[0].sources
     assert results[0].ok is True
-    call = fake_provider.calls[0]
+    call = fake_provider.calls[-1]
     assert 'Furen Barbalarga' in call['user']
     assert call['temperature'] == 0.4
 
@@ -267,4 +267,4 @@ def test_cli_ask_uses_database(db_path, monkeypatch, capsys):
     output = capsys.readouterr().out
     assert 'Base de datos: ' in output
     assert 'Furen Barbalarga' in output
-    assert 'Furen Barbalarga' in provider.calls[0]['user']
+    assert 'Furen Barbalarga' in provider.calls[-1]['user']

@@ -3,20 +3,24 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
 import time
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Optional
 
 from askforever import config
 from askforever.data.glossary import spanish_names
 from askforever.data.wowdb import normalize
-from askforever.engine import router
+from askforever.engine import router, search
 from askforever.engine.prompt import _detect_question_language, build_prompt
 from askforever.engine.retriever import (PROFESSION_KEYWORDS, add_guide_sections,
                                          is_profession_question, is_travel_question,
-                                         retrieve, _GUIDE_LABELS)
+                                         names_zone, retrieve, TALENT_CHOICE_LABELS,
+                                         _GUIDE_LABELS)
 from askforever.providers.openai_compat import ProviderError
+
+LOGGER = logging.getLogger(__name__)
 
 MAX_ANSWER = 2500
 
@@ -278,17 +282,21 @@ def _excerpt_value(excerpt, name: str) -> str:
 
 
 def web_fallback(web, provider, message, facts, question, *, history=None,
-                 previous_question=None):
-    """Consulta la wiki si hace falta; devuelve (extractos, títulos) y nunca lanza."""
+                 previous_question=None, queries=None):
+    """Consulta la wiki si hace falta; devuelve (extractos, títulos) y nunca lanza.
+
+    Con `queries` ya se ha decidido consultarla y qué buscar.
+    """
     if web is None:
         return [], []
     try:
-        if not needs_web(facts, question, history):
-            return [], []
-        user = _search_user(message, question, previous_question, history)
-        response = provider.chat(_WEB_SEARCH_SYSTEM, user, max_tokens=400,
-                                 temperature=0.0)
-        queries = _parse_search_terms(response)
+        if not queries:
+            if not needs_web(facts, question, history):
+                return [], []
+            user = _search_user(message, question, previous_question, history)
+            response = provider.chat(_WEB_SEARCH_SYSTEM, user, max_tokens=400,
+                                     temperature=0.0)
+            queries = _parse_search_terms(response)
         keywords = _search_keywords(queries)
         excerpts = []
         seen = set()
@@ -313,23 +321,75 @@ def web_fallback(web, provider, message, facts, question, *, history=None,
         return [], []
 
 
-def answer_message(data: bytes, provider, *, max_tokens=None, db=None, temperature=None,
-                   history=None, previous_question=None, web=None) -> Answer:
-    """Responde a un mensaje de la tira; nunca lanza."""
-    message = parse_message(data)
-    if message is None:
-        lang = _detect_lang(data)
-        text = _INVALID_TEXT['es' if _is_spanish(lang) else 'en']
-        return Answer(False, text, lang, detail='invalid')
+@dataclass
+class Gathered:
+    """Todo lo reunido para responder a una pregunta."""
 
+    facts: object = None
+    text: str = ''
+    sources: list[str] = field(default_factory=list)
+    web_excerpts: list = field(default_factory=list)
+    web_titles: list[str] = field(default_factory=list)
+    no_info: bool = False
+    glossary: object = None
+    router: str = 'off'
+
+
+def _route_answered(facts, question, db, spanish) -> bool:
+    """Un viaje con su ruta (o a un sitio conocido) sale de los datos: no hay más que mirar."""
+    if not is_travel_question(question):
+        return False
+    if any(str(source).startswith(('route', 'flights')) for source in facts.sources):
+        return True
+    return names_zone(db, question, 'es' if spanish else 'en')
+
+
+def _apply_plan(plan, facts, db, ctx, lang, question) -> str:
+    if plan.searches:
+        facts.add_found(search.run(db, plan.searches, ctx, lang, question))
+    if plan.ids:
+        add_guide_sections(facts, db, plan.ids, lang)
+        if any('-build-' in card or '-talentos' in card for card in plan.ids):
+            # Con la ruta ya elegida, sobra pedirle al jugador que elija una.
+            facts.lines[:] = [line for line in facts.lines
+                              if not line.startswith(TALENT_CHOICE_LABELS)]
+    done = plan.ids + [source for source in facts.sources if source.startswith('search:')]
+    return 'ok:' + ','.join(done) if done else 'empty'
+
+
+def _wants_web(plan, facts, question, history) -> bool:
+    if facts is not None and facts.direct:
+        return False
+    if plan is not None and facts is not None and not plan.ids:
+        # El modelo ha visto el índice y no ha elegido nada: las secciones que solo
+        # coinciden por palabras no cuentan como respuesta.
+        facts = replace(
+            facts, lines=[line for line in facts.lines if not line.startswith(_GUIDE_LABELS)],
+            sources=[source for source in facts.sources if not source.startswith('guide:')])
+    return needs_web(facts, question, history)
+
+
+def _web_glossary(db, question, lang, excerpts):
+    client_spanish = _is_spanish(lang)
+    language = _detect_question_language(question, 'es' if client_spanish else 'en')
+    if not client_spanish and language != 'es':
+        return None
+    texts = []
+    for excerpt in excerpts:
+        texts.append(_excerpt_value(excerpt, 'title'))
+        texts.append(_excerpt_value(excerpt, 'text'))
+    return spanish_names(db, texts)
+
+
+def gather(message, provider, *, db=None, history=None, previous_question=None,
+           web=None) -> Gathered:
+    """Reúne los datos de la base, la guía y la wiki para una pregunta; nunca lanza."""
+    result = Gathered()
     lang = message.get('lang') or 'enUS'
-    question = str(message.get('q')).strip()
-
-    facts = None
-    facts_lines = []
-    sources = []
-    facts_text = ''
-    router_outcome = 'off'
+    spanish = _is_spanish(lang)
+    question = str(message.get('q') or '').strip()
+    ctx = message.get('ctx') if isinstance(message.get('ctx'), dict) else {}
+    plan = None
     if db is not None:
         try:
             facts = retrieve(message, db)
@@ -343,66 +403,63 @@ def answer_message(data: bytes, provider, *, max_tokens=None, db=None, temperatu
                 follow = retrieve(follow_message, db)
                 if follow.lines or follow.missing:
                     facts = follow
-            if (getattr(facts, 'guide_eligible', False)
-                    and config.get_guide_router_enabled()
-                    and provider is not None):
-                try:
-                    ctx = message.get('ctx')
-                    ids = router.route(
-                        provider, question, 'es' if _is_spanish(lang) else 'en',
-                        ctx if isinstance(ctx, dict) else {}, history)
-                    if ids:
-                        add_guide_sections(facts, db, ids,
-                                           'es' if _is_spanish(lang) else 'en')
-                        router_outcome = 'ok:' + ','.join(ids)
-                    elif ids == []:
-                        router_outcome = 'empty'
-                    else:
-                        router_outcome = 'fallback'
-                except Exception:
-                    router_outcome = 'fallback'
-            facts_lines = list(facts.lines)
-            sources = list(facts.sources)
-            facts_text = facts.render(lang)
+            if (provider is not None and config.get_guide_router_enabled()
+                    and not _route_answered(facts, question, db, spanish)):
+                short = 'es' if spanish else 'en'
+                plan = router.plan(provider, question, short, ctx, history)
+                result.router = ('fallback' if plan is None
+                                 else _apply_plan(plan, facts, db, ctx, short, question))
+            result.facts = facts
+            result.sources = list(facts.sources)
+            result.text = facts.render(lang)
         except Exception:
-            facts = None
-            facts_lines, sources, facts_text = [], [], []
-            router_outcome = 'off'
+            LOGGER.exception('No se han podido reunir los datos de la pregunta')
+            result = Gathered()
+            plan = None
 
     try:
-        use_web = web is not None and needs_web(facts, question, history)
+        use_web = web is not None and _wants_web(plan, result.facts, question, history)
     except Exception:
+        LOGGER.exception('No se ha podido decidir si consultar la wiki')
         use_web = False
-    web_excerpts = []
-    web_titles = []
     if use_web:
-        web_excerpts, web_titles = web_fallback(
-            web, provider, message, facts, question, history=history,
-            previous_question=previous_question)
-        for title in web_titles:
-            source = f'wiki:{title}'
-            if source not in sources:
-                sources.append(source)
-    no_info = bool(use_web and not web_excerpts)
-
-    glossary = None
-    if web_excerpts and db is not None:
+        result.web_excerpts, result.web_titles = web_fallback(
+            web, provider, message, result.facts, question, history=history,
+            previous_question=previous_question, queries=plan.wiki if plan else None)
+        result.sources.extend(
+            source for source in (f'wiki:{title}' for title in result.web_titles)
+            if source not in result.sources)
+        result.no_info = not result.web_excerpts and not (result.facts
+                                                          and result.facts.lines)
+    if result.web_excerpts and db is not None:
         try:
-            client_spanish = _is_spanish(lang)
-            question_language = _detect_question_language(
-                question, 'es' if client_spanish else 'en')
-            if client_spanish or question_language == 'es':
-                texts = []
-                for excerpt in web_excerpts:
-                    texts.append(_excerpt_value(excerpt, 'title'))
-                    texts.append(_excerpt_value(excerpt, 'text'))
-                glossary = spanish_names(db, texts)
+            result.glossary = _web_glossary(db, question, lang, result.web_excerpts)
         except Exception:
-            glossary = None
+            LOGGER.exception('No se ha podido traducir la wiki')
+    return result
 
-    system, user = build_prompt(message, facts_text, history=history,
-                                web_excerpts=web_excerpts or None, no_info=no_info,
-                                glossary=glossary)
+
+def answer_message(data: bytes, provider, *, max_tokens=None, db=None, temperature=None,
+                   history=None, previous_question=None, web=None) -> Answer:
+    """Responde a un mensaje de la tira; nunca lanza."""
+    message = parse_message(data)
+    if message is None:
+        lang = _detect_lang(data)
+        text = _INVALID_TEXT['es' if _is_spanish(lang) else 'en']
+        return Answer(False, text, lang, detail='invalid')
+
+    lang = message.get('lang') or 'enUS'
+    question = str(message.get('q')).strip()
+    data_found = gather(message, provider, db=db, history=history,
+                        previous_question=previous_question, web=web)
+    common = dict(question=question, sources=data_found.sources, facts_text=data_found.text,
+                  facts=(data_found.facts.direct + data_found.facts.lines
+                         if data_found.facts else []),
+                  web_titles=data_found.web_titles, router=data_found.router)
+
+    system, user = build_prompt(message, data_found.text, history=history,
+                                web_excerpts=data_found.web_excerpts or None,
+                                no_info=data_found.no_info, glossary=data_found.glossary)
     if temperature is None:
         temperature = config.get_temperature()
 
@@ -412,18 +469,12 @@ def answer_message(data: bytes, provider, *, max_tokens=None, db=None, temperatu
     except ProviderError as error:
         elapsed_ms = int((time.monotonic() - started) * 1000)
         return Answer(False, error.user_message(lang), lang, detail=error.kind,
-                      elapsed_ms=elapsed_ms, question=question, facts=facts_lines,
-                      sources=sources, facts_text=facts_text, web_titles=web_titles,
-                      router=router_outcome)
+                      elapsed_ms=elapsed_ms, **common)
     except Exception:
+        LOGGER.exception('El proveedor ha fallado al responder')
         elapsed_ms = int((time.monotonic() - started) * 1000)
-        text = _UNKNOWN_TEXT['es' if _is_spanish(lang) else 'en']
-        return Answer(False, text, lang, detail='unknown', elapsed_ms=elapsed_ms,
-                      question=question, facts=facts_lines, sources=sources,
-                      facts_text=facts_text, web_titles=web_titles,
-                      router=router_outcome)
+        return Answer(False, _UNKNOWN_TEXT['es' if _is_spanish(lang) else 'en'], lang,
+                      detail='unknown', elapsed_ms=elapsed_ms, **common)
 
     elapsed_ms = int((time.monotonic() - started) * 1000)
-    return Answer(True, _clean_answer(response), lang, detail='', elapsed_ms=elapsed_ms,
-                  question=question, facts=facts_lines, sources=sources,
-                  facts_text=facts_text, web_titles=web_titles, router=router_outcome)
+    return Answer(True, _clean_answer(response), lang, elapsed_ms=elapsed_ms, **common)

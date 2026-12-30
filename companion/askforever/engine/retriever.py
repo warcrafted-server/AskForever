@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass, field
 
@@ -15,6 +16,7 @@ from askforever.engine.talent_path import next_talent_steps
 
 LIMIT = 1600
 GUIDE_LIMIT = 3200
+DIRECT_LIMIT = 2800
 MAX_OBJECTIVE = 220
 
 SPELL_KEYWORDS = ('aprend', 'hechiz', 'habilidad', 'spell', 'learn', 'abilit')
@@ -243,15 +245,38 @@ class Facts:
     missing: list[str] = field(default_factory=list)
     panorama: list[str] = field(default_factory=list)
     guide_eligible: bool = False
+    # Lo que se buscó expresamente para la pregunta: va delante y con su propio espacio.
+    direct: list[str] = field(default_factory=list)
+
+    def add_found(self, found) -> None:
+        """Incorpora las búsquedas del planificador y quita lo que ya no aporta."""
+        if found.lines:
+            self.direct = list(found.lines)
+            self.lines = [line for line in self.lines
+                          if line not in self.direct and not _is_guide_line(line)]
+            self.missing = [item for item in self.missing
+                            if 'ruta' in item.lower() or 'route' in item.lower()]
+            self.panorama = []
+            self.sources = found.sources + [
+                source for source in self.sources
+                if not source.startswith(('guide:', 'panorama:'))]
+        self.missing.extend(item for item in found.missing if item not in self.missing)
 
     def render(self, lang: str) -> str:
         """Bloque de texto plano, o cadena vacía si no hay nada que contar."""
         spanish = lang in ('esES', 'esMX')
-        if not self.lines and not self.missing and not self.panorama:
+        if not self.lines and not self.missing and not self.panorama and not self.direct:
             return ''
         title = ('DATOS VERIFICADOS (base de WoW Forever):' if spanish
                  else 'VERIFIED DATA (WoW Forever database):')
-        segments = [title] + list(self.lines)
+        head = ''
+        if self.direct:
+            head = _cut('\n'.join([title] + self.direct), DIRECT_LIMIT)
+            title = ('Otros datos, por si completan la respuesta:' if spanish
+                     else 'Other data, in case it completes the answer:')
+            if not self.lines and not self.missing:
+                return head
+        segments = ([title] if self.lines or not head else []) + list(self.lines)
         if self.missing:
             segments.append('SIN DATOS EN LA BASE:' if spanish
                             else 'NOT IN THE DATABASE:')
@@ -261,17 +286,22 @@ class Facts:
         text = '\n'.join(segments)
         limit = (GUIDE_LIMIT if any(_is_guide_line(line) for line in self.lines)
                  else LIMIT)
-        if len(text) <= limit:
-            return text
-        cut = text[:limit - 1]
-        newline = cut.rfind('\n')
-        if newline > 0:
-            cut = cut[:newline]
-        else:
-            space = cut.rfind(' ')
-            if space > 0:
-                cut = cut[:space]
-        return cut.rstrip() + '…'
+        text = _cut(text, limit)
+        return f'{head}\n{text}' if head else text
+
+
+def _cut(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1]
+    newline = cut.rfind('\n')
+    if newline > 0:
+        cut = cut[:newline]
+    else:
+        space = cut.rfind(' ')
+        if space > 0:
+            cut = cut[:space]
+    return cut.rstrip() + '…'
 
 
 def _class_name(mask, lang: str) -> str:
@@ -1574,9 +1604,12 @@ def _detect_trainers(facts: Facts, db, normalized: str, lang: str, ctx: dict) ->
         here = 0 if current_zone and current_zone in zones else 1
         return (here, zones[0] if zones else '', trainer.get('name') or '')
 
-    trainers.sort(key=sort_key)
+    from .search import nearest_npcs
+    near = nearest_npcs(db, ctx, lang, [trainer['id'] for trainer in trainers if trainer.get('id')])
+    trainers.sort(key=lambda trainer: (near.get(trainer.get('id'), (math.inf,))[0],
+                                       sort_key(trainer)))
     for trainer in trainers[:4]:
-        place = _location_text(trainer['locations'][0])
+        place = (near.get(trainer.get('id')) or (0, _location_text(trainer['locations'][0])))[1]
         name = trainer.get('name') or ''
         if lang == 'es':
             facts.lines.append(f'Instructor de {class_name}: {name} en {place}')
@@ -2223,6 +2256,9 @@ def _talent_steps_text(steps, lang: str) -> str:
     return '; '.join(parts)
 
 
+TALENT_CHOICE_LABELS = ('Hay builds de talentos de ', 'There are talent builds with a level order')
+
+
 def _detect_talent_path(facts: Facts, db, normalized: str, lang: str, ctx: dict) -> None:
     """Siguiente punto de talento comparando el personaje con una build con orden."""
     if not any(phrase in normalized for phrase in TALENT_PATH_PHRASES):
@@ -2268,7 +2304,7 @@ def _detect_talent_path(facts: Facts, db, normalized: str, lang: str, ctx: dict)
                                '(y si es para subir, mazmorra, banda o JcJ): no mezclo talentos de '
                                'builds distintas ni elijo una por él.')
         else:
-            facts.lines.append(f'There are {class_name} talent builds with a level order for: '
+            facts.lines.append(f'There are talent builds with a level order for {class_name}: '
                                f'{listing}. Ask the player which specialization (and whether it is '
                                'for leveling, dungeons, raids or PvP): I do not mix talents from '
                                'different builds or pick one for them.')
@@ -2547,14 +2583,18 @@ def _guide_line(status, title, text, lang: str) -> str:
     return line + text
 
 
+def names_zone(db, question, lang: str) -> bool:
+    """True si la pregunta nombra una zona conocida."""
+    return (_safe(_zone_in_question, db, normalize(question), lang) or (None,))[0] is not None
+
+
 def _detect_guide(facts: Facts, db, question, lang: str, ctx: dict) -> None:
     """Añade textos oficiales solo si la pregunta no es específica."""
     # Una pregunta con forma de viaje solo se descarta si hay ruta en los datos o nombra un
     # lugar: «¿cuándo podré ir a caballo?» no es un viaje.
     if is_travel_question(question) and (
             any(source.startswith(('route', 'flights')) for source in facts.sources)
-            or (_safe(_zone_in_question, db, normalize(question), lang) or (None,))[0]
-            is not None):
+            or names_zone(db, question, lang)):
         return
     blocked_sources = ('quest:', 'dungeon', 'route:', 'zone_quests:')
     if any(source.startswith(blocked_sources) for source in facts.sources):

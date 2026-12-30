@@ -4,6 +4,18 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+### English
+- New: AskForever plans each question before answering. It decides what to look up in the database (vendors, trainers, quests, dungeons, bosses and their loot, beasts, fishing, recipes, items), in the guide and in the wiki, so many questions that ended in "I don't have that data" now get an answer.
+- Changed: vendors and trainers are listed by real distance to you, and dungeons by level, with the entrance and enemy territory marked.
+- Changed: asking which talents you should have at your level gives one single route, in order, up to your level.
+- Fixed: thousands of item names came out in English although the Spanish name was known.
+
+### Español
+- Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
+- Cambiado: vendedores e instructores salen por distancia real hasta ti, y las mazmorras por nivel, con su entrada y el territorio enemigo señalado.
+- Cambiado: al preguntar qué talentos deberías tener a tu nivel, sale una sola ruta, en orden y hasta tu nivel.
+- Corregido: miles de nombres de objetos salían en inglés aunque se conocía el nombre en español.
+
 ## [0.5.0-beta.11] - 2026-12-30
 
 ### English

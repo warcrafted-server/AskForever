@@ -213,7 +213,7 @@ def test_answer_message_passes_history_to_prompt(db):
                             history=history,
                             previous_question='¿Qué jefes tiene Cuevas de los Lamentos?')
 
-    user = provider.calls[0]['user']
+    user = provider.calls[-1]['user']
     assert 'CONVERSACIÓN PREVIA' in user
     assert 'Jugador: ¿Qué misiones me recomiendas?' in user
     assert 'Asistente: Prueba Loch Modan.' in user
