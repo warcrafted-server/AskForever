@@ -193,8 +193,8 @@
         "windfury weapon totem",
         "restoration shaman"
       ],
-      "text_es": "Lobo fantasmal se lanza en 1 s; Lobo fantasmal mejorado 2/2 lo hace instantáneo y usable en interiores. Elemental recibe Nova de Fuego como hechizo básico y Vinculado a la tierra enraíza 5 s con Tótem Nexo Terrestre. Mejora queda en dos manos; Golpe de tormenta llega a 25 y Arma vorágine permite lanzar Descarga de relámpagos al instante con 5 cargas. Arma tótem Viento Furioso se acumula con Tótem Viento Furioso. Recuperación gana Escudo de agua, Mareas vivas y Conciencia; Mareas vivas potencia Curación en cadena un 25% y Tótem Marea de maná (Tótem de marea de maná) ayuda al grupo.",
-      "text_en": "Ghost Wolf has a 1-second cast; Improved Ghost Wolf 2/2 makes it instant and usable indoors. Elemental gains baseline Fire Nova, and Earthbound roots for 5 seconds with Earthbind Totem. Enhancement becomes two-handed only and gains Stormstrike at 25; Maelstrom Weapon makes Lightning Bolt instant at 5 stacks. Windfury Weapon stacks with Windfury Totem. Restoration gains Water Shield, Riptide, and Mindfulness; Riptide boosts Chain Heal by 25%, and Mana Tide Totem supports the group.",
+      "text_es": "Lobo fantasmal se lanza en 1 s; Lobo fantasmal mejorado 2/2 lo hace instantáneo y usable en interiores. Elemental recibe Nova de Fuego como hechizo básico y Vinculado a la tierra enraíza 5 s con Tótem Nexo Terrestre. Mejora queda en dos manos; Golpe de tormenta llega a 25 y Arma vorágine permite lanzar Descarga de relámpagos al instante con 5 cargas. Arma tótem Viento Furioso se acumula con Tótem Viento Furioso. Recuperación gana Escudo de agua, Mareas vivas y Conciencia; Mareas vivas potencia Curación en cadena un 50% y Tótem Marea de maná (Tótem de marea de maná) ayuda al grupo.",
+      "text_en": "Ghost Wolf has a 1-second cast; Improved Ghost Wolf 2/2 makes it instant and usable indoors. Elemental gains baseline Fire Nova, and Earthbound roots for 5 seconds with Earthbind Totem. Enhancement becomes two-handed only and gains Stormstrike at 25; Maelstrom Weapon makes Lightning Bolt instant at 5 stacks. Windfury Weapon stacks with Windfury Totem. Restoration gains Water Shield, Riptide, and Mindfulness; Riptide boosts Chain Heal by 50%, and Mana Tide Totem supports the group.",
       "tags": [
         "SHAMAN"
       ],
@@ -233,13 +233,13 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › Changes to Restoration Shaman in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
@@ -260,7 +260,7 @@
           "date": "2026-11-01"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:elemental:overview",
         "class:shaman:enhancement:overview",
@@ -1308,8 +1308,8 @@
         "chain heal",
         "riptide"
       ],
-      "text_es": "Recuperación es la Especialización en sanación y funciona mejor en grupo que subiendo en solitario. Onda de curación cubre un objetivo, mientras Mareas vivas deja una cura de 15 s y aumenta 25% Curación en cadena sobre ese aliado. Escudo de agua y Conciencia ayudan con el maná, mientras Tótem Marea de maná (Tótem de marea de maná) lo devuelve al grupo. Rapidez de la Naturaleza es una herramienta de emergencia; la misión del Agua desbloquea Tótem Corriente de sanación.",
-      "text_en": "Restoration is the healer branch and works better in groups than solo leveling. Healing Wave handles one target, while Riptide leaves a 15-second heal over time and increases Chain Heal by 25% on that ally. Water Shield and Mindfulness help mana, while Mana Tide Totem restores it to the group. Nature's Swiftness is an emergency tool; the Water quest unlocks Healing Stream Totem.",
+      "text_es": "Recuperación es la Especialización en sanación y funciona mejor en grupo que subiendo en solitario. Onda de curación cubre un objetivo, mientras Mareas vivas deja una cura de 15 s y aumenta 50% Curación en cadena sobre ese aliado. Escudo de agua y Conciencia ayudan con el maná, mientras Tótem Marea de maná (Tótem de marea de maná) lo devuelve al grupo. Rapidez de la Naturaleza es una herramienta de emergencia; la misión del Agua desbloquea Tótem Corriente de sanación.",
+      "text_en": "Restoration is the healer branch and works better in groups than solo leveling. Healing Wave handles one target, while Riptide leaves a 15-second heal over time and increases Chain Heal by 50% on that ally. Water Shield and Mindfulness help mana, while Mana Tide Totem restores it to the group. Nature's Swiftness is an emergency tool; the Water quest unlocks Healing Stream Totem.",
       "tags": [
         "SHAMAN"
       ],
@@ -1318,25 +1318,25 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › Changes to Restoration Shaman in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › New Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › Changes to Existing Abilities and Talents in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Healer Guide - WoW: Forever › Restoration Shaman for New Players in Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/overview-pve-healer",
-          "date": "2026-11-14"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
@@ -1357,7 +1357,7 @@
           "date": "2026-11-04"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:general:shaman-class-quests",
         "class:shaman:restoration:overview",
@@ -2264,8 +2264,8 @@
         "shaman talent points level 60",
         "shaman build raid pvp"
       ],
-      "text_es": "Mejora: Garra de la Tierra 2/2, Golpes de trueno 5/5, Conocimiento ancestral 5/5, Tótems del Guardián 2/2, Enfoque chamanístico 1/1, Lobo fantasmal mejorado 2/2. Recuperación: Curación ancestral 3/3, Enfoque curativo 3/3, Forma curativa 3/3, Onda de curación mejorada 5/5, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Purificación 5/5, Mareas vivas 1/1, Enfoque de las mareas 3/5, Maestría de las mareas 5/5, Escudo de agua 1/1. Lobo fantasmal da movilidad a cambio de Tótens restauradores y parte de la sanación.",
-      "text_en": "Enhancement: Earth's Grasp 2/2, Thundering Strikes 5/5, Ancestral Knowledge 5/5, Guardian Totems 2/2, Shamanistic Focus 1/1, Improved Ghost Wolf 2/2. Restoration: Ancestral Healing 3/3, Healing Focus 3/3, Healing Way 3/3, Improved Healing Wave 5/5, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Purification 5/5, Riptide 1/1, Tidal Focus 3/5, Tidal Mastery 5/5, Water Shield 1/1. Ghost Wolf adds mobility at the cost of Restorative Totems and some healing.",
+      "text_es": "Mejora: Conocimiento ancestral 5/5, Garra de la Tierra 2/2, Golpes de trueno 5/5, Lobo fantasmal mejorado 2/2, Tótems del Guardián 2/2, Enfoque chamanístico 1/1. Recuperación: Curación ancestral 3/3, Enfoque curativo 1/3, Forma curativa 3/3, Onda de curación mejorada 5/5, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Purificación 5/5, Enfoque de las mareas 5/5, Maestría de las mareas 5/5, Mareas vivas 1/1, Escudo de agua 1/1. Lobo fantasmal da movilidad a cambio de Tótens restauradores y parte de la sanación.",
+      "text_en": "Enhancement: Ancestral Knowledge 5/5, Earth's Grasp 2/2, Thundering Strikes 5/5, Improved Ghost Wolf 2/2, Guardian Totems 2/2, Shamanistic Focus 1/1. Restoration: Ancestral Healing 3/3, Healing Focus 1/3, Healing Way 3/3, Improved Healing Wave 5/5, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Purification 5/5, Tidal Focus 5/5, Tidal Mastery 5/5, Riptide 1/1, Water Shield 1/1. Ghost Wolf adds mobility at the cost of Restorative Totems and some healing.",
       "tags": [
         "SHAMAN"
       ],
@@ -2274,16 +2274,16 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Shaman Talent Tree Builds - WoW: Forever › Best Restoration Shaman PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/talent-builds-pve-healer",
-          "date": "2026-11-21"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Shaman Talent Tree Builds - WoW: Forever › Best Restoration Shaman PvE Dungeon Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/talent-builds-pve-healer",
-          "date": "2026-11-21"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:restoration:talents"
       ],
@@ -2320,10 +2320,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Shaman Talent Tree Builds - WoW: Forever › Best Restoration Shaman PvE Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/talent-builds-pve-healer",
-          "date": "2026-11-21"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:restoration:talents"
       ],
@@ -2350,8 +2350,8 @@
         "shaman ghost wolf pvp build",
         "shaman talent points level 60"
       ],
-      "text_es": "Mejora: Conocimiento ancestral 5/5, Garra de la Tierra 2/2, Tótems del Guardián 2/2, Lobo fantasmal mejorado 2/2, Enfoque chamanístico 1/1, Golpes de trueno 5/5. Recuperación: Curación ancestral 3/3, Enfoque curativo 3/3, Forma curativa 3/3, Onda de curación mejorada 5/5, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Mareas vivas 1/1, Purificación 5/5, Enfoque de las mareas 3/5, Maestría de las mareas 5/5, Escudo de agua 1/1. 3/5 en Enfoque de las mareas roza el tope de golpe de Choque de tierra; Enfoque chamanístico, obligatorio, recorta su maná casi a la mitad.",
-      "text_en": "Enhancement: Ancestral Knowledge 5/5, Earth's Grasp 2/2, Guardian Totems 2/2, Improved Ghost Wolf 2/2, Shamanistic Focus 1/1, Thundering Strikes 5/5. Restoration: Ancestral Healing 3/3, Healing Focus 3/3, Healing Way 3/3, Improved Healing Wave 5/5, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Riptide 1/1, Purification 5/5, Tidal Focus 3/5, Tidal Mastery 5/5, Water Shield 1/1. 3/5 Tidal Focus nearly reaches the hit cap for Earth Shock; Shamanistic Focus, mandatory, cuts almost half its Mana cost.",
+      "text_es": "Mejora: Conocimiento ancestral 5/5, Garra de la Tierra 2/2, Tótems del Guardián 2/2, Lobo fantasmal mejorado 2/2, Enfoque chamanístico 1/1, Golpes de trueno 5/5. Recuperación: Curación ancestral 3/3, Enfoque curativo 3/3, Forma curativa 3/3, Onda de curación mejorada 3/5, Tótem de marea de maná 1/1, Conciencia 3/3, Rapidez de la Naturaleza 1/1, Mareas vivas 1/1, Purificación 5/5, Enfoque de las mareas 5/5, Maestría de las mareas 5/5, Escudo de agua 1/1. Enfoque de las mareas 5/5 alcanza el tope de golpe de Choque de tierra; Enfoque chamanístico, obligatorio, recorta su maná casi a la mitad.",
+      "text_en": "Enhancement: Ancestral Knowledge 5/5, Earth's Grasp 2/2, Guardian Totems 2/2, Improved Ghost Wolf 2/2, Shamanistic Focus 1/1, Thundering Strikes 5/5. Restoration: Ancestral Healing 3/3, Healing Focus 3/3, Healing Way 3/3, Improved Healing Wave 3/5, Mana Tide Totem 1/1, Mindfulness 3/3, Nature's Swiftness 1/1, Riptide 1/1, Purification 5/5, Tidal Focus 5/5, Tidal Mastery 5/5, Water Shield 1/1. 5/5 Tidal Focus reaches the hit cap for Earth Shock by itself; Shamanistic Focus, mandatory, cuts almost half its Mana cost.",
       "tags": [
         "SHAMAN"
       ],
@@ -2360,10 +2360,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Restoration Shaman Talent Tree Builds - WoW: Forever › Best Restoration Shaman PvP Build",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/talent-builds-pve-healer",
-          "date": "2026-11-24"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-25",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:restoration:talents"
       ],
@@ -3124,13 +3124,13 @@
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Restoration Shaman",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Restoration Shaman Leveling Guide - WoW: Forever › Optional Abilities to Train for Restoration Shaman",
           "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/healer-leveling-tips",
-          "date": "2026-11-04"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
@@ -3139,7 +3139,7 @@
           "date": "2026-10-20"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:shaman:extra:restoration-shaman-healing-guide-for-wow-forever",
         "class:shaman:restoration:leveling"
