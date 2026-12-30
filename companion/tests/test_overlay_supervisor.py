@@ -75,6 +75,21 @@ class FakeFactory:
         return process
 
 
+class FakeQueue:
+    def __init__(self):
+        self.items = []
+        self.closed = False
+
+    def put_nowait(self, item):
+        self.items.append(item)
+
+    def close(self):
+        self.closed = True
+
+    def cancel_join_thread(self):
+        return None
+
+
 class FakeRoot:
     def __init__(self):
         self.after_calls = []
@@ -221,6 +236,66 @@ def test_disables_after_five_restarts(tmp_path, capsys):
     assert supervisor._disabled
     assert len(factory.processes) == 6
     assert 'Overlay desactivado' in capsys.readouterr().out
+
+
+def test_disabled_overlay_emits_warning_and_retries_next_question(tmp_path, monkeypatch):
+    emitted = []
+    monkeypatch.setattr(
+        supervisor, 'emit',
+        lambda kind, es, en, detail='': emitted.append((kind, es, en, detail)))
+    factory = FakeFactory()
+    clock = FakeClock()
+    sup = _supervisor(tmp_path, factory, clock)
+    sup._start_child()
+
+    for _ in range(6):
+        factory.processes[-1].alive = False
+        clock.advance(1.0)
+        sup._watch()
+
+    assert sup._disabled
+    assert len(factory.processes) == 6
+    assert len(emitted) == 1
+    assert emitted[0][0] == 'error'
+    assert emitted[0][1] and emitted[0][2]
+
+    sup.show_thinking('pregunta', 'esES')
+
+    assert not sup._disabled
+    assert len(factory.processes) == 7
+    assert factory.processes[-1].started
+    state = factory.queues[-1].get(timeout=1.0)
+    assert state.kind == 'thinking'
+
+
+def test_restart_closes_old_queue_and_forwards_chat(tmp_path):
+    factory = FakeFactory()
+    clock = FakeClock()
+    sup = _supervisor(tmp_path, factory, clock)
+    queues = []
+
+    def make_queue():
+        queue_ = FakeQueue()
+        queues.append(queue_)
+        return queue_
+
+    sup._context = types.SimpleNamespace(
+        Queue=make_queue,
+        Value=lambda *_args: types.SimpleNamespace(value=0.0),
+    )
+    view = ChatView(entries=(('question', 'pregunta'),), rect=(1, 2, 3, 4),
+                    visible=True)
+    sup.show_chat(view)
+    sup._start_child()
+    assert queues[0].items[-1].entries == (('question', 'pregunta'),)
+
+    factory.processes[0].alive = False
+    clock.advance(1.0)
+    sup._watch()
+
+    assert queues[0].closed is True
+    assert queues[1].closed is False
+    assert queues[1].items[-1].entries == (('question', 'pregunta'),)
 
 
 def test_stop_event_terminates_child(tmp_path):

@@ -10,12 +10,14 @@ from typing import Callable, Optional
 
 from PIL import Image
 
+from askforever.app.events import log_detail
 from askforever.capture.window import GameWindow, client_region_for, find_game_window
 from askforever.protocol.codec import Assembler, Frame, decode_image
 
 STRIP_WIDTH = 512
 STRIP_HEIGHT = 32
 FIRST_SEEN_TTL = 60.0
+CAPTURE_ERROR_LOG_INTERVAL = 60.0
 
 
 @dataclass
@@ -61,6 +63,7 @@ class Grabber:
         self._last_relocate = -math.inf
         self._first_seen: dict[int, float] = {}
         self._mss = None
+        self._last_capture_log = -math.inf
 
     def step(self) -> None:
         """Un intento de captura y decodificación."""
@@ -74,11 +77,15 @@ class Grabber:
 
         try:
             image = self._capture()
-        except Exception:
+        except Exception as error:
             self.errors += 1
+            self._close_mss()
             self._window = None
             self._region = None
-            self._last_relocate = -math.inf
+            self._last_relocate = now
+            if now - self._last_capture_log >= CAPTURE_ERROR_LOG_INTERVAL:
+                self._last_capture_log = now
+                log_detail(f'capture failed: {type(error).__name__}')
             return
 
         if image is None:

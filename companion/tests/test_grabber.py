@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import json
 import random
+import sys
 import threading
 import time
+import types
 
 from PIL import Image
 
 import askforever.cli as cli
+from askforever.capture import grabber as grabber_module
 from askforever.capture.grabber import Grabber
 from askforever.cli import format_message
 from askforever.protocol import codec
@@ -198,6 +201,72 @@ def test_run_survives_capture_errors():
 
     assert not thread.is_alive()
     assert grabber.errors > 0
+
+
+def test_capture_error_recreates_mss(monkeypatch):
+    class FakeShot:
+        size = (512, 32)
+        bgra = bytes(512 * 32 * 4)
+
+    instances = []
+
+    class FakeMss:
+        def __init__(self):
+            self.closed = False
+            self.fail = not instances
+            instances.append(self)
+
+        def grab(self, _region):
+            if self.fail:
+                raise RuntimeError('screen locked')
+            return FakeShot()
+
+        def close(self):
+            self.closed = True
+
+    monkeypatch.setitem(sys.modules, 'mss', types.SimpleNamespace(MSS=FakeMss))
+    monkeypatch.setattr(grabber_module, 'log_detail', lambda _detail: None)
+    clock = FakeClock()
+    window = types.SimpleNamespace(hwnd=1, x=0, y=0, width=1920, height=1080)
+    grabber = Grabber(lambda _message: None, window_fn=lambda: window,
+                      clock=clock, relocate_every=1.0)
+
+    grabber.step()
+    assert grabber.errors == 1
+    assert len(instances) == 1
+    assert instances[0].closed is True
+
+    grabber.step()
+    assert len(instances) == 1
+
+    clock.advance(1.0)
+    grabber.step()
+    assert len(instances) == 2
+    assert instances[1].closed is False
+
+
+def test_capture_error_logs_once_per_minute(monkeypatch):
+    logged = []
+    monkeypatch.setattr(grabber_module, 'log_detail', logged.append)
+
+    def failing_capture():
+        raise OSError('display changed')
+
+    clock = FakeClock()
+    grabber = Grabber(lambda _message: None, capture_fn=failing_capture, clock=clock)
+
+    for _ in range(5):
+        grabber.step()
+    assert len(logged) == 1
+    assert 'OSError' in logged[0]
+
+    clock.advance(30.0)
+    grabber.step()
+    assert len(logged) == 1
+
+    clock.advance(30.0)
+    grabber.step()
+    assert len(logged) == 2
 
 
 def test_format_message_json():

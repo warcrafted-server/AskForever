@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import logging
 import multiprocessing
+import threading
 import time
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 
+from askforever.app.events import emit
 from askforever.overlay.window import ChatState, Overlay, build_state
 from askforever.paths import dev_dir
 
@@ -96,6 +98,7 @@ class OverlaySupervisor:
         self.log_path = configure_logging(log_path)
         self._context = multiprocessing.get_context('spawn')
         self._factory = process_factory or self._default_process_factory
+        self._lock = threading.RLock()
         self._queue = None
         self._heartbeat = None
         self._process = None
@@ -112,29 +115,34 @@ class OverlaySupervisor:
         )
 
     def _put(self, state) -> None:
-        queue_ = self._queue
-        if queue_ is None or self._disabled:
-            return
-        try:
-            queue_.put_nowait(state)
-        except Exception:
-            LOGGER.exception('No se pudo enviar el estado al overlay')
+        with self._lock:
+            queue_ = self._queue
+            if queue_ is None or self._disabled:
+                return
+            try:
+                queue_.put_nowait(state)
+            except Exception:
+                LOGGER.exception('No se pudo enviar el estado al overlay')
+
+    def _set_state(self, state) -> None:
+        with self._lock:
+            self._last_state = state
+            if self._disabled and self._resume():
+                return
+            self._put(state)
 
     def show_thinking(self, question, lang) -> None:
         state = build_state('thinking', lang, question=question, now=self.clock())
-        self._last_state = state
-        self._put(state)
+        self._set_state(state)
 
     def show_answer(self, question, text, lang) -> None:
         state = build_state('answer', lang, question=question, text=text,
                             now=self.clock(), ttl=self.ttl)
-        self._last_state = state
-        self._put(state)
+        self._set_state(state)
 
     def show_error(self, text, lang) -> None:
         state = build_state('error', lang, text=text, now=self.clock(), ttl=self.ttl)
-        self._last_state = state
-        self._put(state)
+        self._set_state(state)
 
     def show_chat(self, view) -> None:
         """Envía una vista del chat anclado y la conserva para reinicios."""
@@ -142,19 +150,21 @@ class OverlaySupervisor:
             return
         state = ChatState(tuple(view.entries), view.rect, bool(view.visible),
                           getattr(view, 'scroll', 0))
-        self._last_state = state
-        self._put(state)
+        self._set_state(state)
 
     def hide(self) -> None:
-        self._last_state = None
-        self._put(None)
+        with self._lock:
+            self._last_state = None
+            self._put(None)
 
     def close(self) -> None:
-        self._close_requested = True
+        with self._lock:
+            self._close_requested = True
 
     def _should_stop(self, stop_event) -> bool:
-        if self._close_requested:
-            return True
+        with self._lock:
+            if self._close_requested:
+                return True
         return stop_event is not None and bool(stop_event.is_set())
 
     @staticmethod
@@ -167,103 +177,151 @@ class OverlaySupervisor:
             LOGGER.exception('No se pudo consultar el proceso del overlay')
             return False
 
+    @staticmethod
+    def _close_queue(queue_) -> None:
+        if queue_ is None:
+            return
+        try:
+            queue_.close()
+        except Exception:
+            pass
+        try:
+            queue_.cancel_join_thread()
+        except Exception:
+            pass
+
     def _stop_child(self) -> None:
-        process = self._process
-        self._process = None
-        if process is None:
-            return
-        if self._alive(process):
-            try:
-                process.terminate()
-            except Exception:
-                LOGGER.exception('No se pudo terminar el proceso del overlay')
-        try:
-            process.join(timeout=JOIN_TIMEOUT)
-        except Exception:
-            LOGGER.exception('No se pudo esperar al proceso del overlay')
-        if self._alive(process):
-            try:
-                process.kill()
-            except Exception:
-                LOGGER.exception('No se pudo matar el proceso del overlay')
-            try:
-                process.join(timeout=JOIN_TIMEOUT)
-            except Exception:
-                LOGGER.exception('No se pudo esperar al proceso del overlay')
-
-    def _forward_last_state(self) -> None:
-        state = self._last_state
-        if state is None:
-            return
-        expires_at = getattr(state, 'expires_at', None)
-        if expires_at is not None and self.clock() >= expires_at:
-            self._last_state = None
-            return
-        self._put(state)
-
-    def _start_child(self) -> bool:
-        if self._disabled:
-            return False
-        try:
-            self._queue = self._context.Queue()
-            self._heartbeat = self._context.Value('d', 0.0)
-            self._process = self._factory(self._queue, self._heartbeat)
-            self._process.start()
-        except Exception:
-            LOGGER.exception('No se pudo arrancar el proceso del overlay')
+        with self._lock:
+            process = self._process
+            queue_ = self._queue
+            self._process = None
             self._queue = None
             self._heartbeat = None
-            self._process = None
-            return False
-        self._started_at = self.clock()
-        self._forward_last_state()
-        return True
+            if process is not None:
+                if self._alive(process):
+                    try:
+                        process.terminate()
+                    except Exception:
+                        LOGGER.exception('No se pudo terminar el proceso del overlay')
+                try:
+                    process.join(timeout=JOIN_TIMEOUT)
+                except Exception:
+                    LOGGER.exception('No se pudo esperar al proceso del overlay')
+                if self._alive(process):
+                    try:
+                        process.kill()
+                    except Exception:
+                        LOGGER.exception('No se pudo matar el proceso del overlay')
+                    try:
+                        process.join(timeout=JOIN_TIMEOUT)
+                    except Exception:
+                        LOGGER.exception('No se pudo esperar al proceso del overlay')
+            self._close_queue(queue_)
+
+    def _forward_last_state(self) -> None:
+        with self._lock:
+            state = self._last_state
+            if state is None:
+                return
+            expires_at = getattr(state, 'expires_at', None)
+            if expires_at is not None and self.clock() >= expires_at:
+                self._last_state = None
+                return
+            self._put(state)
+
+    def _start_child(self) -> bool:
+        with self._lock:
+            if self._disabled or self._close_requested:
+                return False
+            queue_ = None
+            try:
+                queue_ = self._context.Queue()
+                heartbeat = self._context.Value('d', 0.0)
+                process = self._factory(queue_, heartbeat)
+                process.start()
+            except Exception:
+                LOGGER.exception('No se pudo arrancar el proceso del overlay')
+                self._close_queue(queue_)
+                self._queue = None
+                self._heartbeat = None
+                self._process = None
+                return False
+            self._queue = queue_
+            self._heartbeat = heartbeat
+            self._process = process
+            self._started_at = self.clock()
+            self._forward_last_state()
+            return True
+
+    def _resume(self) -> bool:
+        with self._lock:
+            if not self._disabled or self._close_requested:
+                return False
+            self._disabled = False
+            self._restarts = []
+            self._stop_child()
+            return self._start_child()
 
     def _heartbeat_value(self) -> float:
-        try:
-            return float(self._heartbeat.value)
-        except Exception:
-            LOGGER.exception('No se pudo leer el latido del overlay')
-            return 0.0
+        with self._lock:
+            heartbeat = self._heartbeat
+            if heartbeat is None:
+                return 0.0
+            try:
+                return float(heartbeat.value)
+            except Exception:
+                LOGGER.exception('No se pudo leer el latido del overlay')
+                return 0.0
 
     def _restart(self, reason: str) -> None:
-        if self._disabled:
-            return
-        now = self.clock()
-        self._restarts = [stamp for stamp in self._restarts
-                          if now - stamp < RESTART_WINDOW]
-        if len(self._restarts) >= MAX_RESTARTS:
-            self._disabled = True
-            self._stop_child()
-            print('Overlay desactivado: demasiados reinicios en 5 minutos.')
-            LOGGER.error('Overlay desactivado: demasiados reinicios en 5 minutos.')
-            return
-        self._restarts.append(now)
-        print(f'Overlay reiniciado (motivo: {reason})')
-        LOGGER.warning('Overlay reiniciado (motivo: %s)', reason)
-        self._stop_child()
-        self._start_child()
-
-    def _watch(self) -> None:
-        try:
+        disabled_now = False
+        with self._lock:
             if self._disabled:
                 return
             now = self.clock()
-            if not self._alive(self._process):
-                self._restart('proceso terminado')
-                return
-            if now - self._started_at <= STARTUP_GRACE:
-                return
-            if now - self._heartbeat_value() > HANG_SECONDS:
-                self._restart('latido caducado')
+            self._restarts = [stamp for stamp in self._restarts
+                              if now - stamp < RESTART_WINDOW]
+            if len(self._restarts) >= MAX_RESTARTS:
+                self._disabled = True
+                self._stop_child()
+                print('Overlay desactivado: demasiados reinicios en 5 minutos.')
+                LOGGER.error('Overlay desactivado: demasiados reinicios en 5 minutos.')
+                disabled_now = True
+            else:
+                self._restarts.append(now)
+                print(f'Overlay reiniciado (motivo: {reason})')
+                LOGGER.warning('Overlay reiniciado (motivo: %s)', reason)
+                self._stop_child()
+                self._start_child()
+        if disabled_now:
+            emit('error',
+                 'Overlay desactivado: demasiados reinicios; '
+                 'se volverá a probar con la siguiente pregunta.',
+                 'Overlay disabled: too many restarts; '
+                 'it will try again with the next question.')
+
+    def _watch(self) -> None:
+        try:
+            with self._lock:
+                if self._disabled:
+                    return
+                now = self.clock()
+                if not self._alive(self._process):
+                    self._restart('proceso terminado')
+                    return
+                if now - self._started_at <= STARTUP_GRACE:
+                    return
+                if now - self._heartbeat_value() > HANG_SECONDS:
+                    self._restart('latido caducado')
         except Exception:
             LOGGER.exception('Error al vigilar el overlay')
 
     def run(self, stop_event=None) -> None:
         if self._should_stop(stop_event):
             return
-        if not self._disabled:
-            self._start_child()
+        with self._lock:
+            if not self._disabled:
+                self._start_child()
         try:
             while not self._should_stop(stop_event):
                 self._watch()
@@ -275,5 +333,3 @@ class OverlaySupervisor:
                     time.sleep(self.check_interval)
         finally:
             self._stop_child()
-            self._queue = None
-            self._heartbeat = None

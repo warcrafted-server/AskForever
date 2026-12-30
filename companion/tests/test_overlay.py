@@ -810,3 +810,28 @@ def test_overlay_positions_with_set_window_pos():
     assert moves, 'la ventana clásica no se colocó con SetWindowPos'
     x, y = moves[-1][2], moves[-1][3]
     assert x > 0 and y > 0
+
+
+def test_overlay_follows_game_window_movement():
+    user32 = _FakeUser32()
+    client = types.SimpleNamespace(hwnd=100, x=0, y=0, width=1920, height=1080)
+    overlay = _fake_overlay(user32, lambda: client)
+    user32.foreground = 100
+    overlay._apply(build_state('answer', 'esES', question='p', text='r',
+                               now=0.0, ttl=10.0))
+    moves = [call for call in user32.set_pos_calls if not call[6] & 0x0001]
+    first_x, first_y = moves[-1][2], moves[-1][3]
+
+    overlay.clock.value = 0.2
+    overlay._poll()
+    moves = [call for call in user32.set_pos_calls if not call[6] & 0x0001]
+    assert len(moves) == 1
+
+    client.x = 80
+    client.y = 40
+    overlay.clock.value = 2.1
+    overlay._poll()
+    moves = [call for call in user32.set_pos_calls if not call[6] & 0x0001]
+    assert len(moves) == 2
+    assert moves[-1][2] == first_x + 80
+    assert moves[-1][3] == first_y + 40

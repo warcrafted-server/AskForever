@@ -216,6 +216,7 @@ class Overlay:
         self._chat_layout = False
         self._mapped = False
         self._shown = False
+        self._last_geometry = None
         self._game_client = None
         self._game_hwnd = None
         self._last_window_refresh = None
@@ -368,6 +369,8 @@ class Overlay:
                     self._show_window()
                 else:
                     self._set_alpha(0.0)
+            elif should_show and self._last_geometry != self._desired_geometry():
+                self._show_window()
         except Exception:
             LOGGER.exception('Error en el bucle del overlay')
 
@@ -591,6 +594,27 @@ class Overlay:
         return (self._expires_at is not None
                 and self.clock() >= self._expires_at)
 
+    def _desired_geometry(self):
+        if self._chat_mode and self._chat_rect:
+            rect = self._chat_rect
+            client = self._game_client
+            left = int(getattr(client, 'x', 0))
+            top = int(getattr(client, 'y', 0))
+            client_width = max(1, int(getattr(client, 'width', DEFAULT_CLIENT_WIDTH)))
+            client_height = max(1, int(getattr(client, 'height', DEFAULT_CLIENT_HEIGHT)))
+            width = max(1, min(int(rect[2]), client_width))
+            height = max(1, min(int(rect[3]), client_height))
+            x = left + int(rect[0])
+            y = top + int(rect[1])
+            max_x = left + max(0, client_width - width)
+            max_y = top + max(0, client_height - height)
+            x = max(left, min(x, max_x))
+            y = max(top, min(y, max_y))
+            return x, y, width, height
+        height = max(60, self._root.winfo_reqheight())
+        x, y = compute_position(self._game_client, WINDOW_WIDTH, height)
+        return x, y, WINDOW_WIDTH, height
+
     def _show_window(self):
         try:
             if not self._mapped:
@@ -598,26 +622,9 @@ class Overlay:
             root = self._root
             root.update_idletasks()
             self._ensure_game_window()
-            if self._chat_mode and self._chat_rect:
-                rect = self._chat_rect
-                client = self._game_client
-                left = int(getattr(client, 'x', 0))
-                top = int(getattr(client, 'y', 0))
-                client_width = max(1, int(getattr(client, 'width', DEFAULT_CLIENT_WIDTH)))
-                client_height = max(1, int(getattr(client, 'height', DEFAULT_CLIENT_HEIGHT)))
-                width = max(1, min(int(rect[2]), client_width))
-                height = max(1, min(int(rect[3]), client_height))
-                x = left + int(rect[0])
-                y = top + int(rect[1])
-                max_x = left + max(0, client_width - width)
-                max_y = top + max(0, client_height - height)
-                x = max(left, min(x, max_x))
-                y = max(top, min(y, max_y))
-                self._place(x, y, width, height)
-            else:
-                height = max(60, root.winfo_reqheight())
-                x, y = compute_position(self._game_client, WINDOW_WIDTH, height)
-                self._place(x, y, WINDOW_WIDTH, height)
+            x, y, width, height = self._desired_geometry()
+            self._place(x, y, width, height)
+            self._last_geometry = (x, y, width, height)
             self._set_topmost()
             if (self._state_active and self._visible_requested
                     and not self._expired() and self._visible_allowed()):
