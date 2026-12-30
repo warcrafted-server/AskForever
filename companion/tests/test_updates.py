@@ -132,6 +132,23 @@ def test_latest_data_release_accepts_fetch_without_url():
     assert latest_data_release(fetch_json=lambda: releases) is not None
 
 
+def test_latest_data_release_finds_release_on_second_page():
+    first_page = [_api_release('v0.4.0')]
+    second_page = [_api_release('data-2026.11.14')]
+    requested = []
+
+    def fetch(url):
+        requested.append(url)
+        return second_page if 'page=2' in url else first_page
+
+    release = latest_data_release(fetch_json=fetch)
+
+    assert release['version_tag'] == 'data-2026.11.14'
+    assert len(requested) == 2
+    assert 'per_page=100' in requested[0]
+    assert 'page=2' in requested[1]
+
+
 def test_latest_data_release_returns_none_on_error():
     def fail(_url):
         raise OSError('sin red')
@@ -313,6 +330,7 @@ def test_check_and_update_offline_without_network(tmp_path):
 
 
 def test_check_and_update_current(tmp_path):
+    (tmp_path / 'wow.sqlite').write_bytes(b'base')
     (tmp_path / 'version.json').write_text(
         json.dumps({'version_tag': 'data-2026.11.14'}), encoding='utf-8')
     releases = [_api_release('data-2026.11.14')]
@@ -322,6 +340,22 @@ def test_check_and_update_current(tmp_path):
     assert check_and_update(tmp_path, current='data-2026.11.14',
                             fetch_json=lambda _url: releases) == (
         'current', 'data-2026.11.14')
+
+
+def test_check_and_update_does_not_report_current_without_database(tmp_path):
+    (tmp_path / 'version.json').write_text(
+        json.dumps({'version_tag': 'data-2026.11.14'}), encoding='utf-8')
+    _, archive, digest = _valid_payload(tmp_path)
+    releases = [_api_release('data-2026.11.14')]
+
+    status, tag = check_and_update(
+        tmp_path,
+        fetch_json=lambda _url: releases,
+        download=_downloader(archive, digest),
+    )
+
+    assert (status, tag) == ('updated', 'data-2026.11.14')
+    assert (tmp_path / 'wow.sqlite').is_file()
 
 
 def test_check_and_update_installs_new_version(tmp_path):

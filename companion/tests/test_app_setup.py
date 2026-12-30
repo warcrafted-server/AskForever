@@ -1,5 +1,8 @@
+import time
+
 import pytest
 
+from askforever.app import setup as setup_ui
 from askforever.app.setup import (
     ProviderHolder,
     SetupDialog,
@@ -55,4 +58,57 @@ def test_setup_dialog_can_be_created_when_tkinter_is_available():
         assert dialog.title() == 'Set up the AI'
         assert dialog.test_button['state'] == 'normal'
     finally:
+        root.destroy()
+
+
+def test_setup_dialog_finishes_second_attempt_after_bad_key(monkeypatch):
+    try:
+        import tkinter as tk
+        root = tk.Tk()
+    except Exception as error:
+        pytest.skip(f'tkinter display unavailable: {error}')
+    outcomes = [
+        setup_ui.TestOutcome(False, 'Clave incorrecta', provider_error=True),
+        setup_ui.TestOutcome(True, 'Clave correcta y guardada'),
+    ]
+    saved = []
+    monkeypatch.setattr(
+        setup_ui, 'test_key_outcome',
+        lambda key, lang='es': outcomes.pop(0))
+    monkeypatch.setattr(
+        setup_ui.setup_wizard, '_save_key',
+        lambda key, provider: saved.append((key, provider)))
+
+    def wait_until(predicate, timeout=2.0):
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            root.update()
+            if predicate():
+                return True
+            time.sleep(0.01)
+        return False
+
+    dialog = None
+    try:
+        dialog = SetupDialog(root, 'es', lambda: None)
+        dialog.key_entry.insert(0, 'mala')
+        dialog._test_and_save()
+        assert wait_until(
+            lambda: not dialog._worker_running
+            and dialog.status['text'] == 'Clave incorrecta')
+        assert dialog.test_button['state'] == 'normal'
+
+        dialog.key_entry.delete(0, 'end')
+        dialog.key_entry.insert(0, 'buena')
+        dialog._test_and_save()
+        assert wait_until(lambda: bool(saved))
+        assert saved == [('buena', 'gemini')]
+        assert dialog.status['text'] == 'Clave correcta y guardada'
+        assert not dialog._worker_running
+    finally:
+        try:
+            if dialog is not None and dialog.winfo_exists():
+                dialog.destroy()
+        except Exception:
+            pass
         root.destroy()

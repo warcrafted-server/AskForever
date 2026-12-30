@@ -13,6 +13,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Changed: the addon no longer writes in the chat when you log in or when it learns your flight points.
 - Fixed: thousands of item names came out in English although the Spanish name was known.
 - Fixed: an answer could be lost or appear under another question, and AskForever App could stop answering after an error until it was restarted. Loading new data no longer interrupts a question in progress.
+- Fixed: in AskForever App, trying a second AI key after a wrong one left the window stuck. Updates now install once the app has fully closed, newer versions are always found, and a missing database is downloaded again.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -23,6 +24,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Cambiado: el addon ya no escribe en el chat al entrar ni al aprender tus puntos de vuelo.
 - Corregido: miles de nombres de objetos salían en inglés aunque se conocía el nombre en español.
 - Corregido: una respuesta podía perderse o salir debajo de otra pregunta, y AskForever App podía dejar de responder tras un error hasta reiniciarla. Cargar datos nuevos ya no corta una pregunta en marcha.
+- Corregido: en AskForever App, probar una segunda clave de IA tras una incorrecta dejaba la ventana parada. Las actualizaciones se instalan cuando la app ya se ha cerrado del todo, siempre encuentra las versiones nuevas y, si falta la base de datos, la vuelve a descargar.
 
 ## [0.5.0-beta.11] - 2026-12-30
 

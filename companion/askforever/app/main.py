@@ -12,6 +12,7 @@ import time
 from pathlib import Path
 
 from askforever import config
+from askforever.app import selfupdate
 from askforever.app.selfupdate import Updater
 from askforever.app.events import emit, log_detail, set_status
 from askforever.app.setup import ProviderHolder, SetupDialog
@@ -183,6 +184,16 @@ def _restore_exit_signals(previous, signal_module=None):
             pass
 
 
+def _launch_pending_update(updater):
+    installer = getattr(updater, 'pending_installer', None)
+    if installer is None:
+        return
+    try:
+        selfupdate.apply(installer)
+    except Exception as error:
+        log_detail(f'app update launch failed: {error!r}')
+
+
 def run_app(args) -> int:
     language = ui_language()
     mutex, already_running = acquire_single_instance()
@@ -307,3 +318,4 @@ def run_app(args) -> int:
     finally:
         _restore_exit_signals(previous_signals)
         _release_instance_mutex(mutex)
+        _launch_pending_update(updater)

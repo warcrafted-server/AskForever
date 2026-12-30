@@ -74,66 +74,72 @@ def latest_app_release(fetch_json=None, platform=None) -> Optional[dict]:
     if platform is None:
         platform = sys.platform
     linux = platform.startswith('linux')
-    url = _release_url()
-    try:
-        payload = (updates._default_fetch_json(url) if fetch_json is None
-                   else _call_fetch_json(fetch_json, url))
-    except Exception as error:
-        log_detail(f'app update release check failed: {error!r}')
-        return None
-    if not isinstance(payload, list):
-        return None
+    base_url = _release_url()
+    for page_number in range(1, updates.RELEASES_MAX_PAGES + 1):
+        url = updates._releases_page_url(base_url, page_number)
+        try:
+            payload = (updates._default_fetch_json(url) if fetch_json is None
+                       else _call_fetch_json(fetch_json, url))
+        except Exception as error:
+            log_detail(f'app update release check failed: {error!r}')
+            return None
+        if not isinstance(payload, list):
+            return None
+        if not payload:
+            break
 
-    best = None
-    best_version = None
-    for release in payload:
-        if not isinstance(release, dict) or release.get('draft'):
-            continue
-        tag = release.get('tag_name')
-        if not isinstance(tag, str) or not tag.startswith('v'):
-            continue
-        version_key = parse_version(tag)
-        if version_key is None:
-            continue
-        version = tag[1:]
-        assets = release.get('assets')
-        if not isinstance(assets, list):
-            continue
-        urls = {}
-        for asset in assets:
-            if not isinstance(asset, dict):
+        best = None
+        best_version = None
+        for release in payload:
+            if not isinstance(release, dict) or release.get('draft'):
                 continue
-            name = asset.get('name')
-            asset_url = asset.get('browser_download_url')
-            if isinstance(name, str) and isinstance(asset_url, str) and asset_url:
-                urls[name] = asset_url
-        if linux:
-            if LINUX_ASSET_TEMPLATE.format(version=version) not in urls:
+            tag = release.get('tag_name')
+            if not isinstance(tag, str) or not tag.startswith('v'):
                 continue
-            page_url = release.get('html_url')
-            if not (isinstance(page_url, str)
-                    and page_url.startswith('https://github.com/')):
-                page_url = RELEASES_PAGE_URL + tag
-            candidate = {
-                'version': version,
-                'tag': tag,
-                'page_url': page_url,
-            }
-        else:
-            installer_name = f'{INSTALLER_PREFIX}{version}.exe'
-            sha_name = installer_name + '.sha256'
-            if installer_name not in urls or sha_name not in urls:
+            version_key = parse_version(tag)
+            if version_key is None:
                 continue
-            candidate = {
-                'version': version,
-                'tag': tag,
-                'installer_url': urls[installer_name],
-                'sha256_url': urls[sha_name],
-            }
-        if best_version is None or version_key > best_version:
-            best_version = version_key
-            best = candidate
-    return best
+            version = tag[1:]
+            assets = release.get('assets')
+            if not isinstance(assets, list):
+                continue
+            urls = {}
+            for asset in assets:
+                if not isinstance(asset, dict):
+                    continue
+                name = asset.get('name')
+                asset_url = asset.get('browser_download_url')
+                if isinstance(name, str) and isinstance(asset_url, str) and asset_url:
+                    urls[name] = asset_url
+            if linux:
+                if LINUX_ASSET_TEMPLATE.format(version=version) not in urls:
+                    continue
+                page_url = release.get('html_url')
+                if not (isinstance(page_url, str)
+                        and page_url.startswith('https://github.com/')):
+                    page_url = RELEASES_PAGE_URL + tag
+                candidate = {
+                    'version': version,
+                    'tag': tag,
+                    'page_url': page_url,
+                }
+            else:
+                installer_name = f'{INSTALLER_PREFIX}{version}.exe'
+                sha_name = installer_name + '.sha256'
+                if installer_name not in urls or sha_name not in urls:
+                    continue
+                candidate = {
+                    'version': version,
+                    'tag': tag,
+                    'installer_url': urls[installer_name],
+                    'sha256_url': urls[sha_name],
+                }
+            if best_version is None or version_key > best_version:
+                best_version = version_key
+                best = candidate
+        if best is not None:
+            return best
+    return None
 
 
 def check(current=__version__) -> Optional[dict]:
@@ -215,7 +221,7 @@ def apply(installer_path, popen=subprocess.Popen):
 
 class Updater:
     def __init__(self, exit_app, is_busy, interval=6 * 3600, first_delay=30,
-                 check_func=None, download_func=None, apply_func=None, sleep=None,
+                 check_func=None, download_func=None, sleep=None,
                  platform=None):
         self.exit_app = exit_app
         self.is_busy = is_busy
@@ -223,9 +229,9 @@ class Updater:
         self.first_delay = first_delay
         self.check_func = check_func or check
         self.download_func = download_func or download_installer
-        self.apply_func = apply_func or apply
         self.sleep = sleep
         self.platform = sys.platform if platform is None else platform
+        self.pending_installer = None
         self._announced_version = None
         self._stop = threading.Event()
         self._thread = None
@@ -308,7 +314,7 @@ class Updater:
         emit('update', f'Instalando la versión {version}; AskForever App se reiniciará',
              f'Installing version {version}; AskForever App will restart')
         set_status('app', 'Actualizando…', 'Updating…', ok=None)
-        self.apply_func(installer)
+        self.pending_installer = installer
         self.exit_app()
 
     def _announce_linux_release(self, release, version):

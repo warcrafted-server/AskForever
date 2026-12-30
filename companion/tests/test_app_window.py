@@ -74,3 +74,29 @@ def test_app_window_has_disabled_configuration_button_without_callback():
         assert window.configure_button['state'] == 'disabled'
     finally:
         window.destroy()
+
+
+def test_exit_now_marks_closing_and_unsubscribes_before_exit():
+    try:
+        window = AppWindow(language='en')
+    except Exception as error:
+        pytest.skip(f'tkinter display unavailable: {error}')
+    calls = []
+
+    class FakeBus:
+        def unsubscribe(self, callback):
+            calls.append('unsubscribe')
+
+        def statuses(self):
+            return {key: {'es': '', 'en': '', 'ok': None}
+                    for key in ('game', 'ai', 'data', 'app')}
+
+    window.bus = FakeBus()
+    window.on_exit = lambda: calls.append(('exit', window._closing))
+    try:
+        window.commands.put('exit_now')
+        window._poll()
+        assert window._closing is True
+        assert calls == ['unsubscribe', ('exit', True)]
+    finally:
+        window.destroy()

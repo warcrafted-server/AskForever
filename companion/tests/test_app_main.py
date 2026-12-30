@@ -233,3 +233,82 @@ def test_run_app_installs_and_restores_exit_signal_handlers(monkeypatch):
     assert windows[-1].destroyed is False
     for signum, handler in previous.items():
         assert signal.getsignal(signum) is handler
+
+
+def test_run_app_launches_pending_installer_after_releasing_mutex(
+        monkeypatch, tmp_path):
+    events = []
+    core_started = threading.Event()
+    installer = tmp_path / 'AskForever-Setup-0.4.0.exe'
+    installer.write_bytes(b'exe')
+
+    class OrderWindow(FakeWindow):
+        def mainloop(self):
+            core_started.wait(timeout=2)
+            self.on_exit()
+
+        def destroy(self):
+            events.append('window.destroy')
+            self.destroyed = True
+
+    window = OrderWindow()
+
+    class OrderTray(FakeTray):
+        def start(self):
+            return True
+
+        def remove(self):
+            events.append('tray.remove')
+
+    class OrderUpdater:
+        def __init__(self, exit_app, is_busy):
+            self.pending_installer = installer
+
+        def start(self):
+            pass
+
+        def stop(self):
+            events.append('updater.stop')
+
+    def fake_companion(*args, **kwargs):
+        events.append('core.start')
+        core_started.set()
+        kwargs['stop_event'].wait(2)
+        events.append('core.exit')
+
+    monkeypatch.setattr(main, 'ui_language', lambda: 'en')
+    monkeypatch.setattr(main, 'acquire_single_instance',
+                        lambda: (object(), False))
+    monkeypatch.setattr(
+        main, '_release_instance_mutex',
+        lambda *args, **kwargs: events.append('mutex.release'))
+    monkeypatch.setattr(main, '_install_exit_signals', lambda window: {})
+    monkeypatch.setattr(main, 'config',
+                        types.SimpleNamespace(get_api_key=lambda _name: 'clave'))
+    monkeypatch.setattr(main, 'AppWindow', lambda **kwargs: window)
+    monkeypatch.setattr(main, 'create_tray', lambda *args, **kwargs: OrderTray())
+    monkeypatch.setattr(main, 'Updater', OrderUpdater)
+    monkeypatch.setattr(main.selfupdate, 'apply',
+                        lambda path: events.append(('apply', path)))
+    monkeypatch.setattr(cli, '_run_companion', fake_companion)
+
+    assert main.run_app(types.SimpleNamespace()) == 0
+    assert events == ['core.start', 'updater.stop', 'core.exit',
+                      'tray.remove', 'window.destroy', 'mutex.release',
+                      ('apply', installer)]
+
+
+def test_launch_pending_update_logs_failure(monkeypatch):
+    logged = []
+
+    def fail(_installer):
+        raise OSError('boom')
+
+    monkeypatch.setattr(main.selfupdate, 'apply', fail)
+    monkeypatch.setattr(main, 'log_detail', logged.append)
+    updater = types.SimpleNamespace(pending_installer='setup.exe')
+
+    main._launch_pending_update(updater)
+
+    assert len(logged) == 1
+    assert 'boom' in logged[0]

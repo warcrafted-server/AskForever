@@ -181,6 +181,8 @@ class SetupDialog(tk.Toplevel):
             self.after(50, self._poll_results)
             return
         self._finish_test(key, outcome)
+        if self.winfo_exists():
+            self.after(50, self._poll_results)
 
     def _finish_test(self, key, outcome):
         self._worker_running = False

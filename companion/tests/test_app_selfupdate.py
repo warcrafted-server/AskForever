@@ -150,12 +150,29 @@ def test_apply_uses_detached_relaunch_arguments(tmp_path):
     assert kwargs == {'creationflags': 0x8 | 0x200}
 
 
-def test_updater_waits_for_active_answer_then_installs_and_exits(monkeypatch, tmp_path):
+def test_latest_app_release_finds_release_on_second_page(monkeypatch):
+    monkeypatch.setenv('ASKFOREVER_RELEASES_URL', 'https://example/releases')
+    first_page = [_release(f'v0.{minor}.0', assets=False) for minor in range(1, 6)]
+    second_page = [_release('v0.4.0')]
+    requested = []
+
+    def fetch(url):
+        requested.append(url)
+        return second_page if 'page=2' in url else first_page
+
+    result = selfupdate.latest_app_release(fetch, platform='win32')
+
+    assert result['version'] == '0.4.0'
+    assert len(requested) == 2
+    assert 'page=2' in requested[1]
+
+
+def test_updater_waits_for_active_answer_then_marks_pending_and_exits(
+        monkeypatch, tmp_path):
     monkeypatch.setattr(selfupdate.sys, 'frozen', True, raising=False)
     release = {'version': '0.4.0', 'tag': 'v0.4.0'}
     busy_states = iter([True, True, False, False])
     sleeps = []
-    applied = []
     exited = []
     holder = {}
 
@@ -168,13 +185,13 @@ def test_updater_waits_for_active_answer_then_installs_and_exits(monkeypatch, tm
         exit_app=lambda: exited.append(True), is_busy=lambda: next(busy_states),
         first_delay=0, interval=60, check_func=lambda: release,
         download_func=lambda item: tmp_path / 'setup.exe',
-        apply_func=lambda path: applied.append(path), sleep=sleep, platform='win32')
+        sleep=sleep, platform='win32')
     holder['updater'] = updater
     updater.start()
     updater._thread.join(timeout=2)
 
     assert sleeps == [0, 2, 2, 60]
-    assert applied == [tmp_path / 'setup.exe']
+    assert updater.pending_installer == tmp_path / 'setup.exe'
     assert exited == [True]
 
 
@@ -190,7 +207,6 @@ def test_updater_on_linux_announces_once_and_never_downloads(monkeypatch):
         'page_url': 'https://github.com/warcrafted-server/AskForever/releases/tag/v0.4.0',
     }
     downloaded = []
-    applied = []
     exited = []
     holder = {}
     intervals = []
@@ -204,8 +220,7 @@ def test_updater_on_linux_announces_once_and_never_downloads(monkeypatch):
     updater = selfupdate.Updater(
         exit_app=lambda: exited.append(True), is_busy=lambda: False,
         first_delay=0, interval=60, check_func=lambda: release,
-        download_func=lambda item: downloaded.append(item),
-        apply_func=lambda path: applied.append(path), sleep=sleep,
+        download_func=lambda item: downloaded.append(item), sleep=sleep,
         platform='linux')
     holder['updater'] = updater
     updater.start()
@@ -221,7 +236,6 @@ def test_updater_on_linux_announces_once_and_never_downloads(monkeypatch):
     assert statuses[-1][1]['ok'] is None
     assert '0.4.0' in statuses[-1][0][1]
     assert downloaded == []
-    assert applied == []
     assert exited == []
 
 

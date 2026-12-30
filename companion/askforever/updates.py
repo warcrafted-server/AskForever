@@ -17,8 +17,11 @@ from typing import Optional
 
 from askforever import __version__
 
+RELEASES_PER_PAGE = 100
+RELEASES_MAX_PAGES = 3
 RELEASES_URL = (
-    'https://api.github.com/repos/warcrafted-server/AskForever/releases?per_page=30'
+    'https://api.github.com/repos/warcrafted-server/AskForever/releases'
+    f'?per_page={RELEASES_PER_PAGE}'
 )
 USER_AGENT = (f'AskForever-companion/{__version__} '
               '(+https://github.com/warcrafted-server/AskForever)')
@@ -62,12 +65,21 @@ def _default_fetch_json(url: str):
     return json.loads(payload.decode('utf-8'))
 
 
-def _call_fetch_json(fetch_json):
+def _releases_page_url(base_url: str, page: int) -> str:
+    if page <= 1:
+        return base_url
+    separator = '&' if '?' in base_url else '?'
+    if 'per_page=' in base_url:
+        return f'{base_url}{separator}page={page}'
+    return f'{base_url}{separator}per_page={RELEASES_PER_PAGE}&page={page}'
+
+
+def _call_fetch_json(fetch_json, url=RELEASES_URL):
     """Llama al obtenedor de JSON inyectado, acepte o no la URL."""
     try:
         parameters = list(inspect.signature(fetch_json).parameters.values())
     except (TypeError, ValueError):
-        return fetch_json(RELEASES_URL)
+        return fetch_json(url)
     positional = [parameter for parameter in parameters
                   if parameter.kind in (inspect.Parameter.POSITIONAL_ONLY,
                                         inspect.Parameter.POSITIONAL_OR_KEYWORD)]
@@ -77,12 +89,12 @@ def _call_fetch_json(fetch_json):
                       and parameter.kind is inspect.Parameter.KEYWORD_ONLY
                       for parameter in parameters)
     if positional:
-        return fetch_json(RELEASES_URL)
+        return fetch_json(url)
     if keyword_url:
-        return fetch_json(url=RELEASES_URL)
+        return fetch_json(url=url)
     if has_varargs:
         try:
-            return fetch_json(RELEASES_URL)
+            return fetch_json(url)
         except TypeError:
             return fetch_json()
     return fetch_json()
@@ -90,51 +102,57 @@ def _call_fetch_json(fetch_json):
 
 def latest_data_release(fetch_json=None) -> Optional[dict]:
     """Release de datos no draft con mayor versión y los dos assets."""
-    try:
-        payload = (_default_fetch_json(RELEASES_URL) if fetch_json is None
-                   else _call_fetch_json(fetch_json))
-    except Exception:
-        return None
-    if not isinstance(payload, list):
-        return None
-
-    best = None
-    for release in payload:
-        if not isinstance(release, dict) or release.get('draft'):
-            continue
-        version = parse_data_version(release.get('tag_name'))
-        if version is None:
-            continue
-        assets = release.get('assets')
-        if not isinstance(assets, list):
-            continue
-        urls = {}
-        sizes = {}
-        for asset in assets:
-            if not isinstance(asset, dict):
-                continue
-            name = asset.get('name')
-            url = asset.get('browser_download_url')
-            if not isinstance(name, str) or not isinstance(url, str) or not url:
-                continue
-            urls[name] = url
-            sizes[name] = asset.get('size')
-        if ZIP_NAME not in urls or SHA_NAME not in urls:
-            continue
+    for page_number in range(1, RELEASES_MAX_PAGES + 1):
+        url = _releases_page_url(RELEASES_URL, page_number)
         try:
-            size = int(sizes.get(ZIP_NAME))
-        except (TypeError, ValueError):
-            size = 0
-        candidate = {
-            'version_tag': release['tag_name'],
-            'version': version,
-            'zip_url': urls[ZIP_NAME],
-            'sha_url': urls[SHA_NAME],
-            'size': size,
-        }
-        if best is None or candidate['version'] > best['version']:
-            best = candidate
-    return best
+            payload = (_default_fetch_json(url) if fetch_json is None
+                       else _call_fetch_json(fetch_json, url))
+        except Exception:
+            return None
+        if not isinstance(payload, list):
+            return None
+        if not payload:
+            break
+
+        best = None
+        for release in payload:
+            if not isinstance(release, dict) or release.get('draft'):
+                continue
+            version = parse_data_version(release.get('tag_name'))
+            if version is None:
+                continue
+            assets = release.get('assets')
+            if not isinstance(assets, list):
+                continue
+            urls = {}
+            sizes = {}
+            for asset in assets:
+                if not isinstance(asset, dict):
+                    continue
+                name = asset.get('name')
+                url = asset.get('browser_download_url')
+                if not isinstance(name, str) or not isinstance(url, str) or not url:
+                    continue
+                urls[name] = url
+                sizes[name] = asset.get('size')
+            if ZIP_NAME not in urls or SHA_NAME not in urls:
+                continue
+            try:
+                size = int(sizes.get(ZIP_NAME))
+            except (TypeError, ValueError):
+                size = 0
+            candidate = {
+                'version_tag': release['tag_name'],
+                'version': version,
+                'zip_url': urls[ZIP_NAME],
+                'sha_url': urls[SHA_NAME],
+                'size': size,
+            }
+            if best is None or candidate['version'] > best['version']:
+                best = candidate
+        if best is not None:
+            return best
+    return None
 
 
 def installed_version(data_dir) -> Optional[dict]:
@@ -392,10 +410,12 @@ def check_and_update(data_dir, current=None, fetch_json=None, download=None,
     installed_release = release.get('version')
     if not isinstance(installed_release, tuple):
         installed_release = parse_data_version(release_tag)
-    if installed and (installed == release_tag
-                      or (installed_version_tuple is not None
-                          and installed_release is not None
-                          and installed_version_tuple >= installed_release)):
+    database_exists = (Path(data_dir) / DATABASE_NAME).is_file()
+    if (database_exists and installed
+            and (installed == release_tag
+                 or (installed_version_tuple is not None
+                     and installed_release is not None
+                     and installed_version_tuple >= installed_release))):
         return ('current', installed)
 
     try:
