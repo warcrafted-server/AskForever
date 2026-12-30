@@ -134,3 +134,65 @@ def test_ui_without_rect_keeps_last_rect():
     assert view.visible
     view = session.ui('move', 1, None)
     assert view.rect == (10, 20, 300, 200)
+
+
+def test_answers_in_reverse_order_go_to_their_own_slot():
+    session = ChatSession()
+    session.question(1, 'primera', RECT, 'esES')
+    first_turn = session.last_turn
+    session.question(1, 'segunda', RECT, 'esES')
+    second_turn = session.last_turn
+
+    assert second_turn > first_turn
+    session.answer(1, 'respuesta dos', turn=second_turn)
+    view = session.answer(1, 'respuesta uno', turn=first_turn)
+
+    assert view.entries == (
+        ('question', 'primera'),
+        ('answer', 'respuesta uno'),
+        ('question', 'segunda'),
+        ('answer', 'respuesta dos'),
+    )
+
+
+def test_answer_after_conversation_change_appends_to_current_chat():
+    session = ChatSession()
+    session.question(1, 'antigua', RECT, 'esES')
+    old_turn = session.last_turn
+    session.question(2, 'nueva', RECT, 'esES')
+
+    view = session.answer(1, 'respuesta antigua', turn=old_turn, question='antigua')
+
+    assert view is not None
+    assert view.entries == (
+        ('question', 'nueva'),
+        ('thinking', 'Pensando…'),
+        ('question', 'antigua'),
+        ('answer', 'respuesta antigua'),
+    )
+
+
+def test_error_after_conversation_change_appends_to_current_chat():
+    session = ChatSession()
+    session.question(1, 'antigua', RECT, 'enUS')
+    old_turn = session.last_turn
+    session.question(2, 'nueva', RECT, 'enUS')
+
+    view = session.error(1, 'failed', turn=old_turn, question='antigua')
+
+    assert view is not None
+    assert view.entries[-2:] == (('question', 'antigua'), ('error', 'failed'))
+
+
+def test_turns_stay_correct_after_trim():
+    session = ChatSession()
+    turns = []
+    for index in range(25):
+        session.question(1, f'q{index}', RECT, 'enUS')
+        turns.append(session.last_turn)
+
+    view = session.answer(1, 'a10', turn=turns[10])
+
+    index = view.entries.index(('answer', 'a10'))
+    assert view.entries[index - 1] == ('question', 'q10')
+    assert session.entries[0] == ('question', 'q5')

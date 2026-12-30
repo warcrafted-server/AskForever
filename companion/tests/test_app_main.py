@@ -15,6 +15,76 @@ def test_single_instance_guard_uses_injected_mutex_function():
     assert main.acquire_single_instance(lambda: (handle, True)) == (handle, True)
 
 
+class FakeStopEvent:
+    def __init__(self, stop_on_wait=False):
+        self.stopped = False
+        self.stop_on_wait = stop_on_wait
+        self.waits = []
+
+    def is_set(self):
+        return self.stopped
+
+    def wait(self, delay):
+        self.waits.append(delay)
+        if self.stop_on_wait:
+            self.stopped = True
+            return True
+        return False
+
+
+def test_retry_core_retries_with_expected_delays_and_escalates():
+    attempts = []
+    errors = []
+    times = iter([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0])
+
+    def run():
+        attempts.append(1)
+        raise RuntimeError('fallo')
+
+    stop = FakeStopEvent()
+    result = main._retry_core(run, stop, errors.append,
+                              delays=(2.0, 5.0, 10.0), clock=lambda: next(times))
+
+    assert len(attempts) == 4
+    assert stop.waits == [2.0, 5.0, 10.0]
+    assert len(errors) == 4
+    assert isinstance(result, RuntimeError)
+
+
+def test_retry_core_respects_stop_event_during_wait():
+    attempts = []
+    stop = FakeStopEvent(stop_on_wait=True)
+
+    def run():
+        attempts.append(1)
+        raise RuntimeError('fallo')
+
+    result = main._retry_core(run, stop, lambda _error: None,
+                              delays=(2.0, 5.0, 10.0), clock=lambda: 0.0)
+
+    assert len(attempts) == 1
+    assert stop.waits == [2.0]
+    assert result is None
+
+
+def test_retry_core_resets_counter_after_stable_run():
+    attempts = []
+    clocks = iter([0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 301.0,
+                   0.0, 0.0, 0.0, 0.0, 0.0, 0.0])
+    stop = FakeStopEvent()
+
+    def run():
+        attempts.append(1)
+        raise RuntimeError('fallo')
+
+    result = main._retry_core(run, stop, lambda _error: None,
+                              delays=(2.0, 5.0, 10.0), clock=lambda: next(clocks))
+
+    assert isinstance(result, RuntimeError)
+    assert len(attempts) == 7
+    assert stop.waits == [2.0, 5.0, 10.0, 2.0, 5.0, 10.0]
+
+
 def test_app_subcommand_routes_to_window_app(monkeypatch):
     called = []
     monkeypatch.setattr(main, 'run_app', lambda args: called.append(args) or 7)

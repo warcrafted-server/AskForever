@@ -9,6 +9,7 @@ import os
 import sys
 import threading
 import time
+import traceback
 import urllib.parse
 from datetime import datetime
 from pathlib import Path
@@ -259,6 +260,65 @@ def _sync_addon_data(window=None):
     return status
 
 
+ADDON_SYNC_ATTEMPTS = 3
+
+
+class _AddonSync:
+    """Coordina la sincronización del addon con los hilos que usan la base."""
+
+    def __init__(self, database, open_database, find_window):
+        self.database = database
+        self._open_database = open_database
+        self._find_window = find_window
+        self.pending = False
+        self.attempts = 0
+        self._condition = threading.Condition()
+        self._users = 0
+
+    def use(self) -> None:
+        with self._condition:
+            self._users += 1
+
+    def release(self) -> None:
+        with self._condition:
+            self._users = max(0, self._users - 1)
+            if self._users == 0:
+                self._condition.notify_all()
+
+    def wait_idle(self, timeout) -> bool:
+        deadline = time.monotonic() + timeout
+        with self._condition:
+            while self._users > 0:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    return False
+                self._condition.wait(remaining)
+            return True
+
+    def sync_if_pending(self, timeout=5.0) -> None:
+        if not self.pending:
+            return
+        if self.attempts >= ADDON_SYNC_ATTEMPTS:
+            self.pending = False
+            return
+        if not self.wait_idle(timeout):
+            return
+        self.attempts += 1
+        if self.database is not None:
+            self.database.close()
+            self.database = None
+        try:
+            try:
+                status = _sync_addon_data(self._find_window())
+            except Exception as error:
+                log_detail(f'addon sync failed: {error!r}')
+                status = 'error'
+        finally:
+            self.database = self._open_database()
+        if status != 'error' or self.attempts >= ADDON_SYNC_ATTEMPTS:
+            self.pending = False
+
+
 def _update_data() -> int:
     status, value = _update_game_data()
     if status in ('updated', 'current'):
@@ -318,14 +378,17 @@ def _listen(args: argparse.Namespace) -> int:
         print(f'Ventana del juego: {window.title} ({window.width}x{window.height})')
     print('Escuchando la tira de píxeles (Ctrl+C para salir).')
 
-    addon_sync_pending = False
+    pending_sync = False
     if (args.ask and not args.no_data
             and not getattr(args, 'no_update', False)):
         addon_status = _sync_addon_data(window)
         if addon_status not in ('patched', 'current') and config.data_is_managed():
             _update_game_data()
-        addon_sync_pending = window is None
+        pending_sync = window is None or addon_status == 'error'
     database = _open_data(args.no_data) if args.ask else None
+    addon_sync = _AddonSync(database, lambda: _open_data(args.no_data),
+                            lambda: find_game_window())
+    addon_sync.pending = pending_sync
     web = _open_web(args.no_web) if args.ask else None
     store = ConversationStore()
     last_exchange = {}
@@ -349,13 +412,7 @@ def _listen(args: argparse.Namespace) -> int:
             return None
 
     def on_message(message: ReceivedMessage) -> None:
-        nonlocal database, addon_sync_pending
-        if addon_sync_pending:
-            addon_sync_pending = False
-            if _sync_addon_data(find_game_window()) == 'patched':
-                if database is not None:
-                    database.close()
-                database = _open_data(args.no_data)
+        addon_sync.sync_if_pending()
         report = parse_report(message.data)
         if report is not None:
             _handle_report(report, last_exchange, exchange_lock)
@@ -387,38 +444,47 @@ def _listen(args: argparse.Namespace) -> int:
         lang = (document.get('lang') if document is not None else None) or 'enUS'
 
         def answer_in_background():
-            result = answer_message(message.data, active, db=database, history=history,
-                                    previous_question=previous_question, web=web)
-            exchange = {
-                'msg_id': message.msg_id,
-                'question': result.question or question,
-                'lang': result.lang or lang,
-                'conv': document.get('conv') if document is not None else None,
-                'ctx': document.get('ctx') if document is not None else None,
-                'moment': datetime.now(),
-                'model': getattr(active, 'model', ''),
-                'ok': result.ok,
-                'text': result.text,
-                'detail': result.detail,
-                'elapsed_ms': result.elapsed_ms,
-                'facts': list(result.facts),
-                'sources': list(result.sources),
-                'facts_text': result.facts_text,
-                'web_titles': list(result.web_titles),
-                'router': result.router,
-            }
-            with exchange_lock:
-                last_exchange.clear()
-                last_exchange.update(exchange)
-            if result.ok:
-                store.add(conversation_key, question, result.text, result.facts_text)
-                print(f'Respuesta ({result.elapsed_ms} ms):')
-                print(result.text)
-            else:
-                print(result.text)
-            print()
+            try:
+                result = answer_message(message.data, active, db=addon_sync.database,
+                                        history=history,
+                                        previous_question=previous_question, web=web)
+                exchange = {
+                    'msg_id': message.msg_id,
+                    'question': result.question or question,
+                    'lang': result.lang or lang,
+                    'conv': document.get('conv') if document is not None else None,
+                    'ctx': document.get('ctx') if document is not None else None,
+                    'moment': datetime.now(),
+                    'model': getattr(active, 'model', ''),
+                    'ok': result.ok,
+                    'text': result.text,
+                    'detail': result.detail,
+                    'elapsed_ms': result.elapsed_ms,
+                    'facts': list(result.facts),
+                    'sources': list(result.sources),
+                    'facts_text': result.facts_text,
+                    'web_titles': list(result.web_titles),
+                    'router': result.router,
+                }
+                with exchange_lock:
+                    last_exchange.clear()
+                    last_exchange.update(exchange)
+                if result.ok:
+                    store.add(conversation_key, question, result.text, result.facts_text)
+                    print(f'Respuesta ({result.elapsed_ms} ms):')
+                    print(result.text)
+                else:
+                    print(result.text)
+                print()
+            finally:
+                addon_sync.release()
 
-        threading.Thread(target=answer_in_background, daemon=True).start()
+        addon_sync.use()
+        try:
+            threading.Thread(target=answer_in_background, daemon=True).start()
+        except Exception:
+            addon_sync.release()
+            raise
 
     grabber = Grabber(on_message, fps=args.fps, **_capture_kwargs())
     stop_event = threading.Event()
@@ -427,8 +493,9 @@ def _listen(args: argparse.Namespace) -> int:
     except KeyboardInterrupt:
         stop_event.set()
     finally:
-        if database is not None:
-            database.close()
+        addon_sync.wait_idle(2.0)
+        if addon_sync.database is not None:
+            addon_sync.database.close()
         print()
         print(
             f'Capturas: {grabber.captures} · marcos válidos: {grabber.valid_frames} · '
@@ -647,7 +714,7 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
     overlay_class = overlay_factory or (
         Overlay if getattr(args, 'overlay_inprocess', False) else OverlaySupervisor)
     overlay = overlay_class(ttl=args.ttl)
-    addon_sync_pending = False
+    pending_sync = False
     game_window = find_game_window()
     _set_game_status(game_window)
     if (not args.no_data
@@ -655,12 +722,15 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
         addon_status = _sync_addon_data(game_window)
         if addon_status not in ('patched', 'current') and config.data_is_managed():
             _update_game_data()
-        addon_sync_pending = game_window is None
+        pending_sync = game_window is None or addon_status == 'error'
     elif args.no_data:
         set_status('data', 'Datos desactivados', 'Data disabled', ok=None)
     elif getattr(args, 'no_update', False):
         set_status('data', 'Se usan los datos guardados', 'Using saved data', ok=None)
     database = _open_data(args.no_data, quiet=True)
+    addon_sync = _AddonSync(database, lambda: _open_data(args.no_data, quiet=True),
+                            lambda: find_game_window())
+    addon_sync.pending = pending_sync
     web = _open_web(args.no_web, quiet=True)
 
     provider = None
@@ -712,16 +782,10 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
     game_detected = {'value': game_window is not None}
 
     def on_message(message: ReceivedMessage) -> None:
-        nonlocal database, addon_sync_pending
         if not game_detected['value']:
             game_detected['value'] = True
             _set_game_status(message)
-        if addon_sync_pending:
-            addon_sync_pending = False
-            if _sync_addon_data(find_game_window()) == 'patched':
-                if database is not None:
-                    database.close()
-                database = _open_data(args.no_data)
+        addon_sync.sync_if_pending()
         report = parse_report(message.data)
         if report is not None:
             _handle_report(report, last_exchange, exchange_lock, overlay)
@@ -765,6 +829,7 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
 
         with chat_lock:
             view = chat_session.question(conv, question, rect, lang)
+            turn = chat_session.last_turn if view is not None else None
         if view is not None:
             overlay.show_chat(view)
         else:
@@ -778,7 +843,8 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
             _emit_answer_error(text, message.msg_id)
             if view is not None:
                 with chat_lock:
-                    error_view = chat_session.error(conv, text)
+                    error_view = chat_session.error(conv, text, turn=turn,
+                                                    question=question)
                 if error_view is not None:
                     overlay.show_chat(error_view)
                 else:
@@ -789,57 +855,78 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
 
         def answer():
             try:
-                result = answer_message(message.data, active_provider, db=database, history=history,
-                                        previous_question=previous_question, web=web)
-                if current != generation['value']:
-                    return
-                exchange = {
-                    'msg_id': message.msg_id,
-                    'question': result.question or question,
-                    'lang': result.lang or lang,
-                    'conv': conv,
-                    'ctx': document.get('ctx'),
-                    'moment': datetime.now(),
-                    'model': getattr(active_provider, 'model', ''),
-                    'ok': result.ok,
-                    'text': result.text,
-                    'detail': result.detail,
-                    'elapsed_ms': result.elapsed_ms,
-                    'facts': list(result.facts),
-                    'sources': list(result.sources),
-                    'facts_text': result.facts_text,
-                    'web_titles': list(result.web_titles),
-                    'router': result.router,
-                }
-                with exchange_lock:
-                    last_exchange.clear()
-                    last_exchange.update(exchange)
-                if result.ok:
-                    store.add(conversation_key, question, result.text, result.facts_text)
+                try:
+                    result = answer_message(message.data, active_provider,
+                                            db=addon_sync.database, history=history,
+                                            previous_question=previous_question, web=web)
+                    if view is None and current != generation['value']:
+                        return
+                    exchange = {
+                        'msg_id': message.msg_id,
+                        'question': result.question or question,
+                        'lang': result.lang or lang,
+                        'conv': conv,
+                        'ctx': document.get('ctx'),
+                        'moment': datetime.now(),
+                        'model': getattr(active_provider, 'model', ''),
+                        'ok': result.ok,
+                        'text': result.text,
+                        'detail': result.detail,
+                        'elapsed_ms': result.elapsed_ms,
+                        'facts': list(result.facts),
+                        'sources': list(result.sources),
+                        'facts_text': result.facts_text,
+                        'web_titles': list(result.web_titles),
+                        'router': result.router,
+                    }
+                    with exchange_lock:
+                        last_exchange.clear()
+                        last_exchange.update(exchange)
+                    if result.ok:
+                        store.add(conversation_key, question, result.text, result.facts_text)
+                        with chat_lock:
+                            chat_view = chat_session.answer(
+                                conv, result.text, turn=turn, question=question)
+                        if chat_view is not None:
+                            overlay.show_chat(chat_view)
+                        else:
+                            overlay.show_answer(question, result.text, lang)
+                        _emit_answer_event(result.elapsed_ms, message.msg_id, result.text)
+                    else:
+                        with chat_lock:
+                            chat_view = chat_session.error(
+                                conv, result.text, turn=turn, question=question)
+                        if chat_view is not None:
+                            overlay.show_chat(chat_view)
+                        else:
+                            overlay.show_error(result.text, lang)
+                        _emit_answer_error(result.text, message.msg_id)
+                        log_detail(f'answer error msg_id={message.msg_id} detail={result.detail}')
+                except Exception:
+                    log_detail(f'answer failed msg_id={message.msg_id}: '
+                               f'{traceback.format_exc()}')
+                    text = ('No se pudo responder por un error interno.'
+                            if str(lang).lower().startswith('es')
+                            else 'Could not answer due to an internal error.')
                     with chat_lock:
-                        chat_view = chat_session.answer(conv, result.text)
+                        chat_view = chat_session.error(conv, text, turn=turn,
+                                                        question=question)
                     if chat_view is not None:
                         overlay.show_chat(chat_view)
                     else:
-                        overlay.show_answer(question, result.text, lang)
-                    _emit_answer_event(result.elapsed_ms, message.msg_id, result.text)
-                else:
-                    with chat_lock:
-                        chat_view = chat_session.error(conv, result.text)
-                    if chat_view is not None:
-                        overlay.show_chat(chat_view)
-                    else:
-                        overlay.show_error(result.text, lang)
-                    _emit_answer_error(result.text, message.msg_id)
-                    log_detail(f'answer error msg_id={message.msg_id} detail={result.detail}')
+                        overlay.show_error(text, lang)
+                    _emit_answer_error(text, message.msg_id)
             finally:
+                addon_sync.release()
                 mark_busy(-1)
 
         mark_busy(1)
+        addon_sync.use()
         answer_thread = threading.Thread(target=answer, daemon=True)
         try:
             answer_thread.start()
         except Exception:
+            addon_sync.release()
             mark_busy(-1)
             raise
 
@@ -862,8 +949,9 @@ def _run_companion(args: argparse.Namespace, stop_event=None,
         stop_event.set()
         overlay.close()
         grabber_thread.join(timeout=1.0)
-        if database is not None:
-            database.close()
+        addon_sync.wait_idle(2.0)
+        if addon_sync.database is not None:
+            addon_sync.database.close()
         log_detail(
             f'capture_stats captures={grabber.captures} valid_frames={grabber.valid_frames} '
             f'messages={grabber.messages} errors={grabber.errors}')

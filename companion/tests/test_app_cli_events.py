@@ -1,4 +1,9 @@
+import json
+import threading
+import time
+
 from askforever import cli
+from askforever.capture.grabber import ReceivedMessage
 
 
 def test_run_companion_activity_helpers_emit_friendly_events(monkeypatch):
@@ -42,3 +47,152 @@ def test_game_data_update_emits_progress_and_friendly_result(monkeypatch, tmp_pa
         'Datos actualizados a 2026.11.17', 'Data updated to 2026.11.17')
     assert statuses[-1][0][0] == 'data'
     assert statuses[-1][1]['ok'] is True
+
+
+class _FakeDb:
+    def __init__(self):
+        self.closed = False
+
+    def close(self):
+        self.closed = True
+
+
+def test_addon_sync_closes_database_during_sync_and_reopens_after(monkeypatch):
+    first = _FakeDb()
+    opened = []
+    state = cli._AddonSync(first, lambda: opened.append(_FakeDb()) or opened[-1],
+                           lambda: object())
+    state.pending = True
+    seen = []
+
+    def sync(_window):
+        seen.append((first.closed, state.database))
+        return 'patched'
+
+    monkeypatch.setattr(cli, '_sync_addon_data', sync)
+    state.sync_if_pending()
+
+    assert seen == [(True, None)]
+    assert opened and opened[0].closed is False
+    assert state.database is opened[0]
+    assert state.pending is False
+
+
+def test_addon_sync_reopens_database_on_failure_and_retries(monkeypatch):
+    first = _FakeDb()
+    opened = []
+    state = cli._AddonSync(first, lambda: opened.append(_FakeDb()) or opened[-1],
+                           lambda: object())
+    state.pending = True
+    calls = []
+
+    def fail(_window):
+        calls.append(first.closed)
+        raise RuntimeError('boom')
+
+    monkeypatch.setattr(cli, '_sync_addon_data', fail)
+    state.sync_if_pending()
+
+    assert calls == [True]
+    assert state.database is opened[0]
+    assert state.pending is True
+
+    monkeypatch.setattr(cli, '_sync_addon_data', lambda _window: 'current')
+    state.sync_if_pending()
+    assert calls == [True]
+    assert state.pending is False
+
+
+def test_addon_sync_keeps_pending_while_responses_are_active(monkeypatch):
+    state = cli._AddonSync(_FakeDb(), lambda: _FakeDb(), lambda: object())
+    state.pending = True
+    calls = []
+    monkeypatch.setattr(cli, '_sync_addon_data',
+                        lambda _window: calls.append('sync') or 'patched')
+    state.use()
+
+    state.sync_if_pending(timeout=0.01)
+    assert calls == []
+    assert state.pending is True
+
+    state.release()
+    state.sync_if_pending(timeout=0.01)
+    assert calls == ['sync']
+    assert state.pending is False
+
+
+def test_addon_sync_stops_after_three_error_attempts(monkeypatch):
+    state = cli._AddonSync(_FakeDb(), lambda: _FakeDb(), lambda: object())
+    state.pending = True
+    calls = []
+    monkeypatch.setattr(cli, '_sync_addon_data',
+                        lambda _window: calls.append('sync') or 'error')
+
+    for _ in range(5):
+        state.sync_if_pending()
+
+    assert calls == ['sync', 'sync', 'sync']
+    assert state.pending is False
+
+
+def test_answer_exception_shows_error_without_thinking(monkeypatch):
+    data = json.dumps({'v': 1, 'lang': 'esES', 'q': 'hola', 'ctx': {},
+                       'wx': 0, 'wy': 0, 'ww': 200, 'wh': 200}).encode('utf-8')
+    done = threading.Event()
+    views = []
+    errors = []
+
+    class Grabber:
+        def __init__(self, on_message, fps=30.0):
+            self.on_message = on_message
+            self.captures = 0
+            self.valid_frames = 0
+            self.messages = 0
+            self.errors = 0
+
+        def run(self, stop_event):
+            self.messages = 1
+            self.on_message(ReceivedMessage(1, 1, data, 0.0, 0.1))
+            done.wait(3.0)
+
+    class Overlay:
+        def __init__(self, ttl=30.0):
+            self.ttl = ttl
+
+        def show_chat(self, view):
+            views.append(view)
+            if any(role == 'error' for role, _text in view.entries):
+                done.set()
+
+        def show_thinking(self, *_args):
+            pass
+
+        def show_answer(self, *_args):
+            pass
+
+        def show_error(self, text, _lang):
+            errors.append(text)
+            done.set()
+
+        def run(self, stop_event=None):
+            done.wait(3.0)
+
+        def close(self):
+            pass
+
+    def explode(*_args, **_kwargs):
+        raise RuntimeError('fallo inesperado')
+
+    monkeypatch.setattr(cli, 'Grabber', Grabber)
+    monkeypatch.setattr(cli, 'OverlaySupervisor', Overlay)
+    monkeypatch.setattr(cli, 'provider_from_config', lambda: object())
+    monkeypatch.setattr(cli, 'answer_message', explode)
+    monkeypatch.setattr(cli, 'emit', lambda *args, **kwargs: None)
+    monkeypatch.setattr(cli, 'set_status', lambda *args, **kwargs: None)
+    monkeypatch.setattr(cli, 'log_detail', lambda *args, **kwargs: None)
+
+    assert cli.main(['run', '--no-data', '--no-web']) == 0
+    assert done.is_set()
+    assert errors == []
+    assert views[-1].entries[-1][0] == 'error'
+    assert all(role != 'thinking' for role, _text in views[-1].entries)

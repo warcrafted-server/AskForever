@@ -8,6 +8,7 @@ import signal
 import subprocess
 import sys
 import threading
+import time
 from pathlib import Path
 
 from askforever import config
@@ -21,6 +22,34 @@ from askforever.system_env import external_env
 
 MUTEX_NAME = 'Local\\AskForeverApp'
 ERROR_ALREADY_EXISTS = 183
+CORE_RETRY_DELAYS = (2.0, 5.0, 10.0)
+CORE_STABLE_SECONDS = 300.0
+
+
+def _retry_core(run, stop_event, on_error, delays=None, clock=None):
+    """Reinicia el núcleo tras un fallo; devuelve el error si se agotan los intentos."""
+    if delays is None:
+        delays = CORE_RETRY_DELAYS
+    if clock is None:
+        clock = time.monotonic
+    failures = 0
+    while not stop_event.is_set():
+        started = clock()
+        try:
+            run()
+            return None
+        except Exception as error:
+            on_error(error)
+            if stop_event.is_set():
+                return None
+            if clock() - started > CORE_STABLE_SECONDS:
+                failures = 0
+            failures += 1
+            if failures > len(delays):
+                return error
+            if stop_event.wait(delays[failures - 1]):
+                return None
+    return None
 
 
 def _lock_path() -> Path:
@@ -214,15 +243,18 @@ def run_app(args) -> int:
             previous_signals = {}
 
         def run_core():
-            try:
-                _run_companion(args, stop_event=stop_event,
-                               overlay_factory=OverlaySupervisor,
-                               provider_holder=provider_holder,
-                               busy_event=busy_event)
-            except Exception as error:
+            def on_error(error):
                 log_detail(f'app core failed: {error!r}')
+
+            final_error = _retry_core(
+                lambda: _run_companion(args, stop_event=stop_event,
+                                       overlay_factory=OverlaySupervisor,
+                                       provider_holder=provider_holder,
+                                       busy_event=busy_event),
+                stop_event, on_error)
+            if final_error is not None:
                 emit('error', 'AskForever App encontró un error.',
-                     'AskForever App encountered an error.', detail=str(error))
+                     'AskForever App encountered an error.', detail=str(final_error))
                 set_status('app', 'Se produjo un error', 'An error occurred', ok=False)
 
         core_thread = threading.Thread(target=run_core, name='AskForeverCore', daemon=True)
