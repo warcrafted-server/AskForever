@@ -10,9 +10,11 @@ import logging
 import math
 import re
 from collections import defaultdict
+from itertools import groupby
 from dataclasses import dataclass, field
 
 from ..data.wowdb import class_mask_from_name, normalize
+from .guide import _toc_player_tags
 from .retriever import _class_mask_in_question, _class_name, _ctx_level, _faction
 
 LOGGER = logging.getLogger(__name__)
@@ -29,6 +31,13 @@ TYPES = (
 # Búsquedas que cambian si el jugador nombra un sitio.
 _BY_PLACE = ('objeto', 'comprar', 'nodo', 'instructor', 'servicio', 'mascota', 'misiones_zona',
              'mazmorras')
+
+# «¿Cómo consigo la forma de oso?»: pregunta por aprender algo.
+_LEARNING = re.compile(r'\b(consig|consegu|aprend|obten|obtien|desbloque|get|learn|unlock|obtain)')
+
+# Etiqueta de raza de las guías -> id de la raza en el juego.
+_RACE_IDS = {'HUMAN': 1, 'ORC': 2, 'DWARF': 3, 'NIGHTELF': 4, 'SCOURGE': 5, 'TAUREN': 6,
+             'GNOME': 7, 'TROLL': 8, 'SKYBORNE': 95}
 
 # id de profesión: (español, inglés, otras formas de decirlo).
 PROFESSIONS = {
@@ -174,14 +183,24 @@ def nearest_npcs(db, ctx, lang, npc_ids):
 def run(db, searches, ctx, lang='es', question='') -> Found:
     """Ejecuta las búsquedas pedidas, en orden y sin repetir líneas."""
     found = Found()
-    if db is None or not searches:
+    learning = bool(_LEARNING.search(normalize(question)))
+    if db is None or not (searches or learning):
         return found
     try:
         searcher = _Search(db, ctx or {}, lang)
     except Exception:
         LOGGER.exception('No se ha podido preparar la búsqueda')
         return found
-    for query in searches[:MAX_SEARCHES]:
+    searches = list(searches[:MAX_SEARCHES])
+    if learning and not any(query.get('tipo') == 'mision' for query in searches):
+        try:
+            spell = searcher.quest_spell_in(question)
+        except Exception:
+            LOGGER.exception('No se han podido leer las habilidades de misión')
+            spell = ''
+        if spell:
+            searches.insert(0, {'tipo': 'mision', 'texto': spell})
+    for query in searches:
         kind = query.get('tipo')
         if kind not in TYPES:
             continue
@@ -441,7 +460,7 @@ class _Search:
                 for row, names in ((row, (normalize(row[1]), normalize(row[2])))
                                    for row in build_rows())]
         index = self.cached('names:' + key, build)
-        result = []
+        result, best = [], math.inf
         for text in (query.get('texto'), query.get('en')):
             wanted, stems = normalize(text), _stems(text)
             if not stems:
@@ -459,8 +478,9 @@ class _Search:
                 # Si hay uno que se llama justo así, los demás sobran.
                 if scored[0][0] == 0:
                     scored = [item for item in scored if item[0] == 0]
-                result = [item[2] for item in scored[:limit]]
-                break
+                # Un nombre exacto en inglés vale más que una traducción que solo se parece.
+                if not result or (scored[0][0] == 0 and best > 0):
+                    result, best = [item[2] for item in scored[:limit]], scored[0][0]
         return result
 
     def items(self, query, limit=3):
@@ -597,7 +617,25 @@ class _Search:
                          + (f' ({needs})' if needs else ''))
         for node in self.nodes_for_item(row['item_id'], zone):
             parts.append(self.t('se saca de ', 'gathered from ') + node)
+        uses = self.uses_text(row['item_id'])
+        if uses:
+            parts.append(self.t('sirve para fabricar: ', 'used to make: ') + uses)
         return f"{head}: {'. '.join(parts)}." if parts else ''
+
+    def uses_text(self, item_id, limit=4):
+        """Qué se fabrica con un material: «Sastrería (105): …», la profesión con más primero."""
+        crafts = defaultdict(dict)
+        for row in self.rows(
+                'SELECT r.receta_id, r.profesion, r.profesion_en, r.objeto, r.objeto_en, r.nombre, '
+                'r.nombre_en FROM v_receta_reactivo m JOIN v_receta r ON r.receta_id = m.receta_id '
+                'WHERE m.item_id = ? ORDER BY r.habilidad_gris, r.receta_id', (item_id,)):
+            name = self.pick(row, 'objeto', 'objeto_en') or self.pick(row, 'nombre', 'nombre_en')
+            if name:
+                crafts[self.pick(row, 'profesion', 'profesion_en')][name] = True
+        return '; '.join(
+            f"{prof} ({len(names)}): {', '.join(list(names)[:limit])}"
+            + ('…' if len(names) > limit else '')
+            for prof, names in sorted(crafts.items(), key=lambda item: -len(item[1]))[:3])
 
     def find_objeto(self, query):
         zone = self.zone_of(query)
@@ -1360,14 +1398,102 @@ class _Search:
                                       'The in-game calendar shows the exact day.'))
         return lines
 
+    def quest_spells(self):
+        return self.rows(
+            'SELECT DISTINCT n.ID, n.Name_lang_esES, n.Name_lang FROM v_mision_hechizo h '
+            'JOIN v_mision_requisito r ON r.quest_id = h.quest_id AND r.clases IS NOT NULL '
+            'JOIN SpellName n ON n.ID = h.spell_id')
+
+    def quest_spell_in(self, question):
+        """La habilidad de misión que nombra la pregunta, la de nombre más largo."""
+        text = f' {normalize(question)} '
+        names = {normalize(name) for row in self.quest_spells() for name in (row[1], row[2])}
+        return max((name for name in names if name and f' {name} ' in text), key=len, default='')
+
+    def spell_quest_lines(self, query):
+        """La cadena de misiones que enseña una habilidad («forma de oso»), desde la primera."""
+        spells = self.by_name('quest-spells', self.quest_spells, query, 1)
+        if not spells:
+            return []
+        quests = self.cached('quest-chains', lambda: {row['quest_id']: row for row in self.rows(
+            'SELECT q.quest_id, q.titulo, l.name AS titulo_en, r.nivel_requerido, r.razas, '
+            'r.clases, r.siguiente_cadena FROM v_mision q '
+            'JOIN v_mision_requisito r ON r.quest_id = q.quest_id '
+            "LEFT JOIN ext_quest_l10n l ON l.quest_id = q.quest_id AND l.locale = 'enUS'")})
+        races = {str(_RACE_IDS[tag]) for tag in _toc_player_tags(self.ctx) if tag in _RACE_IDS}
+        mask = class_mask_from_name(self.ctx.get('class'))
+        classes = {str(mask.bit_length())} if mask else set()
+
+        def fits(quest_id):
+            row = quests.get(quest_id)
+            return row and all(not mine or not row[key] or mine & set(row[key].split(','))
+                               for key, mine in (('razas', races), ('clases', classes)))
+        found = [row['quest_id'] for row in self.rows(
+            'SELECT h.quest_id FROM v_mision_hechizo h JOIN SpellName n ON n.ID = h.spell_id '
+            'WHERE n.Name_lang = ?', (spells[0]['Name_lang'],))]
+        teach = {quest_id for quest_id in found if fits(quest_id)}
+        if not teach:
+            # Pregunta por la habilidad de otra clase o raza.
+            races = classes = set()
+            teach = {quest_id for quest_id in found if fits(quest_id)}
+        best = None
+        for last in teach:
+            if quests[last]['siguiente_cadena'] in teach:
+                continue
+            chain = [last]
+            while len(chain) < 12:
+                # Varias primeras misiones llevan a la misma: la que se da más cerca.
+                before = [(self.quest_giver(quest_id), quest_id) for quest_id, row in quests.items()
+                          if row['siguiente_cadena'] == chain[0] and quest_id not in chain
+                          and fits(quest_id)]
+                if not before:
+                    break
+                chain.insert(0, min(before, key=lambda item: (item[0] or (math.inf,))[0])[1])
+            giver = self.quest_giver(chain[0])
+            distance = giver[0] if giver else math.inf
+            if best is None or (distance, -len(chain)) < best[0]:
+                best = ((distance, -len(chain)), chain, giver)
+        if best is None:
+            return []
+        _, chain, giver = best
+        names = []
+        for title, parts in groupby(self.pick(quests[quest_id], 'titulo', 'titulo_en')
+                                    for quest_id in chain):
+            count = len(list(parts))
+            names.append(f'«{title}»' + (self.t(f' ({count} misiones seguidas)',
+                                                f' ({count} quests in a row)') if count > 1 else ''))
+        spell = self.pick(spells[0], 'Name_lang_esES', 'Name_lang')
+        level = self.levels(quests[chain[0]]['nivel_requerido'], None)
+        text = self.t(f'La habilidad «{spell}» se aprende con misiones',
+                      f'The ability «{spell}» is learned through quests')
+        text += f' ({level})' if level else ''
+        if giver:
+            who = f'{self.npc_name(giver[1])} ({giver[2]})'
+            text += self.t(f': la primera, {names[0]}, la da {who}',
+                           f': the first one, {names[0]}, is given by {who}')
+        else:
+            text += self.t(f': la primera es {names[0]}', f': the first one is {names[0]}')
+        if len(names) > 1:
+            text += self.t('; después, en orden: ', '; then, in order: ') + ', '.join(names[1:])
+        return [text + '.']
+
+    def quest_giver(self, quest_id):
+        near = self.npcs_near([row['npc_id'] for row in self.rows(
+            "SELECT npc_id FROM v_mision_npc WHERE quest_id = ? AND rol = 'dador'", (quest_id,))])
+        return near[0] if near else None
+
     def find_mision(self, query):
+        lines = self.spell_quest_lines(query)
         rows = self.by_name('quests', lambda: self.rows(
             'SELECT q.quest_id, q.titulo, l.name AS titulo_en, q.nivel, q.xp, q.zona, q.objetivo '
             'FROM v_mision q LEFT JOIN ext_quest_l10n l ON l.quest_id = q.quest_id '
             "AND l.locale = 'enUS'") or self.rows(
             'SELECT quest_id, titulo, NULL AS titulo_en, nivel, xp, zona, objetivo FROM v_mision'),
             query, 2)
-        lines = []
+        if lines:
+            # «Forma acuática» es a la vez una habilidad y una misión.
+            wanted = {normalize(query.get('texto')), normalize(query.get('en'))} - {''}
+            rows = [row for row in rows if wanted & {normalize(row[1]), normalize(row[2])}]
         for row in rows:
             parts = [self.levels(row['nivel'], None), row['zona'] or '']
             text = f"{self.t('Misión', 'Quest')} «{self.pick(row, 'titulo', 'titulo_en')}» " \

@@ -256,3 +256,93 @@ class Effects(Searcher):
 def test_effect_text_fills_in_the_figures(text, effect):
     row = {'texto_es': text, 'texto_en': '', 'hechizo': 7}
     assert Effects().effect_text(row) == effect
+
+
+class SpellQuests(Searcher):
+    """Forma de oso: una cadena para elfos de la noche y otra para tauren."""
+
+    CHAINS = {1: ('Escucha la llamada', '4', '11', 2), 2: ('Claro de la Luna', '4', '11', 3),
+              3: ('Cuerpo y corazón', '4', '11', None), 4: ('La llamada', '6', '11', 5),
+              5: ('Cuerpo y corazón', '6', '11', None)}
+
+    def __init__(self, race, klass='Druida'):
+        super().__init__()
+        self.ctx = {'race': race, 'class': klass}
+
+    def cached(self, _key, build):
+        return build()
+
+    def rows(self, sql, params=()):
+        if 'SELECT DISTINCT n.ID' in sql:
+            return [Row(ID=9, Name_lang_esES='Forma de oso', Name_lang='Bear Form')]
+        if 'nivel_requerido' in sql:
+            return [Row(quest_id=key, titulo=title, titulo_en='', nivel_requerido=10, razas=races,
+                        clases=classes, siguiente_cadena=following)
+                    for key, (title, races, classes, following) in self.CHAINS.items()]
+        if 'WHERE n.Name_lang' in sql:
+            return [Row(quest_id=3), Row(quest_id=5)]
+        if "rol = 'dador'" in sql:
+            return [Row(npc_id=params[0])]
+        return []
+
+    def npcs_near(self, ids, zone_id=None):
+        return [(float(ids[0]), ids[0], 'Darnassus', 1657)]
+
+    def npc_name(self, npc_id):
+        return f'PNJ {npc_id}'
+
+
+class Row(dict):
+    """Fila que se lee por nombre y por posición, como las de SQLite."""
+
+    def __getitem__(self, key):
+        return list(self.values())[key] if isinstance(key, int) else dict.__getitem__(self, key)
+
+
+@pytest.mark.parametrize('race, klass, first, then', [
+    ('Elfa de la noche', 'Druida', '«Escucha la llamada», la da PNJ 1',
+     '«Claro de la Luna», «Cuerpo y corazón».'),
+    ('Tauren', 'Druida', '«La llamada», la da PNJ 4', 'en orden: «Cuerpo y corazón».'),
+    ('Humano', 'Paladín', '«Escucha la llamada», la da PNJ 1', '«Cuerpo y corazón».'),
+])
+def test_quest_that_teaches_a_spell_starts_with_your_first_quest(race, klass, first, then):
+    lines = SpellQuests(race, klass).find_mision({'texto': 'forma de oso'})
+    assert len(lines) == 1
+    assert first in lines[0] and lines[0].endswith(then)
+
+
+class Uses(Searcher):
+    def rows(self, _sql, _params=()):
+        recipes = [('Costura', f'Camisa {number}') for number in range(6)]
+        return [Row(receta_id=number, profesion=prof, profesion_en='', objeto=name, objeto_en='',
+                    nombre='', nombre_en='')
+                for number, (prof, name) in enumerate([('Ingeniería', 'Granada'), *recipes])]
+
+
+def test_uses_of_a_material_by_profession():
+    assert Uses().uses_text(1) == ('Costura (6): Camisa 0, Camisa 1, Camisa 2, Camisa 3…; '
+                                   'Ingeniería (1): Granada')
+
+
+@pytest.mark.parametrize('question, expected', [
+    ('¿cómo consigo la forma de oso?', 'forma de oso'),
+    ('how do I get bear form', 'bear form'),
+    ('cómo consigo oro', ''),
+])
+def test_question_names_a_spell_that_a_quest_teaches(question, expected):
+    assert SpellQuests('Tauren').quest_spell_in(question) == expected
+
+
+def test_run_looks_for_the_quest_the_planner_forgot(monkeypatch):
+    monkeypatch.setattr(search, '_Search', lambda *_args: SpellQuests('Tauren'))
+    found = search.run(object(), [], {}, 'es', '¿cómo consigo la forma de oso?')
+    assert found.sources == ['search:mision'] and '«La llamada»' in found.lines[0]
+    assert not search.run(object(), [], {}, 'es', 'qué hace la forma de oso').lines
+
+
+def test_an_exact_english_name_beats_a_loose_translation():
+    rows = [(1, 'Guantes de tela de seda', 'Silkweb Gloves'), (2, 'Paño de seda', 'Silk Cloth')]
+    searcher = SpellQuests('Tauren')
+    assert searcher.by_name('x', lambda: rows, {'texto': 'tela de seda', 'en': 'Silk Cloth'}) \
+        == [rows[1]]
+    assert searcher.by_name('x', lambda: rows, {'texto': 'tela de seda'}) == [rows[0]]

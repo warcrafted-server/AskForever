@@ -21,6 +21,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - New: it recommends where to spend your legacy points (leveling, gold, dungeons, PvP), explains what each perk does, tells you how to make gold while leveling and what each guild bank tab costs.
 - New: it tells you which weapon masters teach each weapon, nearest first; the spots of an ore or herb closest to you; and which food, elixirs or potions give a stat, with their materials and where the recipe comes from.
 - Changed: asking who drops a common item gives the enemies in your zone and at your level first.
+- New: ask how to get a class ability that comes from quests (bear form, Redemption) and it gives the whole chain for your race, starting with who gives the first one. Asking what a material is for lists what each profession makes with it.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -39,6 +40,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Nuevo: recomienda en qué gastar los puntos de legado (subir de nivel, oro, mazmorras, JcJ), explica qué hace cada ventaja, cómo ganar oro mientras subes y cuánto cuesta cada pestaña del banco de hermandad.
 - Nuevo: dice qué maestro enseña cada arma, el más cercano primero; los puntos de una mena o hierba más cerca de ti; y qué comida, elixires o pociones dan una estadística, con sus materiales y de dónde sale la receta.
 - Cambiado: al preguntar quién suelta un objeto común, salen primero los enemigos de tu zona y de tu nivel.
+- Nuevo: al preguntar cómo se consigue una habilidad de clase que sale de misiones (forma de oso, Redención), da la cadena entera de tu raza, empezando por quién da la primera. Al preguntar para qué sirve un material, dice qué fabrica con él cada profesión.
 
 ## [0.5.0-beta.11] - 2026-12-30
 

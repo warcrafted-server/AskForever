@@ -345,8 +345,7 @@ def _route_answered(facts, question, db, spanish) -> bool:
 
 
 def _apply_plan(plan, facts, db, ctx, lang, question) -> str:
-    if plan.searches:
-        facts.add_found(search.run(db, plan.searches, ctx, lang, question))
+    facts.add_found(search.run(db, plan.searches, ctx, lang, question))
     if plan.ids:
         add_guide_sections(facts, db, plan.ids, lang)
         if any('-build-' in card or '-talentos' in card for card in plan.ids):
