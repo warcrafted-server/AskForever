@@ -4,16 +4,21 @@ from __future__ import annotations
 
 import base64
 import json
+import logging
 import os
 import re
 import shutil
 import sqlite3
 import tempfile
+import time
 from pathlib import Path
 from typing import Optional
 from urllib.parse import quote
 
 from askforever import config, paths, updates
+
+
+LOGGER = logging.getLogger(__name__)
 
 
 class PatchError(Exception):
@@ -50,11 +55,24 @@ def _safe_file_name(name) -> bool:
             and Path(name).name == name and '/' not in name and '\\' not in name)
 
 
+def _readable_data_dir(candidate: Path) -> Optional[Path]:
+    try:
+        resolved = Path(os.path.realpath(candidate))
+    except OSError:
+        resolved = candidate
+    try:
+        (resolved / 'manifest.lua').read_text(encoding='utf-8')
+    except OSError:
+        return None
+    return resolved
+
+
 def _addon_data_in(game_dir: Path) -> Optional[Path]:
     for addon_name in ('AskForeverDev', 'AskForever'):
         candidate = game_dir / 'Interface' / 'AddOns' / addon_name / 'data'
-        if (candidate / 'manifest.lua').is_file():
-            return candidate
+        found = _readable_data_dir(candidate)
+        if found is not None:
+            return found
     return None
 
 
@@ -62,8 +80,8 @@ def find_addon_data_dir(exe_path=None) -> Optional[Path]:
     """Locate addon data, preferring the explicit environment override."""
     override = os.environ.get('ASKFOREVER_ADDON_DIR')
     if override:
-        candidate = Path(override)
-        if (candidate / 'manifest.lua').is_file():
+        candidate = _readable_data_dir(Path(override))
+        if candidate is not None:
             return candidate
     if exe_path:
         found = _addon_data_in(Path(exe_path).parent)
@@ -286,9 +304,18 @@ def rebuild(base_path, addon_dir, manifest, target_path) -> Path:
         updates._validate_database(temporary)
 
         backup = Path(str(target) + '.bak')
-        if target.is_file():
+        had_target = target.is_file()
+        if had_target:
             shutil.copy2(target, backup)
-        os.replace(temporary, target)
+        try:
+            _replace_with_retry(temporary, target)
+        except OSError:
+            if had_target:
+                try:
+                    backup.unlink()
+                except OSError:
+                    pass
+            raise
         return target
     except PatchError:
         if connection is not None:
@@ -305,6 +332,45 @@ def rebuild(base_path, addon_dir, manifest, target_path) -> Path:
             temporary.unlink()
         except OSError:
             pass
+
+
+def _replace_with_retry(source: Path, target: Path) -> None:
+    delays = (0.1, 0.2, 0.3, 0.4)
+    for attempt in range(len(delays) + 1):
+        try:
+            os.replace(source, target)
+            return
+        except PermissionError:
+            if attempt == len(delays):
+                raise
+            time.sleep(delays[attempt])
+
+
+def _cleanup_old_bases(data_dir: Path, active_base: Path, target: Path) -> None:
+    try:
+        candidates = list(data_dir.glob('base-*.sqlite'))
+    except OSError as error:
+        LOGGER.warning('could not list old data files in %s: %s', data_dir, error)
+        candidates = []
+    candidates.append(Path(str(target) + '.bak'))
+    for path in candidates:
+        try:
+            if path.resolve() == active_base.resolve():
+                continue
+            path.unlink()
+        except FileNotFoundError:
+            pass
+        except OSError as error:
+            LOGGER.warning('could not remove old data file %s: %s', path, error)
+
+
+def _file_stamp(path: Path) -> Optional[list]:
+    """Size and time of the rebuilt file: another updater replacing it must be noticed."""
+    try:
+        info = path.stat()
+    except OSError:
+        return None
+    return [info.st_size, info.st_mtime_ns]
 
 
 def _atomic_json(path: Path, payload) -> None:
@@ -352,11 +418,14 @@ def sync(exe_path=None, data_dir=None, managed=None, download=None,
             current_guide = json.loads(guide_path.read_text(encoding='utf-8'))
         except (OSError, ValueError):
             current_guide = None
-        if current_guide != guide_patch:
-            _atomic_json(guide_path, guide_patch)
+
+        def write_guide() -> None:
+            if current_guide != guide_patch:
+                _atomic_json(guide_path, guide_patch)
 
         is_managed = config.data_is_managed() if managed is None else bool(managed)
         if not is_managed:
+            write_guide()
             return 'guide-only', manifest['patch']
 
         state = {'base': manifest['base'], 'patch': manifest['patch'], 'files': file_hashes}
@@ -366,13 +435,20 @@ def sync(exe_path=None, data_dir=None, managed=None, download=None,
         except (OSError, ValueError):
             current_state = None
         target = data_dir / 'wow.sqlite'
-        if current_state == state and target.is_file():
+        active_base = data_dir / f"base-{manifest['base']}.sqlite"
+        if (isinstance(current_state, dict)
+                and current_state.pop('result', None) == _file_stamp(target) is not None
+                and current_state == state):
+            write_guide()
+            _cleanup_old_bases(data_dir, active_base, target)
             return 'current', manifest['patch']
 
         base = ensure_base(manifest['base'], manifest['base_sha256'], data_dir,
                            download=download, progress=progress)
         rebuild(base, addon_dir, manifest, target)
-        _atomic_json(state_path, state)
+        _atomic_json(state_path, dict(state, result=_file_stamp(target)))
+        write_guide()
+        _cleanup_old_bases(data_dir, base, target)
         return 'patched', manifest['patch']
     except Exception as error:
         return 'error', str(error) or type(error).__name__

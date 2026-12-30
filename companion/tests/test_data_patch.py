@@ -275,6 +275,9 @@ def test_sync_states_and_guide_patch_content(tmp_path, monkeypatch):
 
     assert patch.sync(data_dir=data_dir, managed=True, download=download) == ('patched', '2026.11.18.1')
     assert patch.sync(data_dir=data_dir, managed=True, download=download) == ('current', '2026.11.18.1')
+    # Otra actualización que sustituya la base ya parcheada obliga a rehacerla.
+    (data_dir / 'wow.sqlite').write_bytes(base_db.read_bytes() + b'\0' * 512)
+    assert patch.sync(data_dir=data_dir, managed=True, download=download) == ('patched', '2026.11.18.1')
     guide_payload = json.loads((data_dir / 'guide-patch.json').read_text(encoding='utf-8'))
     assert guide_payload == {'patch': '2026.11.18.1', 'files': guide['files']}
 
@@ -295,3 +298,108 @@ def test_sync_returns_none_and_error_without_raising(tmp_path, monkeypatch):
     status, reason = patch.sync(data_dir=tmp_path / 'bad', managed=True)
     assert status == 'error'
     assert 'unsupported manifest format' in reason
+
+
+def test_find_addon_data_dir_skips_manifest_with_read_error(tmp_path, monkeypatch):
+    game = tmp_path / 'Wow.exe'
+    dev = tmp_path / 'Interface' / 'AddOns' / 'AskForeverDev' / 'data'
+    prod = tmp_path / 'Interface' / 'AddOns' / 'AskForever' / 'data'
+    _wrapped(dev / 'manifest.lua', {})
+    _wrapped(prod / 'manifest.lua', {})
+    original = Path.read_text
+
+    def unreadable(self, *args, **kwargs):
+        if Path(self) == dev / 'manifest.lua':
+            raise OSError(448, 'cannot read manifest')
+        return original(self, *args, **kwargs)
+
+    monkeypatch.setattr(Path, 'read_text', unreadable)
+    assert patch.find_addon_data_dir(game) == prod.resolve()
+
+
+def _prepare_sync(tmp_path, monkeypatch, *, base='data-2026.11.14'):
+    addon = tmp_path / 'addon'
+    addon.mkdir()
+    _wrapped(addon / 'guide.lua', {'files': {'guide.json': {'sections': []}}})
+    _wrapped(addon / 'db-001.lua', {'tables': [], 'views': [], 'indexes': []})
+    _manifest(addon, base=base)
+    source = _database(tmp_path / 'source.sqlite', 'CREATE TABLE t (value); INSERT INTO t VALUES (1);')
+    data_dir = tmp_path / 'managed'
+    data_dir.mkdir()
+    base_path = data_dir / f'base-{base}.sqlite'
+    base_path.write_bytes(source.read_bytes())
+    monkeypatch.setenv('ASKFOREVER_ADDON_DIR', str(addon))
+    return data_dir, base_path
+
+
+def test_sync_retries_permission_error_replacing_database(tmp_path, monkeypatch):
+    data_dir, _base = _prepare_sync(tmp_path, monkeypatch)
+    target = data_dir / 'wow.sqlite'
+    real_replace = patch.os.replace
+    remaining = {'failures': 2}
+    delays = []
+
+    def flaky_replace(source, destination):
+        if Path(destination) == target and remaining['failures'] > 0:
+            remaining['failures'] -= 1
+            raise PermissionError('database in use')
+        return real_replace(source, destination)
+
+    monkeypatch.setattr(patch.os, 'replace', flaky_replace)
+    monkeypatch.setattr(patch.time, 'sleep', lambda seconds: delays.append(seconds))
+
+    assert patch.sync(data_dir=data_dir, managed=True) == ('patched', '2026.11.18.1')
+    assert remaining['failures'] == 0
+    assert len(delays) == 2
+    assert sum(delays) <= 2
+    assert target.is_file()
+    assert (data_dir / 'patch-state.json').is_file()
+    assert (data_dir / 'guide-patch.json').is_file()
+    assert not list(data_dir.glob('.wow.sqlite-*.tmp'))
+
+
+def test_sync_replace_failure_leaves_state_guide_and_no_temporaries(tmp_path, monkeypatch):
+    data_dir, _base = _prepare_sync(tmp_path, monkeypatch)
+    target = data_dir / 'wow.sqlite'
+    target.write_bytes(b'old database')
+    state_path = data_dir / 'patch-state.json'
+    guide_path = data_dir / 'guide-patch.json'
+    old_state = b'{"base": "old"}'
+    old_guide = b'{"patch": "old"}'
+    state_path.write_bytes(old_state)
+    guide_path.write_bytes(old_guide)
+
+    def blocked_replace(source, destination):
+        raise PermissionError('database in use')
+
+    monkeypatch.setattr(patch.os, 'replace', blocked_replace)
+    monkeypatch.setattr(patch.time, 'sleep', lambda seconds: None)
+
+    status, reason = patch.sync(data_dir=data_dir, managed=True)
+    assert status == 'error'
+    assert 'database in use' in reason
+    assert state_path.read_bytes() == old_state
+    assert guide_path.read_bytes() == old_guide
+    assert target.read_bytes() == b'old database'
+    assert not list(data_dir.glob('.wow.sqlite-*.tmp'))
+    assert not Path(str(target) + '.bak').exists()
+
+
+def test_sync_removes_old_bases_and_backup_but_keeps_active_base(tmp_path, monkeypatch):
+    data_dir, active_base = _prepare_sync(tmp_path, monkeypatch)
+    old_base = data_dir / 'base-data-2026.11.10.sqlite'
+    other_base = data_dir / 'base-old-tag.sqlite'
+    backup = data_dir / 'wow.sqlite.bak'
+    keep = data_dir / 'unrelated.sqlite'
+    old_base.write_bytes(b'old')
+    other_base.write_bytes(b'old')
+    backup.write_bytes(b'backup')
+    keep.write_bytes(b'keep')
+
+    assert patch.sync(data_dir=data_dir, managed=True) == ('patched', '2026.11.18.1')
+    assert active_base.is_file()
+    assert not old_base.exists()
+    assert not other_base.exists()
+    assert not backup.exists()
+    assert keep.is_file()
+    assert (data_dir / 'wow.sqlite').is_file()
