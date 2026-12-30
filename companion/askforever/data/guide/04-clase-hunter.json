@@ -100,9 +100,9 @@
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Best Marksmanship Hunter PvE Dungeon and Raid Build",
+          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Pet Marksmanship",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-29"
         },
         {
           "type": "editorial",
@@ -117,7 +117,7 @@
           "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:hunter:beast-mastery:overview",
         "class:hunter:marksmanship:overview",
@@ -1572,8 +1572,8 @@
         "sniper shot",
         "rapid fire"
       ],
-      "text_es": "Contra un objetivo, mantén Marca del cazador y Aura de disparo certero; sigue este orden: Aguijón de serpiente, Tiro Arcano, Tiro de puntería y Disparo de francotirador cuando tengas el talento. En área, marca al objetivo prioritario, usa Multidisparo, Trampa explosiva si no falta maná ni necesitas otra trampa y canaliza Lluvia hasta el final; luego usa otras habilidades de objetivo único, como picaduras o Tiro Arcano. Fuego rápido es su único tiempo de reutilización de daño; úsalo cuando esté disponible, idealmente junto a un abalorio de uso o una racial.",
-      "text_en": "Against one target, keep Hunter's Mark and Trueshot Aura up; follow this order: Serpent Sting, Arcane Shot, Aimed Shot, and Sniper Shot when talented. For area damage, mark the priority target, use Multi-Shot, Explosive Trap if mana is sufficient and no other trap is needed, and channel Volley for its full duration; then use other single-target abilities such as stings or Arcane Shot. Rapid Fire is the spec's only DPS cooldown; use it when ready, ideally with an on-use trinket or racial.",
+      "text_es": "Contra un objetivo y sin Invocar halcón, mantén Marca del cazador y Aura de disparo certero; sigue este orden: Aguijón de serpiente, Tiro Arcano, Tiro de puntería y Disparo de francotirador cuando tengas el talento. En área, marca al objetivo prioritario, usa Multidisparo, Trampa explosiva si no falta maná ni necesitas otra trampa y canaliza Lluvia hasta el final; luego usa otras habilidades de objetivo único, como picaduras o Tiro Arcano. Fuego rápido es su único tiempo de reutilización de daño; úsalo cuando esté disponible, idealmente junto a un abalorio de uso o una racial.",
+      "text_en": "Against one target and without Summon Hawk, keep Hunter's Mark and Trueshot Aura up; follow this order: Serpent Sting, Arcane Shot, Aimed Shot, and Sniper Shot when talented. For area damage, mark the priority target, use Multi-Shot, Explosive Trap if mana is sufficient and no other trap is needed, and channel Volley for its full duration; then use other single-target abilities such as stings or Arcane Shot. Rapid Fire is the spec's only DPS cooldown; use it when ready, ideally with an on-use trinket or racial.",
       "tags": [
         "HUNTER"
       ],
@@ -1582,28 +1582,28 @@
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Marksmanship Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-12-17"
+          "date": "2026-12-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › AoE DPS Rotation for Marksmanship Hunter in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-12-17"
+          "date": "2026-12-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Best Marksmanship Hunter Cooldown Usage in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-12-17"
+          "date": "2026-12-29"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Best PvE Rotation for Marksmanship Hunter DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
-          "date": "2026-12-17"
+          "date": "2026-12-29"
         }
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-30",
       "topics": [
         "class:hunter:marksmanship:rotation"
       ],
@@ -1613,6 +1613,43 @@
         "section:676d3cba2e3813ab6024208de02ec826069a5242",
         "section:7b4ed86599cecb01c7ea30e0b10f678a03de9feb"
       ]
+    },
+    {
+      "id": "clase-hunter-rotacion-punteria-halcon",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Rotación de Puntería con Invocar halcón",
+      "title_en": "Marksmanship Rotation with Summon Hawk",
+      "summary_es": "Con Invocar halcón: mantén Marca del cazador y Aguijón de serpiente, lanza el halcón y usa Tiro Arcano cada tres.",
+      "summary_en": "With Summon Hawk: keep Hunter's Mark and Serpent Sting, cast the hawk, and use Arcane Shot every third cast.",
+      "keywords_es": [
+        "rotación puntería con halcón",
+        "invocar halcón rotación",
+        "rotación puntería con mascota",
+        "tiro arcano cada tres",
+        "rotación cazador puntería"
+      ],
+      "keywords_en": [
+        "marksmanship hawk rotation",
+        "summon hawk rotation",
+        "marksmanship pet rotation",
+        "arcane shot every third",
+        "marksmanship hunter rotation"
+      ],
+      "text_es": "Con Invocar halcón en la build, contra un objetivo prioriza mantener Marca del cazador y Aguijón de serpiente. Después lanza Invocar halcón, con Tiro Arcano en uno de cada tres lanzamientos, y luego Tiro de puntería y Disparo de francotirador si tienes el talento.",
+      "text_en": "Summon Hawk is part of this build; against one target, keep Hunter's Mark and Serpent Sting up. Then cast Summon Hawk with Arcane Shot as every third cast, followed by Aimed Shot and, last, Sniper Shot when talented.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Marksmanship Hunter DPS Rotation and Cooldowns - WoW: Forever › Single Target DPS Rotation for Marksmanship Hunter in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30"
     },
     {
       "id": "clase-hunter-rotacion-supervivencia",
@@ -1746,26 +1783,98 @@
         "marksmanship pve build",
         "hunter lone wolf build"
       ],
-      "text_es": "Dominio de bestias: Aspectos letales 5/5 y Fuego enfocado 2/2. Puntería: Ataques letales 5/5 y Picaduras mejoradas 3/3, Eficacia 5/5 y Afinar la puntería 5/5, Matanza rápida 2/2 y Disparo Arcano mejorado 5/5, Aura de disparo certero 1/1 y Disparos mortales 5/5, Recuperación rápida 2/2 y Especialización en armas a distancia 5/5, y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 5/5. Lobo solitario rinde menos que llevar mascota, así que no se usa; Eficacia ayuda a pagar Disparo de francotirador, que consume mucho maná.",
-      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Focused Fire 2/2. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3, Efficiency 5/5 and Careful Aim 5/5, Rapid Killing 2/2 and Improved Arcane Shot 5/5, Trueshot Aura 1/1 and Mortal Shots 5/5, Rapid Recuperation 2/2 and Ranged Weapon Specialization 5/5, and Sniper Shot 1/1. Survival: Improved Tracking 5/5. Lone Wolf performs worse than having a pet, so it is not used; Efficiency helps fund Sniper Shot, which has a high mana cost.",
+      "text_es": "Dominio de bestias: Aspectos letales 5/5 y Fuego enfocado 2/2. Puntería: Ataques letales 5/5 y Picaduras mejoradas 3/3, Eficacia 2/5 y Afinar la puntería 5/5, Matanza rápida 2/2 y Disparo Arcano mejorado 5/5, Aura de disparo certero 1/1 y Disparos mortales 5/5, Recuperación rápida 2/2, Aluvión 3/3 y Especialización en armas a distancia 5/5, y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 5/5. Eficacia, Aluvión y Lobo solitario se intercambian: Lobo solitario si muere la mascota o para mucho daño en área; Eficacia si falta maná, porque Disparo de francotirador consume mucho.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Focused Fire 2/2. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3, Efficiency 2/5 and Careful Aim 5/5, Rapid Killing 2/2 and Improved Arcane Shot 5/5, Trueshot Aura 1/1 and Mortal Shots 5/5 and Rapid Recuperation 2/2 and Barrage 3/3 and Ranged Weapon Specialization 5/5 and Sniper Shot 1/1. Survival: Improved Tracking 5/5. Efficiency, Barrage, and Lone Wolf are interchangeable: Lone Wolf if the pet dies or for heavy area damage; Efficiency if mana runs short, because Sniper Shot is expensive.",
       "tags": [
         "HUNTER"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Best Marksmanship Hunter PvE Dungeon and Raid Build",
+          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Pet Marksmanship",
           "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
-          "date": "2026-12-04"
+          "date": "2026-12-29"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:hunter:marksmanship:talents"
       ],
       "source_hashes": [
         "section:4a1ebca25580afd780d1c69e50247ab73c6277f6"
       ]
+    },
+    {
+      "id": "clase-hunter-talentos-punteria-halcon",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build PvE de Puntería con Invocar halcón",
+      "title_en": "Marksmanship PvE Build with Summon Hawk",
+      "summary_es": "Build PvE con mascota e Invocar halcón, útil con 5 piezas de T1; gasta más maná pero llega más alto.",
+      "summary_en": "PvE build with a pet and Summon Hawk for 5 pieces of T1; costs more mana but caps higher.",
+      "keywords_es": [
+        "build puntería con halcón",
+        "invocar halcón build",
+        "build puntería con mascota",
+        "talento invocar halcón",
+        "build puntería pve"
+      ],
+      "keywords_en": [
+        "marksmanship hawk build",
+        "summon hawk build",
+        "marksmanship pet build",
+        "marksmanship pve build",
+        "hunter hawk build"
+      ],
+      "text_es": "Dominio de bestias: Aspectos letales 5/5, Entrenamiento en aguante 1/5, Fuego enfocado 2/2, Revivir mascota mejorado 2/2, Furia desatada 5/5 e Invocar halcón 1/1. Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Afinar la puntería 5/5, Matanza rápida 2/2, Aura de disparo certero 1/1, Disparos mortales 5/5, Recuperación rápida 2/2, Aluvión 3/3, Especialización en armas a distancia 5/5 y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 3/5. Con Lobo solitario débil, desde 5 piezas de T1 puedes llevar mascota e Invocar halcón: gasta más maná, pero rinde más que solo mascota.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5 and Endurance Training 1/5 and Focused Fire 2/2 and Improved Revive Pet 2/2 and Unleashed Fury 5/5 and Summon Hawk 1/1. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3 and Careful Aim 5/5 and Rapid Killing 2/2 and Trueshot Aura 1/1 and Mortal Shots 5/5 and Rapid Recuperation 2/2 and Barrage 3/3 and Ranged Weapon Specialization 5/5 and Sniper Shot 1/1. Survival: Improved Tracking 3/5. Lone Wolf is weak right now, so from 5 pieces of T1 gear you can use a pet and Summon Hawk: it costs more mana but caps higher than a pet alone.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Pet + Hawk Marksmanship",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "clase-hunter-talentos-punteria-lobo-solitario",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Build PvE de Puntería con Lobo solitario",
+      "title_en": "Marksmanship PvE Build with Lone Wolf",
+      "summary_es": "Build PvE sin mascota; Lobo solitario rinde más en combates con mucho daño en área.",
+      "summary_en": "PvE no-pet build; Lone Wolf performs best in fights with heavy area damage.",
+      "keywords_es": [
+        "build puntería lobo solitario",
+        "build cazador sin mascota",
+        "lobo solitario pve",
+        "build puntería sin mascota"
+      ],
+      "keywords_en": [
+        "marksmanship lone wolf build",
+        "hunter no pet build",
+        "lone wolf pve build",
+        "marksmanship no pet build"
+      ],
+      "text_es": "Dominio de bestias: Aspectos letales 5/5. Puntería: Ataques letales 5/5, Picaduras mejoradas 3/3, Eficacia 3/5, Afinar la puntería 5/5, Matanza rápida 2/2, Disparo Arcano mejorado 5/5, Lobo solitario 1/1, Aura de disparo certero 1/1, Disparos mortales 5/5, Recuperación rápida 2/2, Aluvión 3/3, Especialización en armas a distancia 5/5 y Disparo de francotirador 1/1. Supervivencia: Rastreo mejorado 5/5. Es la build pura sin mascota: Lobo solitario rinde más en combates con mucho daño en área.",
+      "text_en": "Beast Mastery: Deadly Aspects 5/5. Marksmanship: Lethal Attacks 5/5 and Improved Stings 3/3 and Efficiency 3/5 and Careful Aim 5/5 and Rapid Killing 2/2 and Improved Arcane Shot 5/5 and Lone Wolf 1/1 and Trueshot Aura 1/1 and Mortal Shots 5/5 and Rapid Recuperation 2/2 and Barrage 3/3 and Ranged Weapon Specialization 5/5 and Sniper Shot 1/1. Survival: Improved Tracking 5/5. This is the pure no-pet build: Lone Wolf performs best in fights with heavy area damage.",
+      "tags": [
+        "HUNTER"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Marksmanship Hunter Talent Tree Builds - WoW: Forever › Lone Wolf Marksmanship",
+          "url": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30"
     },
     {
       "id": "clase-hunter-talentos-supervivencia",
