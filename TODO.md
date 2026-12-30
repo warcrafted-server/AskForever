@@ -3,6 +3,7 @@
 El detalle de cada hito está en [ROADMAP.md](ROADMAP.md). Lo hecho está en el [CHANGELOG](CHANGELOG.md).
 
 ## Alta
+- **Ventana «Acerca de» y «Lo que viene»**: falta `Web.lua`, la ventana común de los addons de Campfire, y el botón para abrirla desde las opciones.
 - **Dónde comprar bolsas baratas de N casillas** (Marc, 2026-11-24, informe 171314-437): la IA contesta «no tengo ese dato» porque el motor no tiene herramienta de objetos en vendedor. wowdata ya trae `v_vendedor_objeto` (precio y vendedor) y las casillas de bolsa salen de `ItemSparse`; falta una herramienta determinista (bolsas por casillas, precio más bajo, vendedor cercano al jugador) y enrutarla. Diseño Opus, implementación AgentRelay.
 - **El companion debe usar las vistas con prioridad de wowdata** (2026-11-24): hoy lee las tablas `ext_*` de Questie (la fuente de menos prioridad) y no usa pesca, instructores de profesión, vendedores ni eventos. Plan en `.agents/plans/vistas-wowdata/vistas-wowdata.PLAN.md`.
 - **Publicar la 0.3.0-beta.1 en CurseForge** (Marc): subir el zip de la release de GitHub como «Beta 3» y actualizar resumen y descripción (textos en `docs/CURSEFORGE.md`). Después, añadir el enlace del proyecto de CurseForge al README y a las guías.

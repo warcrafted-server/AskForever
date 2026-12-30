@@ -4,6 +4,20 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.11] - 2026-12-30
+
+### English
+- Updated (guides up to December 30): 83 guide cards, mostly Rogue, Scholomance and Dire Maul, plus Hunter, Restoration Shaman, raids and PvP; 5 new cards (Marksmanship Hunter builds and rotation, Rogue professions and Hemorrhage) and 1 outdated card removed.
+- Changed: data update up to December 30: player-submitted and in-game positions, new items, quests and NPCs, zone levels, fishing and Spanish item names, and fixed values in items and spells.
+- New: the addon tells you when there is a newer version, comparing with your guild and group. A dot appears on the minimap button.
+- New: an AskForever page in Esc > Options > AddOns, to show the minimap button and turn the new-version notice off.
+
+### Español
+- Actualizado (guías hasta el 30 de diciembre): 83 fichas, sobre todo de Pícaro, Scholomance y La Masacre, además de Cazador, Chamán Restauración, bandas y JcJ; 5 fichas nuevas (builds y rotación de Cazador Puntería, profesiones y Hemorragia de Pícaro) y 1 obsoleta retirada.
+- Cambiado: datos hasta el 30 de diciembre: posiciones vistas en el juego y enviadas por jugadores, objetos, misiones y PNJ nuevos, niveles de zona, pesca, nombres de objetos en español y valores corregidos de objetos y hechizos.
+- Nuevo: el addon avisa cuando hay una versión más nueva, comparando con tu hermandad y tu grupo. Aparece un punto en el botón del minimapa.
+- Nuevo: página de AskForever en Esc → Opciones → AddOns, para mostrar el botón del minimapa y apagar el aviso de versión.
+
 ## [0.5.0-beta.10] - 2026-12-27
 
 ### English
