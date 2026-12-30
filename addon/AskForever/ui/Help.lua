@@ -117,6 +117,8 @@ local function EnsureHelpFrame()
         end
     end)
 
+    ns.UI.KeepClearOfChat(frame)
+
     helpFrame = frame
     return frame
 end

@@ -48,7 +48,7 @@ local function SetMinimapShown(shown)
 end
 
 function ns.UI.ShowAbout()
-    ns.OpenWeb('AskForever', 'askforever')
+    ns.UI.KeepClearOfChat(ns.OpenWeb('AskForever', 'askforever'))
 end
 
 function ns.UI.OpenOptions()

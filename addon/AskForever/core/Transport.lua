@@ -425,6 +425,17 @@ function Transport.SendUi(event, amount)
         return true
     end
 
+    if event == 'open' or event == 'move' then
+        -- La app esconde las respuestas con «close» y solo las devuelve con «open».
+        local covered = ns.UI and type(ns.UI.IsChatCovered) == 'function' and ns.UI.IsChatCovered()
+        if covered then
+            event = 'close'
+        elseif state.covered then
+            event = 'open'
+        end
+        state.covered = covered
+    end
+
     local extra = { ev = event }
     if event == 'scroll' then
         extra.sd = amount

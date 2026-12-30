@@ -17,6 +17,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - New: it tells you where to learn your class skills, with the nearest trainers first, and answers basic questions: item and quest colors, soulbound items, tracking quests, keyboard shortcuts, joining a guild and what to do if your character is stuck.
 - Fixed: the answers panel follows the game window when you move it, and both the panel and the connection with the game recover by themselves after changing the resolution, locking the screen or suspending the computer.
 - Fixed: questions asked in combat appear in the right place when combat ends, a failed question no longer blocks the next ones, and the connection with AskForever App keeps working after changing the resolution or the interface scale. Sending a question is also lighter for the game.
+- Fixed: help, About and the copy box no longer end up under the answers panel. They open beside the window when there is room; otherwise the answers hide until you close them.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -31,6 +32,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Nuevo: te dice dónde aprender las habilidades de tu clase, con los instructores más cercanos primero, y responde a dudas básicas: colores de objetos y misiones, objetos ligados, seguir misiones, atajos de teclado, unirte a una hermandad y qué hacer si tu personaje se queda atascado.
 - Corregido: el panel de respuestas sigue a la ventana del juego al moverla, y tanto el panel como la conexión con el juego se recuperan solos tras cambiar la resolución, bloquear la pantalla o suspender el equipo.
 - Corregido: las preguntas hechas en combate salen en su sitio al terminar, una pregunta que falla ya no bloquea las siguientes y la conexión con AskForever App sigue funcionando al cambiar la resolución o la escala de la interfaz. Enviar una pregunta también pesa menos al juego.
+- Corregido: la ayuda, Acerca de y el cuadro de copiar ya no quedan debajo del panel de respuestas. Se abren al lado de la ventana si hay sitio; si no, las respuestas se esconden hasta que los cierras.
 
 ## [0.5.0-beta.11] - 2026-12-30
 

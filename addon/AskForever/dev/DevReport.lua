@@ -528,6 +528,8 @@ function ns.DevReport.Attach(body, editBox, addHistory, colors, conversationNumb
             end
         end)
 
+        ns.UI.KeepClearOfChat(frame)
+
         reportFrame = frame
         return frame
     end

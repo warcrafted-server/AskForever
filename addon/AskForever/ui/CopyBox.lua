@@ -65,6 +65,7 @@ local function EnsureCopyFrame()
     copyFrame:SetScript('OnHide', function()
         copyEditBox:ClearFocus()
     end)
+    ns.UI.KeepClearOfChat(copyFrame)
 
     return copyFrame
 end

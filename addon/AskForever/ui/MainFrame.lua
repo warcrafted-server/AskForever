@@ -441,6 +441,97 @@ function ns.UI.GetChatRect()
     return wx, wy, ww, wh
 end
 
+-- AskForever App pinta las respuestas por encima del juego: una ventana que cruce ese recuadro
+-- quedaría tapada. Se ponen al lado y, si no caben, las respuestas se esconden mientras tanto.
+local satellites = {}
+local wasCovered = false
+
+local function Bounds(frame)
+    local left, bottom, width, height = frame:GetRect()
+    local scale = frame:GetEffectiveScale()
+    if type(left) ~= 'number' or type(width) ~= 'number' or type(scale) ~= 'number' then
+        return nil
+    end
+    return left * scale, bottom * scale, (left + width) * scale, (bottom + height) * scale
+end
+
+local function Crosses(a, b)
+    local aLeft, aBottom, aRight, aTop = Bounds(a)
+    local bLeft, bBottom, bRight, bTop = Bounds(b)
+    if not aLeft or not bLeft then
+        return false
+    end
+    return aLeft < bRight and bLeft < aRight and aBottom < bTop and bBottom < aTop
+end
+
+function ns.UI.IsChatCovered()
+    wasCovered = false
+    if not mainFrame or not historyPanel or not mainFrame:IsShown() then
+        return false
+    end
+    for _, frame in ipairs(satellites) do
+        if frame:IsShown() and Crosses(frame, historyPanel) then
+            wasCovered = true
+        end
+    end
+    return wasCovered
+end
+
+local function RefreshCover()
+    if not mainFrame or not mainFrame:IsShown() then
+        return
+    end
+    local before = wasCovered
+    if ns.UI.IsChatCovered() ~= before then
+        ns.Transport.SendUi('move')
+    end
+end
+
+local function MoveBeside(frame)
+    if not mainFrame or not mainFrame:IsShown() or not Crosses(frame, mainFrame) then
+        return
+    end
+    local left, _, right = Bounds(mainFrame)
+    local _, _, screenRight = Bounds(UIParent)
+    local width = frame:GetWidth() * frame:GetEffectiveScale()
+    if not left or not screenRight then
+        return
+    end
+    if right + width <= screenRight then
+        frame:ClearAllPoints()
+        frame:SetPoint('TOPLEFT', mainFrame, 'TOPRIGHT', 0, 0)
+    elseif left - width >= 0 then
+        frame:ClearAllPoints()
+        frame:SetPoint('TOPRIGHT', mainFrame, 'TOPLEFT', 0, 0)
+    end
+end
+
+function ns.UI.KeepClearOfChat(frame)
+    for _, known in ipairs(satellites) do
+        if known == frame then
+            return
+        end
+    end
+    satellites[#satellites + 1] = frame
+    local function OnShow()
+        pcall(MoveBeside, frame)
+        pcall(RefreshCover)
+    end
+    frame:HookScript('OnShow', OnShow)
+    frame:HookScript('OnHide', function()
+        pcall(RefreshCover)
+    end)
+    frame:HookScript('OnDragStop', function()
+        pcall(RefreshCover)
+    end)
+    frame.onMoveStop = function()
+        pcall(RefreshCover)
+    end
+    if frame:IsShown() then
+        OnShow()
+    end
+end
+
 function ns.UI.ShowMain()
     EnsureMainFrame():Show()
 end
