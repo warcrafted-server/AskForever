@@ -209,4 +209,50 @@ def test_class_trainers_nearest_first(query, expected):
 
 
 def test_class_trainers_leave_other_teachers_alone():
-    assert Trainers().find_instructor({'texto': 'maestro de armas'}) == []
+    assert Trainers().class_trainer_lines({'texto': 'maestro de armas'}) == []
+
+
+class Masters(Trainers):
+    def table(self, _key, _sql):
+        return [{'arma': 'Bows', 'faccion': 'A', 'npc_id': 1},
+                {'arma': 'Two-Handed Swords', 'faccion': 'A', 'npc_id': 2},
+                {'arma': 'One-Handed Swords', 'faccion': 'A', 'npc_id': 2},
+                {'arma': 'Bows', 'faccion': 'H', 'npc_id': 3}]
+
+    def npc_name(self, npc_id):
+        return {1: 'Lejana', 2: 'Cercano', 3: 'Enemigo'}[npc_id]
+
+
+@pytest.mark.parametrize('query, names', [
+    ({'profesion': 'arcos'}, ['Lejana']),
+    ({'texto': 'espadas de dos manos'}, ['Cercano']),
+    ({'profesion': 'swords'}, ['Cercano']),
+    ({'profesion': 'armas'}, ['Cercano', 'Lejana']),
+])
+def test_weapon_masters_of_your_faction_nearest_first(query, names):
+    line, = Masters().find_instructor(query)
+    found = sorted((name for name in ('Lejana', 'Cercano', 'Enemigo') if name in line),
+                   key=line.index)
+    assert found == names
+
+
+def test_a_class_is_not_a_weapon():
+    assert 'clase Mago' in Masters().find_instructor({'profesion': 'mago'})[0]
+
+
+class Effects(Searcher):
+    def rows(self, _sql, params=()):
+        return [(5.0,)] if params == (19705, 0) else [(12.0,)]
+
+
+@pytest.mark.parametrize('text, effect', [
+    ('Come 10 s y ganarás $19705s1 p. de aguante y espíritu durante $19705d.',
+     '5 p. de aguante y espíritu'),
+    ('Aumenta la salud $gdel jugador:de la jugadora; en $s1 p. durante $d.',
+     'Aumenta la salud del jugador en 12 p.'),
+    ('Restaura $s1 p. de maná.', 'restaura maná'),
+    ('Cómeme.', ''),
+])
+def test_effect_text_fills_in_the_figures(text, effect):
+    row = {'texto_es': text, 'texto_en': '', 'hechizo': 7}
+    assert Effects().effect_text(row) == effect

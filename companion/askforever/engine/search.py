@@ -46,6 +46,34 @@ PROFESSIONS = {
     393: ('Desuello', 'Skinning', ('desollar', 'desollador', 'skinner')),
 }
 
+# Tipo de arma, como en ext_wh_arma_entrenador: (español, inglés, palabras que lo nombran).
+WEAPONS = {
+    'Crossbows': ('ballestas', 'crossbows', ('ballesta', 'crossbow')),
+    'Bows': ('arcos', 'bows', ('arco', 'bow')),
+    'Guns': ('armas de fuego', 'guns', ('arma de fuego', 'armas de fuego', 'rifle', 'pistola', 'gun')),
+    'Daggers': ('dagas', 'daggers', ('daga', 'dagger')),
+    'Fist Weapons': ('armas de puño', 'fist weapons', ('puno', 'fist')),
+    'Polearms': ('armas de asta', 'polearms', ('asta', 'alabarda', 'lanza', 'polearm')),
+    'Staves': ('bastones', 'staves', ('baston', 'staff', 'stave')),
+    'Thrown': ('armas arrojadizas', 'thrown weapons', ('arrojadiza', 'thrown')),
+    'One-Handed Axes': ('hachas de una mano', 'one-handed axes', ('hacha', 'axe')),
+    'Two-Handed Axes': ('hachas de dos manos', 'two-handed axes', ('hacha', 'axe')),
+    'One-Handed Maces': ('mazas de una mano', 'one-handed maces', ('maza', 'mace')),
+    'Two-Handed Maces': ('mazas de dos manos', 'two-handed maces', ('maza', 'mace')),
+    'One-Handed Swords': ('espadas de una mano', 'one-handed swords', ('espada', 'sword')),
+    'Two-Handed Swords': ('espadas de dos manos', 'two-handed swords', ('espada', 'sword')),
+}
+# Estadísticas por las que se busca una comida o una poción, en los dos idiomas.
+STATS = (
+    ('stamina', 'aguante'), ('spirit', 'espiritu'), ('strength', 'fuerza'),
+    ('agility', 'agilidad'), ('intellect', 'intelecto'),
+    ('attack power', 'poder de ataque'), ('spell', 'hechizos'), ('mana', 'mana'),
+    ('speed', 'velocidad'), ('armor', 'armadura'),
+)
+_EFFECT = re.compile(r'(?:ganarás|recibirás|gain) (.+?) (?:durante|for) \$'
+                     r'|((?:[Aa]umenta|[Ii]ncreases) .+?) (?:durante|for) \$')
+_ALL_WEAPONS = ('arma', 'weapon')
+
 SERVICES = {
     'auctioneer': ('subastador', 'auctioneer', ('subasta', 'casa de subastas', 'auction house')),
     'banker': ('banquero', 'banker', ('banco', 'bank')),
@@ -119,6 +147,8 @@ _LAST_BOSS = ('final', 'ultimo', 'last', 'end boss')
 _DANGER = 100000
 # Zonas sin nivel en la base a las que solo se llega con nivel alto.
 _NO_LEVEL_ZONES = {616: 55}
+# Criaturas a partir de las que un objeto se considera botín común (telas, carnes…).
+_COMMON_DROP = 15
 _OPPOSITE = {'A': 'Horda', 'H': 'Alianza'}
 
 
@@ -488,7 +518,7 @@ class _Search:
             parts.append(self.npc_name(npc) + (f' ({details})' if details else ''))
         return note + '; '.join(parts)
 
-    def drop_text(self, item_id, limit=5):
+    def drop_text(self, item_id, limit=5, zone=None):
         rows = self.rows(
             'SELECT npc_id, veces, muertes, porcentaje FROM v_botin WHERE item_id = ?',
             (item_id,))
@@ -502,19 +532,38 @@ class _Search:
             weight = row['porcentaje'] * kills / (kills + 20)
             scored.append((weight, kills, row))
         scored.sort(key=lambda item: (-item[0], item[2]['npc_id']))
+        shown = scored[:12]
+        common = len(scored) >= _COMMON_DROP
+        if common:
+            shown = self.drops_nearby(scored, zone) or shown
         near = {npc: place for _, npc, place, _ in self.npcs_near(
-            [item[2]['npc_id'] for item in scored[:12]])}
+            [item[2]['npc_id'] for item in shown])}
         parts = []
-        for _, kills, row in scored[:limit]:
+        for _, kills, row in shown[:limit]:
             npc = npcs[row['npc_id']]
             details = [self.levels(npc['nivel_min'], npc['nivel_max'])]
-            if kills >= 20:
+            # En lo que suelta medio mundo, un 100 % sin número de muertes es una muestra corta.
+            if kills >= 20 and not (common and row['porcentaje'] >= 99):
                 details.append(f"{row['porcentaje']:.0f} %" if row['porcentaje'] >= 1
-                               else f"{row['porcentaje']:.1f} %")
+                               else f"{max(row['porcentaje'], 0.1):.1f} %")
             details.append(near.get(row['npc_id'], ''))
             parts.append(f"{self.npc_name(row['npc_id'])} "
                          f"({', '.join(value for value in details if value)})")
         return '; '.join(parts)
+
+    def drops_nearby(self, scored, zone=None):
+        """Los de la zona pedida o la del jugador que lo sueltan bien; [] si no hay ninguno."""
+        area = zone[0] if zone else self.zone_id
+        good = [item for item in scored if item[0] >= scored[0][0] / 5]
+        inside = {row['npc_id'] for row in self.in_list(
+            'SELECT npc_id, zona_id FROM v_npc_pos WHERE npc_id IN ({})',
+            [item[2]['npc_id'] for item in good]) if row['zona_id'] == area}
+        npcs = self.npc_index()
+
+        def reachable(npc):
+            return zone or not self.level or (npc['nivel_min'] or 0) <= self.level + 3
+        return [item for item in good if item[2]['npc_id'] in inside
+                and reachable(npcs[item[2]['npc_id']])]
 
     def item_line(self, row, zone=None):
         name = self.pick(row, 'nombre', 'nombre_en')
@@ -526,7 +575,7 @@ class _Search:
         vendors = self.vendor_text(self.vendors([row['item_id']])[row['item_id']], zone)
         if vendors:
             parts.append(self.t('lo vende ', 'sold by ') + vendors)
-        drops = self.drop_text(row['item_id'])
+        drops = self.drop_text(row['item_id'], zone=zone)
         if drops:
             parts.append(self.t('lo suelta ', 'dropped by ') + drops)
         sources = self.db.item_sources(row['item_id'], self.lang, 3) or {}
@@ -540,12 +589,13 @@ class _Search:
             parts.append(self.t('lo dan las misiones ', 'quest reward from ')
                          + ', '.join(f'«{name}»' for name in quests[:3]))
         for recipe in self.rows(
-                'SELECT profesion, profesion_en, reactivos FROM v_receta WHERE objeto_id = ? '
+                'SELECT profesion, profesion_en, receta_id FROM v_receta WHERE objeto_id = ? '
                 'LIMIT 1', (row['item_id'],)):
+            needs = self.reagents(recipe['receta_id'])
             parts.append(self.t('se fabrica con ', 'made with ')
                          + self.pick(recipe, 'profesion', 'profesion_en')
-                         + (f" ({recipe['reactivos']})" if recipe['reactivos'] else ''))
-        for node in self.nodes_for_item(row['item_id']):
+                         + (f' ({needs})' if needs else ''))
+        for node in self.nodes_for_item(row['item_id'], zone):
             parts.append(self.t('se saca de ', 'gathered from ') + node)
         return f"{head}: {'. '.join(parts)}." if parts else ''
 
@@ -696,7 +746,7 @@ class _Search:
     def find_instructor(self, query):
         prof = self.profession(query)
         if prof is None:
-            return self.class_trainer_lines(query)
+            return self.weapon_master_lines(query) or self.class_trainer_lines(query)
         skill = _number(query.get('habilidad'))
         zone = self.zone_of(query)
         lines = [self.trainer_line(prof, skill, zone)]
@@ -705,6 +755,42 @@ class _Search:
         elif not lines[0]:
             lines.extend(self.rank_lines(prof))
         return lines
+
+    def weapon_master_lines(self, query):
+        """Maestros de armas que enseñan el tipo pedido o, si no dice cuál, los más cercanos."""
+        wanted = normalize(' '.join(filter(None, (
+            query.get('profesion'), query.get('texto'), query.get('en')))))
+        words = {word for text in wanted.split() for word in (text, text[:-1], text[:-2])}
+        asked = {kind for kind, (_, _, names) in WEAPONS.items()
+                 if any(name in words or ' ' in name and name in wanted for name in names)}
+        for number, words_for in (('One', ('una mano', 'one hand', 'one-hand')),
+                                  ('Two', ('dos manos', 'two hand', 'two-hand'))):
+            if any(text in wanted for text in words_for):
+                asked = {kind for kind in asked if kind.startswith(number) or '-Handed' not in kind}
+        if not asked and not any(word in words for word in _ALL_WEAPONS):
+            return []
+        teaches = defaultdict(set)
+        for row in self.table('weapon-masters', 'SELECT DISTINCT arma, faccion, npc_id '
+                                                'FROM ext_wh_arma_entrenador'):
+            if row['arma'] in WEAPONS and row['faccion'] in (None, self.faction):
+                teaches[row['npc_id']].add(row['arma'])
+        masters = [npc for npc, kinds in teaches.items() if not asked or kinds & asked]
+        zone = self.zone_of(query)
+        near = ((zone and self.npcs_near(masters, zone[0])) or self.npcs_near(masters))[:3]
+        if not near:
+            return []
+        column = 0 if self.es else 1
+        parts = []
+        for _, npc, place, _ in near:
+            kinds = ', '.join(sorted(WEAPONS[kind][column] for kind in teaches[npc]))
+            parts.append(self.t(f'{self.npc_name(npc)} ({place}; enseña {kinds})',
+                                f'{self.npc_name(npc)} ({place}; teaches {kinds})'))
+        what = ', '.join(sorted(WEAPONS[kind][column] for kind in asked))
+        head = self.t('Maestros de armas' + (f' que enseñan {what}' if what else '')
+                      + ', del más cercano al más lejano: ',
+                      'Weapon masters' + (f' who teach {what}' if what else '')
+                      + ', nearest first: ')
+        return [head + '; '.join(parts) + '.']
 
     def class_trainer_lines(self, query):
         """Instructores de la clase nombrada o, si solo dice «mi clase», de la del jugador."""
@@ -921,27 +1007,46 @@ class _Search:
             elif area not in zones:
                 text += self.t(f'; en {self.db.zone_name(area, self.lang)} no hay',
                                f'; none in {self.db.zone_name(area, self.lang)}')
+        spots = self.node_spots({row['objeto_id'] for row in rows}, zone)
+        if spots:
+            text += self.t('; puntos más cercanos al jugador: ', '; spots nearest to the player: ') \
+                + '; '.join(spots)
         return text
 
-    def nodes_for_item(self, item_id):
+    def node_spots(self, object_ids, zone=None, limit=4):
+        """Sitios de esas vetas, en la zona pedida si la hay, el más cercano primero."""
+        spots = []
+        for row in self.in_list('SELECT zone_id, x, y FROM ext_object_spawns '
+                                'WHERE object_id IN ({})', object_ids):
+            if zone and row['zone_id'] != zone[0]:
+                continue
+            distance = self.distance(row['zone_id'], row['x'], row['y'])
+            if distance < math.inf:
+                spots.append((distance, self.place(row['zone_id'], row['x'], row['y'])))
+        return [place for _, place in sorted(spots) if place][:limit]
+
+    def nodes_for_item(self, item_id, zone=None):
         groups = defaultdict(list)
         for row in self.node_rows():
             if row['item_id'] == item_id and row['tipo'] != 'banco de pesca':
                 groups[row['objeto_id']].append(row)
-        return [f"{self.pick(rows[0], 'nombre', 'nombre_en')}, {self.node_line(rows)}"
+        return [f"{self.pick(rows[0], 'nombre', 'nombre_en')}, {self.node_line(rows, zone)}"
                 for rows in list(groups.values())[:1]]
 
     def find_nodo(self, query):
         def names():
             unique = {}
+            items = self.items_by_id({row['item_id'] for row in self.node_rows()})
+            english_item = {item_id: row['nombre_en'] for item_id, row in items.items()}
             for row in self.node_rows():
-                unique.setdefault((row['nombre'], row['nombre_en'], row['objeto_obtenido']), row)
+                unique.setdefault((row['nombre'], row['nombre_en'], row['objeto_obtenido'],
+                                   english_item.get(row['item_id'])), row)
             # Se encuentra por el nombre de la veta y por el de lo que da.
             result = []
-            for (spanish, english, item), row in unique.items():
+            for (spanish, english, item, item_en), row in unique.items():
                 result.append((row['objeto_id'], spanish, english))
                 if item:
-                    result.append((row['objeto_id'], item, None))
+                    result.append((row['objeto_id'], item, item_en))
             return result
         zone = self.zone_of(query)
         if query.get('texto') or query.get('en'):
@@ -1093,6 +1198,9 @@ class _Search:
         if prof is None:
             return []
         skill = _number(query.get('habilidad'))
+        by_effect = self.effect_recipes(prof, query)
+        if by_effect:
+            return by_effect
         rows = self.rows(
             'SELECT ID, RequiredSkillRank AS rango FROM ItemSparse WHERE RequiredSkill = ? '
             'AND RequiredSkillRank > 0', (prof[0],))
@@ -1126,6 +1234,89 @@ class _Search:
                 break
         return lines + (self.rank_lines(prof, skill) if skill else [])
 
+    def effect_recipes(self, prof, query, limit=6):
+        """Recetas cuyo producto da la estadística pedida, las de su nivel primero."""
+        wanted = normalize(' '.join(filter(None, (query.get('texto'), query.get('en')))))
+        stats = [names for names in STATS if any(name in wanted for name in names)]
+        if not stats:
+            return []
+        rows = self.cached(f'effects:{prof[0]}', lambda: self.rows(
+            'SELECT r.receta_id, r.nombre, r.nombre_en, r.objeto, r.objeto_en, r.profesion, '
+            'r.profesion_en, r.como_se_aprende, r.objeto_receta_id, '
+            'r.habilidad_requerida, i.RequiredLevel AS nivel, s.ID AS hechizo, '
+            's.Description_lang AS texto_en, s.Description_lang_esES AS texto_es '
+            'FROM v_receta r JOIN ItemXItemEffect x ON x.ItemID = r.objeto_id '
+            'JOIN ItemEffect e ON e.ID = x.ItemEffectID JOIN Spell s ON s.ID = e.SpellID '
+            'LEFT JOIN ItemSparse i ON i.ID = r.objeto_id WHERE r.profesion_id = ?', (prof[0],)))
+        found = {}
+        for row in rows:
+            # Sin nombre son pociones de otras versiones del juego.
+            effect = self.effect_text(row) if row['objeto_en'] else ''
+            if effect and all(any(name in normalize(effect) for name in names)
+                              for names in stats):
+                found.setdefault(row['receta_id'], (row, effect))
+        skill = _number(query.get('habilidad'))
+        level = self.level or 60
+
+        def usable(row):
+            return (row['nivel'] or 0) <= level and (
+                not skill or (row['habilidad_requerida'] or 0) <= skill)
+        ready = sorted((item for item in found.values() if usable(item[0])),
+                       key=lambda item: -(item[0]['nivel'] or 0))
+        later = sorted((item for item in found.values() if not usable(item[0])),
+                       key=lambda item: item[0]['nivel'] or 0)
+        lines = []
+        for row, effect in (ready[:limit - 2] + later)[:limit]:
+            details = [self.levels(row['nivel'] or 1, None)]
+            if (row['habilidad_requerida'] or 0) > 1:
+                details.append(f"{prof[1]} {row['habilidad_requerida']}")
+            lines.append(f"{self.pick(row, 'objeto', 'objeto_en')} ({', '.join(details)}): "
+                         f"{effect}{self.recipe_text(row)}.")
+        return lines
+
+    def effect_text(self, row):
+        """«4 p. de aguante», sacado de la descripción del hechizo con sus cifras puestas."""
+        text = row['texto_es'] if self.es and row['texto_es'] else row['texto_en'] or ''
+        # La poción que restaura da una cantidad variable: el cliente no trae aquí el margen.
+        restores = re.match(r'(Restaura|Restores) \$s1 (?:p\. de )?(\w+)\.', text)
+        if restores:
+            return ' '.join(restores.groups()).lower()
+        found = _EFFECT.search(re.sub(r'\$g([^:;]*):[^;]*;', r'\1', text))
+        if not found:
+            return ''
+
+        def value(match):
+            spell = int(match.group(1) or row['hechizo'])
+            points = self.rows('SELECT EffectBasePointsF FROM SpellEffect WHERE SpellID = ? '
+                               'AND EffectIndex = ?', (spell, int(match.group(2)) - 1))
+            return f'{abs(points[0][0]):g}' if points and points[0][0] else '?'
+        result = re.sub(r'\$(\d*)s(\d)', value, found.group(1) or found.group(2))
+        return '' if '$' in result or '?' in result else result
+
+    def reagents(self, recipe_id):
+        return '; '.join(
+            f"{part['cantidad']}x {self.pick(part, 'objeto', 'objeto_en') or part['item_id']}"
+            for part in self.rows('SELECT item_id, cantidad, objeto, objeto_en '
+                                  'FROM v_receta_reactivo WHERE receta_id = ?', (recipe_id,)))
+
+    def recipe_text(self, row):
+        """Materiales de una receta y dónde se aprende."""
+        text = self.t('; lleva ', '; needs ') + (self.reagents(row['receta_id']) or '?')
+        scroll = row['objeto_receta_id']
+        if scroll:
+            skill = self.rows('SELECT RequiredSkillRank FROM ItemSparse WHERE ID = ?', (scroll,))
+            if skill and skill[0][0]:
+                text += self.t(f'; pide {skill[0][0]} de habilidad', f'; needs {skill[0][0]} skill')
+            sold = self.vendor_text(self.vendors([scroll]).get(scroll), None, 2)
+            drops = '' if sold else self.drop_text(scroll, 2)
+            if sold:
+                text += self.t('; la receta la vende ', '; recipe sold by ') + sold
+            elif drops:
+                text += self.t('; la receta la suelta ', '; recipe dropped by ') + drops
+        elif row['como_se_aprende'] == 'instructor':
+            text += self.t('; la enseña el instructor', '; taught by the trainer')
+        return text
+
     def find_receta(self, query):
         if normalize(query.get('texto')) in self.profession_names():
             # «La receta de cocina a 225» es el libro o el instructor de ese rango.
@@ -1134,25 +1325,12 @@ class _Search:
             return [self.trainer_line(prof, skill, self.zone_of(query))] + self.rank_lines(prof, skill)
         rows = self.by_name('recipes', lambda: self.rows(
             'SELECT receta_id, nombre, nombre_en, objeto, objeto_en, profesion, profesion_en, '
-            'reactivos, como_se_aprende, objeto_receta_id FROM v_receta'), query, 2)
+            'como_se_aprende, objeto_receta_id FROM v_receta'), query, 2)
         lines = []
         for row in rows:
             text = f"{self.pick(row, 'nombre', 'nombre_en')} " \
                    f"({self.pick(row, 'profesion', 'profesion_en')}): "
-            text += self.t('lleva ', 'needs ') + (row['reactivos'] or '?')
-            scroll = row['objeto_receta_id']
-            if scroll:
-                skill = self.rows('SELECT RequiredSkillRank FROM ItemSparse WHERE ID = ?', (scroll,))
-                if skill and skill[0][0]:
-                    text += self.t(f'; pide {skill[0][0]} de habilidad', f'; needs {skill[0][0]} skill')
-                sold = self.vendor_text(self.vendors([scroll]).get(scroll), None, 2)
-                drops = '' if sold else self.drop_text(scroll, 2)
-                if sold:
-                    text += self.t('; la receta la vende ', '; recipe sold by ') + sold
-                elif drops:
-                    text += self.t('; la receta la suelta ', '; recipe dropped by ') + drops
-            elif row['como_se_aprende'] == 'instructor':
-                text += self.t('; la enseña el instructor', '; taught by the trainer')
+            text += self.recipe_text(row).removeprefix('; ')
             lines.append(text + '.')
         return lines or self.find_objeto(query)
 

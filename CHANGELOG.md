@@ -18,6 +18,9 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Fixed: the answers panel follows the game window when you move it, and both the panel and the connection with the game recover by themselves after changing the resolution, locking the screen or suspending the computer.
 - Fixed: questions asked in combat appear in the right place when combat ends, a failed question no longer blocks the next ones, and the connection with AskForever App keeps working after changing the resolution or the interface scale. Sending a question is also lighter for the game.
 - Fixed: help, About and the copy box no longer end up under the answers panel. They open beside the window when there is room; otherwise the answers hide until you close them.
+- New: it recommends where to spend your legacy points (leveling, gold, dungeons, PvP), explains what each perk does, tells you how to make gold while leveling and what each guild bank tab costs.
+- New: it tells you which weapon masters teach each weapon, nearest first; the spots of an ore or herb closest to you; and which food, elixirs or potions give a stat, with their materials and where the recipe comes from.
+- Changed: asking who drops a common item gives the enemies in your zone and at your level first.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -33,6 +36,9 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Corregido: el panel de respuestas sigue a la ventana del juego al moverla, y tanto el panel como la conexión con el juego se recuperan solos tras cambiar la resolución, bloquear la pantalla o suspender el equipo.
 - Corregido: las preguntas hechas en combate salen en su sitio al terminar, una pregunta que falla ya no bloquea las siguientes y la conexión con AskForever App sigue funcionando al cambiar la resolución o la escala de la interfaz. Enviar una pregunta también pesa menos al juego.
 - Corregido: la ayuda, Acerca de y el cuadro de copiar ya no quedan debajo del panel de respuestas. Se abren al lado de la ventana si hay sitio; si no, las respuestas se esconden hasta que los cierras.
+- Nuevo: recomienda en qué gastar los puntos de legado (subir de nivel, oro, mazmorras, JcJ), explica qué hace cada ventaja, cómo ganar oro mientras subes y cuánto cuesta cada pestaña del banco de hermandad.
+- Nuevo: dice qué maestro enseña cada arma, el más cercano primero; los puntos de una mena o hierba más cerca de ti; y qué comida, elixires o pociones dan una estadística, con sus materiales y de dónde sale la receta.
+- Cambiado: al preguntar quién suelta un objeto común, salen primero los enemigos de tu zona y de tu nivel.
 
 ## [0.5.0-beta.11] - 2026-12-30
 
