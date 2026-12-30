@@ -129,8 +129,8 @@
       "source_hashes": [
         "section:00971847c50d8e9335ee96fbe03093dcabe24ae7",
         "section:32c04eecda9e0252775bbf8bca6167ff719d4161",
-        "section:4a1ebca25580afd780d1c69e50247ab73c6277f6",
         "section:5494d2ff365d919ead7e233f658064b219ee61f0",
+        "section:6906ca9a6c92f9b260c894d263632436b8104cf3",
         "section:6f0eb031f96b102175d7d7c8a878e47d4570ebc3",
         "section:cbb1cb3f670b84fb68bb10ea657eeb04fcef8982"
       ]
@@ -1609,9 +1609,9 @@
       ],
       "source_hashes": [
         "section:0d7b8eb08762dab2f28209df71ac10c03d9c4ad9",
-        "section:3edd5dabc49a6d317dce484d01b79c97ccbf7ea3",
         "section:676d3cba2e3813ab6024208de02ec826069a5242",
-        "section:7b4ed86599cecb01c7ea30e0b10f678a03de9feb"
+        "section:7b4ed86599cecb01c7ea30e0b10f678a03de9feb",
+        "section:f451ff654c829d653b67368d6510bc13dbe282ce"
       ]
     },
     {
@@ -1649,7 +1649,13 @@
           "date": "2026-12-29"
         }
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-30",
+      "topics": [
+        "class:hunter:marksmanship:rotation"
+      ],
+      "source_hashes": [
+        "section:f451ff654c829d653b67368d6510bc13dbe282ce"
+      ]
     },
     {
       "id": "clase-hunter-rotacion-supervivencia",
@@ -1801,7 +1807,7 @@
         "class:hunter:marksmanship:talents"
       ],
       "source_hashes": [
-        "section:4a1ebca25580afd780d1c69e50247ab73c6277f6"
+        "section:6906ca9a6c92f9b260c894d263632436b8104cf3"
       ]
     },
     {
@@ -1839,7 +1845,13 @@
           "date": "2026-12-29"
         }
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-30",
+      "topics": [
+        "class:hunter:marksmanship:talents"
+      ],
+      "source_hashes": [
+        "section:796fe3a78fe92f72884129edc5c35b3a6946039f"
+      ]
     },
     {
       "id": "clase-hunter-talentos-punteria-lobo-solitario",
@@ -1874,7 +1886,13 @@
           "date": "2026-12-29"
         }
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-30",
+      "topics": [
+        "class:hunter:marksmanship:talents"
+      ],
+      "source_hashes": [
+        "section:e76fa62590290f37eed2d9702a3e53c98a060c37"
+      ]
     },
     {
       "id": "clase-hunter-talentos-supervivencia",

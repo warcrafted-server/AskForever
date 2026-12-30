@@ -81,9 +81,9 @@
       ],
       "source_hashes": [
         "guide:c64ca868aebbdf48d4cb5d3fe8641a354692d9dd",
+        "section:12c4a8134049427f803e98ffc1737b1851102efe",
         "section:1b2e8c83c872a9f18591f0866c2202d1ea5af6d2",
-        "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
-        "section:26f0593f8706f85629d54f49efb7cdb77b8fd167",
+        "section:32dc0031f709e1c5bbc506e5dbb564474aa16d87",
         "section:49c1965775a197c5e9e74095fbac7469ab414c5c",
         "section:eb91ef8afdf934dd4289c209cdb2ab19758e547a",
         "section:f65fb692110f1f996cc73439c0e31148133b5203"
@@ -197,14 +197,14 @@
       ],
       "source_hashes": [
         "section:0efe35de8a6b61a43cf4a3e6c89f9c8065ffd7e3",
+        "section:12c4a8134049427f803e98ffc1737b1851102efe",
         "section:132ba5274b9c8be1f7981e6d27c1af59f6a0abd0",
         "section:1b2e8c83c872a9f18591f0866c2202d1ea5af6d2",
-        "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
         "section:1d8b87b5fcb88cb20c7e4c10f3926d07849698c9",
-        "section:26f0593f8706f85629d54f49efb7cdb77b8fd167",
+        "section:32dc0031f709e1c5bbc506e5dbb564474aa16d87",
         "section:59c963bc3f26b484bec395601436b95523309c52",
-        "section:70cc632810ba59b0c536adf03db4c251709799bc",
         "section:7a35a5ea33258d3f9008e77fed51f8733c66be6e",
+        "section:999b4de612e16a14c9fbb57238086e63701de4b5",
         "section:b2ab1cb4e8f1c22772351a84fba4a59855da2fec",
         "section:d3af4a4bda9b9c4a77fb629121627221494d8f7a"
       ]
@@ -282,12 +282,12 @@
         "class:rogue:subtlety:overview"
       ],
       "source_hashes": [
-        "section:5806c2cca19edf13e5438fdc4ac4ef97f6ccf982",
         "section:59c963bc3f26b484bec395601436b95523309c52",
         "section:75a949e13a92b0fcbd1cca121845a234b4285222",
-        "section:7c88d55e52684f8a257f035e86e63791123c3a84",
         "section:9f9842e7fd775db7ceb7ca6a639ade43221cd0e4",
-        "section:b2ab1cb4e8f1c22772351a84fba4a59855da2fec"
+        "section:b2ab1cb4e8f1c22772351a84fba4a59855da2fec",
+        "section:d1a99f02dc7d8fb1146fd93c5fd78c65ea2a161d",
+        "section:f6c3a67bfa194a43565b5986d2b249f13eb8a664"
       ]
     },
     {
@@ -351,8 +351,8 @@
       ],
       "source_hashes": [
         "section:284ab926085e3d99a2b34ff11e3b160c74d8c104",
-        "section:4d7950e1c327ba43fcd2bbeb061b7153f2a738ee",
         "section:4dd4a468d57e6c953206041e0dfc99b90c4d9b0d",
+        "section:8708e321ad22f75a35e99ab564b2d95448adfc95",
         "section:9a9897324eadd0ed2b0193d0fca3ad16c5368441"
       ]
     },
@@ -423,10 +423,10 @@
       ],
       "source_hashes": [
         "section:06b17a90aeaaca5fd4f294071299b79656c1dcd2",
-        "section:123f459cee2b872cb875c2b160fa3ba2d6a63b36",
+        "section:22077dece89ae1a0cc7c651061676cc2853446b9",
         "section:417f86e451fc3fc6502a5c3e9499cb23efccf995",
-        "section:4d7950e1c327ba43fcd2bbeb061b7153f2a738ee",
-        "section:53fc29f80db3ebc044def6e5878ce03c749d9e5a"
+        "section:53fc29f80db3ebc044def6e5878ce03c749d9e5a",
+        "section:8708e321ad22f75a35e99ab564b2d95448adfc95"
       ]
     },
     {
@@ -626,9 +626,9 @@
         "class:rogue:subtlety:rotation"
       ],
       "source_hashes": [
-        "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
         "section:270d80f3a3ee44b9f819e1dc12813bbb1c17c4f4",
-        "section:4a9f5acc678a5ea8e23694e0e99d23e4c63ffa4e",
+        "section:32dc0031f709e1c5bbc506e5dbb564474aa16d87",
+        "section:7c9c81057c166c1426127934922b686fb198565a",
         "section:8b5bb61dd5d6728af8b04650aaa13adbbd50ca12",
         "section:9f9842e7fd775db7ceb7ca6a639ade43221cd0e4",
         "section:b13c881fc830d0834ed759e20e3f6b36d3b5973a"
@@ -754,8 +754,8 @@
       "source_hashes": [
         "section:0bd24538b9743ed0473c0c28028e439cf34b5dda",
         "section:30b3b5946f7a692694ec7f1f17855b3e7d207cb6",
-        "section:58f33469a53581103d105211abba0691ba5ef85d",
-        "section:9f9842e7fd775db7ceb7ca6a639ade43221cd0e4"
+        "section:9f9842e7fd775db7ceb7ca6a639ade43221cd0e4",
+        "section:cc0b05ebbfc28b9ae418fee80ecc35944feb6611"
       ]
     },
     {
@@ -811,7 +811,7 @@
         "class:rogue:subtlety:leveling"
       ],
       "source_hashes": [
-        "section:4d7950e1c327ba43fcd2bbeb061b7153f2a738ee",
+        "section:8708e321ad22f75a35e99ab564b2d95448adfc95",
         "section:b39de9a76fd21b81b6da8cfa7fa299d9dae03d2c",
         "section:d65c37503230e2adda93963dee6e8f9bda5a80ee"
       ]
@@ -896,7 +896,7 @@
       "source_hashes": [
         "section:0bd24538b9743ed0473c0c28028e439cf34b5dda",
         "section:368852a842003ddc53790a8b559f7f4d212d0c59",
-        "section:463849994e5c6be06dbd331b24e4760f3e935da5",
+        "section:51bd3885853b56bca06fd133cbd7890eea46246b",
         "section:8fc11b4903c4e76d43556dc2b0e96da363e18f67",
         "section:d68b68bdea216929d6d03549586a641d20f2e94a",
         "section:e098ec861f8144dc4c77ec2af9a40d6f695d4ca1",
@@ -1126,11 +1126,11 @@
       ],
       "source_hashes": [
         "section:207e32a73ea335cdb4be3ebfce3aae634b4bc491",
-        "section:599696816f2db96955fefa01f60abd9ab4ba3139",
+        "section:2ac77f16bd9d35df831d4c8288efe4c6ce7e14df",
+        "section:36db2bd87a976f185304590cd27a9c2f357b0ff1",
         "section:6757e928b65b15b96514fa59eb01a29950e1b371",
         "section:7612697b96f6cc8dd7586d0ebdd7e5d43c4254a0",
-        "section:856eb9ca8bfa9214789bf113de89a3b00ea9c645",
-        "section:96346404802623b8cee963f049da5a9a315f612e"
+        "section:856eb9ca8bfa9214789bf113de89a3b00ea9c645"
       ]
     },
     {
@@ -1166,7 +1166,13 @@
           "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-30",
+      "topics": [
+        "class:rogue:assassination:overview"
+      ],
+      "source_hashes": [
+        "section:829ccf493e7e0a66cae432a7fec83461ca618aa3"
+      ]
     },
     {
       "id": "clase-rogue-grupo",
@@ -1238,8 +1244,8 @@
       "source_hashes": [
         "guide:c64ca868aebbdf48d4cb5d3fe8641a354692d9dd",
         "section:391665810b424d5a804dbad8408d63137dca2abf",
-        "section:58f33469a53581103d105211abba0691ba5ef85d",
         "section:b39de9a76fd21b81b6da8cfa7fa299d9dae03d2c",
+        "section:cc0b05ebbfc28b9ae418fee80ecc35944feb6611",
         "section:f65fb692110f1f996cc73439c0e31148133b5203"
       ]
     },
@@ -1321,10 +1327,10 @@
       ],
       "source_hashes": [
         "section:0efe35de8a6b61a43cf4a3e6c89f9c8065ffd7e3",
-        "section:1d19d39dea22145e568b1cb8e1bf4dd7503be785",
         "section:270d80f3a3ee44b9f819e1dc12813bbb1c17c4f4",
-        "section:2fd53293a8a7ef3554511cba908a39e31b041006",
         "section:30b3b5946f7a692694ec7f1f17855b3e7d207cb6",
+        "section:32dc0031f709e1c5bbc506e5dbb564474aa16d87",
+        "section:6d37c10d05d3bfbd106aa64eb7ce9b917e044026",
         "section:b2ab1cb4e8f1c22772351a84fba4a59855da2fec",
         "section:b34f64d9602aa96c512e23ff5fc9fa620f7f4604"
       ]
@@ -1493,13 +1499,13 @@
         "class:rogue:subtlety:talents"
       ],
       "source_hashes": [
+        "section:12c4a8134049427f803e98ffc1737b1851102efe",
         "section:1b2e8c83c872a9f18591f0866c2202d1ea5af6d2",
         "section:1d8b87b5fcb88cb20c7e4c10f3926d07849698c9",
         "section:1fdd19165d66aead9faa422abc42fa9a91ee12ba",
-        "section:26f0593f8706f85629d54f49efb7cdb77b8fd167",
-        "section:70cc632810ba59b0c536adf03db4c251709799bc",
         "section:75a949e13a92b0fcbd1cca121845a234b4285222",
         "section:8b5bb61dd5d6728af8b04650aaa13adbbd50ca12",
+        "section:999b4de612e16a14c9fbb57238086e63701de4b5",
         "section:a0a862b665b7aa2df7b525cda95854e2953787d6",
         "section:d3af4a4bda9b9c4a77fb629121627221494d8f7a"
       ]
@@ -1820,7 +1826,7 @@
         "class:rogue:subtlety:talents"
       ],
       "source_hashes": [
-        "section:70cc632810ba59b0c536adf03db4c251709799bc"
+        "section:999b4de612e16a14c9fbb57238086e63701de4b5"
       ]
     },
     {
@@ -2094,7 +2100,7 @@
         "class:rogue:subtlety:stats"
       ],
       "source_hashes": [
-        "section:9d81690bbd497d8907f7e3fdba450521e9ccee72"
+        "section:2e6382743b871f16475bba756d13f58192ea6cc2"
       ]
     },
     {
@@ -2135,7 +2141,7 @@
         "class:rogue:assassination:leveling"
       ],
       "source_hashes": [
-        "section:137390d9bed6d942e61782f98c2ba5b13d6dfb03"
+        "section:dda05d8b00364b530d313b827f2f3cc5c68cde55"
       ]
     },
     {
@@ -2232,8 +2238,8 @@
       ],
       "source_hashes": [
         "section:488bd83a8ef42bf6bc321f22dcee226c1e065135",
-        "section:51a3965de1cea10893d7551dcbbf4546e4eb2b45",
-        "section:96f3c4ebc75139b258e8aa44c7e1fe184f912a90"
+        "section:96f3c4ebc75139b258e8aa44c7e1fe184f912a90",
+        "section:bf127c528be0592ec55738695f542f67d41f2533"
       ]
     },
     {
@@ -2365,9 +2371,9 @@
       "source_hashes": [
         "section:09644cbd7c87a983c11df150574c74a6c5f1c30a",
         "section:488bd83a8ef42bf6bc321f22dcee226c1e065135",
-        "section:51a3965de1cea10893d7551dcbbf4546e4eb2b45",
         "section:903d3ed0c4ec548d6cffb6cd07c66437e24c81cb",
         "section:96f3c4ebc75139b258e8aa44c7e1fe184f912a90",
+        "section:bf127c528be0592ec55738695f542f67d41f2533",
         "section:c7e50468bef6f5634f1a7b95beff8352ccf60a10"
       ]
     },
@@ -2480,9 +2486,9 @@
         "class:rogue:subtlety:leveling"
       ],
       "source_hashes": [
-        "section:9a6deed9dce97c453d2da8f7a5b440c194d03e87",
-        "section:a6a5fd4cc610afa8ed056527a1ccbd59fc9000ed",
-        "section:d0da2c8461b07a6f8f630f58c7656145a369b9ab"
+        "section:4494ea6dc7faccfbe05034f0cfc37198c47aa18a",
+        "section:90b98c05485636ec381f7b84e99a2a1f6710ed5d",
+        "section:c1b035c4787753d11f56a4d994893db4327d5c75"
       ]
     },
     {
@@ -2536,8 +2542,8 @@
       ],
       "source_hashes": [
         "section:417f86e451fc3fc6502a5c3e9499cb23efccf995",
-        "section:4d7950e1c327ba43fcd2bbeb061b7153f2a738ee",
-        "section:82f132004710ecc912c6a23078523fd381b9612e"
+        "section:82f132004710ecc912c6a23078523fd381b9612e",
+        "section:8708e321ad22f75a35e99ab564b2d95448adfc95"
       ]
     },
     {
@@ -2591,8 +2597,8 @@
       ],
       "source_hashes": [
         "section:417f86e451fc3fc6502a5c3e9499cb23efccf995",
-        "section:4d7950e1c327ba43fcd2bbeb061b7153f2a738ee",
-        "section:82f132004710ecc912c6a23078523fd381b9612e"
+        "section:82f132004710ecc912c6a23078523fd381b9612e",
+        "section:8708e321ad22f75a35e99ab564b2d95448adfc95"
       ]
     },
     {
@@ -2677,7 +2683,7 @@
         "class:rogue:assassination:leveling"
       ],
       "source_hashes": [
-        "section:137390d9bed6d942e61782f98c2ba5b13d6dfb03"
+        "section:dda05d8b00364b530d313b827f2f3cc5c68cde55"
       ]
     },
     {
@@ -2718,7 +2724,7 @@
         "class:rogue:assassination:leveling"
       ],
       "source_hashes": [
-        "section:137390d9bed6d942e61782f98c2ba5b13d6dfb03"
+        "section:dda05d8b00364b530d313b827f2f3cc5c68cde55"
       ]
     },
     {
@@ -2915,7 +2921,7 @@
         "class:rogue:subtlety:talents"
       ],
       "source_hashes": [
-        "section:70cc632810ba59b0c536adf03db4c251709799bc"
+        "section:999b4de612e16a14c9fbb57238086e63701de4b5"
       ]
     },
     {
@@ -2951,7 +2957,13 @@
           "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-30"
+      "updated": "2026-12-30",
+      "topics": [
+        "class:rogue:subtlety:talents"
+      ],
+      "source_hashes": [
+        "section:999b4de612e16a14c9fbb57238086e63701de4b5"
+      ]
     },
     {
       "id": "clase-rogue-build-combate-veneno-60",
@@ -3171,10 +3183,10 @@
         "class:rogue:subtlety:abilities"
       ],
       "source_hashes": [
-        "section:11547b4d6f97d0cd90a1fd5fdbcebd305a9d5711",
-        "section:1a030b0fdff8690bf2e0c7880daab798e81c0ea7",
+        "section:4cc48d43c83430b9069bdc51bf80cc1f32c1eb14",
+        "section:4eb9417fe4a6ac415ca82ce60152676db9e93c9e",
         "section:80b3d8e56582876a64350a20c449290ab83b5940",
-        "section:b8c1fb66676ec20fde07275d0fc83daf4c721cd4"
+        "section:e881c4717059dc124a5c2c87afabd4ea23504347"
       ]
     },
     {
@@ -3268,7 +3280,7 @@
         "class:rogue:assassination:abilities"
       ],
       "source_hashes": [
-        "section:49896443bcd334c821c16aac5bb38a4bf07b4d65"
+        "section:f60c1fd8e7e207aa7a6ca5f13b00fe1fa02e9ad6"
       ]
     },
     {
@@ -3370,9 +3382,9 @@
         "class:rogue:subtlety:enchants"
       ],
       "source_hashes": [
+        "section:1cf399286ef3a4f56a9f1f29b53b1567f2c64b52",
         "section:45aa37749671fbd680b578341595c836c6820059",
-        "section:5ed6f07a821ce05578e7447eb94f8954da084d4c",
-        "section:9634257e333853e14a972cd9da69d2f056dd49e2"
+        "section:a4554ce75806f5a6da6b2f542ef2ac697db5ecb8"
       ]
     },
     {
@@ -3435,9 +3447,9 @@
         "class:rogue:subtlety:enchants"
       ],
       "source_hashes": [
-        "section:5cb34d3077440dfd0d50763716ca0e578a32410b",
-        "section:c7dd11587e077e89c14d5cc9de41226e12a86116",
-        "section:d386e7786209b709c623faa6dce9d0d6c4187b12"
+        "section:094a9262df05ad8439743e99e46bb8742a126d75",
+        "section:990bbe41aea21104a601a62f5f5b1c9200770127",
+        "section:b0b043d55ecd45ba4f0f20958ecea3b508558641"
       ]
     }
   ]
