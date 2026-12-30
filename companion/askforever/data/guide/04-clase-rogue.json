@@ -2062,8 +2062,8 @@
       "status": "editorial",
       "title_es": "Estadísticas de Sutileza a nivel 60",
       "title_en": "Subtlety Level-60 Stats",
-      "summary_es": "Orden especulativo: golpe, pericia y habilidad de arma; después prioriza agilidad, crítico y celeridad.",
-      "summary_en": "Speculative order: hit, expertise, and weapon skill; then prioritize agility, crit, and haste.",
+      "summary_es": "Orden: golpe, pericia y habilidad de arma; después prioriza agilidad, crítico y celeridad.",
+      "summary_en": "Order: hit, expertise, and weapon skill; then prioritize agility, crit, and haste.",
       "keywords_es": [
         "prioridad estadísticas sutileza 60",
         "golpe sutileza",
@@ -2076,8 +2076,8 @@
         "rogue expertise",
         "subtlety agility"
       ],
-      "text_es": "Prioridad especulativa: Prob. de golpe hasta 8% (habilidades) > Pericia 6.5% > Habilidad con armas 308 > Prob. de golpe hasta 17% (venenos) > Agilidad > Golpe crítico > Celeridad > Fuerza > Poder de ataque > Aguante. El arma principal concentra gran parte del daño y Poder de ataque lo potencia. Golpe sigue aportando hasta 27% con doble empuñadura; Pericia 6.5% elimina esquivas de jefes. Crítico y Celeridad tienen valor similar, aunque Celeridad escasea en equipo. La disponibilidad de Habilidad con armas es incierta. Recomendación provisional hasta que se pruebe a nivel 60.",
-      "text_en": "Speculative priority: Hit to the 8% ability cap > Expertise to 6.5% > Weapon Skill 308 > Hit to the 17% poison cap > Agility > Critical Strike Chance > Haste > Strength > Attack Power > Stamina. Main-hand weapon damage is the largest factor, with Attack Power adding value. Hit remains useful to 27% with dual wield; 6.5% Expertise removes boss dodges. Crit and Haste are similarly valuable, but Haste is scarce on gear. Weapon Skill availability is uncertain. Provisional recommendation until tested at level 60.",
+      "text_es": "Prioridad: Prob. de golpe hasta 8% (habilidades) > Pericia 6.5% > Habilidad con armas 308 > Prob. de golpe hasta 17% (venenos) > Agilidad > Golpe crítico > Celeridad > Fuerza > Poder de ataque > Aguante. El arma principal concentra gran parte del daño y Poder de ataque lo potencia. Golpe sigue aportando hasta 27% con doble empuñadura; Pericia 6.5% elimina esquivas de jefes. Crítico y Celeridad tienen valor similar, aunque Celeridad escasea en equipo. La disponibilidad de Habilidad con armas es incierta.",
+      "text_en": "Priority: Hit Chance to the 8% ability cap > Expertise to 6.5% > Weapon Skill 308 > Hit to the 17% poison cap > Agility > Critical Strike Chance > Haste > Strength > Attack Power > Stamina. Main-hand weapon damage is the largest factor, with Attack Power adding value. Hit remains useful to 27% with dual wield; 6.5% Expertise removes boss dodges. Crit and Haste are similarly valuable, but Haste is scarce on gear. Weapon Skill availability is uncertain.",
       "tags": [
         "ROGUE"
       ],
@@ -2086,10 +2086,10 @@
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Attribute and Stat Priority - WoW: Forever › Subtlety Rogue Stat Priority in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/stat-priority-pve-dps",
-          "date": "2026-10-30"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:subtlety:stats"
       ],
@@ -2103,22 +2103,22 @@
       "status": "editorial",
       "title_es": "Talentos de Asesinato al subir",
       "title_en": "Assassination Leveling Talents",
-      "summary_es": "Al 30, reinicia para potenciar los venenos; prioriza Oportunidad y Heridas punzantes.",
-      "summary_en": "At 30, respec to strengthen poisons; prioritize Opportunity and Puncturing Wounds.",
+      "summary_es": "Al 40, reinicia para potenciar los venenos; prioriza Oportunidad y Heridas punzantes.",
+      "summary_en": "At 40, respec to strengthen poisons; prioritize Opportunity and Puncturing Wounds.",
       "keywords_es": [
         "talentos asesinato leveo",
-        "build asesinato nivel 30",
+        "build asesinato nivel 40",
         "venenos asesinato",
         "oportunidad y heridas punzantes"
       ],
       "keywords_en": [
         "assassination leveling talents",
-        "level 30 assassination build",
+        "level 40 assassination build",
         "assassination poisons",
         "opportunity puncturing wounds"
       ],
-      "text_es": "Durante los primeros 30 niveles, sigue la ruta inicial compartida. Al 30, reinicia para adquirir la habilidad de venenos y los talentos iniciales que la potencian; después prioriza Oportunidad y Heridas punzantes. La build descodificada asigna Venenos mejorados 4/5, Veneno 1/1, Maldad 5/5 y Hacer picadillo mejorado 3/3.",
-      "text_en": "For the first 30 levels, use the shared opening route. At 30, respec to acquire the poison ability and early talents that strengthen it; then prioritize Opportunity and Puncturing Wounds. The decoded build assigns Improved Poisons 4/5, Venom 1/1, Malice 5/5, and Improved Slice and Dice 3/3.",
+      "text_es": "Durante los primeros 40 niveles, sigue la ruta inicial compartida: los 4 primeros puntos van a Golpes eficientes y Ataques implacables, que potencian tu generador de puntos. Al 40, con Mutilar, reinicia para adquirirlo y los talentos iniciales de venenos; después prioriza Oportunidad y Heridas punzantes para potenciar su daño. La build descodificada asigna en Asesinato: Mutilar 1/1, Sello del destino 3/3, Veneno 1/1, Venenos mejorados 5/5, Venenos inmundos 5/5, Hacer picadillo mejorado 3/3, Maldad 5/5; en Combate: Heridas punzantes 3/3 y Reflejos de relámpago 2/5; en Sutileza: Oportunidad 5/5.",
+      "text_en": "For the first 40 levels, follow the shared opening route: put the first 4 points into Efficient Strikes and Remorseless Attacks, which strengthen your Combo Point builder. At 40, with Mutilate, respec to acquire it and the early poison talents; then prioritize Opportunity and Puncturing Wounds to boost its damage. The decoded build assigns in Assassination: Mutilate 1/1, Seal Fate 3/3, Venom 1/1, Improved Poisons 5/5, Vile Poisons 5/5, Improved Slice and Dice 3/3, and Malice 5/5; in Combat: Puncturing Wounds 3/3 and Lightning Reflexes 2/5; in Subtlety: Opportunity 5/5.",
       "tags": [
         "ROGUE"
       ],
@@ -2127,10 +2127,10 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Assassination Rogue DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling"
       ],
@@ -2185,8 +2185,8 @@
       "status": "editorial",
       "title_es": "Habilidades que conviene entrenar",
       "title_en": "Abilities Worth Training",
-      "summary_es": "Entrena las habilidades esenciales y sus rangos; Sutileza también requiere Garrote y Emboscada.",
-      "summary_en": "Train core abilities and their ranks; Subtlety also needs Garrote and Ambush.",
+      "summary_es": "Entrena las habilidades esenciales y sus rangos; Asesinato suma Mutilar al 40 y Sutileza requiere Garrote y Emboscada.",
+      "summary_en": "Train core abilities and their ranks; Assassination adds Mutilate at 40 and Subtlety needs Garrote and Ambush.",
       "keywords_es": [
         "habilidades obligatorias pícaro",
         "rangos de habilidades rogue",
@@ -2199,8 +2199,8 @@
         "what to train rogue",
         "subtlety ambush training"
       ],
-      "text_es": "Entrena desde nivel 1: Sigilo (rangos 20/40/60), Golpe siniestro (6/14/22/30/38/46/54) y Eviscerar (8/16/24/32/40/48/56/60). Aprende Incapacitación al 6 (18/32/46/60). Aprende Evasión al 8; Hacer picadillo, Correr y Zapar al 10; Patada al 12 y Esfumar al 22; Distraer al 22, Golpe bajo al 26, Golpe a los riñones al 30 (rango 50) y Ceguera al 34. Sus rangos nuevos llegan al 42; 34/58; 28/48; 26/42/58 y 42. Sutileza también entrena Garrote al 14 (22/30/38/46/54) y Emboscada desde el 18 (26/34/42/50/58).",
-      "text_en": "Train from level 1: Stealth (ranks 20/40/60), Sinister Strike (6/14/22/30/38/46/54), and Eviscerate (8/16/24/32/40/48/56/60). Learn Gouge at 6 (18/32/46/60). Learn Evasion at 8; Slice and Dice, Sprint, and Sap at 10; Kick at 12 and Vanish at 22; Distract at 22, Cheap Shot at 26, Kidney Shot at 30 (rank 50), and Blind at 34. Their next ranks are at 42; 34/58; 28/48; 26/42/58; and 42. Subtlety also trains Garrote at 14 (22/30/38/46/54) and Ambush from 18 (26/34/42/50/58).",
+      "text_es": "Entrena desde nivel 1: Sigilo (rangos 20/40/60), Golpe siniestro (6/14/22/30/38/46/54) y Eviscerar (8/16/24/32/40/48/56/60). Aprende Incapacitación al 6 (18/32/46/60). Aprende Evasión al 8; Hacer picadillo, Correr y Zapar al 10; Patada al 12 y Esfumar al 22; Distraer al 22, Golpe bajo al 26, Golpe a los riñones al 30 (rango 50) y Ceguera al 34. Sus rangos nuevos llegan al 42; 34/58; 28/48; 26/42/58 y 42. Asesinato añade Mutilar al 40 (rangos 50/60). Sutileza también entrena Garrote al 14 (22/30/38/46/54) y Emboscada desde el 18 (26/34/42/50/58).",
+      "text_en": "Train from level 1: Stealth (ranks 20/40/60), Sinister Strike (6/14/22/30/38/46/54), and Eviscerate (8/16/24/32/40/48/56/60). Learn Gouge at 6 (18/32/46/60). Learn Evasion at 8; Slice and Dice, Sprint, and Sap at 10; Kick at 12 and Vanish at 22; Distract at 22, Cheap Shot at 26, Kidney Shot at 30 (rank 50), and Blind at 34. Their next ranks are at 42; 34/58; 28/48; 26/42/58; and 42. Assassination adds Mutilate at 40 (ranks 50/60). Subtlety also trains Garrote at 14 (22/30/38/46/54) and Ambush from 18 (26/34/42/50/58).",
       "tags": [
         "ROGUE"
       ],
@@ -2209,22 +2209,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Assassination Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Combat Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Subtlety Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling",
         "class:rogue:combat:leveling",
@@ -2323,40 +2323,40 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Assassination Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Optional Abilities to Train for Assassination Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Combat Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Optional Abilities to Train for Combat Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Mandatory Abilities to Train for Subtlety Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Optional Abilities to Train for Subtlety Rogue",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-12-02"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling",
         "class:rogue:combat:leveling",
@@ -2448,8 +2448,8 @@
         "sharpening wheel strength",
         "lodestone attack power"
       ],
-      "text_es": "Busca la Silla de campamento (+2% de golpe crítico), la Rueda de afilar (Fuerza, que aumenta el poder de ataque) y la Magnetita (poder de ataque cuerpo a cuerpo). Se recomiendan porque los jugadores que dan beneficios suelen ofrecérselos a quienes encuentran mientras recorren el mundo.",
-      "text_en": "Look for Camp Chair (+2% Critical Strike), Sharpening Wheel (Strength, which increases Attack Power), and Lodestone (melee Attack Power). They are recommended because players who provide buffs often share them with others they meet while out in the world.",
+      "text_es": "Busca la Silla de campamento (+2% de golpe crítico), la Rueda de afilar (Fuerza, que aumenta el poder de ataque) y la Magnetita (poder de ataque cuerpo a cuerpo). Se recomiendan porque los jugadores que dan beneficios suelen ofrecérselos a quienes encuentran mientras recorren el mundo. La Silla de campamento no se acumula con el Aura de lechúcico lunar. Si no quieres depender de otros jugadores, el Cuenco con pescado (+8% a todas las estadísticas) es fácil de desbloquear y útil de llevar encima.",
+      "text_en": "Look for Camp Chair (+2% Critical Strike), Sharpening Wheel (Strength, which increases Attack Power), and Lodestone (melee Attack Power). They are recommended because players who provide buffs often share them with others they meet while out in the world. Camp Chair does not stack with Moonkin Aura. If you do not want to rely on other players, Fish Bowl (+8% to all stats) is easy to unlock and handy to carry.",
       "tags": [
         "ROGUE"
       ],
@@ -2458,22 +2458,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Assassination Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Combat Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Best Leveling Camping Buffs for Subtlety Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling",
         "class:rogue:combat:leveling",
@@ -2513,22 +2513,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Leveling Viability for Assassination Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Leveling Viability for Combat Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Leveling Viability for Subtlety Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling",
         "class:rogue:combat:leveling",
@@ -2568,22 +2568,22 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Leveling Viability for Assassination Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Leveling Guide - WoW: Forever › Leveling Viability for Combat Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Leveling Guide - WoW: Forever › Leveling Viability for Subtlety Rogue DPS in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling",
         "class:rogue:combat:leveling",
@@ -3133,8 +3133,8 @@
         "rogue venom what does it do",
         "slice and dice uptime"
       ],
-      "text_es": "Mutilar (60 de energía, 2 puntos) exige dagas en ambas manos y pega un 20 % más a objetivos envenenados. Puñalada (60, 1 punto) exige estar detrás y daga en la mano principal. Golpe siniestro cuesta 45. Hemorragia cuesta 35 y hace un 15 % más de daño con Ruptura. Todas las especializaciones mantienen Hacer picadillo casi siempre, más un finalizador: Veneno en Asesinato (+30 % de daño y +10 % de aplicación de venenos, hasta 21 s), Eviscerar en Combate y Ruptura en Sutileza.",
-      "text_en": "Mutilate (60 Energy, 2 points) needs daggers in both hands and hits Poisoned targets 20% harder. Backstab (60, 1 point) needs you behind the target and a dagger in the main hand. Sinister Strike costs 45. Hemorrhage costs 35 and makes Rupture deal 15% more damage. Every spec keeps Slice and Dice up almost always, plus one finisher: Venom for Assassination (+30% poison damage and +10% poison chance, up to 21 s), Eviscerate for Combat and Rupture for Subtlety.",
+      "text_es": "Mutilar (60 de energía, 2 puntos) exige dagas en ambas manos y pega un 50 % más a objetivos envenenados. Puñalada (60, 1 punto) exige estar detrás y daga en la mano principal. Golpe siniestro cuesta 45. Hemorragia cuesta 35 y aumenta un 40 % el daño de Ruptura y Garrote. Todas las especializaciones mantienen Hacer picadillo casi siempre, más un segundo finalizador: Veneno en Asesinato, Eviscerar en Combate y Ruptura en Sutileza.",
+      "text_en": "Mutilate (60 Energy, 2 points) needs daggers in both hands and hits Poisoned targets 50% harder. Backstab (60, 1 point) needs you behind the target and a dagger in the main hand. Sinister Strike costs 45. Hemorrhage costs 35 and increases Rupture and Garrote damage by 40%. Every spec keeps Slice and Dice up almost always, plus a second finisher: Venom for Assassination, Eviscerate for Combat and Rupture for Subtlety.",
       "tags": [
         "ROGUE"
       ],
@@ -3143,28 +3143,28 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Abilities Guide - Forever › Combo Point Builders for Assassination Rogues",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Abilities Guide - Forever › Combo Point Finishers for Assassination Rogues",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Subtlety Rogue Abilities Guide - Forever › Combo Point Finishers for Subtlety Rogues",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/dps-abilities",
-          "date": "2026-10-08"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue Abilities Guide - Forever › Combo Point Finishers for Combat Rogues",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/dps-abilities",
-          "date": "2026-11-05"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-19",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:abilities",
         "class:rogue:combat:abilities",
@@ -3250,8 +3250,8 @@
         "what does vanish do",
         "switch target combo points"
       ],
-      "text_es": "Patada interrumpe y, si corta un hechizo, bloquea esa escuela 5 s; los puntos de combo no se pierden al cambiar de objetivo mientras no generes nuevos. Incapacitación (4 s) exige que el objetivo te mire. Correr (15 s) no rompe el sigilo. Evasión da +50 % de esquiva 15 s. Ceguera (hasta 10 s) se rompe con daño. Esfumar (10 s) quita efectos de movimiento, reinicia amenaza y permite usar Golpe bajo en combate. Amago baja algo la amenaza; Distraer (10 s) reduce su detección. Apuñalar golpea con la mano secundaria, no falla, cuesta 5 de energía y devuelve 15 (25 en rango 2) cada 10 s.",
-      "text_en": "Kick interrupts and, if it stops a spell, locks that school for 5 s; Combo Points are not lost when you switch targets as long as you do not generate new ones. Gouge (4 s) needs the target to face you. Sprint (15 s) does not break Stealth. Evasion gives +50% dodge for 15 s. Blind (up to 10 s) breaks on damage. Vanish (10 s) removes movement-impairing effects, drops threat and allows Cheap Shot in combat. Feint lowers threat a little; Distract (10 s) reduces their detection. Shank strikes with the off-hand, cannot miss, costs 5 Energy and returns 15 (25 at rank 2) every 10 s.",
+      "text_es": "Patada interrumpe y bloquea la escuela 5 s si corta un hechizo; los puntos de combo se conservan al cambiar de objetivo sin generar más. Incapacitación (4 s) exige que te mire el objetivo. Correr (15 s) no rompe sigilo. Evasión: +50 % de esquiva 15 s. Ceguera (hasta 10 s) se rompe con daño. Esfumar (10 s) quita efectos de movimiento, reinicia amenaza y permite Golpe bajo en combate; un golpe cuerpo a cuerpo al usarlo te saca del sigilo. Amago baja algo la amenaza; Distraer (10 s) baja su detección. Apuñalar (mano secundaria) no falla, cuesta 5 de energía y devuelve 15 (25 a rango 2) cada 10 s.",
+      "text_en": "Kick interrupts and locks that school 5 s if it stops a spell; Combo Points are kept when you switch targets unless you build new ones. Gouge (4 s) needs the target to face you. Sprint (15 s) does not break Stealth. Evasion gives +50% dodge for 15 s. Blind (up to 10 s) breaks on damage. Vanish (10 s) removes movement-impairing effects, drops threat and allows Cheap Shot in combat; if an enemy melees you as you use it, you leave Stealth. Feint lowers threat a little; Distract (10 s) reduces their detection. Shank (off-hand) cannot miss, costs 5 Energy and returns 15 (25 at rank 2) every 10 s.",
       "tags": [
         "ROGUE"
       ],
@@ -3260,10 +3260,10 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Abilities Guide - Forever › Utility Abilities for Assassination Rogues",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-abilities",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:abilities"
       ],
@@ -3346,24 +3346,24 @@
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Assassination Enchants & Consumables - WoW: Forever › Best Assassination Rogue Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Assassination Enchants & Consumables - WoW: Forever › Best Assassination Rogue Enchants for Dungeons and Raids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue DPS Enchants and Consumables - WoW: Forever › Best Combat Rogue Enchants for Raiding in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Subtlety Rogue Enchants and Consumables - WoW: Forever › Best Subtlety Rogue Enchants for Leveling in WoW: Forever",
+          "ref": "Wowhead: Subtlety Rogue Enchants and Consumables - WoW: Forever › Best Subtlety Rogue Enchants for Dungeons and Raids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/enchants-consumables-pve-dps",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:enchants",
         "class:rogue:combat:enchants",
@@ -3403,32 +3403,32 @@
         "rogue instant poison",
         "rogue flasks"
       ],
-      "text_es": "Consumibles: elixir de agilidad (Elixir de la mangosta o Elixir de agilidad superior), fuerza o poder de ataque. Frascos: Frasco de precisión natural o Frasco de los Titanes. Comida: Salmón escama de sol pochado o Filete Golpeveloz. Poción de frenesí sublime a un objetivo; Poción de fuego de dragón o Poción de humo cáustico en área. Venenos: Asesinato, Veneno instantáneo en la principal y Veneno mortal en la secundaria; Sutileza al revés; Combate los invierte sin Veneno. Piedra de afilar elemental, Piedra de afilar densa y Piedrafuerte densa. Té de cardo: energía; explosivos: Dinamita densa.",
-      "text_en": "Consumables: Agility elixirs (Elixir of the Mongoose or Elixir of Greater Agility), Strength or attack power. Flasks: Flask of Natural Precision or Flask of the Titans. Food: Poached Sunscale Salmon or Swiftstrike Steak. Major Frenzy Potion for single target; Dragonfire Potion or Caustic Smog Potion for AoE. Poisons: Assassination, Instant Poison main-hand and Deadly Poison off-hand; Subtlety the other way round; Combat swaps them without Venom. Elemental Sharpening Stone, Dense Sharpening Stone and Dense Weightstone. Thistle Tea for Energy; explosives: Dense Dynamite.",
+      "text_es": "Elixir de la mangosta o Elixir de agilidad superior; fuerza o poder de ataque. Frascos: Frasco de precisión natural o Frasco de los Titanes; los naturales solo valen en 2 bandas nuevas. Comida: Salmón escama de sol pochado o Filete Golpeveloz. Poción de frenesí sublime a un objetivo; Poción de fuego de dragón o Poción de humo cáustico en área. Venenos: Asesinato, Veneno instantáneo (principal) y Veneno mortal (secundaria); Sutileza al revés; Combate invierte sin Veneno. Piedra de afilar elemental, Piedra de afilar densa, Piedrafuerte densa. Té de cardo: energía; explosivo: Dinamita densa.",
+      "text_en": "Agility: Elixir of the Mongoose or Elixir of Greater Agility. Strength or attack power. Flasks: Flask of Natural Precision or Flask of the Titans; natural flasks only work in the 2 new raids. Food: Poached Sunscale Salmon or Swiftstrike Steak. Major Frenzy Potion for single target; Dragonfire Potion or Caustic Smog Potion for AoE. Poisons: Assassination, Instant Poison (main-hand) and Deadly Poison (off-hand); Subtlety the reverse; Combat swaps them without Venom. Elemental Sharpening Stone, Dense Sharpening Stone and Dense Weightstone. Thistle Tea for Energy; explosives: Dense Dynamite.",
       "tags": [
         "ROGUE"
       ],
       "sources": [
         {
           "type": "editorial",
-          "ref": "Wowhead: Assassination Enchants & Consumables - WoW: Forever › Best Assassination Rogue Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Assassination Enchants & Consumables - WoW: Forever › Best Assassination Rogue Consumables for Dungeons and Raids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/enchants-consumables-pve-dps",
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Combat Rogue DPS Enchants and Consumables - WoW: Forever › Best Combat Rogue Consumables for Raiding in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/combat/enchants-consumables-pve-dps",
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         },
         {
           "type": "editorial",
-          "ref": "Wowhead: Subtlety Rogue Enchants and Consumables - WoW: Forever › Best Subtlety Rogue Consumables for Leveling in WoW: Forever",
+          "ref": "Wowhead: Subtlety Rogue Enchants and Consumables - WoW: Forever › Best Subtlety Rogue Consumables for Dungeons and Raids in WoW: Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/enchants-consumables-pve-dps",
-          "date": "2026-12-24"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:enchants",
         "class:rogue:combat:enchants",
