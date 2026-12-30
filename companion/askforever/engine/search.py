@@ -12,12 +12,13 @@ import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 
-from ..data.wowdb import normalize
-from .retriever import _ctx_level, _faction
+from ..data.wowdb import class_mask_from_name, normalize
+from .retriever import _class_mask_in_question, _class_name, _ctx_level, _faction
 
 LOGGER = logging.getLogger(__name__)
 
 MAX_SEARCHES = 4
+_CLASS_WORDS = ('clase', 'class', 'habilidad', 'hechizo', 'abilit', 'spell')
 
 TYPES = (
     'objeto', 'comprar', 'npc', 'jefe', 'mazmorra', 'mazmorras', 'nodo', 'pesca',
@@ -695,7 +696,7 @@ class _Search:
     def find_instructor(self, query):
         prof = self.profession(query)
         if prof is None:
-            return []
+            return self.class_trainer_lines(query)
         skill = _number(query.get('habilidad'))
         zone = self.zone_of(query)
         lines = [self.trainer_line(prof, skill, zone)]
@@ -704,6 +705,27 @@ class _Search:
         elif not lines[0]:
             lines.extend(self.rank_lines(prof))
         return lines
+
+    def class_trainer_lines(self, query):
+        """Instructores de la clase nombrada o, si solo dice «mi clase», de la del jugador."""
+        wanted = normalize(' '.join(filter(None, (
+            query.get('profesion'), query.get('texto'), query.get('en')))))
+        mask = _class_mask_in_question(wanted)
+        if mask is None and (not wanted or any(word in wanted for word in _CLASS_WORDS)):
+            mask = class_mask_from_name(self.ctx.get('class'))
+        if mask is None:
+            return []
+        names = {row['id']: row['name'] for row in self.db.class_trainers(
+            mask, self.faction, 'es' if self.es else 'en')}
+        zone = self.zone_of(query)
+        near = ((zone and self.npcs_near(names, zone[0])) or self.npcs_near(names))[:3]
+        if not near:
+            return []
+        label = _class_name(mask, 'es' if self.es else 'en')
+        return [self.t(f'Instructores de la clase {label} (enseñan sus habilidades nuevas), del '
+                       'más cercano al más lejano: ',
+                       f'{label} class trainers (they teach its new abilities), nearest first: ')
+                + '; '.join(f'{names[npc]} ({place})' for _, npc, place, _ in near) + '.']
 
     # --- Mazmorras y jefes ---------------------------------------------------------------
 

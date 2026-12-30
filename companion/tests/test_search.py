@@ -172,3 +172,41 @@ def test_a_chosen_talent_card_drops_the_request_to_choose(monkeypatch):
         facts.lines += [ask, 'Ramas de talentos de Druida: Equilibrio']
         answer._apply_plan(router.Plan(ids=[card]), facts, None, {}, 'esES', '')
         assert len(facts.lines) == left
+
+
+class Trainers(Searcher):
+    """Dos instructores de cazador y uno de mago, con el más cercano segundo en la base."""
+
+    def __init__(self):
+        super().__init__()
+        self.ctx = {'class': 'Cazador'}
+        self.faction = 'A'
+        self.db = self
+
+    def zone_name(self, zone_id, _lang):
+        return {148: 'Costa Oscura'}.get(zone_id)
+
+    def class_trainers(self, mask, _faction, _lang):
+        return {4: [{'id': 1, 'name': 'Lejana'}, {'id': 2, 'name': 'Cercano'}],
+                128: [{'id': 3, 'name': 'Maga'}]}.get(mask, [])
+
+    def npcs_near(self, ids, zone_id=None):
+        places = {2: (1, 2, 'Darnassus', 1657), 1: (9, 1, 'Costa Oscura', 148),
+                  3: (5, 3, 'Darnassus', 1657)}
+        return [places[npc] for npc in places if npc in ids
+                and zone_id in (None, places[npc][3])]
+
+
+@pytest.mark.parametrize('query, expected', [
+    ({'profesion': 'mi clase'}, ['Cercano (Darnassus)', 'Lejana (Costa Oscura)']),
+    ({'texto': 'cazador', 'zona': 'Costa Oscura'}, ['Lejana (Costa Oscura)']),
+    ({'profesion': 'mago'}, ['Maga (Darnassus)']),
+])
+def test_class_trainers_nearest_first(query, expected):
+    lines = Trainers().find_instructor(query)
+    assert len(lines) == 1
+    assert lines[0].endswith(': ' + '; '.join(expected) + '.')
+
+
+def test_class_trainers_leave_other_teachers_alone():
+    assert Trainers().find_instructor({'texto': 'maestro de armas'}) == []

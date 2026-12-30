@@ -268,7 +268,7 @@ def test_class_tutorial_only_for_that_class(rich_db):
 
 def test_domain_words_help_general_questions(rich_db):
     results = GuideIndex(rich_db).search('¿Qué significan los colores de los objetos?', 'es')
-    assert [ref for ref, _text in results] == ['gametip:223']
+    assert [ref for ref, _text in results] == ['section:colores-objetos', 'gametip:223']
 
 
 def test_retrieve_passes_player_context_to_guide(rich_db):

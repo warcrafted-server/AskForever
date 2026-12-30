@@ -415,6 +415,271 @@
         }
       ],
       "updated": "2026-11-20"
+    },
+    {
+      "id": "colores-objetos",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Colores de los objetos",
+      "title_en": "Item colours",
+      "summary_es": "Qué significa el color del nombre de un objeto: gris, blanco, verde, azul, morado, naranja.",
+      "summary_en": "What the colour of an item name means: grey, white, green, blue, purple, orange.",
+      "keywords_es": [
+        "colores de los objetos",
+        "color del nombre",
+        "objeto gris",
+        "objeto verde",
+        "objeto azul",
+        "objeto morado",
+        "calidad de objeto",
+        "rareza"
+      ],
+      "keywords_en": [
+        "item colours",
+        "item colors",
+        "grey item",
+        "green item",
+        "blue item",
+        "purple item",
+        "item quality"
+      ],
+      "text_es": "El color del nombre dice la calidad del objeto, de peor a mejor: gris (pobre), blanco (común), verde (no común), azul (raro), morado (épico) y naranja (legendario). Lo gris no sirve para nada más que venderlo a un comerciante. Lo blanco puede ser útil: hay materiales que se usan o se venden en la subasta. De verde en adelante, los objetos de equipo suelen traer mejoras; compara siempre con lo que llevas puesto y con tu nivel, porque un color mejor no siempre es mejor para tu clase.",
+      "text_en": "The name colour shows the item quality, from worst to best: grey (poor), white (common), green (uncommon), blue (rare), purple (epic) and orange (legendary). Grey items are only good for selling to a vendor. White ones can be useful: some are materials you use or sell at the auction house. From green up, gear usually brings bonuses; always compare it with what you wear and with your level, because a better colour is not always better for your class.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: ITEM_QUALITY0_DESC a ITEM_QUALITY5_DESC",
+          "date": "2026-12-30"
+        },
+        {
+          "type": "cliente",
+          "ref": "GameTips esES nº 223 y 224",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "colores-misiones",
+      "status": "verificado",
+      "chapter": 2,
+      "title_es": "Colores de las misiones",
+      "title_en": "Quest colours",
+      "summary_es": "Qué significa el color de una misión (gris, verde, amarillo, naranja, rojo) y los signos de los PNJ.",
+      "summary_en": "What a quest colour means (grey, green, yellow, orange, red) and the NPC marks.",
+      "keywords_es": [
+        "colores de las misiones",
+        "misión gris",
+        "misión verde",
+        "misión amarilla",
+        "misión naranja",
+        "misión roja",
+        "dificultad de la misión",
+        "interrogación azul"
+      ],
+      "keywords_en": [
+        "quest colours",
+        "quest colors",
+        "grey quest",
+        "green quest",
+        "yellow quest",
+        "orange quest",
+        "red quest",
+        "blue question mark"
+      ],
+      "text_es": "El color del título dice lo difícil que es la misión para tu nivel. Gris: su nivel es bastante más bajo que el tuyo y ya no da experiencia. Verde: fácil. Amarillo: de tu nivel, lo ideal para subir. Naranja: difícil, mejor con cuidado o con ayuda. Rojo: muy difícil, ve en grupo o vuelve con más nivel. El color cambia según subes. Un signo de interrogación azul sobre un PNJ indica una misión que se puede repetir.",
+      "text_en": "The title colour shows how hard the quest is for your level. Grey: its level is well below yours and it no longer gives experience. Green: easy. Yellow: around your level, ideal for levelling. Orange: hard, be careful or bring help. Red: very hard, go in a group or come back later. The colour changes as you level up. A blue question mark over an NPC marks a repeatable quest.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: TRIVIAL_QUESTS_FILTER_DESCRIPTION, TRIVIAL_QUEST_LABEL, OPTION_TOOLTIP_MAP_QUEST_DIFFICULTY",
+          "date": "2026-12-30"
+        },
+        {
+          "type": "cliente",
+          "ref": "GameTips esES nº 261",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "seguir-misiones",
+      "status": "verificado",
+      "chapter": 2,
+      "title_es": "Seguir una misión en el mapa",
+      "title_en": "Track a quest on the map",
+      "summary_es": "Ver en el mapa y en pantalla los objetivos de una misión, y qué activar si no aparecen.",
+      "summary_en": "See quest objectives on the map and on screen, and what to turn on if they are missing.",
+      "keywords_es": [
+        "seguir una misión",
+        "seguimiento de misión",
+        "ver misiones en el mapa",
+        "objetivos en el mapa",
+        "punto amarillo del minimapa",
+        "registro de misiones"
+      ],
+      "keywords_en": [
+        "track a quest",
+        "quest tracking",
+        "quests on the map",
+        "quest objectives on map",
+        "yellow dot on minimap",
+        "quest log"
+      ],
+      "text_es": "Abre el mapa y registro de misiones y haz Mayús + clic en la misión o en su icono: se añade al seguimiento en pantalla, y repitiéndolo se quita. Para ver en el mapa y el minimapa las zonas de los objetivos, activa en Opciones «Mostrar puntos de interés y objetivos de misión»; con la experiencia Clásica viene desactivado y con la Mejorada, activado. Un punto amarillo en el minimapa señala al PNJ que espera que le entregues una misión.",
+      "text_en": "Open the map and quest log and Shift-click the quest or its icon: it is added to the on-screen tracker, and doing it again removes it. To see objective areas on the map and minimap, turn on the quest objectives and points of interest setting in Options; it is off in the Classic experience and on in the Enhanced one. A yellow dot on the minimap marks the NPC waiting for you to turn in a quest.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: MAP_AND_QUEST_LOG, QUEST_WATCH_TOOLTIP, OPTION_TOOLTIP_MAP_TRACK_QUEST, OPTIONS_MENU_QUEST_POIS_TEXT, EXPERIENCE_PRESET_CLASSIC_QUEST_POI, EXPERIENCE_PRESET_ENHANCED_QUEST_POI",
+          "date": "2026-12-30"
+        },
+        {
+          "type": "cliente",
+          "ref": "GameTips esES nº 393 y 394",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "atajos-teclado",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Cambiar las teclas",
+      "title_en": "Change key bindings",
+      "summary_es": "Asignar una tecla a una habilidad o acción: atajos de teclado y modo de atajo rápido.",
+      "summary_en": "Bind a key to an ability or action: key bindings and quick keybind mode.",
+      "keywords_es": [
+        "cambiar teclas",
+        "atajos de teclado",
+        "asignar tecla",
+        "configurar teclas",
+        "poner una tecla a una habilidad",
+        "teclas de la barra"
+      ],
+      "keywords_en": [
+        "key bindings",
+        "keybinds",
+        "change keys",
+        "bind a key",
+        "quick keybind mode"
+      ],
+      "text_es": "Pulsa Esc, entra en Opciones y abre «Atajos de teclado». Elige la acción, pulsa la tecla que quieras y queda asignada; con Esc se le quita. Para las barras de acción hay un camino más corto: el botón «Modo de atajo de t. rápido» de esa misma página. Con él, pon el ratón encima de un botón de la barra y pulsa la tecla que quieras para ese botón.",
+      "text_en": "Press Esc, open Options and go to «Keybindings». Choose the action, press the key you want and it is set; Esc clears it. For action bars there is a shorter way: the «Quick Keybind Mode» button on that same page. With it, hover over a bar button and press the key you want for it.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: GAMEMENU_OPTIONS, SETTINGS_KEYBINDINGS_LABEL, PRESS_KEY_TO_BIND, ESCAPE_TO_UNBIND, SETTINGS_QUICK_KEYBIND_BUTTON, QUICK_KEYBIND_DESCRIPTION",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "objetos-ligados",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Objetos que se ligan",
+      "title_en": "Soulbound items",
+      "summary_es": "Qué significa «se liga al equiparlo», «al recogerlo» o «ligado», y si se puede vender o dar.",
+      "summary_en": "What bind on equip, bind on pickup and soulbound mean, and whether you can sell or give it.",
+      "keywords_es": [
+        "se liga al equiparlo",
+        "se liga al recogerlo",
+        "se liga al usarlo",
+        "objeto ligado",
+        "ligado al personaje",
+        "vender un objeto ligado"
+      ],
+      "keywords_en": [
+        "bind on equip",
+        "bind on pickup",
+        "bind on use",
+        "soulbound",
+        "boe",
+        "bop"
+      ],
+      "text_es": "Un objeto ligado es solo de tu personaje: no se puede dar, enviar ni subastar a otros jugadores, aunque sí venderlo a un comerciante si tiene precio. El propio objeto dice cuándo se liga. «Se liga al recogerlo»: en cuanto lo coges. «Se liga al equiparlo»: solo cuando te lo pones; hasta entonces lo puedes vender en la subasta o dar. «Se liga al usarlo»: cuando lo usas. Antes de equiparte algo valioso, piensa si prefieres venderlo.",
+      "text_en": "A soulbound item belongs only to your character: you cannot trade, mail or auction it to other players, though you can sell it to a vendor if it has a price. The item says when it binds. Binds when picked up: as soon as you loot it. Binds when equipped: only when you put it on; until then you can auction it or give it away. Binds when used: when you use it. Before equipping something valuable, consider selling it instead.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: ITEM_BIND_ON_EQUIP, ITEM_BIND_ON_USE, ITEM_BIND_ON_PICKUP, ITEM_SOULBOUND",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "hermandad-unirse",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Entrar en una hermandad o crearla",
+      "title_en": "Join or create a guild",
+      "summary_es": "Cómo unirse a una hermandad, dónde buscarla y qué hace falta para fundar una.",
+      "summary_en": "How to join a guild, where to look for one and what you need to found one.",
+      "keywords_es": [
+        "unirme a una hermandad",
+        "entrar en una hermandad",
+        "buscar hermandad",
+        "crear una hermandad",
+        "fundar hermandad",
+        "carta de hermandad"
+      ],
+      "keywords_en": [
+        "join a guild",
+        "find a guild",
+        "guild finder",
+        "create a guild",
+        "found a guild",
+        "guild charter"
+      ],
+      "text_es": "Para entrar en una hermandad, alguien de ella con permiso tiene que invitarte; te sale una ventana y la aceptas. Pregunta en el chat de las ciudades o a la gente con la que juegas, o mira en la ventana «Hermandad y comunidades», donde el juego tiene un buscador de hermandad para encontrar una y pedir entrar. Para fundar la tuya, compra una carta de hermandad al maestro de hermandades de una capital, reúne las firmas que pide (9) y devuélvesela.",
+      "text_en": "To join a guild, a member with permission has to invite you; a window pops up and you accept it. Ask in city chat or the people you play with, or look in the «Guild & Communities» window, where the game has a guild finder to look for one and apply. To found your own, buy a guild charter from the guild master NPC in a capital, collect the signatures it asks for (9) and return it.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: GUILD_INVITATION, COMMUNITIES_FRAME_TITLE, COMMUNITIES_GUILD_FINDER, COMMUNITIES_GUILD_FINDER_FRAME_FIND_A_GUILD, GUILD_REGISTRAR_PURCHASE_TEXT",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "personaje-atascado",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Personaje atascado",
+      "title_en": "Character stuck",
+      "summary_es": "Qué hacer si el personaje se queda atascado y no puede moverse o salir de un sitio.",
+      "summary_en": "What to do if your character is stuck and cannot move or leave a place.",
+      "keywords_es": [
+        "personaje atascado",
+        "estoy atascado",
+        "me he quedado atascado",
+        "no puedo salir",
+        "no me puedo mover",
+        "desatascar"
+      ],
+      "keywords_en": [
+        "character stuck",
+        "i am stuck",
+        "unstuck",
+        "cannot move",
+        "cannot get out"
+      ],
+      "text_es": "Usa la piedra de hogar: te lleva a la posada donde la tengas puesta. Si está en reutilización, pulsa Esc, entra en Ayuda y busca «¡Personaje atascado!»: además de la piedra, ofrece teletransportarte al cementerio más cercano, pero tu personaje muere al hacerlo. Si has perdido la piedra de hogar, un posadero te da otra.",
+      "text_en": "Use your hearthstone: it takes you to the inn where it is set. If it is on cooldown, press Esc, open Help and look for the stuck character option: besides the hearthstone, it offers to teleport you to the nearest graveyard, but your character dies when you do it. If you lost your hearthstone, an innkeeper gives you another.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "GlobalStrings esES: GAMEMENU_HELP, HELPFRAME_STUCK_TITLE, HELPFRAME_STUCK_HEARTHSTONE, HELPFRAME_STUCK_GRAVEYARD",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
     }
   ]
 }
