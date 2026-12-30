@@ -37,7 +37,7 @@ The CurseForge project already exists: a new version is just a **file upload** t
 | Source | https://github.com/warcrafted-server/AskForever |
 | Issues | https://github.com/warcrafted-server/AskForever/issues |
 | Logo | `docs/img/logo.png` (400x400) |
-| Screenshots | `docs/img/v0.4.0-chat-consejos.png`, `docs/img/v0.4.0-chat-build.png`, `docs/img/v0.4.0-chat-misiones.png`, `docs/img/v0.4.0-app-ventana.png`, `docs/img/v0.3.0-install-first-run.png` |
+| Screenshots | `askforever-1.jpg` to `askforever-5.jpg` (1280x720, in `addons-web/curseforge/askforever/`), made from `docs/img/v0.5.0-chat-en-*.png` |
 
 In the description, link only to pages of the GitHub project (no direct download links).
 
@@ -118,6 +118,6 @@ El proyecto de CurseForge ya existe: una versión nueva es solo **subir un archi
 | Código | https://github.com/warcrafted-server/AskForever |
 | Incidencias | https://github.com/warcrafted-server/AskForever/issues |
 | Logo | `docs/img/logo.png` (400x400) |
-| Capturas | `docs/img/v0.4.0-chat-consejos.png`, `docs/img/v0.4.0-chat-build.png`, `docs/img/v0.4.0-chat-misiones.png`, `docs/img/v0.4.0-app-ventana.png`, `docs/img/v0.3.0-install-first-run.png` |
+| Capturas | `askforever-1.jpg` a `askforever-5.jpg` (1280x720, en `addons-web/curseforge/askforever/`), hechas con `docs/img/v0.5.0-chat-en-*.png` |
 
 En la descripción, enlaza solo a páginas del proyecto en GitHub (sin enlaces de descarga directa).

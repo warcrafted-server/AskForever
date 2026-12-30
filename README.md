@@ -19,11 +19,11 @@
 ### What it does
 AskForever knows your level, faction and zone, uses verified data from the game database (no guessing) and computes routes with flights and transports. The addon sends your question to **AskForever App**, which asks the AI and shows the answer in the conversation of the addon window.
 
-![Advice for your character, in the addon window](docs/img/v0.4.0-chat-consejos.png)
+![Travel route and nearby copper, in the addon window](docs/img/v0.5.0-chat-en-travel.png)
 
-![A complete build, one line per talent tree](docs/img/v0.4.0-chat-build.png)
+![Talents to level up at your level](docs/img/v0.5.0-chat-en-talents.png)
 
-![Quests of your zone for your level, with who gives them and where](docs/img/v0.4.0-chat-misiones.png)
+![Quests of your zone for your level, with who gives them and where](docs/img/v0.5.0-chat-en-quests.png)
 
 ![AskForever App window](docs/img/v0.4.0-app-ventana.png)
 
@@ -76,11 +76,11 @@ AI answers may contain mistakes; double-check important details in game. Blizzar
 ### Qué hace
 AskForever conoce tu nivel, facción y zona, usa datos verificados de la base de datos del juego (no inventa) y calcula rutas con vuelos y transportes. El addon envía tu pregunta a **AskForever App**, que consulta a la IA y muestra la respuesta en la conversación de la ventana del addon.
 
-![Consejos para tu personaje, en la ventana del addon](docs/img/v0.4.0-chat-consejos.png)
+![Ruta de viaje y cobre cercano, en la ventana del addon](docs/img/v0.5.0-chat-es-viaje.png)
 
-![Una build completa, una línea por rama de talentos](docs/img/v0.4.0-chat-build.png)
+![Talentos para subir según tu nivel](docs/img/v0.5.0-chat-es-talentos.png)
 
-![Misiones de tu zona para tu nivel, con quién las da y dónde](docs/img/v0.4.0-chat-misiones.png)
+![Misiones de tu zona para tu nivel, con quién las da y dónde](docs/img/v0.5.0-chat-es-misiones.png)
 
 ![Ventana de AskForever App](docs/img/v0.4.0-app-ventana.png)
 
