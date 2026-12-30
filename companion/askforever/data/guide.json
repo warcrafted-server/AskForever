@@ -259,6 +259,267 @@
       "updated": "2026-11-15"
     },
     {
+      "id": "legacy-arbol-profesiones",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Ventajas Legacy: árbol de Profesiones",
+      "title_en": "Legacy perks: Professions tree",
+      "summary_es": "Qué hace cada ventaja de Profesiones: materiales, subir oficios, cocina, pesca y descuentos.",
+      "summary_en": "What each Professions perk does: materials, skill-ups, cooking, fishing and discounts.",
+      "keywords_es": [
+        "arbol de profesiones legacy",
+        "cosecha generosa",
+        "horas extra",
+        "regateando",
+        "bonus de rendimiento",
+        "maestro cocinero",
+        "maestro de los cebos",
+        "estudio dedicado"
+      ],
+      "keywords_en": [
+        "professions tree",
+        "bountiful harvest",
+        "working overtime",
+        "bartering",
+        "performance bonus",
+        "master chef",
+        "luremaster",
+        "dedicated study"
+      ],
+      "text_es": "Desde el primer punto: Cosecha generosa (5 rangos): +20 % por punto de probabilidad de materiales escasos en minería, herboristería y desuello. Horas extra (5): +4 % por punto de probabilidad de subir habilidad en los oficios. Con 5 puntos gastados en el árbol: Regateando (2): los vendedores cobran un 5 / 10 % menos. Bonus de rendimiento (3, pide Cosecha generosa al máximo): 5 / 10 / 15 % de recibir doble Favor de mercader al entregar un cajón. Maestro cocinero (5): 10 % por punto de cocinar un objeto de más. Maestro de los cebos (2): 25 / 50 % de sacar un pez de más con cebo. Con 10 puntos: Estudio dedicado (1, pide Regateando al máximo): sube 1 punto tu oficio más bajo cada 23 h.",
+      "text_en": "From the first point: Bountiful Harvest (5 ranks): +20% per point chance to find Scarce materials with Mining, Herbalism and Skinning. Working Overtime (5): +4% per point chance to gain tradeskill skill. With 5 points spent in the tree: Bartering (2): vendors charge 5 / 10% less. Performance Bonus (3, needs Bountiful Harvest maxed): 5 / 10 / 15% chance of double Merchant's Favor when turning in a crate. Master Chef (5): 10% per point to cook an extra item. Luremaster (2): 25 / 50% to catch an extra fish with a lure. With 10 points: Dedicated Study (1, needs Bartering maxed): +1 to your lowest tradeskill every 23 h.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
+      "id": "legacy-arbol-aventura",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Ventajas Legacy: árbol de Aventura",
+      "title_en": "Legacy perks: Adventure tree",
+      "summary_es": "Qué hace cada ventaja de Aventura: experiencia descansada, talentos antes, curarse al matar y vuelos.",
+      "summary_en": "What each Adventure perk does: rested XP, earlier talents, healing on kills and flights.",
+      "keywords_es": [
+        "arbol de aventura",
+        "bien descansado",
+        "emocion de la aventura",
+        "talentoso",
+        "alerta maxima",
+        "guia de campo",
+        "medicina de campo",
+        "viajero frecuente"
+      ],
+      "keywords_en": [
+        "adventure tree",
+        "well rested",
+        "thrill of adventure",
+        "talented",
+        "high alert",
+        "field guide",
+        "field medicine",
+        "frequent flier"
+      ],
+      "text_es": "Desde el primer punto: Emoción de la aventura (5 rangos): al matar a un enemigo no trivial recuperas un 1 % por punto de salud y maná máximos en 10 s; no funciona en mazmorras, bandas ni campos de batalla. Bien descansado (5): la experiencia de descanso se acumula un 4 % por punto más rápido y su límite sube lo mismo. Con 5 puntos gastados en el árbol: Talentoso (5, pide Bien descansado al máximo): puntos de talento desde el nivel 9 / 8 / 7 / 6 / 5 en vez del 10; el máximo sigue siendo 51. Medicina de campo (2): Vendaje reciente dura 5 / 10 s menos. Alerta máxima (2): detectas mejor el Sigilo. Guía de campo (3): 8 / 17 / 25 % menos de espera al añadir funciones al campamento. Con 10 puntos: Viajero frecuente (1, pide Guía de campo al máximo): vuelos un 50 % más baratos y un 20 % más rápidos.",
+      "text_en": "From the first point: Thrill of Adventure (5 ranks): killing a non-trivial enemy restores 1% per point of maximum health and mana over 10 sec; no effect in dungeons, raids or battlegrounds. Well Rested (5): rested XP builds 4% per point faster and its cap rises by the same. With 5 points spent in the tree: Talented (5, needs Well Rested maxed): talent points from level 9 / 8 / 7 / 6 / 5 instead of 10; the maximum is still 51. Field Medicine (2): Recently Bandaged lasts 5 / 10 sec less. High Alert (2): you detect Stealth better. Field Guide (3): 8 / 17 / 25% shorter cooldown on adding Camp features. With 10 points: Frequent Flier (1, needs Field Guide maxed): flights cost 50% less and are 20% faster.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
+      "id": "legacy-arbol-ingenio",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "Ventajas Legacy: árbol de Ingenio",
+      "title_en": "Legacy perks: Resourcefulness tree",
+      "summary_es": "Qué hace cada ventaja de Ingenio: comida, reparaciones, honor, reputación y componentes.",
+      "summary_en": "What each Resourcefulness perk does: food, repairs, honor, reputation and reagents.",
+      "keywords_es": [
+        "arbol de ingenio",
+        "gastronomia",
+        "este muerto esta muy vivo",
+        "refuerzo",
+        "por gran honor",
+        "permanencia",
+        "diplomatico",
+        "ahorro de componentes"
+      ],
+      "keywords_en": [
+        "resourcefulness tree",
+        "gourmand",
+        "the quick and the dead",
+        "reinforce",
+        "for great honor",
+        "permanence",
+        "diplomat",
+        "reagent economy"
+      ],
+      "text_es": "Desde el primer punto: Gastronomía (3 rangos): los beneficios de la comida duran un 33 / 67 / 100 % más. Este muerto está muy vivo (2): corres más estando muerto (5 / 10 %) y al resucitar tus hechizos beneficiosos no cuestan nada durante 1 / 2 min. Refuerzo (5): un 8 % por punto menos de pérdida de durabilidad al morir. Con 5 puntos gastados en el árbol: Diplomático (5): +2 % de reputación por punto. Por gran honor (5): +2 % de honor por punto. Permanencia (2, pide Gastronomía al máximo): tus beneficios largos de grupo y los del campamento duran un 50 / 100 % más. Con 10 puntos: Ahorro de componentes (1, pide Este muerto está muy vivo al máximo): tus facultades de clase no gastan componentes de vendedor.",
+      "text_en": "From the first point: Gourmand (3 ranks): food buffs last 33 / 67 / 100% longer. The Quick and the Dead (2): you move faster while dead (5 / 10%) and after resurrecting your helpful spells are free for 1 / 2 min. Reinforce (5): 8% per point less durability loss on death. With 5 points spent in the tree: Diplomat (5): +2% reputation per point. For Great Honor (5): +2% Honor per point. Permanence (2, needs Gourmand maxed): your long group buffs and Camp benefits last 50 / 100% longer. With 10 points: Reagent Economy (1, needs The Quick and the Dead maxed): your class abilities need no vendor reagents.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
+      "id": "legacy-gastar-subir",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "En qué gastar puntos Legacy para subir de nivel",
+      "title_en": "Where to spend Legacy points for leveling",
+      "summary_es": "Orden recomendado para subir de nivel y ganar experiencia, con pocos puntos o con los 16.",
+      "summary_en": "Recommended order for leveling and XP, with a few points or all 16.",
+      "keywords_es": [
+        "puntos legacy para subir",
+        "puntos de legado para subir",
+        "legado experiencia",
+        "gastar puntos legacy",
+        "gastar puntos de legado",
+        "donde poner puntos de legado",
+        "mejor ventaja legacy"
+      ],
+      "keywords_en": [
+        "legacy points for leveling",
+        "spend legacy points",
+        "best legacy perk",
+        "legacy xp",
+        "legacy perks for leveling",
+        "where to put legacy points"
+      ],
+      "text_es": "Recomendación para subir de nivel, según cuántos puntos tengas. Con menos de 10: ponlos en Emoción de la aventura (árbol de Aventura), que se nota desde el primer punto, y cuando esté a 5, en Bien descansado. Con 10 o más: Bien descansado 5/5, Talentoso 5/5, Emoción de la aventura 5/5 y Medicina de campo 1/2. Ninguna ventaja da más experiencia por muerte ni por misión: Bien descansado solo mejora la de descanso, útil si juegas a ratos y paras en posadas. Cambiar los puntos cuesta oro.",
+      "text_en": "Recommendation for leveling, depending on how many points you have. Fewer than 10: put them in Thrill of Adventure (Adventure tree), which helps from the first point, and once it is 5/5, in Well Rested. With 10 or more: Well Rested 5/5, Talented 5/5, Thrill of Adventure 5/5 and Field Medicine 1/2. No perk gives more XP per kill or per quest: Well Rested only improves rested XP, useful if you play in short sessions and log out at inns. Changing points costs gold.",
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Orden de gasto recomendado de la guía de legado de Campfire Addons",
+          "url": "https://campfire.techmarc.es/legacy",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
+      "id": "legacy-gastar-oro",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "En qué gastar puntos Legacy para oro y oficios",
+      "title_en": "Where to spend Legacy points for gold and tradeskills",
+      "summary_es": "Orden recomendado para ganar oro, recolectar o fabricar con los puntos de legado.",
+      "summary_en": "Recommended order for making gold, gathering or crafting with Legacy points.",
+      "keywords_es": [
+        "puntos legacy para oro",
+        "puntos de legado para oro",
+        "puntos de legado oro",
+        "legado ganar oro",
+        "legado oficios",
+        "legado profesiones",
+        "legado mineria"
+      ],
+      "keywords_en": [
+        "legacy points for gold",
+        "legacy gold",
+        "legacy perks for gold",
+        "legacy gathering",
+        "legacy professions",
+        "legacy crafting"
+      ],
+      "text_es": "Recomendación. Para ganar oro con minería, herboristería o desuello: Cosecha generosa 5/5 (más materiales escasos para vender, se nota desde el primer punto), Bonus de rendimiento 3/3, Regateando 2/2, Estudio dedicado 1/1 y Horas extra 5/5. Para fabricar: Horas extra 5/5, Regateando 2/2, Maestro cocinero 3/5 y Estudio dedicado 1/1. Todas están en el árbol de Profesiones. Si no tienes un oficio de recolección, Cosecha generosa no te da nada. Ninguna ventaja aumenta el oro que sueltan los enemigos.",
+      "text_en": "Recommendation. To make gold with Mining, Herbalism or Skinning: Bountiful Harvest 5/5 (more Scarce materials to sell, helps from the first point), Performance Bonus 3/3, Bartering 2/2, Dedicated Study 1/1 and Working Overtime 5/5. For crafting: Working Overtime 5/5, Bartering 2/2, Master Chef 3/5 and Dedicated Study 1/1. All of them are in the Professions tree. Without a gathering profession, Bountiful Harvest gives you nothing. No perk increases the gold enemies drop.",
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Orden de gasto recomendado de la guía de legado de Campfire Addons",
+          "url": "https://campfire.techmarc.es/legacy",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
+      "id": "legacy-gastar-mazmorras",
+      "status": "verificado",
+      "chapter": 1,
+      "title_es": "En qué gastar puntos Legacy para mazmorras y JcJ",
+      "title_en": "Where to spend Legacy points for dungeons and PvP",
+      "summary_es": "Orden recomendado para mazmorras, bandas y JcJ según la clase.",
+      "summary_en": "Recommended order for dungeons, raids and PvP by class.",
+      "keywords_es": [
+        "puntos legacy para mazmorras",
+        "puntos de legado para mazmorras",
+        "legado bandas",
+        "legado jcj",
+        "legado pvp",
+        "legado honor",
+        "legado a nivel 60"
+      ],
+      "keywords_en": [
+        "legacy points for dungeons",
+        "legacy raids",
+        "legacy pvp",
+        "legacy honor",
+        "legacy perks at 60",
+        "legacy dungeons"
+      ],
+      "text_es": "Recomendación, en el árbol de Ingenio. Mazmorras y bandas. Pícaro, chamán y brujo: Este muerto está muy vivo 2/2, Refuerzo 5/5, Gastronomía 3/3, Ahorro de componentes 1/1 y Diplomático 5/5. Paladín, sacerdote, mago y druida: Este muerto está muy vivo 2/2, Gastronomía 3/3, Permanencia 2/2, Refuerzo 5/5, Ahorro de componentes 1/1 y Diplomático 3/5. Guerrero y cazador: Este muerto está muy vivo 2/2, Refuerzo 5/5, Gastronomía 3/3, Diplomático 5/5 y Por gran honor 1/5. JcJ: Este muerto está muy vivo 2/2, Gastronomía 3/3, Por gran honor 5/5, Diplomático 5/5 y Ahorro de componentes 1/1 (guerrero y cazador, Refuerzo 1/5 en su lugar).",
+      "text_en": "Recommendation, in the Resourcefulness tree. Dungeons and raids. Rogue, shaman and warlock: The Quick and the Dead 2/2, Reinforce 5/5, Gourmand 3/3, Reagent Economy 1/1 and Diplomat 5/5. Paladin, priest, mage and druid: The Quick and the Dead 2/2, Gourmand 3/3, Permanence 2/2, Reinforce 5/5, Reagent Economy 1/1 and Diplomat 3/5. Warrior and hunter: The Quick and the Dead 2/2, Reinforce 5/5, Gourmand 3/3, Diplomat 5/5 and For Great Honor 1/5. PvP: The Quick and the Dead 2/2, Gourmand 3/3, For Great Honor 5/5, Diplomat 5/5 and Reagent Economy 1/1 (warrior and hunter, Reinforce 1/5 instead).",
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Orden de gasto recomendado de la guía de legado de Campfire Addons",
+          "url": "https://campfire.techmarc.es/legacy",
+          "date": "2026-12-29"
+        },
+        {
+          "type": "cliente",
+          "ref": "Árbol de ventajas Legacy: rangos, requisitos y descripciones de los hechizos (wowdata)",
+          "date": "2026-12-29"
+        }
+      ],
+      "updated": "2026-12-30",
+      "topics": [
+        "general:legacy-system"
+      ]
+    },
+    {
       "id": "preajuste-experiencia",
       "status": "verificado",
       "chapter": 1,
@@ -676,6 +937,39 @@
         {
           "type": "cliente",
           "ref": "GlobalStrings esES: GAMEMENU_HELP, HELPFRAME_STUCK_TITLE, HELPFRAME_STUCK_HEARTHSTONE, HELPFRAME_STUCK_GRAVEYARD",
+          "date": "2026-12-30"
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "general-banco-gremio-precios",
+      "chapter": 1,
+      "status": "editorial",
+      "title_es": "Precio de las pestañas del banco de hermandad",
+      "title_en": "Guild bank tab prices",
+      "summary_es": "Lo que cuesta cada pestaña del banco de hermandad.",
+      "summary_en": "What each guild bank tab costs.",
+      "keywords_es": [
+        "precio pestaña banco de hermandad",
+        "cuanto cuesta banco de hermandad",
+        "segunda pestaña",
+        "comprar pestaña hermandad",
+        "desbloquear pestaña"
+      ],
+      "keywords_en": [
+        "guild bank tab cost",
+        "guild bank tab price",
+        "second guild bank tab",
+        "buy guild bank tab",
+        "unlock guild tab"
+      ],
+      "text_es": "Precio de cada pestaña del banco de hermandad según los datos del juego: la primera, 100 de oro; la segunda, 250; la tercera, 500; la cuarta, 1000; la quinta, 2500, y la sexta, 5000. Conseguir las seis cuesta 9350 de oro en total. El precio definitivo es el que enseña la ventana del banco antes de comprar.",
+      "text_en": "Price of each guild bank tab in the game data: first, 100 gold; second, 250; third, 500; fourth, 1000; fifth, 2500; and sixth, 5000. All six cost 9350 gold in total. The final price is the one the bank window shows before buying.",
+      "sources": [
+        {
+          "type": "cliente",
+          "ref": "BankTab (BankType 1), OrderIndex 0-5: Cost",
           "date": "2026-12-30"
         }
       ],

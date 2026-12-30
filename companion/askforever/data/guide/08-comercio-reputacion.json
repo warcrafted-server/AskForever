@@ -1154,6 +1154,58 @@
         "section:11532e544931ffbb05f1b2ef7cea097041d7638c",
         "section:5f8296f550758fd42c191305ffa743f320439983"
       ]
+    },
+    {
+      "id": "comercio-ganar-oro",
+      "chapter": 8,
+      "status": "editorial",
+      "title_es": "Cómo ganar oro subiendo de nivel",
+      "title_en": "How to make gold while leveling",
+      "summary_es": "Recolectar y vender, Escrituras del artesano y no gastar de más.",
+      "summary_en": "Gather and sell, Craftsman's Writs and avoiding needless spending.",
+      "keywords_es": [
+        "ganar oro",
+        "conseguir oro",
+        "hacer oro",
+        "sacar oro",
+        "farmear oro",
+        "ganar dinero",
+        "oro para la montura",
+        "mas oro"
+      ],
+      "keywords_en": [
+        "make gold",
+        "earn gold",
+        "get gold",
+        "farm gold",
+        "gold making",
+        "make money",
+        "gold for mount",
+        "more gold"
+      ],
+      "text_es": "Recolecta mientras subes con dos de estas: Minería, Herboristería y Desuello, y vende los materiales en la casa de subastas. Completa Escrituras del artesano: además de reputación dan una faltriquera con hasta 1 oro las de Oficial, 2 oro y 50 plata las de Experto (nivel 20) y 6 oro las de Artesano (nivel 35); si comprar escritura y objetos cuesta menos que eso, ganas la diferencia. Vende a un vendedor el botín gris y, antes de vender piezas verdes o telas, mira su precio en la subasta. Ahorra para la montura y no compres hechizos que no usas.",
+      "text_en": "Gather as you level with two of these: Mining, Herbalism and Skinning, and sell the materials at the auction house. Complete Craftsman's Writs: besides reputation they give a pouch with up to 1 gold (Journeyman), 2 gold 50 silver (Expert, level 20) and 6 gold (Artisan, level 35); if buying the writ and items costs less than that, you keep the difference. Sell gray loot to a vendor and check auction prices before selling green items or cloth. Save for your mount and skip spells you do not use.",
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Craftsman's Writs:  Recipes, Rewards & Routes - WoW: Forever › Rewards from Craftsman's Writs in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/professions/craftsmans-writs-overview-recipes-rewards",
+          "date": "2026-12-28"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Azeroth Commerce Authority Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Best way to earn Reputation with the Azeroth Commerce Authority",
+          "url": "https://www.wowhead.com/forever/guide/azeroth-commerce-authority-reputation-professions",
+          "date": "2026-12-09"
+        },
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Durotar Supply and Logistics Guide: Waylaid Supply Crates, Location, Rewards - WoW: Forever › Best way to earn Reputation with Durotar Supply & Logistics",
+          "url": "https://www.wowhead.com/forever/guide/durotar-supply-and-logistics-reputation-professions",
+          "date": "2026-12-09"
+        }
+      ],
+      "updated": "2026-12-30"
     }
   ]
 }
