@@ -182,6 +182,11 @@ function ns.UI.CreateButton(parent, text, width, height, onClick)
     elseif button.label then
         button.label:SetText(text or '')
     end
+    -- En otros idiomas el texto puede no caber en el ancho pensado para el inglés.
+    local textWidth = button.GetTextWidth and button:GetTextWidth()
+    if type(textWidth) == 'number' and textWidth + 24 > width and width > 40 then
+        button:SetWidth(textWidth + 24)
+    end
     button:SetScript('OnClick', function(self)
         if onClick then
             onClick(self)

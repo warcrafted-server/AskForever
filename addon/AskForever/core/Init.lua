@@ -20,15 +20,10 @@ local function ApplyDefaults(target, defaults)
     end
 end
 
-local function GetAddonVersion()
-    if C_AddOns and C_AddOns.GetAddOnMetadata then
-        return C_AddOns.GetAddOnMetadata(ADDON, 'Version')
-    end
-    return GetAddOnMetadata(ADDON, 'Version')
-end
-
+local ALIASES = { enGB = 'enUS', esMX = 'esES' }
 local locale = GetLocale()
-local strings = ((locale == 'esES' or locale == 'esMX') and ns.L_esES) or ns.L_enUS or {}
+locale = ALIASES[locale] or locale
+local strings = ns['L_' .. locale] or ns.L_enUS
 
 ns.L = setmetatable({}, {
     __index = function(_, key)
@@ -56,8 +51,7 @@ eventFrame:SetScript('OnEvent', function(self, event, addonName)
         AskForeverDB = {}
     end
     ApplyDefaults(AskForeverDB, DEFAULTS)
-
-    print(ns.L.ADDON_LOADED_MSG:format(GetAddonVersion() or '?'))
+    AskForeverDB.appNotice = nil
 end)
 
 local loginFrame = CreateFrame('Frame')
@@ -69,9 +63,5 @@ loginFrame:SetScript('OnEvent', function(self)
     local ok, loaded = pcall(isLoaded, other)
     if ok and loaded then
         print(ns.L.MSG_TWO_COPIES:format(other))
-    end
-    if AskForeverDB.appNotice ~= '0.4' then
-        DEFAULT_CHAT_FRAME:AddMessage(ns.L.APP_NOTICE, 0.902, 0.722, 0.290)
-        AskForeverDB.appNotice = '0.4'
     end
 end)

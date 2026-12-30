@@ -34,7 +34,7 @@ Necesitas:
 
 La carpeta del addon también incluye `README.txt` y una carpeta `docs` con esta guía y el informe de seguridad y transparencia de datos.
 
-La primera vez que entres al juego con el addon, AskForever muestra una ventana de bienvenida con estos pasos y enlaces a AskForever App y a la guía de la clave gratuita. Puedes abrirla de nuevo cuando quieras con `/af help` o el botón **?** de la ventana del addon.
+La primera vez que entres al juego con el addon, AskForever muestra una ventana de bienvenida con estos pasos y enlaces a AskForever App y a la guía de la clave gratuita. Puedes abrirla de nuevo cuando quieras con el botón **?** de la ventana del addon.
 
 ## 2. Instalar AskForever App
 
@@ -81,7 +81,7 @@ La lista de actividad muestra eventos recientes en lenguaje sencillo. **Abrir re
 
 1. Mantén **AskForever App en marcha** mientras juegas; el addon la necesita para responder preguntas.
 2. Abre WoW Forever e inicia sesión.
-3. En el juego, escribe `/af` (o `/askforever`) en el chat del juego y pulsa Enter, o haz clic en el botón **AskForever** del minimapa. Se abre la ventana del chat de AskForever.
+3. En el juego, haz clic en el botón **AskForever** del minimapa. Se abre la ventana del chat de AskForever. Con el botón derecho sale el menú: conversación nueva, ayuda, opciones y acerca de.
 4. Escribe tu pregunta en esa ventana y pulsa Enter. Por ejemplo: *¿Por dónde voy a Baldíos?*
 5. La respuesta aparece en la conversación de la ventana del addon, con párrafos y viñetas.
 
@@ -109,7 +109,7 @@ Windows SmartScreen es el sistema de avisos integrado de Windows. Puede mostrar 
 ## Uso diario
 
 - Mantén AskForever App en marcha mientras juegas. Al cerrar su ventana, queda en la bandeja del sistema; el addon necesita la app en marcha para responder.
-- Usa `/af` o el botón del minimapa para preguntar.
+- Haz clic en el botón del minimapa para preguntar.
 - La respuesta aparece a la derecha durante unos segundos. Usa el modo Ventana o Pantalla completa (ventana).
 - Desplázate por la conversación con la rueda del ratón encima o con los botones de flecha; cambia el tamaño de la ventana del addon desde la esquina inferior derecha.
 - Para salir de AskForever App, haz clic derecho en su icono de la bandeja del sistema, elige **Salir** y confirma.

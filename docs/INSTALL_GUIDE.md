@@ -34,7 +34,7 @@ You need:
 
 The addon folder also includes `README.txt` and a `docs` folder with this guide and the security and data transparency report.
 
-The first time you enter the game with the addon, AskForever shows a welcome window with these steps and links to AskForever App and the free key guide. You can open it again at any time with `/af help` or the **?** button in the addon window.
+The first time you enter the game with the addon, AskForever shows a welcome window with these steps and links to AskForever App and the free key guide. You can open it again at any time with the **?** button in the addon window.
 
 ## 2. Install AskForever App
 
@@ -81,7 +81,7 @@ The activity list reports recent events in plain language. **Open log** opens th
 
 1. Keep **AskForever App running** while you play; the addon needs it to answer questions.
 2. Start WoW Forever and log in.
-3. In the game, type `/af` (or `/askforever`) in the game chat and press Enter, or click the **AskForever** button on the minimap. The AskForever chat window opens.
+3. In the game, click the **AskForever** button on the minimap. The AskForever chat window opens. Right-click it for the menu: new conversation, help, options and about.
 4. Type your question in that window and press Enter. For example: *How do I get to The Barrens?*
 5. The answer appears in the conversation of the addon window, with paragraphs and bullets.
 
@@ -109,7 +109,7 @@ Windows SmartScreen is Windows' built-in warning system. It may show **"Windows 
 ## Daily use
 
 - Keep AskForever App running while you play. Closing its window sends it to the system tray; the addon needs the app running to answer.
-- Use `/af` or the minimap button to ask.
+- Click the minimap button to ask.
 - The answer appears on the right for a few seconds. Use Windowed or Windowed (Fullscreen) mode.
 - Scroll the conversation with the mouse wheel over it or its arrow buttons; resize the addon window from its bottom-right corner.
 - To exit AskForever App, right-click its system-tray icon and choose **Quit**, then confirm.

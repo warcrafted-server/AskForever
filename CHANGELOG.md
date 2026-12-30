@@ -8,13 +8,21 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - New: AskForever plans each question before answering. It decides what to look up in the database (vendors, trainers, quests, dungeons, bosses and their loot, beasts, fishing, recipes, items), in the guide and in the wiki, so many questions that ended in "I don't have that data" now get an answer.
 - Changed: vendors and trainers are listed by real distance to you, and dungeons by level, with the entrance and enemy territory marked.
 - Changed: asking which talents you should have at your level gives one single route, in order, up to your level.
+- New: the addon now looks and works like the other Campfire Addons. Right-click the minimap button for a menu with everything, start a new conversation with the + button, and find help, "About" and "What's coming" in Esc > Options > AddOns > AskForever.
+- New: the addon is translated into all the languages of the game.
+- Changed: the addon no longer writes in the chat when you log in or when it learns your flight points.
 - Fixed: thousands of item names came out in English although the Spanish name was known.
+- Fixed: an answer could be lost or appear under another question, and AskForever App could stop answering after an error until it was restarted. Loading new data no longer interrupts a question in progress.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
 - Cambiado: vendedores e instructores salen por distancia real hasta ti, y las mazmorras por nivel, con su entrada y el territorio enemigo señalado.
 - Cambiado: al preguntar qué talentos deberías tener a tu nivel, sale una sola ruta, en orden y hasta tu nivel.
+- Nuevo: el addon se ve y se usa como el resto de Campfire Addons. Clic derecho en el botón del minimapa para el menú con todo, conversación nueva con el botón +, y ayuda, «Acerca de» y «Lo que viene» en Esc → Opciones → AddOns → AskForever.
+- Nuevo: el addon está traducido a todos los idiomas del juego.
+- Cambiado: el addon ya no escribe en el chat al entrar ni al aprender tus puntos de vuelo.
 - Corregido: miles de nombres de objetos salían en inglés aunque se conocía el nombre en español.
+- Corregido: una respuesta podía perderse o salir debajo de otra pregunta, y AskForever App podía dejar de responder tras un error hasta reiniciarla. Cargar datos nuevos ya no corta una pregunta en marcha.
 
 ## [0.5.0-beta.11] - 2026-12-30
 

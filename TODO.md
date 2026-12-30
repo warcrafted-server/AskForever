@@ -3,10 +3,7 @@
 El detalle de cada hito está en [ROADMAP.md](ROADMAP.md). Lo hecho está en el [CHANGELOG](CHANGELOG.md).
 
 ## Alta
-- **Ventana «Acerca de» y «Lo que viene»**: falta `Web.lua`, la ventana común de los addons de Campfire, y el botón para abrirla desde las opciones.
-- **Dónde comprar bolsas baratas de N casillas** (Marc, 2026-11-24, informe 171314-437): la IA contesta «no tengo ese dato» porque el motor no tiene herramienta de objetos en vendedor. wowdata ya trae `v_vendedor_objeto` (precio y vendedor) y las casillas de bolsa salen de `ItemSparse`; falta una herramienta determinista (bolsas por casillas, precio más bajo, vendedor cercano al jugador) y enrutarla. Diseño Opus, implementación AgentRelay.
-- **El companion debe usar las vistas con prioridad de wowdata** (2026-11-24): hoy lee las tablas `ext_*` de Questie (la fuente de menos prioridad) y no usa pesca, instructores de profesión, vendedores ni eventos. Plan en `.agents/plans/vistas-wowdata/vistas-wowdata.PLAN.md`.
-- **Publicar la 0.3.0-beta.1 en CurseForge** (Marc): subir el zip de la release de GitHub como «Beta 3» y actualizar resumen y descripción (textos en `docs/CURSEFORGE.md`). Después, añadir el enlace del proyecto de CurseForge al README y a las guías.
+- **Terminar de pasar a las vistas de wowdata**: vendedores, instructores, pesca, recetas, misiones y botín ya las usan; quedan consultas a `ext_*` (PNJ, zonas, misiones y mazmorras) y los eventos. Plan en `.agents/plans/vistas-wowdata/vistas-wowdata.PLAN.md`.
 - **VirusTotal** (SecureAge, falso positivo de la 0.3.0-beta.3): SecureAPlus respondió que lo retirará en 72 horas desde su respuesta (envío 20261115-023523737900); si no desaparece, escribir a secureaplus@secureage.com. Cuando se retire: volver a analizar el instalador, comprobar que no hay detecciones y actualizar la insignia del README, la página de transparencia (`SECURITY_TRANSPARENCY.md` y `SEGURIDAD_TRANSPARENCIA.md`) y el enlace del informe, con un análisis de la beta.12 en lugar de la beta.3.
 - **Actualizaciones de datos por CurseForge**: parche acumulado en texto plano dentro del addon (`data/`), lector y aplicador en el companion (siempre base limpia + parche; base exacta desde GitHub si hace falta), script que genera el parche desde wowdata. Diseño en `.agents/plans/publico/publico.PLAN.md`.
 - **Guía de principiantes**: índice de temas hecho (`.agents/plans/guia/indice.md`); siguientes pasos: paquete de pruebas por tema desde wowdata, redacción con citas, verificación guiada y lectura desde el companion. Plan en `.agents/plans/guia/guia.PLAN.md`. Repetir el diagnóstico del colector (`/wdc probe`) con un personaje de nivel 10 o más para ver los talentos.
@@ -38,7 +35,6 @@ El detalle de cada hito está en [ROADMAP.md](ROADMAP.md). Lo hecho está en el 
 
 ## Baja
 - «Llévame»: pines y flecha en el mapa.
-- Autoactualización del companion.
 - Microsoft Store, PyPI o winget, si el proyecto tiene buena acogida (aparcado por decisión de Marc, 2026-11-14).
 - Lanzamiento estable v1.0.0.
 

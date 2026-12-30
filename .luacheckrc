@@ -13,6 +13,14 @@ globals = {
 }
 
 read_globals = {
+    'CreateSettingsButtonInitializer',
+    'DEFAULT_CHAT_FRAME',
+    'HideUIPanel',
+    'IsControlKeyDown',
+    'IsMetaKeyDown',
+    'MenuUtil',
+    'Settings',
+    'SettingsPanel',
     'AskForeverSlotData',
     'bit',
     'ButtonFrameTemplate_HideButtonBar',
@@ -52,4 +60,8 @@ read_globals = {
     'UnitRace',
 }
 
-exclude_files = {}
+exclude_files = { 'build/', 'companion/' }
+
+-- Módulos comunes a todos los addons y textos traducidos: no se parten las líneas aquí.
+files['addon/AskForever/ui/Web.lua'] = { max_line_length = false }
+files['addon/AskForever/locales'] = { max_line_length = false }

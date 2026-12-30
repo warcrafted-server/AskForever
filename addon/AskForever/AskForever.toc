@@ -1,8 +1,18 @@
 ## Interface: 16001
 ## Title: AskForever
 ## Title-esES: AskForever
-## Notes: AI assistant for WoW Forever. Builds a prompt with your character context.|n|n|cffffd100Visit our website:|r campfire.techmarc.es
-## Notes-esES: Asistente de IA para WoW Forever. Genera un prompt con el contexto de tu personaje.|n|n|cffffd100Visita nuestra web:|r campfire.techmarc.es
+## Notes: Ask an AI about the game without leaving WoW: quests, items, dungeons, classes and professions.|n|n|cffffd100Visit our website:|r campfire.techmarc.es
+## Notes-enGB: Ask an AI about the game without leaving WoW: quests, items, dungeons, classes and professions.|n|n|cffffd100Visit our website:|r campfire.techmarc.es
+## Notes-esES: Pregunta a una IA sobre el juego sin salir de WoW: misiones, objetos, mazmorras, clases y profesiones.|n|n|cffffd100Visita nuestra web:|r campfire.techmarc.es
+## Notes-esMX: Pregunta a una IA sobre el juego sin salir de WoW: misiones, objetos, mazmorras, clases y profesiones.|n|n|cffffd100Visita nuestra web:|r campfire.techmarc.es
+## Notes-deDE: Frage eine KI zum Spiel, ohne WoW zu verlassen: Quests, Gegenstände, Dungeons, Klassen und Berufe.|n|n|cffffd100Besuche unsere Webseite:|r campfire.techmarc.es
+## Notes-frFR: Interrogez une IA sur le jeu sans quitter WoW : quêtes, objets, donjons, classes et métiers.|n|n|cffffd100Visitez notre site :|r campfire.techmarc.es
+## Notes-itIT: Chiedi a un'IA informazioni sul gioco senza uscire da WoW: missioni, oggetti, spedizioni, classi e professioni.|n|n|cffffd100Visita il nostro sito:|r campfire.techmarc.es
+## Notes-ptBR: Pergunte a uma IA sobre o jogo sem sair do WoW: missões, itens, masmorras, classes e profissões.|n|n|cffffd100Visite nosso site:|r campfire.techmarc.es
+## Notes-ruRU: Спрашивайте ИИ об игре, не выходя из WoW: задания, предметы, подземелья, классы и профессии.|n|n|cffffd100Наш сайт:|r campfire.techmarc.es
+## Notes-koKR: WoW를 떠나지 않고 AI에게 게임에 대해 물어보세요: 퀘스트, 아이템, 던전, 직업, 전문 기술.|n|n|cffffd100웹사이트:|r campfire.techmarc.es
+## Notes-zhCN: 不用离开魔兽世界，直接向 AI 询问游戏问题：任务、物品、地下城、职业和专业。|n|n|cffffd100访问我们的网站：|r campfire.techmarc.es
+## Notes-zhTW: 不用離開魔獸世界，直接向 AI 詢問遊戲問題：任務、物品、地城、職業和專業。|n|n|cffffd100造訪我們的網站：|r campfire.techmarc.es
 ## Category: Campfire Addons
 ## Author: WarCrafted
 ## X-Curse-Project-ID: 1803622
@@ -12,6 +22,14 @@
 
 locales/enUS.lua
 locales/esES.lua
+locales/deDE.lua
+locales/frFR.lua
+locales/itIT.lua
+locales/ptBR.lua
+locales/ruRU.lua
+locales/koKR.lua
+locales/zhCN.lua
+locales/zhTW.lua
 core/Init.lua
 core/Updates.lua
 core/Flights.lua
@@ -27,6 +45,8 @@ ui/Window.lua
 ui/MainFrame.lua
 ui/CopyBox.lua
 ui/Help.lua
+ui/Web.lua
+ui/Menu.lua
 ui/Minimap.lua
 ui/Options.lua
 ui/Commands.lua

@@ -193,13 +193,6 @@ local function AddKnown(record, known)
     return added
 end
 
-local function TotalKnown(record, method)
-    if method == 'A' then
-        return CountKeys(record.ids)
-    end
-    return CountKeys(record.names)
-end
-
 function ns.Flights.KnownIds()
     local key = CharacterKey()
     if not key or type(AskForeverDB) ~= 'table'
@@ -240,11 +233,5 @@ frame:SetScript('OnEvent', function()
     if not record or not result then
         return
     end
-    local added = AddKnown(record, result.known)
-    if added > 0 then
-        local template = ns.L and ns.L.FLIGHTS_SAVED
-        if type(template) == 'string' then
-            print(template:format(TotalKnown(record, method)))
-        end
-    end
+    AddKnown(record, result.known)
 end)

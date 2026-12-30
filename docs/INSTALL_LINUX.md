@@ -81,7 +81,7 @@ If you prefer not to use the shortcut, open the app with:
 
 1. Keep **AskForever App running** while you play; the addon needs it to answer questions.
 2. Start WoW Forever and log in.
-3. In the game, type `/af` (or `/askforever`) in the game chat and press Enter, or click the **AskForever** button on the minimap. The AskForever chat window opens.
+3. In the game, click the **AskForever** button on the minimap. The AskForever chat window opens. Right-click it for the menu: new conversation, help, options and about.
 4. Type your question in that window and press Enter. For example: *How do I get to The Barrens?*
 5. The answer appears in the conversation of the addon window. Scroll the conversation with the mouse wheel over it or use its arrow buttons, move the window and resize it from its bottom-right corner. The answer panel does not intercept clicks: they pass through it.
 

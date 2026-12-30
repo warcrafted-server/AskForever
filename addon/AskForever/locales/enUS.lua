@@ -1,11 +1,9 @@
 local _, ns = ...
 
 ns.L_enUS = {
-    ADDON_LOADED_MSG = 'AskForever v%s loaded. Type /af to open.',
     MSG_TWO_COPIES = 'AskForever: the public addon and the development copy (%s) are both enabled. '
         .. 'Disable one of them in the AddOns list.',
-    PROMPT_INSTRUCTION = 'You are helping a World of Warcraft player. Answer briefly and accurately '
-        .. 'using only reliable information; if you are not sure, say so.',
+    PROMPT_INSTRUCTION = 'You are helping a World of Warcraft player. Answer briefly and accurately using only reliable information; if you are not sure, say so.',
     CTX_LEVEL = 'Level: %s',
     CTX_RACE = 'Race: %s',
     CTX_CLASS = 'Class: %s',
@@ -26,18 +24,14 @@ ns.L_enUS = {
     HELP_MINIMAP = '/af minimap - show or hide the minimap button',
     HELP_HELP = '/af help - shows this help and the setup window',
     HELP_WINDOW_TITLE = 'Welcome to AskForever',
-    HELP_INTRO = 'AskForever answers your questions about the game inside WoW. To get answers it needs '
-        .. 'the free AskForever App running on your PC while you play.',
+    HELP_INTRO = 'AskForever answers your questions about the game inside WoW. To get answers it needs the free AskForever App running on your PC while you play.',
     HELP_STEP_COMPANION = 'Step 1: Download and install AskForever App (Windows) from GitHub Releases.',
-    HELP_STEP_KEY = 'Step 2: Create your free Google Gemini key with this guide. The first time you '
-        .. 'open AskForever App, it will ask you to paste it.',
-    HELP_STEP_PLAY = 'Step 3: Open AskForever App, then ask with /af or the minimap button. Full steps '
-        .. 'in the installation guide.',
+    HELP_STEP_KEY = 'Step 2: Create your free Google Gemini key with this guide. The first time you open AskForever App, it will ask you to paste it.',
+    HELP_STEP_PLAY = 'Step 3: Open AskForever App, click the minimap button and ask. Full steps in the installation guide.',
     HELP_COPY = 'Copy',
     HELP_COPY_HINT = 'Copy: press Copy, then Ctrl+C',
     HELP_OK = 'OK',
-    HELP_FOOTER = "Without AskForever App you can still use 'Copy prompt' and paste it into any AI; "
-        .. "'/af help' or the '?' button shows this window again.",
+    HELP_FOOTER = 'Without AskForever App you can still use Copy prompt and paste it into any AI. The ? button in the window shows this guide again.',
     HELP_BUTTON = '?',
     HELP_BUTTON_TIP = 'Help and setup',
     HELP_URL_GUIDE = 'https://github.com/warcrafted-server/AskForever/blob/main/docs/INSTALL_GUIDE.md',
@@ -54,8 +48,7 @@ ns.L_enUS = {
     PATTERN_SHOWN = 'Showing the test pattern for 10 seconds.',
     PATTERN_HIDDEN = 'Test pattern hidden.',
     HELP_PATTERN = '/af pattern - show a test pattern for 10 seconds (diagnostics)',
-    SENT_STRIP = 'Question sent through the pixel strip. AskForever App will pick it up if it is running.',
-    APP_NOTICE = 'AskForever: the program is now called AskForever App, updates itself, and receives data with the addon. If you use the previous companion, install AskForever App once (it installs over it): github.com/warcrafted-server/AskForever/releases/latest',
+    SENT_STRIP = 'Question sent. The answer appears here if AskForever App is running.',
     QUEUED_COMBAT = 'In combat: the question will be sent when combat ends.',
     SEND_FAILED = 'The question could not be sent.',
     SELFTEST_OK = 'Self-test OK: the protocol matches the reference vector.',
@@ -66,9 +59,23 @@ ns.L_enUS = {
     SLOT_BAD_ARG = 'Use a slot number between 1 and 999.',
     HELP_SLOTPROBE = '/af slotprobe N - check the signal file of slot N (diagnostics)',
     HELP_SLOTTEST = '/af slottest N - load slot N and read its data (diagnostics)',
-    FLIGHTS_SAVED = 'AskForever: %d known flight points saved for your questions.',
     SCROLL_UP_TIP = 'Scroll the conversation up',
     SCROLL_DOWN_TIP = 'Scroll the conversation down',
     OPTIONS_MINIMAP = 'Show the minimap button',
     OPTIONS_MINIMAP_TIP = 'Shows or hides the AskForever button on the minimap.',
+    MINIMAP_TIP_MENU = 'Right-click: menu',
+    MENU_OPEN = 'Open the window',
+    MENU_NEW = 'New conversation',
+    MENU_OPTIONS = 'Options',
+    MENU_ABOUT = 'About',
+    NEW_TIP = 'Starts over: the next answers ignore what was said before.',
+    OPTIONS_ABOUT_BUTTON = 'What\'s coming',
+    OPTIONS_ABOUT_TIP = 'Version, website, suggestions and what comes next.',
+    OPTIONS_OPEN = 'Ask a question',
+    OPTIONS_OPEN_BUTTON = 'Open',
+    OPTIONS_OPEN_TIP = 'Opens the AskForever window.',
+    OPTIONS_HELP = 'Installation',
+    OPTIONS_HELP_BUTTON = 'Show the steps',
+    OPTIONS_HELP_TIP = 'How to install AskForever App and create your free key.',
+    OPTIONS_COMBAT = 'The game does not allow opening the options in combat.',
 }

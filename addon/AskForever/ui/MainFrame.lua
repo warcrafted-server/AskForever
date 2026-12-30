@@ -103,6 +103,14 @@ local function ConversationNumber()
     return conv
 end
 
+local function AdvanceConversation()
+    local nextConv = ConversationNumber() + 1
+    if nextConv > 65535 then
+        nextConv = 1
+    end
+    AskForeverDB.transport.conv = nextConv
+end
+
 local function SendQuestion(text)
     local question = (text or ''):match('^%s*(.-)%s*$')
     if question == '' then
@@ -281,9 +289,24 @@ local function EnsureMainFrame()
         GameTooltip:Hide()
     end)
 
+    local newButton = ns.UI.CreateButton(body, '+', 24, 24, function()
+        ns.UI.NewConversation()
+    end)
+    newButton:SetPoint('RIGHT', helpButton, 'LEFT', -4, 0)
+    newButton:SetScript('OnEnter', function(self)
+        GameTooltip:SetOwner(self, 'ANCHOR_TOP')
+        GameTooltip:SetText(ns.L.MENU_NEW)
+        GameTooltip:AddLine(ns.L.NEW_TIP, 0.8, 0.8, 0.8, true)
+        GameTooltip:AddLine('Addon: AskForever', 0.5, 0.75, 1)
+        GameTooltip:Show()
+    end)
+    newButton:SetScript('OnLeave', function()
+        GameTooltip:Hide()
+    end)
+
     if reportButton then
         reportButton:ClearAllPoints()
-        reportButton:SetPoint('BOTTOMRIGHT', helpButton, 'BOTTOMLEFT', -8, 0)
+        reportButton:SetPoint('BOTTOMRIGHT', newButton, 'BOTTOMLEFT', -8, 0)
     end
 
     local sizeGrip = CreateFrame('Button', nil, mainFrame)
@@ -308,7 +331,7 @@ local function EnsureMainFrame()
     if reportButton then
         note:SetPoint('RIGHT', reportButton, 'LEFT', -10, 0)
     else
-        note:SetPoint('RIGHT', helpButton, 'LEFT', -10, 0)
+        note:SetPoint('RIGHT', newButton, 'LEFT', -10, 0)
     end
     note:SetJustifyH('LEFT')
     note:SetText(ns.L.OFFLINE_NOTE)
@@ -319,11 +342,7 @@ local function EnsureMainFrame()
         -- Otras ventanas (talentos, mochila…) cierran esta al abrirse: si se reabre
         -- enseguida, la conversación sigue y no se pierden las respuestas.
         if pendingNewConv and (GetTime() - hiddenAt) > NEW_CONV_AFTER then
-            local nextConv = ConversationNumber() + 1
-            if nextConv > 65535 then
-                nextConv = 1
-            end
-            AskForeverDB.transport.conv = nextConv
+            AdvanceConversation()
         end
         pendingNewConv = false
         sentThisOpening = false
@@ -408,6 +427,21 @@ end
 
 function ns.UI.ShowMain()
     EnsureMainFrame():Show()
+end
+
+function ns.UI.NewConversation()
+    local frame = EnsureMainFrame()
+    AdvanceConversation()
+    pendingNewConv = false
+    sentThisOpening = false
+    ns.UI.lastQuestion = nil
+    history:Clear()
+    if not frame:IsShown() then
+        frame:Show()
+        return
+    end
+    editBox:SetFocus()
+    ns.Transport.SendUi('open')
 end
 
 function ns.UI.ToggleMain()

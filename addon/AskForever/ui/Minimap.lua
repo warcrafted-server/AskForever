@@ -64,7 +64,7 @@ local function CreateButton()
     button:SetSize(BUTTON_SIZE, BUTTON_SIZE)
     button:SetFrameStrata('MEDIUM')
     button:SetFrameLevel(8)
-    button:RegisterForClicks('LeftButtonUp')
+    button:RegisterForClicks('LeftButtonUp', 'RightButtonUp')
     button:RegisterForDrag('LeftButton')
 
     local background = button:CreateTexture(nil, 'BACKGROUND')
@@ -102,7 +102,8 @@ local function CreateButton()
         end)
     end)
     button:SetScript('OnClick', function(self, mouseButton)
-        if mouseButton ~= 'LeftButton' then
+        if mouseButton == 'RightButton' then
+            ns.UI.OpenMenu(self)
             return
         end
         -- El clic que cierra un arrastre no debe abrir la ventana.
@@ -116,6 +117,7 @@ local function CreateButton()
         GameTooltip:SetOwner(self, 'ANCHOR_LEFT')
         GameTooltip:SetText(ns.L.WINDOW_TITLE)
         GameTooltip:AddLine(ns.L.MINIMAP_TIP_OPEN, 1, 1, 1)
+        GameTooltip:AddLine(ns.L.MINIMAP_TIP_MENU, 1, 1, 1)
         GameTooltip:AddLine(ns.L.MINIMAP_TIP_DRAG, 0.7, 0.7, 0.7)
         GameTooltip:Show()
     end)
