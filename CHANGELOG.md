@@ -2,7 +2,7 @@
 
 Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](https://semver.org/). English first, then Spanish / Inglés primero, después español.
 
-## [Unreleased]
+## [0.5.0-beta.11] - 2026-12-31
 
 ### English
 - New: AskForever plans each question before answering. It decides what to look up in the database (vendors, trainers, quests, dungeons, bosses and their loot, beasts, fishing, recipes, items), in the guide and in the wiki, so many questions that ended in "I don't have that data" now get an answer.
@@ -22,6 +22,10 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - New: it tells you which weapon masters teach each weapon, nearest first; the spots of an ore or herb closest to you; and which food, elixirs or potions give a stat, with their materials and where the recipe comes from.
 - Changed: asking who drops a common item gives the enemies in your zone and at your level first.
 - New: ask how to get a class ability that comes from quests (bear form, Redemption) and it gives the whole chain for your race, starting with who gives the first one. Asking what a material is for lists what each profession makes with it.
+- Updated (guides up to December 30): 83 guide cards, mostly Rogue, Scholomance and Dire Maul, plus Hunter, Restoration Shaman, raids and PvP; 5 new cards (Marksmanship Hunter builds and rotation, Rogue professions and Hemorrhage) and 1 outdated card removed.
+- Changed: data update up to December 30: player-submitted and in-game positions, new items, quests and NPCs, zone levels, fishing and Spanish item names, and fixed values in items and spells.
+- New: the addon tells you when there is a newer version, comparing with your guild and group. A dot appears on the minimap button.
+- New: an AskForever page in Esc > Options > AddOns, to show the minimap button and turn the new-version notice off.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -41,16 +45,6 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Nuevo: dice qué maestro enseña cada arma, el más cercano primero; los puntos de una mena o hierba más cerca de ti; y qué comida, elixires o pociones dan una estadística, con sus materiales y de dónde sale la receta.
 - Cambiado: al preguntar quién suelta un objeto común, salen primero los enemigos de tu zona y de tu nivel.
 - Nuevo: al preguntar cómo se consigue una habilidad de clase que sale de misiones (forma de oso, Redención), da la cadena entera de tu raza, empezando por quién da la primera. Al preguntar para qué sirve un material, dice qué fabrica con él cada profesión.
-
-## [0.5.0-beta.11] - 2026-12-30
-
-### English
-- Updated (guides up to December 30): 83 guide cards, mostly Rogue, Scholomance and Dire Maul, plus Hunter, Restoration Shaman, raids and PvP; 5 new cards (Marksmanship Hunter builds and rotation, Rogue professions and Hemorrhage) and 1 outdated card removed.
-- Changed: data update up to December 30: player-submitted and in-game positions, new items, quests and NPCs, zone levels, fishing and Spanish item names, and fixed values in items and spells.
-- New: the addon tells you when there is a newer version, comparing with your guild and group. A dot appears on the minimap button.
-- New: an AskForever page in Esc > Options > AddOns, to show the minimap button and turn the new-version notice off.
-
-### Español
 - Actualizado (guías hasta el 30 de diciembre): 83 fichas, sobre todo de Pícaro, Scholomance y La Masacre, además de Cazador, Chamán Restauración, bandas y JcJ; 5 fichas nuevas (builds y rotación de Cazador Puntería, profesiones y Hemorragia de Pícaro) y 1 obsoleta retirada.
 - Cambiado: datos hasta el 30 de diciembre: posiciones vistas en el juego y enviadas por jugadores, objetos, misiones y PNJ nuevos, niveles de zona, pesca, nombres de objetos en español y valores corregidos de objetos y hechizos.
 - Nuevo: el addon avisa cuando hay una versión más nueva, comparando con tu hermandad y tu grupo. Aparece un punto en el botón del minimapa.
