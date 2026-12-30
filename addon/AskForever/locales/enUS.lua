@@ -69,4 +69,6 @@ ns.L_enUS = {
     FLIGHTS_SAVED = 'AskForever: %d known flight points saved for your questions.',
     SCROLL_UP_TIP = 'Scroll the conversation up',
     SCROLL_DOWN_TIP = 'Scroll the conversation down',
+    OPTIONS_MINIMAP = 'Show the minimap button',
+    OPTIONS_MINIMAP_TIP = 'Shows or hides the AskForever button on the minimap.',
 }
