@@ -1767,8 +1767,8 @@
         "subtlety death mark",
         "rogue boot knife"
       ],
-      "text_es": "Asesinato: Letalidad 1/2, Salpicadura de sangre 1/1, Exponer armadura mejorado 2/2, Crueldad 3/3 y Maldad 5/5. Combate: Golpes eficientes 2/2, Precisión 3/3 y Golpe de gracia 3/3. Sutileza: Marca de muerte 1/1, Cuchillo de bota 5/5, Hemorragia 1/1, Preparación 1/1, Golpe fantasmal 1/1, Elusión 2/2, Espadas dentadas 3/3, Premeditación 1/1, Iniciativa 3/3, Camuflaje 3/3, Trabajos sucios 2/2, Oportunidad 5/5 y Maestro de la decepción 3/3. Esta variante prioriza Marca de muerte y Cuchillo de bota; admite distintas armas.",
-      "text_en": "Assassination: Lethality 1/2, Blood Splatter 1/1, Improved Expose Armor 2/2, Ruthlessness 3/3, and Malice 5/5. Combat: Efficient Strikes 2/2, Precision 3/3, and Coup de Grace 3/3. Subtlety: Death Mark 1/1, Boot Knife 5/5, Hemorrhage 1/1, Preparation 1/1, Ghostly Strike 1/1, Elusiveness 2/2, Serrated Blades 3/3, Premeditation 1/1, Initiative 3/3, Camouflage 3/3, Dirty Deeds 2/2, Opportunity 5/5, and Master of Deception 3/3. This variant focuses on Death Mark and Boot Knife and can use different weapons.",
+      "text_es": "Marca de muerte y Cuchillo de bota, con varias armas. Quiere un objetivo de mucha vida sin cambiar: cambiarlo reinicia los sangrados y Marca de muerte. Asesinato: Letalidad 1/2, Salpicadura de sangre 1/1, Exponer armadura mejorado 2/2, Crueldad 3/3 y Maldad 5/5. Combate: Golpes eficientes 2/2, Precisión 3/3 y Golpe de gracia 3/3. Sutileza: Marca de muerte 1/1, Cuchillo de bota 5/5, Hemorragia 1/1, Preparación 1/1, Golpe fantasmal 1/1, Elusión 2/2, Espadas dentadas 3/3, Premeditación 1/1, Iniciativa 3/3, Camuflaje 3/3, Trabajos sucios 2/2, Oportunidad 5/5 y Maestro de la decepción 3/3.",
+      "text_en": "Focuses on Death Mark and Boot Knife and can use different weapons. It prefers a high-health target it can stay on: switching restarts bleeds and Death Mark. Assassination: Lethality 1/2, Blood Splatter 1/1, Improved Expose Armor 2/2, Ruthlessness 3/3, and Malice 5/5. Combat: Efficient Strikes 2/2, Precision 3/3, and Coup de Grace 3/3. Subtlety: Death Mark 1/1, Boot Knife 5/5, Hemorrhage 1/1, Preparation 1/1, Ghostly Strike 1/1, Elusiveness 2/2, Serrated Blades 3/3, Premeditation 1/1, Initiative 3/3, Camouflage 3/3, Dirty Deeds 2/2, Opportunity 5/5, and Master of Deception 3/3.",
       "tags": [
         "ROGUE"
       ],
@@ -1777,10 +1777,10 @@
           "type": "editorial",
           "ref": "Wowhead: Best Subtlety Rogue Talent Tree Builds - WoW: Forever › Best Subtlety Rogue PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:subtlety:talents"
       ],
@@ -2663,8 +2663,8 @@
         "assassination asesinato talents",
         "assassination talent points"
       ],
-      "text_es": "Asesinato: Ataques implacables 2/2, Maldad 5/5, Hacer picadillo mejorado 3/3, Vigor 2/2, Salpicadura de sangre 1/1, Letalidad 2/2, Sangre fría 1/1, Venenos mejorados 4/5, Veneno 1/1.",
-      "text_en": "Assassination: Remorseless Attacks 2/2, Malice 5/5, Improved Slice and Dice 3/3, Vigor 2/2, Blood Splatter 1/1, Lethality 2/2, Cold Blood 1/1, Improved Poisons 4/5, Venom 1/1.",
+      "text_es": "Asesinato: Mutilar 1/1, Sello del destino 3/3, Veneno 1/1, Venenos mejorados 5/5, Sangre fría 1/1, Venenos inmundos 5/5, Letalidad 2/2, Salpicadura de sangre 1/1, Vigor 2/2, Hacer picadillo mejorado 3/3, Maldad 5/5, Ataques implacables 2/2.",
+      "text_en": "Assassination: Mutilate 1/1, Seal Fate 3/3, Venom 1/1, Improved Poisons 5/5, Cold Blood 1/1, Vile Poisons 5/5, Lethality 2/2, Blood Splatter 1/1, Vigor 2/2, Improved Slice and Dice 3/3, Malice 5/5, Remorseless Attacks 2/2.",
       "tags": [
         "ROGUE"
       ],
@@ -2673,10 +2673,10 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Assassination Rogue DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling"
       ],
@@ -2695,15 +2695,17 @@
       "keywords_es": [
         "build asesinato leveo parte 2",
         "talentos asesinato rama combate",
-        "puntos talentos asesinato"
+        "puntos talentos asesinato",
+        "talentos asesinato rama sutileza"
       ],
       "keywords_en": [
         "assassination leveling build part 2",
         "assassination combate talents",
-        "assassination talent points"
+        "assassination talent points",
+        "assassination subtlety talents"
       ],
-      "text_es": "Combate: Golpe de gracia 3/3, Golpes eficientes 2/2, Desvío 3/3, Precisión 3/3, Robustez 1/2, Estocada 1/1, Compostura 2/2, Ejecución impecable 1/1, Experiencia con armas 2/2, Agresión 3/3, Especialización en doble empuñadura 2/2, Ráfaga con espada 1/1, Cortar y rebanar 1/5, Destello de acero 5/5.",
-      "text_en": "Combat: Coup de Grace 3/3, Efficient Strikes 2/2, Deflection 3/3, Precision 3/3, Endurance 1/2, Riposte 1/1, Composure 2/2, Flawless Execution 1/1, Weapon Expertise 2/2, Aggression 3/3, Dual Wield Specialization 2/2, Blade Flurry 1/1, Hack and Slash 1/5, Flash of Steel 5/5.",
+      "text_es": "Combate: Compostura 2/2, Robustez 2/2, Precisión 3/3, Heridas punzantes 3/3, Reflejos de relámpago 2/5, Golpe de gracia 3/3. Sutileza: Oportunidad 5/5.",
+      "text_en": "Combat: Composure 2/2, Endurance 2/2, Precision 3/3, Puncturing Wounds 3/3, Lightning Reflexes 2/5, Coup de Grace 3/3. Subtlety: Opportunity 5/5.",
       "tags": [
         "ROGUE"
       ],
@@ -2712,10 +2714,10 @@
           "type": "editorial",
           "ref": "Wowhead: Assassination Rogue Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Assassination Rogue DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/assassination/dps-leveling-tips",
-          "date": "2026-11-06"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:assassination:leveling"
       ],
@@ -2899,8 +2901,8 @@
         "subtlety venom talents",
         "subtlety pve build"
       ],
-      "text_es": "Asesinato: Maldad 5/5, Crueldad 3/3, Hacer picadillo mejorado 3/3, Vigor 1/2, Salpicadura de sangre 1/1, Letalidad 2/2, Venenos inmundos 1/5, Sangre fría 1/1, Venenos mejorados 3/5, Golpes despiadados 5/5, Veneno 1/1 y Sello del destino 2/3. Combate: Golpes eficientes 2/2. Sutileza: Trabajos sucios 2/2, Oportunidad 5/5, Emboscada mejorada 3/3, Iniciativa 3/3, Premeditación 1/1, Espadas dentadas 3/3, Elusión 2/2, Golpe fantasmal 1/1 y Hemorragia 1/1. Es flexible en armas y su apertura es más sencilla que la de Deep Sub.",
-      "text_en": "Assassination: Malice at 5/5, Ruthlessness at 3/3, Improved Slice and Dice at 3/3, Vigor at 1/2, Blood Splatter at 1/1, Lethality at 2/2, Vile Poisons at 1/5, Cold Blood at 1/1, Improved Poisons at 3/5, Relentless Strikes at 5/5, Venom at 1/1, and Seal Fate at 2/3. Combat: Efficient Strikes at 2/2. Subtlety: Dirty Deeds at 2/2, Opportunity at 5/5, Improved Ambush at 3/3, Initiative at 3/3, Premeditation at 1/1, Serrated Blades at 3/3, Elusiveness at 2/2, Ghostly Strike at 1/1, and Hemorrhage at 1/1. It is weapon-flexible and has a simpler opener than Deep Sub.",
+      "text_es": "Asesinato: Sello del destino 2/3, Veneno 1/1, Golpes despiadados 5/5, Venenos mejorados 3/5, Sangre fría 1/1, Venenos inmundos 1/5, Letalidad 2/2, Salpicadura de sangre 1/1, Vigor 1/2, Hacer picadillo mejorado 3/3, Crueldad 3/3, Maldad 5/5. Combate: Golpes eficientes 2/2. Sutileza: Golpe fantasmal 1/1, Hemorragia 1/1, Elusión 2/2, Espadas dentadas 3/3, Premeditación 1/1, Iniciativa 3/3, Emboscada mejorada 3/3, Oportunidad 5/5, Trabajos sucios 2/2. Es flexible en armas y su apertura es más sencilla que la de Deep Sub. Reparte sangrados base; útil al cambiar de objetivo y en esbirros.",
+      "text_en": "Assassination: Seal Fate 2/3, Venom 1/1, Relentless Strikes 5/5, Improved Poisons 3/5, Cold Blood 1/1, Vile Poisons 1/5, Lethality 2/2, Blood Splatter 1/1, Vigor 1/2, Improved Slice and Dice 3/3, Ruthlessness 3/3, Malice 5/5. Combat: Efficient Strikes 2/2. Subtlety: Ghostly Strike 1/1, Hemorrhage 1/1, Elusiveness 2/2, Serrated Blades 3/3, Premeditation 1/1, Initiative 3/3, Improved Ambush 3/3, Opportunity 5/5, Dirty Deeds 2/2. It is weapon-flexible and has a simpler opener than Deep Sub. It spreads base bleeds and is useful for target swaps and trash.",
       "tags": [
         "ROGUE"
       ],
@@ -2909,16 +2911,51 @@
           "type": "editorial",
           "ref": "Wowhead: Best Subtlety Rogue Talent Tree Builds - WoW: Forever › Best Subtlety Rogue PvE Dungeon and Raid Build",
           "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps",
-          "date": "2026-12-05"
+          "date": "2026-12-27"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-30",
       "topics": [
         "class:rogue:subtlety:talents"
       ],
       "source_hashes": [
         "section:70cc632810ba59b0c536adf03db4c251709799bc"
       ]
+    },
+    {
+      "id": "clase-rogue-hemo-sello-destino-cambio-objetivo",
+      "chapter": 4,
+      "status": "editorial",
+      "title_es": "Hemorragia y Sello del destino: cambio de objetivo",
+      "title_en": "Hemo Seal Fate: Target Swapping and Trash",
+      "summary_es": "Para qué sirve el build Hemorragia y Sello del destino al cambiar de objetivo.",
+      "summary_en": "What the Hemo Seal Fate build is good for when switching targets.",
+      "keywords_es": [
+        "hemorragia sello del destino objetivo",
+        "build sutileza esbirros",
+        "sello del destino gestión de recursos",
+        "cuándo usar hemorragia sello del destino"
+      ],
+      "keywords_en": [
+        "hemo seal fate target swap",
+        "subtlety trash build",
+        "seal fate resource management",
+        "when to use hemo seal fate"
+      ],
+      "text_es": "El build Hemorragia y Sello del destino busca aplicar los sangrados base al enemigo y no se apoya en otro finalizador aparte de Ruptura. Le favorece repartir sus sangrados, porque Sello del destino y Golpes despiadados gestionan los recursos mucho mejor que Deep Sub. Por eso es una gran opción cuando hay que cambiar de objetivo y también en combates contra esbirros.",
+      "text_en": "Hemo Seal Fate aims to apply base bleeds to the enemy and relies on no real finisher beyond Rupture. It benefits from spreading its bleeds, because Seal Fate and Relentless Strikes manage resources much better than Deep Sub. This makes it a great choice when you have to switch targets and also in fights against trash.",
+      "tags": [
+        "ROGUE"
+      ],
+      "sources": [
+        {
+          "type": "editorial",
+          "ref": "Wowhead: Best Subtlety Rogue Talent Tree Builds - WoW: Forever › Best Subtlety Rogue PvE Dungeon and Raid Build",
+          "url": "https://www.wowhead.com/forever/guide/classes/rogue/subtlety/talent-builds-pve-dps",
+          "date": "2026-12-27"
+        }
+      ],
+      "updated": "2026-12-30"
     },
     {
       "id": "clase-rogue-build-combate-veneno-60",
