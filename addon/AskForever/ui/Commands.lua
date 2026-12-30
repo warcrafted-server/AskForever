@@ -129,6 +129,10 @@ local function ShowPattern()
 end
 
 local function RunPattern()
+    if InCombatLockdown() then
+        print(ns.L.PATTERN_COMBAT)
+        return
+    end
     if ns.Strip.IsShown() then
         ns.Strip.Hide()
     end

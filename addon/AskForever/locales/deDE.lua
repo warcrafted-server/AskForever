@@ -46,6 +46,7 @@ ns.L_deDE = {
     OPTIONS_HELP_BUTTON = 'Schritte zeigen',
     OPTIONS_HELP_TIP = 'Wie du AskForever App installierst und deinen kostenlosen Schlüssel erstellst.',
     OPTIONS_COMBAT = 'Das Spiel erlaubt es nicht, die Optionen im Kampf zu öffnen.',
+    PATTERN_COMBAT = 'Im Kampf: Das Testmuster kann nicht angezeigt werden.',
     PROMPT_INSTRUCTION = 'Du hilfst einem Spieler von World of Warcraft. Antworte kurz und genau und nur mit verlässlichen Informationen; wenn du unsicher bist, sag es.',
     CTX_LEVEL = 'Stufe: %s',
     CTX_RACE = 'Volk: %s',

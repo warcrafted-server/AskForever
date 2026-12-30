@@ -46,6 +46,7 @@ ns.L_ptBR = {
     OPTIONS_HELP_BUTTON = 'Ver os passos',
     OPTIONS_HELP_TIP = 'Como instalar o AskForever App e criar sua chave gratuita.',
     OPTIONS_COMBAT = 'O jogo não permite abrir as opções em combate.',
+    PATTERN_COMBAT = 'Em combate: o padrão de teste não pode ser mostrado.',
     PROMPT_INSTRUCTION = 'Você está ajudando um jogador de World of Warcraft. Responda de forma breve e precisa usando só informações confiáveis; se não tiver certeza, diga.',
     CTX_LEVEL = 'Nível: %s',
     CTX_RACE = 'Raça: %s',

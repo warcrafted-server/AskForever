@@ -46,6 +46,7 @@ ns.L_koKR = {
     OPTIONS_HELP_BUTTON = '단계 보기',
     OPTIONS_HELP_TIP = 'AskForever App을 설치하고 무료 키를 만드는 방법.',
     OPTIONS_COMBAT = '전투 중에는 설정을 열 수 없습니다.',
+    PATTERN_COMBAT = '전투 중에는 테스트 패턴을 표시할 수 없습니다.',
     PROMPT_INSTRUCTION = '당신은 World of Warcraft 플레이어를 돕고 있습니다. 믿을 수 있는 정보만으로 짧고 정확하게 답하고, 확실하지 않으면 그렇다고 말하세요.',
     CTX_LEVEL = '레벨: %s',
     CTX_RACE = '종족: %s',

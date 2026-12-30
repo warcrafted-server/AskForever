@@ -47,6 +47,7 @@ ns.L_enUS = {
     OFFLINE_NOTE = 'No AskForever App: the prompt is copied and pasted into your AI',
     PATTERN_SHOWN = 'Showing the test pattern for 10 seconds.',
     PATTERN_HIDDEN = 'Test pattern hidden.',
+    PATTERN_COMBAT = 'In combat: the test pattern cannot be shown.',
     HELP_PATTERN = '/af pattern - show a test pattern for 10 seconds (diagnostics)',
     SENT_STRIP = 'Question sent. The answer appears here if AskForever App is running.',
     QUEUED_COMBAT = 'In combat: the question will be sent when combat ends.',

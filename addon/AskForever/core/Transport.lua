@@ -334,6 +334,33 @@ local function StartTransmission(message, kind)
     return true
 end
 
+local function RefreshExtraRect(extra)
+    local refreshed
+    if type(extra) == 'table' then
+        refreshed = {}
+        for key, value in pairs(extra) do
+            if key ~= 'wx' and key ~= 'wy' and key ~= 'ww' and key ~= 'wh' then
+                refreshed[key] = value
+            end
+        end
+    end
+    local wx, wy, ww, wh
+    if ns.UI and type(ns.UI.GetChatRect) == 'function' then
+        local ok, x, y, w, h = pcall(ns.UI.GetChatRect)
+        if ok then
+            wx, wy, ww, wh = x, y, w, h
+        end
+    end
+    if wx ~= nil then
+        refreshed = refreshed or {}
+        refreshed.wx = wx
+        refreshed.wy = wy
+        refreshed.ww = ww
+        refreshed.wh = wh
+    end
+    return refreshed
+end
+
 function Transport.Send(question, ctx, conv, kind, extra)
     if kind == nil or kind == '' then
         state.pendingUi = nil
@@ -345,15 +372,30 @@ function Transport.Send(question, ctx, conv, kind, extra)
     end
 
     state.starting = true
-    Transport.Cancel()
-
-    if ctx == nil then
-        ctx = ns.Context.Collect()
-    end
-
-    local message = Transport.BuildMessage(question, ctx, conv, kind, extra)
-    local result, reason = StartTransmission(message, kind)
+    local ok, result, reason = pcall(function()
+        Transport.Cancel()
+        if ctx == nil then
+            ctx = ns.Context.Collect()
+        end
+        local sendExtra = RefreshExtraRect(extra)
+        local message = Transport.BuildMessage(question, ctx, conv, kind, sendExtra)
+        return StartTransmission(message, kind)
+    end)
     state.starting = false
+    if not ok then
+        pcall(Transport.Cancel)
+        local handler
+        if type(geterrorhandler) == 'function' then
+            local handlerOk, value = pcall(geterrorhandler)
+            if handlerOk then
+                handler = value
+            end
+        end
+        if type(handler) == 'function' then
+            pcall(handler, result)
+        end
+        return nil, result
+    end
     return result, reason
 end
 

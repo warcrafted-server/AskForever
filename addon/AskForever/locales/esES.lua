@@ -47,6 +47,7 @@ ns.L_esES = {
     OFFLINE_NOTE = 'Sin AskForever App: el prompt se copia y se pega en tu IA',
     PATTERN_SHOWN = 'Mostrando el patrón de prueba durante 10 segundos.',
     PATTERN_HIDDEN = 'Patrón de prueba oculto.',
+    PATTERN_COMBAT = 'En combate: no se puede mostrar el patrón de prueba.',
     HELP_PATTERN = '/af pattern - muestra un patrón de prueba durante 10 segundos (diagnóstico)',
     SENT_STRIP = 'Pregunta enviada. La respuesta sale aquí si AskForever App está abierta.',
     QUEUED_COMBAT = 'En combate: la pregunta se enviará al salir del combate.',

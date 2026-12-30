@@ -23,9 +23,9 @@ local function EnsureCopyFrame()
     end
 
     copyFrame = ns.UI.CreateWindow('AskForeverCopyFrame', 480, 340, ns.L.COPY_PROMPT)
+    ns.UI.AddSpecialFrame('AskForeverCopyFrame')
     copyFrame:SetFrameStrata('DIALOG')
     copyFrame:SetPoint('CENTER', UIParent, 'CENTER', 0, 0)
-    table.insert(UISpecialFrames, 'AskForeverCopyFrame')
 
     local body = copyFrame.body
 

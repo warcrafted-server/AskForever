@@ -73,6 +73,18 @@ local function ApplyPortrait(frame)
     end
 end
 
+function ns.UI.AddSpecialFrame(name)
+    if type(UISpecialFrames) ~= 'table' or type(name) ~= 'string' then
+        return
+    end
+    for _, existing in ipairs(UISpecialFrames) do
+        if existing == name then
+            return
+        end
+    end
+    table.insert(UISpecialFrames, name)
+end
+
 function ns.UI.CreateWindow(name, width, height, title)
     local frame = TryCreateFrame('Frame', name, UIParent, 'ButtonFrameTemplate')
     local native = frame ~= nil

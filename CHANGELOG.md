@@ -16,6 +16,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Fixed: in AskForever App, trying a second AI key after a wrong one left the window stuck. Updates now install once the app has fully closed, newer versions are always found, and a missing database is downloaded again.
 - New: it tells you where to learn your class skills, with the nearest trainers first, and answers basic questions: item and quest colors, soulbound items, tracking quests, keyboard shortcuts, joining a guild and what to do if your character is stuck.
 - Fixed: the answers panel follows the game window when you move it, and both the panel and the connection with the game recover by themselves after changing the resolution, locking the screen or suspending the computer.
+- Fixed: questions asked in combat appear in the right place when combat ends, a failed question no longer blocks the next ones, and the connection with AskForever App keeps working after changing the resolution or the interface scale. Sending a question is also lighter for the game.
 
 ### Español
 - Nuevo: AskForever planifica cada pregunta antes de responder. Decide qué buscar en la base de datos (vendedores, instructores, misiones, mazmorras, jefes y su botín, bestias, pesca, recetas, objetos), en la guía y en la wiki, así que muchas preguntas que acababan en «no tengo ese dato» ahora tienen respuesta.
@@ -29,6 +30,7 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 - Corregido: en AskForever App, probar una segunda clave de IA tras una incorrecta dejaba la ventana parada. Las actualizaciones se instalan cuando la app ya se ha cerrado del todo, siempre encuentra las versiones nuevas y, si falta la base de datos, la vuelve a descargar.
 - Nuevo: te dice dónde aprender las habilidades de tu clase, con los instructores más cercanos primero, y responde a dudas básicas: colores de objetos y misiones, objetos ligados, seguir misiones, atajos de teclado, unirte a una hermandad y qué hacer si tu personaje se queda atascado.
 - Corregido: el panel de respuestas sigue a la ventana del juego al moverla, y tanto el panel como la conexión con el juego se recuperan solos tras cambiar la resolución, bloquear la pantalla o suspender el equipo.
+- Corregido: las preguntas hechas en combate salen en su sitio al terminar, una pregunta que falla ya no bloquea las siguientes y la conexión con AskForever App sigue funcionando al cambiar la resolución o la escala de la interfaz. Enviar una pregunta también pesa menos al juego.
 
 ## [0.5.0-beta.11] - 2026-12-30
 

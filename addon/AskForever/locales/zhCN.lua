@@ -46,6 +46,7 @@ ns.L_zhCN = {
     OPTIONS_HELP_BUTTON = '查看步骤',
     OPTIONS_HELP_TIP = '如何安装 AskForever App 并创建免费密钥。',
     OPTIONS_COMBAT = '战斗中无法打开选项。',
+    PATTERN_COMBAT = '战斗中无法显示测试图案。',
     PROMPT_INSTRUCTION = '你正在帮助一位魔兽世界玩家。请只用可靠的信息，简短准确地回答；如果不确定，请说明。',
     CTX_LEVEL = '等级：%s',
     CTX_RACE = '种族：%s',

@@ -46,6 +46,7 @@ ns.L_zhTW = {
     OPTIONS_HELP_BUTTON = '查看步驟',
     OPTIONS_HELP_TIP = '如何安裝 AskForever App 並建立免費金鑰。',
     OPTIONS_COMBAT = '戰鬥中無法開啟選項。',
+    PATTERN_COMBAT = '戰鬥中無法顯示測試圖案。',
     PROMPT_INSTRUCTION = '你正在幫助一位魔獸世界玩家。請只用可靠的資訊，簡短準確地回答；如果不確定，請說明。',
     CTX_LEVEL = '等級：%s',
     CTX_RACE = '種族：%s',

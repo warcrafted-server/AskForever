@@ -46,6 +46,7 @@ ns.L_ruRU = {
     OPTIONS_HELP_BUTTON = 'Показать шаги',
     OPTIONS_HELP_TIP = 'Как установить AskForever App и создать бесплатный ключ.',
     OPTIONS_COMBAT = 'Игра не позволяет открывать настройки в бою.',
+    PATTERN_COMBAT = 'В бою: тестовый узор нельзя показать.',
     PROMPT_INSTRUCTION = 'Вы помогаете игроку World of Warcraft. Отвечайте кратко и точно, используя только надёжные сведения; если не уверены, скажите об этом.',
     CTX_LEVEL = 'Уровень: %s',
     CTX_RACE = 'Раса: %s',

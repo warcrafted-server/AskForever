@@ -76,13 +76,30 @@ local function RestorePosition(frame)
     end
 end
 
+local function Protected(fn, ...)
+    if type(fn) ~= 'function' then
+        return nil
+    end
+    local ok, result = pcall(fn, ...)
+    if ok then
+        return result
+    end
+    return nil
+end
+
 local function BuildSummary()
-    local ctx = ns.Context.Collect()
+    local level = Protected(UnitLevel, 'player')
+    local race = Protected(UnitRace, 'player')
+    local class = Protected(UnitClass, 'player')
+    local zone = Protected(GetRealZoneText)
+    if zone == nil or zone == '' then
+        zone = Protected(GetZoneText)
+    end
     local text = ns.L.CTX_SUMMARY:format(
-        ctx.level and tostring(ctx.level) or '',
-        ctx.race or '',
-        ctx.class or '',
-        ctx.zone or ''
+        level and tostring(level) or '',
+        race or '',
+        class or '',
+        zone or ''
     )
     text = text:gsub('%s+', ' '):gsub('^%s*·%s*', ''):gsub('%s*·%s*$', ''):gsub('^%s+', '')
     return text
@@ -154,6 +171,7 @@ local function EnsureMainFrame()
     end
 
     mainFrame = ns.UI.CreateWindow('AskForeverMainFrame', 480, 400, ns.L.WINDOW_TITLE)
+    ns.UI.AddSpecialFrame('AskForeverMainFrame')
     local body = mainFrame.body
 
     if type(mainFrame.SetResizable) == 'function' then
@@ -335,8 +353,6 @@ local function EnsureMainFrame()
     end
     note:SetJustifyH('LEFT')
     note:SetText(ns.L.OFFLINE_NOTE)
-
-    table.insert(UISpecialFrames, 'AskForeverMainFrame')
 
     mainFrame:SetScript('OnShow', function()
         -- Otras ventanas (talentos, mochila…) cierran esta al abrirse: si se reabre

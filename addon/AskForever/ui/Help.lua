@@ -72,20 +72,9 @@ local function EnsureHelpFrame()
         return nil
     end
 
+    ns.UI.AddSpecialFrame('AskForeverHelpFrame')
     frame:SetFrameStrata('DIALOG')
     frame:SetPoint('CENTER', UIParent, 'CENTER', 0, 0)
-    if type(UISpecialFrames) == 'table' then
-        local present = false
-        for _, name in ipairs(UISpecialFrames) do
-            if name == 'AskForeverHelpFrame' then
-                present = true
-                break
-            end
-        end
-        if not present then
-            table.insert(UISpecialFrames, 'AskForeverHelpFrame')
-        end
-    end
 
     local body = frame.body
 
