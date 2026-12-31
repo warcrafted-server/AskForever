@@ -2,6 +2,14 @@
 
 Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](https://semver.org/). English first, then Spanish / Inglés primero, después español.
 
+## [Unreleased]
+
+### English
+- Changed: AskForever App has the same owl icon as the addon.
+
+### Español
+- Cambiado: AskForever App lleva el mismo icono del búho que el addon.
+
 ## [0.5.0-beta.11] - 2026-12-31
 
 ### English

@@ -30,19 +30,32 @@ The CurseForge project already exists: a new version is just a **file upload** t
 ### Project fields (set once; review when features change)
 | Field | Value |
 |---|---|
-| Name | AskForever |
+| Name | AskForever – AI Assistant & In-Game Guide |
+| Game / type | World of Warcraft → Addons |
+| Categories | Quests & Leveling (main), Map & Minimap, Professions |
+| Game version | WoW Forever 1.60.1 (Interface 16001) |
 | Summary | Ask inside WoW Forever and get answers over the game with verified data. AskForever App connects the addon to AI; game data and guide cards update with the addon. |
 | Author | WarCrafted |
 | License | Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0); if it is not offered, "Custom" with the text of `LICENSE` |
 | Wiki | https://campfire.techmarc.es/askforever |
-| Website | https://campfire.techmarc.es |
+| Website (Social links) | https://campfire.techmarc.es |
 | Donations | https://buymeacoffee.com/campfireaddons |
 | Source | https://github.com/warcrafted-server/AskForever |
 | Issues | https://github.com/warcrafted-server/AskForever/issues |
-| Logo | `docs/img/logo.png` (400x400) |
+| Project ID | 1803622 |
+| Logo | `docs/img/logo.png` (400x400), the owl |
 | Screenshots | `askforever-1.jpg` to `askforever-5.jpg` (1280x720, in `addons-web/curseforge/askforever/`), made from `docs/img/v0.5.0-chat-en-*.png` |
 
-In the description, link only to pages of the GitHub project (no direct download links).
+### Gallery (in this order; the first one is the main image)
+| File | Title |
+|---|---|
+| `askforever-1.jpg` | Just ask |
+| `askforever-2.jpg` | Talents for your level |
+| `askforever-3.jpg` | How do I get there? |
+| `askforever-4.jpg` | What can I cook? |
+| `askforever-5.jpg` | Spend your legacy points |
+
+In the description, link only to pages of the GitHub project and of the Campfire website (no direct download links).
 
 ### Description (English and Spanish)
 
@@ -134,16 +147,20 @@ El proyecto de CurseForge ya existe: una versión nueva es solo **subir un archi
 ### Campos del proyecto (se ponen una vez; revisarlos cuando cambien las funciones)
 | Campo | Valor |
 |---|---|
-| Nombre | AskForever |
+| Nombre | AskForever – AI Assistant & In-Game Guide |
+| Juego / tipo | World of Warcraft → Addons |
+| Categorías | Quests & Leveling (principal), Map & Minimap, Professions |
+| Versión de juego | WoW Forever 1.60.1 (Interface 16001) |
 | Resumen | Pregunta en WoW Forever y recibe respuestas sobre el juego con datos verificados. AskForever App conecta el addon con la IA; los datos y las fichas se actualizan con el addon. |
 | Autor | WarCrafted |
 | Licencia | Creative Commons Atribución-NoComercial 4.0 (CC BY-NC 4.0); si no aparece, «Custom» con el texto de `LICENSE` |
 | Wiki | https://campfire.techmarc.es/askforever |
-| Web | https://campfire.techmarc.es |
+| Website (Social links) | https://campfire.techmarc.es |
 | Donaciones | https://buymeacoffee.com/campfireaddons |
-| Código | https://github.com/warcrafted-server/AskForever |
-| Incidencias | https://github.com/warcrafted-server/AskForever/issues |
-| Logo | `docs/img/logo.png` (400x400) |
+| Source (código) | https://github.com/warcrafted-server/AskForever |
+| Issues (incidencias) | https://github.com/warcrafted-server/AskForever/issues |
+| Project ID | 1803622 |
+| Logo | `docs/img/logo.png` (400x400), el búho |
 | Capturas | `askforever-1.jpg` a `askforever-5.jpg` (1280x720, en `addons-web/curseforge/askforever/`), hechas con `docs/img/v0.5.0-chat-en-*.png` |
 
-En la descripción, enlaza solo a páginas del proyecto en GitHub (sin enlaces de descarga directa).
+En la descripción, enlaza solo a páginas del proyecto en GitHub y de la web de Campfire (sin enlaces de descarga directa).

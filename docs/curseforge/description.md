@@ -33,6 +33,8 @@ The free Gemini key has a daily limit of questions. AI can make mistakes: check 
 
 Exclusive to **WoW Forever**.
 
+**More Campfire Addons:** [Trailwise](https://campfire.techmarc.es/trailwise) · [FishForever](https://campfire.techmarc.es/fishforever) · [VeinAndBloom](https://campfire.techmarc.es/veinandbloom) · [ProfessionWise](https://campfire.techmarc.es/professionwise) · [AllRounder](https://campfire.techmarc.es/allrounder) · [PocketBank](https://campfire.techmarc.es/pocketbank) · [WeHeal](https://campfire.techmarc.es/weheal) · [LuaGuard](https://campfire.techmarc.es/luaguard). Missing something? [Suggest it](https://campfire.techmarc.es/ideas/askforever).
+
 ---
 
 # AskForever (español)
@@ -69,6 +71,8 @@ Exclusive to **WoW Forever**.
 La clave gratuita de Gemini tiene un límite de preguntas al día. La IA puede equivocarse: comprueba lo importante en el juego. Responde en español y en inglés.
 
 Exclusivo para **WoW Forever**.
+
+**Más addons de Campfire:** [Trailwise](https://campfire.techmarc.es/es/trailwise) · [FishForever](https://campfire.techmarc.es/es/fishforever) · [VeinAndBloom](https://campfire.techmarc.es/es/veinandbloom) · [ProfessionWise](https://campfire.techmarc.es/es/professionwise) · [AllRounder](https://campfire.techmarc.es/es/allrounder) · [PocketBank](https://campfire.techmarc.es/es/pocketbank) · [WeHeal](https://campfire.techmarc.es/es/weheal) · [LuaGuard](https://campfire.techmarc.es/es/luaguard). ¿Echas algo en falta? [Sugiérelo](https://campfire.techmarc.es/es/ideas/askforever).
 
 ---
 
