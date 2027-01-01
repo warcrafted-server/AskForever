@@ -293,8 +293,8 @@
         "ice lance level",
         "fingers of frost"
       ],
-      "text_es": "Arcano: Especialización en varitas 2/2, Recuperación Arcana 3/3 y Sutileza Arcana 2/2. Escarcha: Descarga de Escarcha mejorada 5/5, Precisión 3/3, Fragmentos de hielo 5/5, Mordiescarcha 3/3, Escarcha permanente 3/3, Canalización de Escarcha 3/3, Ventisca mejorada 3/3, Lanza de hielo 1/1, Alcance ártico 2/2, Bloqueo de hielo 1/1, Trizar 3/3, Cono de frío mejorado 3/3, Mordedura helada 1/1, Dedos de Escarcha 2/2, Escalofrío del invierno 5/5 y Barrera de hielo 1/1.",
-      "text_en": "Arcane: Wand Specialization 2/2, Arcane Resilience 3/3, and Arcane Subtlety 2/2. Frost: Improved Frostbolt 5/5, Precision 3/3, Ice Shards 5/5, Frostbite 3/3, Permafrost 3/3, Frost Channeling 3/3, Improved Blizzard 3/3, Ice Lance 1/1, Arctic Reach 2/2, Ice Block 1/1, Shatter 3/3, Improved Cone of Cold 3/3, Cold Snap 1/1, Fingers of Frost 2/2, Winter’s Chill 5/5, and Ice Barrier 1/1.",
+      "text_es": "Arcano: Especialización en varitas 2/2, Recuperación Arcana 3/3 y Sutileza Arcana 2/2. Escarcha: Alcance ártico 2/2, Mordedura helada 1/1, Dedos de Escarcha 2/2, Canalización de Escarcha 3/3, Mordiescarcha 3/3, Barrera de hielo 1/1, Bloqueo de hielo 1/1, Lanza de hielo 1/1, Fragmentos de hielo 5/5, Ventisca mejorada 3/3, Cono de frío mejorado 3/3, Descarga de Escarcha mejorada 5/5, Escarcha permanente 3/3, Precisión 3/3, Trizar 3/3 y Escalofrío del invierno 5/5.",
+      "text_en": "Arcane: Wand Specialization 2/2, Arcane Resilience 3/3, and Arcane Subtlety 2/2. Frost: Arctic Reach 2/2, Cold Snap 1/1, Fingers of Frost 2/2, Frost Channeling 3/3, Frostbite 3/3, Ice Barrier 1/1, Ice Block 1/1, Ice Lance 1/1, Ice Shards 5/5, Improved Blizzard 3/3, Improved Cone of Cold 3/3, Improved Frostbolt 5/5, Permafrost 3/3, Precision 3/3, Shatter 3/3, and Winter’s Chill 5/5.",
       "tags": [
         "MAGE"
       ],
@@ -303,7 +303,7 @@
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Frost Mage DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-11-11"
+          "date": "2026-12-30"
         },
         {
           "type": "editorial",
@@ -312,7 +312,7 @@
           "date": "2026-11-10"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2027-01-01",
       "topics": [
         "class:mage:frost:leveling"
       ],
@@ -2461,8 +2461,8 @@
       "status": "editorial",
       "title_es": "Ruta de talentos de Escarcha (subida)",
       "title_en": "Frost Talent Path (levelling)",
-      "summary_es": "Empieza con varita; intercala Mordiescarcha y cambia sus puntos al llegar Dedos de Escarcha.",
-      "summary_en": "Start with a wand; take Frostbite early and reallocate when Fingers of Frost arrives.",
+      "summary_es": "Empieza con varita; toma Mordiescarcha y sigue con Dedos de Escarcha, Barrera y Bloqueo de hielo.",
+      "summary_en": "Start with a wand; take Frostbite, then Fingers of Frost, Ice Barrier, and Ice Block.",
       "keywords_es": [
         "orden de talentos escarcha",
         "ruta de talentos de escarcha mago",
@@ -2475,8 +2475,8 @@
         "frostbite fingers of frost",
         "ice barrier frost leveling"
       ],
-      "text_es": "Empieza con Especialización en varitas 2/2 y prioriza Precisión (3/3 en la build completa). Intercala Mordiescarcha 3/3 antes de terminar Descarga de Escarcha mejorada 5/5; Fragmentos de hielo 5/5 y Trizar 3/3 potencian los golpes congelados. Lanza de hielo 1/1 se desbloquea a 20. Toma Bloqueo de hielo 1/1 antes de Dedos de Escarcha 2/2; como ambos procs no se acumulan, puedes reasignar Mordiescarcha 3/3 para adelantar Barrera de hielo 1/1 y Cono de frío mejorado 3/3.",
-      "text_en": "Start with Wand Specialization 2/2 and prioritize Precision (3/3 in the completed build). Take Frostbite 3/3 before finishing Improved Frostbolt 5/5; Ice Shards 5/5 and Shatter 3/3 strengthen damage against frozen targets. Ice Lance 1/1 unlocks at 20. Take Ice Block 1/1 before Fingers of Frost 2/2; since their procs do not stack, you can reallocate Frostbite 3/3 to reach Ice Barrier 1/1 and Improved Cone of Cold 3/3 sooner.",
+      "text_es": "Empieza con Especialización en varitas 2/2, muy valiosa al principio cuando falta maná. Toma Mordiescarcha 3/3 antes de terminar Descarga de Escarcha mejorada 5/5 y prioriza Precisión (3/3 en la build completa); Lanza de hielo 1/1 llega a 20. Fragmentos de hielo 5/5 y Trizar 3/3 refuerzan los golpes contra congelados; después, Dedos de Escarcha 2/2. Luego vienen Mordedura helada 1/1, Cono de frío mejorado 3/3, Escalofrío del invierno 5/5, Barrera de hielo 1/1 y Bloqueo de hielo 1/1. En mazmorras puedes valorar más Precisión que en misiones de mundo abierto por los élites de nivel superior.",
+      "text_en": "Start with Wand Specialization 2/2, very valuable early on when mana is tight. Take Frostbite 3/3 before finishing Improved Frostbolt 5/5, and prioritize Precision (3/3 in the completed build); Ice Lance 1/1 unlocks at 20. Ice Shards 5/5 and Shatter 3/3 strengthen hits on frozen targets; then comes Fingers of Frost 2/2. Later come Cold Snap 1/1, Improved Cone of Cold 3/3, Winter’s Chill 5/5, Ice Barrier 1/1, and Ice Block 1/1. In dungeons you may value Precision more than in open-world questing, because of higher-level elites.",
       "tags": [
         "MAGE"
       ],
@@ -2485,7 +2485,7 @@
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Best Talent Builds for Leveling as Frost Mage DPS in WoW Forever",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-11-11"
+          "date": "2026-12-30"
         },
         {
           "type": "editorial",
@@ -2494,7 +2494,7 @@
           "date": "2026-11-10"
         }
       ],
-      "updated": "2026-11-17",
+      "updated": "2027-01-01",
       "topics": [
         "class:mage:frost:leveling"
       ],
@@ -3117,19 +3117,19 @@
           "type": "editorial",
           "ref": "Wowhead: Arcane Mage Enchants & Consumables - WoW: Forever › Raiding Consumables",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/arcane/enchants-consumables-pve-dps",
-          "date": "2026-12-07"
+          "date": "2026-12-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Elixirs",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-12-15"
+          "date": "2026-12-30"
         },
         {
           "type": "editorial",
           "ref": "Wowhead: Frost Mage Leveling Guide - WoW: Forever › Food",
           "url": "https://www.wowhead.com/forever/guide/classes/mage/frost/dps-leveling-tips",
-          "date": "2026-12-15"
+          "date": "2026-12-30"
         },
         {
           "type": "editorial",
@@ -3138,7 +3138,7 @@
           "date": "2026-12-05"
         }
       ],
-      "updated": "2026-12-16",
+      "updated": "2027-01-01",
       "topics": [
         "class:mage:arcane:enchants",
         "class:mage:arcane:leveling",
