@@ -4,10 +4,16 @@ Based on [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](h
 
 ## [Unreleased]
 
+## [0.5.0-beta.12] - 2027-01-01
+
 ### English
+- Changed: new data base with the game data of January 1 (client 1.60.1.71619): player-submitted fishing, drops, vendors and positions, quest levels and rewards data, and Spanish names of items with random suffixes.
+- Updated (guides up to January 1): talent builds and consumables of Protection Paladin, Frost Mage leveling talents, Protection Warrior PvP build, Dire Maul west and east, tier 1 tokens and other cards.
 - Changed: AskForever App has the same owl icon as the addon.
 
 ### Español
+- Cambiado: base de datos nueva con los datos del juego del 1 de enero (cliente 1.60.1.71619): pesca, botín, vendedores y posiciones enviados por jugadores, niveles y datos de misiones, y nombres en español de los objetos con sufijo aleatorio.
+- Actualizado (guías hasta el 1 de enero): talentos y consumibles de Paladín Protección, talentos de leveo de Mago Escarcha, build JcJ de Guerrero Protección, La Masacre oeste y este, fichas de Tier 1 y otras.
 - Cambiado: AskForever App lleva el mismo icono del búho que el addon.
 
 ## [0.5.0-beta.11] - 2026-12-31
